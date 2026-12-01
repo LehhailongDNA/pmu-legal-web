@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PMU — Nhận kết quả Gemini 8h + Nạp PDF</title>
+<style>body{font-family:system-ui;max-width:900px;margin:24px auto;padding:0 16px}textarea{width:100%;min-height:220px}button{padding:10px 16px;margin:6px 6px 6px 0;cursor:pointer}.box{border:1px solid #ddd;border-radius:12px;padding:16px;margin:16px 0}.ok{color:#0a7d2c}.warn{color:#b45309}</style>
+</head>
+<body>
+<h1>🤖 PMU — Nhận kết quả Gemini 8h + Nạp PDF luật</h1>
+<p>Quy trình mỗi ngày (không cần nhúng tay sau khi cài 1 lần): <b>07:00</b> GitHub tự quét nền → <b>08:00</b> Nhiệm vụ Gemini chạy → dán JSON vào đây (hoặc để workflow tự gộp nếu bạn lưu vào <code>docs/gemini-8h-drop/</code>) → web + <code>data/notify-today.md</code> + <code>thong-bao-7h.html</code> tự cập nhật. Sáng 7h bạn mở <a href="./thong-bao-7h.html">thong-bao-7h.html</a> là có thông báo.</p>
+
+<div class="box">
+<h2>Bước 1 — Dán JSON Gemini 8h</h2>
+<p class="warn">Prompt chuẩn cho nhiệm vụ 8h nằm ở file <code>GEMINI-8H-PROMPT.txt</code> trong kho. Gemini 8h phải trả JSON thuần đúng schema đó.</p>
+<textarea id="gj" placeholder='Dán JSON Gemini 8h vào đây... {"date":"2026-12-01","items":[...]}'></textarea><br>
+<button onclick="check()">1. Kiểm tra JSON</button>
+<button onclick="download()">2. Tải file daily-YYYY-MM-DD-gemini8h.json</button>
+<p id="msg"></p>
+<ol>
+<li>Bấm <b>Tải file</b> → được file JSON chuẩn.</li>
+<li>Lên GitHub → <code>docs/gemini-8h-drop/</code> → <b>Add file → Upload</b> file vừa tải → Commit. Xong — workflow <code>gemini-8h-intake</code> tự gộp trong ~1 phút, không cần làm gì thêm.</li>
+<li>Muốn full-tự-động 100% không dán tay: trong nhiệm vụ Gemini 8h, thêm câu “xuất thêm bản tải về và gửi vào email/GitHub theo hướng dẫn trong repo” hoặc bật API + Secrets (xem README).</li>
+</ol>
+</div>
+
+<div class="box">
+<h2>Bước 2 — Nạp PDF luật thiếu (AI tóm tắt trước khi update)</h2>
+<input type="file" id="pdf" accept="application/pdf"><br><br>
+<button onclick="readPDF()">Đọc PDF → xem trước</button>
+<p id="pdfmsg" class="warn">Web tĩnh không tự tách PDF thành Điều/Khoản chuẩn 100%. Cách chắc ăn: mở PDF → copy 3-5 Điều quan trọng → hỏi Gemini 8h theo prompt → dán JSON ở Bước 1. Nếu muốn AI đọc full PDF tự động, cần bật Cloudflare Worker + GEMINI_API_KEY (xem GEMINI-8H-PROMPT).</p>
+<pre id="pdfprev" style="white-space:pre-wrap;background:#f7f7f7;padding:12px;border-radius:8px"></pre>
+</div>
+
+<div class="box">
+<h2>Cài 1 lần cho Gmail nhóm (không lộ key)</h2>
+<p>Cách miễn phí, không lộ GEMINI_API_KEY: tạo 1 Cloudflare Worker làm cổng trung gian, key nằm trong biến môi trường Worker. Trên web, thay ô dán key bằng đăng nhập Gmail (chỉ cho Gmail trong danh sách Ban QLDA). Khi Gmail hợp lệ → web gọi qua Worker → Worker gắn key ngầm → trả lời về chat. Nhóm chỉ cần Gmail, không bao giờ thấy key.</p>
+</div>
+
+<script>
+function check(){
+  const m=document.getElementById('msg');
+  try{
+    const j=JSON.parse(document.getElementById('gj').value);
+    const n=(j.items||[]).length;
+    m.innerHTML='<span class="ok">✅ JSON hợp lệ. '+n+' văn bản. date='+(j.date||'?')+'</span>';
+  }catch(e){ m.innerHTML='❌ JSON lỗi: '+e.message; }
+}
+function download(){
+  try{
+    const j=JSON.parse(document.getElementById('gj').value);
+    const d=j.date||new Date().toISOString().slice(0,10);
+    const blob=new Blob([JSON.stringify(j,null,2)],{type:'application/json'});
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='daily-'+d+'-gemini8h.json';a.click();
+    document.getElementById('msg').innerHTML='<span class="ok">✅ Đã tải file. Upload lên docs/gemini-8h-drop/ là xong.</span>';
+  }catch(e){ document.getElementById('msg').innerHTML='❌ Chưa dán JSON hợp lệ.'; }
+}
+async function readPDF(){
+  const f=document.getElementById('pdf').files[0];
+  if(!f){document.getElementById('pdfmsg').textContent='Chưa chọn PDF.';return;}
+  document.getElementById('pdfprev').textContent='Đã nhận: '+f.name+' ('+Math.round(f.size/1024)+' KB). Hãy copy Điều quan trọng → hỏi Gemini 8h → dán JSON ở Bước 1.';
+}
+</script>
+</body>
+</html>
