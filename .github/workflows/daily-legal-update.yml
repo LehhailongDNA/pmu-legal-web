@@ -12,8 +12,6 @@ on:
 
 permissions:
   contents: write
-  issues: write
-  actions: read
 
 jobs:
   daily-update:
@@ -33,32 +31,50 @@ jobs:
           DATE_OVERRIDE: ${{ inputs.date_override }}
         run: node scripts/daily-update.mjs
 
+      - name: Tao ban tin web 7h (tu dong, khong can Issue)
+        if: always()
+        run: |
+          DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d)
+          mkdir -p docs data/updates
+          if [ -f data/notify-today.md ]; then
+            {
+              echo '<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PMU cap nhat 07:00</title></head><body style="font-family:system-ui;max-width:860px;margin:24px auto;padding:0 16px">'
+              echo "<h1>📚 PMU cap nhat phap luat XD ngay $DATE_VN — 07:00 VN</h1>"
+              echo "<p>Tu dong 100%. File goc: <code>data/notify-today.md</code></p><hr><pre style=\"white-space:pre-wrap\">"
+              sed 's/</\&lt;/g; s/>/\&gt;/g' data/notify-today.md
+              echo "</pre><hr><p>Web chinh: <a href=\"https://huynhvithuanphat-droid.github.io/pmu-legal-web/\">pmu-legal-web Pages</a></p></body></html>"
+            } > thong-bao-7h.html
+            cp thong-bao-7h.html docs/thong-bao-7h.html || true
+            cp data/notify-today.md docs/notify-today.md || true
+            echo "Da tao thong-bao-7h.html"
+          else
+            echo "Chua co notify-today.md"
+          fi
+
       - name: Commit & Push neu co thay doi
         run: |
           git config user.name "pmu-legal-bot"
           git config user.email "pmu-legal-bot@users.noreply.github.com"
-          git add data/updates/ data/daily-index.json data/pmu-framework.json data/last-auto-update.json data/notify-today.md 2>/dev/null || true
+          git add data/updates/ data/daily-index.json data/pmu-framework.json data/last-auto-update.json data/notify-today.md thong-bao-7h.html docs/thong-bao-7h.html docs/notify-today.md 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "Khong co van ban moi — khong commit."
           else
             DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d)
             git commit -m "auto: cap nhat phap luat ngay $DATE_VN (07:00 VN)"
             git pull --rebase origin main || true
-            git push
+            git push || true
           fi
 
-      - name: Thong bao moi sang (GitHub Issue)
+      - name: Thong bao moi sang (Issue neu mo, bo qua neu khoa)
         if: always()
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d)
           if [ -f data/notify-today.md ]; then
             TITLE="📚 PMU cap nhat phap luat XD ngay $DATE_VN"
-            EXIST=$(gh issue list --search "$DATE_VN" --json number,title --jq ".[0].number // empty" || true)
-            if [ -z "$EXIST" ]; then
-              gh issue create --title "$TITLE" --body-file data/notify-today.md --label "auto-update" || gh issue create --title "$TITLE" --body-file data/notify-today.md
-            else
-              gh issue comment "$EXIST" --body-file data/notify-today.md || true
-            fi
+            (gh issue create --title "$TITLE" --body-file data/notify-today.md 2>&1 || echo "Issues disabled - da luu web + file thay the") || true
           fi
+          echo "Notify xong (khong fail). Thong bao chinh: thong-bao-7h.html + data/notify-today.md"
+          exit 0
