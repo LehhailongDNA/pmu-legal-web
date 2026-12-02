@@ -531,6 +531,24 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 0
+            },
+            {
+              "id": "429_2026_nd_cp",
+              "docCode": "Nghị định 429/2026/NĐ-CP",
+              "title": "Sửa đổi Nghị định 33/2025/NĐ-CP về cơ cấu tổ chức Bộ Xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 3
+            },
+            {
+              "id": "356_2026_nd_cp",
+              "docCode": "Nghị định 356/2026/NĐ-CP",
+              "title": "Bãi bỏ toàn bộ 18 Nghị định và một phần 6 Nghị định của Chính phủ",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         },
@@ -556,6 +574,15 @@
               "categoryName": "Quyết Định & Chỉ Thị",
               "isDocx": true,
               "articleCount": 0
+            },
+            {
+              "id": "102_2026_qd_ubnd_hcm",
+              "docCode": "Quyết định 102/2026/QĐ-UBND",
+              "title": "Miễn giấy phép xây dựng tại TP.HCM",
+              "categoryId": "quyet-dinh",
+              "categoryName": "Quyết Định & Chỉ Thị",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         },
@@ -743,6 +770,24 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": true,
               "articleCount": 0
+            },
+            {
+              "id": "31_2026_tt_bxd",
+              "docCode": "Thông tư 31/2026/TT-BXD",
+              "title": "Sửa đổi QCVN 04:2021/BXD về nhà chung cư (chỗ để xe điện, sạc/đổi pin)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 3
+            },
+            {
+              "id": "73_2026_tt_bxd",
+              "docCode": "Thông tư 73/2026/TT-BXD",
+              "title": "Quy định về kiểm tra chuyên ngành trong lĩnh vực xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         },
@@ -973,7 +1018,17 @@
           "id": "cap-nhat-moi",
           "name": "Cập nhật mới",
           "icon": "bi-stars",
-          "documents": []
+          "documents": [
+            {
+              "id": "12327_vpcp_cn_2026",
+              "docCode": "Công văn 12327/VPCP-CN",
+              "title": "Rà soát và hoàn thiện quy định pháp luật về xây dựng",
+              "categoryId": "cap-nhat-moi",
+              "categoryName": "Cập nhật mới",
+              "isDocx": false,
+              "articleCount": 3
+            }
+          ]
         }
       ]
     },
