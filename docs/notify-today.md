@@ -1,4 +1,4 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-01 07:00 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-02 07:00 VN
 
 Tổng khung: **5** văn bản. Mới hôm nay: **5**.
 Chế độ: fallback-auto-no-key
@@ -54,4 +54,4 @@ Chế độ: fallback-auto-no-key
 - PMU làm gì: PMU xác định lại cấp công trình để làm thủ tục đúng thẩm quyền.
 
 ---
-Xem chi tiết: `data/updates/daily-2026-12-01.json` • Khung: `data/pmu-framework.json` • Web: https://pmu-legal-law-web.pages.dev/
+Xem chi tiết: `data/updates/daily-2026-12-02.json` • Khung: `data/pmu-framework.json` • Web: https://pmu-legal-law-web.pages.dev/
