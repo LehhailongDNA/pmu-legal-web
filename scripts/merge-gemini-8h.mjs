@@ -79,4 +79,46 @@ if (!md.includes('Gemini 8h')) {
   });
   fs.writeFileSync(path.join(root, 'data', 'notify-today.md'), md, 'utf8');
 }
+// Tạo docs + vá categories + search-index để gõ ra ngay (fix lỗi 356/429 có file nhưng web không thấy)
+function slugId(soHieu, fallback) {
+  let s = (soHieu || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+  s = s.replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').replace(/_+/g, '_');
+  if (!s) s = fallback || ('vb_' + TODAY.replace(/-/g, '_'));
+  if (s.length > 80) s = s.slice(0, 80).replace(/_+$/g, '');
+  return s;
+}
+try {
+  const docsDir = path.join(root, 'data', 'docs');
+  fs.mkdirSync(docsDir, { recursive: true });
+  const catPath = path.join(root, 'data', 'categories.json');
+  const cats = JSON.parse(fs.readFileSync(catPath, 'utf8'));
+  const catById = new Map();
+  for (const sec of (cats.sections || [])) for (const c of (sec.categories || [])) catById.set(c.id, { sec, cat: c });
+  const siPath = path.join(root, 'data', 'search-index.json');
+  let si = JSON.parse(fs.readFileSync(siPath, 'utf8'));
+  if (!Array.isArray(si)) si = [];
+  const siMap = new Map(si.map(x => [String(x.id || '').toLowerCase(), x]));
+  let created = 0;
+  for (const it of merged) {
+    const id = slugId(it.so_hieu);
+    const fp = path.join(docsDir, `${id}.json`);
+    if (!fs.existsSync(fp)) {
+      const mk = (idx, number, atitle, body) => ({ id: `${id}-dieu-${idx}`, number: String(number), title: atitle, type: 'article', level: 1, pIndex: idx, charIndex: 0, fullMatch: atitle, extraAnchors: [], content: `${atitle}\n\n${body}`, rawContent: `${atitle}\n\n${body}`, htmlContent: `<h4>${atitle}</h4><p>${String(body || '').replace(/\n/g, '<br>')}</p>` });
+      const doc = { id, title: it.ten || it.so_hieu, docCode: it.so_hieu, categoryId: it.categoryId || 'cap-nhat-moi', categoryName: (catById.get(it.categoryId || '') || {}).cat?.name || it.categoryId || 'cap-nhat-moi', isDocx: false, co_quan: it.co_quan || '', ngay_ban_hanh: it.ngay_ban_hanh || '', ngay_hieu_luc: it.ngay_hieu_luc || '', linh_vuc: it.linh_vuc || 'khac', articles: [mk(1, '1', `Điều 1. Tóm tắt — ${it.so_hieu}`, `${it.tom_tat || ''}\n\nNgày ban hành: ${it.ngay_ban_hanh || ''} | Hiệu lực: ${it.ngay_hieu_luc || ''}`), mk(2, '2', `Điều 2. Điểm mới — ${it.so_hieu}`, (it.diem_moi || []).join('\n') || it.tom_tat || ''), mk(3, '3', `Điều 3. PMU phải làm gì — ${it.so_hieu}`, `${it.anh_huong_pmu || ''}`)], htmlContent: '' };
+      doc.htmlContent = doc.articles.map(a => a.htmlContent).join('\n');
+      fs.writeFileSync(fp, JSON.stringify(doc, null, 2), 'utf8');
+      created++;
+    }
+    const d0 = JSON.parse(fs.readFileSync(fp, 'utf8'));
+    const info = catById.get(d0.categoryId) || catById.get('cap-nhat-moi');
+    if (info) {
+      if (!info.cat.documents) info.cat.documents = [];
+      if (!info.cat.documents.some(dd => String(dd.id || '').toLowerCase() === d0.id.toLowerCase())) info.cat.documents.push({ id: d0.id, docCode: d0.docCode, title: d0.title, categoryId: d0.categoryId, categoryName: d0.categoryName, isDocx: false, articleCount: (d0.articles || []).length });
+    }
+    siMap.set(d0.id.toLowerCase(), { id: d0.id, docCode: d0.docCode, title: d0.title, categoryId: d0.categoryId, categoryName: d0.categoryName, scope: info ? info.sec.id : 'phap-ly', isDocx: false, articles: (d0.articles || []).slice(0, 50).map(a => ({ number: a.number, title: a.title, snippet: (a.content || '').slice(0, 220) })) });
+  }
+  fs.writeFileSync(catPath, JSON.stringify(cats, null, 2), 'utf8');
+  fs.writeFileSync(siPath, JSON.stringify([...siMap.values()].sort((a, b) => String(a.docCode || '').localeCompare(String(b.docCode || '')))), 'utf8');
+  console.log(`Đã tạo docs 8h: ${created} mới | search-index: ${siMap.size} entries.`);
+} catch (e) { console.log('Vá docs/index 8h lỗi:', e.message); }
 console.log(`XONG gemini-8h: ${merged.length} mới / tổng khung ${fw.total}.`);
