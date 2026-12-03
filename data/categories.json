@@ -1967,6 +1967,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": true,
               "articleCount": 0
+            },
+            {
+              "id": "tcvn12705-4_2021",
+              "docCode": "TCVN 12705-4:2021",
+              "title": "Sơn và vecni - Bảo vệ chống ăn mòn kết cấu thép - Phần 4: Chuẩn bị bề mặt",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": true,
+              "articleCount": 80
             }
           ]
         },
@@ -2505,6 +2514,42 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": true,
               "articleCount": 0
+            },
+            {
+              "id": "tcvn13608_2023",
+              "docCode": "TCVN 13608:2023",
+              "title": "Thiết kế kết cấu nhôm",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": true,
+              "articleCount": 127
+            },
+            {
+              "id": "tcvn14176-2_2024_921457",
+              "docCode": "TCVN 14176-2:2024",
+              "title": "2 2024 921457",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": true,
+              "articleCount": 67
+            },
+            {
+              "id": "tcvn14177-1_2024_921449",
+              "docCode": "TCVN 14177-1:2024",
+              "title": "1 2024 921449",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": true,
+              "articleCount": 95
+            },
+            {
+              "id": "123_2021_tt-bca",
+              "docCode": "Thông tư 123/2021/TT-BCA",
+              "title": "Ban hành Quy chuẩn kỹ thuật quốc gia về Phương tiện Phòng cháy và Chữa cháy (QCVN 03:2021/BCA)",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": true,
+              "articleCount": 2
             }
           ]
         },
@@ -2782,6 +2827,15 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": true,
               "articleCount": 0
+            },
+            {
+              "id": "qcvn07_2023_bxd_sd1_2025",
+              "docCode": "QCVN 07:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia các công trình hạ tầng kỹ thuật đô thị",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 2
             }
           ]
         },
