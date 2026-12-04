@@ -1,0 +1,75 @@
+name: PMU Daily Legal Update (07:00 VN)
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+    inputs:
+      date_override:
+        description: 'Ngay can quet (YYYY-MM-DD, de trong = hom nay)'
+        required: false
+        default: ''
+permissions:
+  contents: write
+jobs:
+  daily-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Chay quet + phan tich (Gemini neu co key, fallback neu khong)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DATE_OVERRIDE: ${{ inputs.date_override }}
+        run: node scripts/daily-update.mjs
+      - name: Tao ban tin web 7h (tu dong, khong can Issue)
+        if: always()
+        run: |
+          DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d)
+          mkdir -p docs data/updates
+          if [ -f data/notify-today.md ]; then
+            { echo '<html><head><meta charset="utf-8"><title>PMU cap nhat 07:00</title></head><body><pre>'
+              echo "📚 PMU cap nhat phap luat XD ngay $DATE_VN — 07:00 VN"
+              echo "------------------------------------------------------"
+              echo "Tu dong 100%. File goc: data/notify-today.md"
+              echo "***"
+              sed 's/</\&lt;/g' data/notify-today.md
+              echo "***"
+              echo 'Web chinh: https://pmu-legal-law-web.pages.dev/'
+              echo '</pre></body></html>'
+            } > thong-bao-7h.html
+            cp thong-bao-7h.html docs/thong-bao-7h.html || true
+            cp data/notify-today.md docs/notify-today.md || true
+            echo "Da tao thong-bao-7h.html"
+          else
+            echo "Chua co notify-today.md"
+          fi
+      - name: Commit & Push neu co thay doi
+        run: |
+          git config user.name "pmu-legal-bot"
+          git config user.email "pmu-legal-bot@users.noreply.github.com"
+          git add data/updates/ data/daily-index.json data/pmu-framework.json data/last-auto-update.json data/notify-today.md data/categories.json data/search-index.json data/docs/ thong-bao-7h.html docs/thong-bao-7h.html docs/notify-today.md 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "Khong co van ban moi — khong commit."
+          else
+            DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d)
+            git commit -m "auto: cap nhat phap luat ngay $DATE_VN (07:00 VN)"
+            git pull --rebase origin main || true
+            git push || true
+          fi
+      - name: Thong bao moi sang (Issue neu mo, bo qua neu khoa)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d)
+          if [ -f data/notify-today.md ]; then
+            TITLE="📚 PMU cap nhat phap luat XD ngay $DATE_VN"
+            (gh issue create --title "$TITLE" --body-file data/notify-today.md 2>&1 || echo "Issues disabled - da luu web + file thay the") || true
+          fi
+          echo "Notify xong (khong fail). Thong bao chinh: thong-bao-7h.html + data/notify-today.md"
+          exit 0
