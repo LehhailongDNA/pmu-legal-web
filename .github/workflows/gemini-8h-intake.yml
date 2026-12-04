@@ -1,4 +1,4 @@
-name: PMU Gemini 8h Intake (tu dong, khong fail)
+name: PMU Gemini 8h Intake (AUTO 100%, khong can copy tay)
 
 on:
   schedule:
@@ -23,7 +23,9 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Merge Gemini 8h vao khung
+      - name: Merge Gemini 8h vao khung (auto API, khong can drop tay)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/merge-gemini-8h.mjs || echo "Khong co drop moi - bo qua"
 
       - name: Rebuild ban tin web
