@@ -1,62 +1,32 @@
-name: PMU Gemini Intake (AUTO 100%, 07-09h + 15-17h VN)
+name: Gemini 8h Intake (8h & 15h VN)
 
 on:
   schedule:
-    - cron: '5 0 * * *'
-    - cron: '5 1 * * *'
-    - cron: '5 2 * * *'
-    - cron: '5 8 * * *'
-    - cron: '5 9 * * *'
-    - cron: '5 10 * * *'
+    # 8h VN = 1h UTC, 15h VN = 8h UTC
+    - cron: '0 1,8 * * *'
   workflow_dispatch:
-  push:
-    paths:
-      - 'docs/gemini-8h-drop/**'
-
-permissions:
-  contents: write
+    inputs:
+      reason:
+        description: 'Ly do chay tay'
+        required: false
+        default: 'manual'
 
 jobs:
   intake:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: '20'
-
-      - name: Merge Gemini vao khung (auto API, khong can drop tay)
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: node scripts/merge-gemini-8h.mjs || echo "Khong co drop moi - bo qua"
-
-      - name: Rebuild ban tin web
-        if: always()
-        run: |
-          DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d)
-          HOUR_VN=$(TZ=Asia/Ho_Chi_Minh date +%H:%M)
-          mkdir -p docs
-          if [ -f data/notify-today.md ]; then
-            {
-              echo '<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PMU cap nhat tu dong</title></head><body style="font-family:system-ui;max-width:860px;margin:24px auto;padding:0 16px">'
-              echo "<h1>📚 PMU cap nhat phap luat XD ngay $DATE_VN — $HOUR_VN VN</h1>"
-              echo "<p>Quy trinh tu dong 100%: GitHub Actions quet theo khung 07-09h + 15-17h VN (Gemini API neu co key, fallback neu khong) + nhan drop Gemini. Khong can nhung tay.</p><hr><pre style=\"white-space:pre-wrap\">"
-              sed 's/</\&lt;/g; s/>/\&gt;/g' data/notify-today.md
-              echo "</pre><hr><p>File goc: data/notify-today.md | data/pmu-framework.json</p></body></html>"
-            } > thong-bao-7h.html
-            cp thong-bao-7h.html docs/thong-bao-7h.html || true
-            cp data/notify-today.md docs/notify-today.md || true
-          fi
-          exit 0
-
-      - name: Commit & Push
-        if: always()
+      - name: Merge Gemini intake (chong ghi de ban full)
+        run: node scripts/merge-gemini-8h.mjs
+      - name: Commit neu co thay doi
         run: |
           git config user.name "pmu-legal-bot"
           git config user.email "pmu-legal-bot@users.noreply.github.com"
-          git add data/ docs/thong-bao-7h.html docs/notify-today.md thong-bao-7h.html 2>/dev/null || true
-          git diff --staged --quiet && echo "Khong doi" || (DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d); HOUR_VN=$(TZ=Asia/Ho_Chi_Minh date +%H:%M); git commit -m "auto: gop Gemini ngay $DATE_VN ($HOUR_VN VN)"; git pull --rebase origin main || true; git push || true)
-          exit 0
+          git add data/ data/intake/ || true
+          git diff --staged --quiet || git commit -m "intake 8h/15h: merge an toan $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push || echo "khong co gi de push"
