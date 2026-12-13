@@ -1,27 +1,83 @@
-name: Daily Legal Update (8h30 & 15h30 VN)
-
+name: PMU Daily Legal Update (07-09h + 15-17h VN, auto 100%)
 on:
   schedule:
-    # Chay sau intake 30 phut: 8h30 VN = 1h30 UTC, 15h30 VN = 8h30 UTC
-    - cron: '30 1,8 * * *'
+    - cron: '0 0 * * *'
+    - cron: '0 1 * * *'
+    - cron: '0 2 * * *'
+    - cron: '0 8 * * *'
+    - cron: '0 9 * * *'
+    - cron: '0 10 * * *'
   workflow_dispatch:
-
+    inputs:
+      date_override:
+        description: 'Ngay can quet (YYYY-MM-DD, de trong = hom nay)'
+        required: false
+        default: ''
+permissions:
+  contents: write
 jobs:
-  daily:
+  daily-update:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Quet cap nhat luat hang ngay
+      - name: Chay quet + phan tich (Gemini neu co key, fallback neu khong)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DATE_OVERRIDE: ${{ inputs.date_override }}
         run: node scripts/daily-update.mjs
-      - name: Commit neu co thay doi
+      - name: Tao ban tin web (tu dong, khong can Issue)
+        if: always()
+        run: |
+          DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d)
+          HOUR_VN=$(TZ=Asia/Ho_Chi_Minh date +%H:%M)
+          mkdir -p docs data/updates
+          if [ -f data/notify-today.md ]; then
+            { echo '<html><head><meta charset="utf-8"><title>PMU cap nhat tu dong</title></head><body><pre>'
+              echo "📚 PMU cap nhat phap luat XD ngay $DATE_VN — $HOUR_VN VN (khung 07-09h + 15-17h)"
+              echo "------------------------------------------------------"
+              echo "Tu dong 100%. File goc: data/notify-today.md"
+              echo "***"
+              sed 's/</\&lt;/g' data/notify-today.md
+              echo "***"
+              echo 'Web chinh: https://pmu-legal-law-web.pages.dev/'
+              echo '</pre></body></html>'
+            } > thong-bao-7h.html
+            cp thong-bao-7h.html docs/thong-bao-7h.html || true
+            cp data/notify-today.md docs/notify-today.md || true
+            echo "Da tao thong-bao-7h.html luc $HOUR_VN"
+          else
+            echo "Chua co notify-today.md"
+          fi
+      - name: Commit & Push neu co thay doi
         run: |
           git config user.name "pmu-legal-bot"
           git config user.email "pmu-legal-bot@users.noreply.github.com"
-          git add data/ || true
-          git diff --staged --quiet || git commit -m "daily update $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git push || echo "khong co gi de push"
+          git add data/updates/ data/daily-index.json data/pmu-framework.json data/last-auto-update.json data/notify-today.md data/categories.json data/search-index.json data/docs/ thong-bao-7h.html docs/thong-bao-7h.html docs/notify-today.md 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "Khong co van ban moi — khong commit."
+          else
+            DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d)
+            HOUR_VN=$(TZ=Asia/Ho_Chi_Minh date +%H:%M)
+            git commit -m "auto: cap nhat phap luat ngay $DATE_VN ($HOUR_VN VN)"
+            git pull --rebase origin main || true
+            git push || true
+          fi
+      - name: Thong bao (Issue neu mo, bo qua neu khoa)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d)
+          HOUR_VN=$(TZ=Asia/Ho_Chi_Minh date +%H:%M)
+          if [ -f data/notify-today.md ]; then
+            TITLE="📚 PMU cap nhat phap luat XD ngay $DATE_VN ($HOUR_VN)"
+            (gh issue create --title "$TITLE" --body-file data/notify-today.md 2>&1 || echo "Issues disabled - da luu web + file thay the") || true
+          fi
+          echo "Notify xong (khong fail). Thong bao chinh: thong-bao-7h.html + data/notify-today.md"
+          exit 0
