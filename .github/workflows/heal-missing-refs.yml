@@ -1,0 +1,48 @@
+name: PMU Auto-Heal Missing Refs & Stubs (Tu dong va link tham chieu trong & ban tom tat)
+
+on:
+  schedule:
+    - cron: '25 * * * *'
+  workflow_dispatch:
+    inputs:
+      max_batch:
+        description: 'So van ban toi da moi luot va (mac dinh 10)'
+        required: false
+        default: '10'
+
+concurrency:
+  group: pmu-data-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  heal:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Quet & tu dong va link tham chieu trong + ban tom tat 3 dieu
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_HEAL_BATCH: ${{ inputs.max_batch || '10' }}
+        run: node scripts/heal-missing-refs.mjs
+
+      - name: Gop ngay vao data/docs + categories + search-index
+        env:
+          GEMINI_API_KEY: ''
+        run: node scripts/merge-gemini-8h.mjs
+
+      - name: Commit & Push
+        run: |
+          git config user.name "pmu-legal-bot"
+          git config user.email "pmu-legal-bot@users.noreply.github.com"
+          git add docs/gemini-8h-drop/ data/ docs/thong-bao-7h.html docs/notify-today.md thong-bao-7h.html 2>/dev/null || true
+          git diff --staged --quiet && echo "Khong co thay doi" || (git commit -m "auto(heal): va link tham chieu trong & nang cap ban tom tat"; git pull --rebase origin main || true; git push || true)
