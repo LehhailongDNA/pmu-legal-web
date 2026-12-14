@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-15 00:20 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-15 02:30 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **28** (mới so với khung trước: **23**)
-- Tổng văn bản khung cập nhật: **33** | Tạo mới: **19** | Nâng cấp toàn văn: **9** (1054 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **32** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **37** | Tạo mới: **0** | Nâng cấp toàn văn: **32** (1078 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Bản chốt trọn ngày 14/12/2026 (đợt 11h) — 17 văn bản NGUYÊN VĂN 100% từ PDF chính thức datafiles.chinhphu.vn (tích hợp đủ 13 văn bản các đợt sáng + bổ sung mới 4 bộ trọng yếu đợt 11h: 89/2026/VBHN-TT-BXD chi phí xây dựng, 63/2026/VBHN-TT-BXD quản lý chất lượng, 21/VBHN-BNNMT Địa chất & Khoáng sản, 139/2026/VBHN-BXD chi phí bảo trì đường thủy). Mỗi văn bản đều đầy đủ 100% Điều nguyên văn trước rồi mới đến mục Đánh giá & So sánh luật cũ ở cuối.
 > **Lưu ý PMU:** - XÓA NGAY 2 văn bản sai số hiệu đang nằm trên web: 47/2026/QH16 (thực tế là NQ về KTXH 2027, KHÔNG phải Luật Đất đai 2026) và 56/2026/QH16 (thực tế là NQ chủ trương cao tốc Bảo Hà – Lai Châu, KHÔNG phải Luật Nhà ở 2026).
@@ -52,7 +52,7 @@
 - PMU làm gì: Ban QLDA và tư vấn giám sát khi kiểm tra hồ sơ năng lực đơn vị kiểm định thiết bị có yêu cầu nghiêm ngặt về ATLĐ thuộc thẩm quyền Bộ Công Thương cần đối chiếu giấy chứng nhận và mẫu báo cáo gửi Sở Nội vụ từ 15/02/2027.
 
 ### 9. 419/2026/NĐ-CP — Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản
-- Loại: Nghị định | Trạng thái: 📝 Tóm tắt | Hiệu lực: 2027-01-15
+- Loại: Nghị định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2027-01-15
 - Tóm tắt: Quy định hành vi vi phạm hành chính, hình thức/mức xử phạt, biện pháp khắc phục hậu quả và thẩm quyền xử phạt trong lĩnh vực khoáng sản (74 Điều). Bãi bỏ phần khoáng sản tại Chương I và bãi bỏ Chương III, Chương IV Nghị định 36/2020/NĐ-CP (sửa đổi bởi Nghị định 04/2022/NĐ-CP).
 - PMU làm gì: Ban QLDA cần kiểm tra ranh giới dự án với khu vực dự trữ khoáng sản quốc gia trước khi san nền, đào đắp; hoàn thiện thủ tục xin phép thu hồi khoáng sản/đất san lấp đi kèm đúng thẩm quyền.
 
@@ -67,7 +67,7 @@
 - PMU làm gì: Dự án có hạng mục nhà ở, tái định cư, NOXH: đối chiếu điều kiện phát triển, nghiệm thu, bàn giao và quản lý vận hành theo Luật 56/2026.
 
 ### 12. 396/2026/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP về giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
-- Loại: Nghị định | Trạng thái: 📝 Tóm tắt | Hiệu lực: 2026-12-08
+- Loại: Nghị định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2026-12-08
 - Tóm tắt: Sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP về kiểm kê, báo cáo, thẩm định giảm nhẹ phát thải khí nhà kính và quản lý chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính trong dự án đầu tư.
 - PMU làm gì: PMU rà tất cả dự án có trạm lạnh, điều hòa trung tâm, thi công phát thải lớn: bổ sung yêu cầu kiểm kê KNK, báo cáo môi trường và điều khoản HSMT về môi chất lạnh thân thiện.
 
@@ -136,20 +136,40 @@
 - Tóm tắt: Toàn văn nguyên bản 28 Điều Thông tư 09/2026/TT-BNNMT (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh bản cũ ở cuối.
 - PMU làm gì: Áp dụng ngay mẫu báo cáo công tác BVMT 2026 và tên cơ quan Bộ/Sở NN&MT.
 
-### 26. 32/VBHN-BNNMT — Văn bản hợp nhất Thông tư 10/2024/TT-BTNMT quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
+### 26. 102/2026/QĐ-UBND — Quyết định về việc ban hành quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng trên địa bàn Thành phố Hồ Chí Minh
+- Loại: Quyết định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2026-01-25
+- Tóm tắt: Văn bản hiện đang Còn hiệu lực. Quy định chi tiết về trình tự, thủ tục thẩm định, phê duyệt dự án, thiết kế xây dựng triển khai sau thiết kế cơ sở và quản lý chi phí đầu tư xây dựng thuộc thẩm quyền của UBND Thành phố Hồ Chí Minh.
+- PMU làm gì: Ban QLDA cần rà soát lại các hồ sơ chuẩn bị đầu tư đang trình thẩm định, điều chỉnh tiến độ thực hiện theo các mốc thời gian rút ngắn mới; cập nhật quy định về áp dụng BIM đối với các dự án khởi công mới từ năm 2026.
+
+### 27. Thông tư 73/2026/TT-BXD — Thông tư quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán trong các dự án đầu tư công
+- Loại: Thông tư | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2026-02-15
+- Tóm tắt: Văn bản hiện đang còn hiệu lực. Quy định chi tiết về phương pháp xác định chi phí đầu tư xây dựng, quản lý định mức dự toán và các chi phí tư vấn trong dự án đầu tư công.
+- PMU làm gì: Ban QLDA cần rà soát lại dự toán các gói thầu đang trong giai đoạn chuẩn bị đầu tư để áp dụng định mức mới, đảm bảo tính tuân thủ khi trình phê duyệt.
+
+### 28. 32/VBHN-BNNMT — Văn bản hợp nhất Thông tư 10/2024/TT-BTNMT quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (47 Điều/Mục) | Hiệu lực: 2025-08-29
 - Tóm tắt: Toàn văn nguyên bản 46 Điều hợp nhất TT 10/2024/TT-BTNMT về hồ sơ địa chính và Giấy chứng nhận QSDĐ (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.
 - PMU làm gì: Dùng để kiểm tra hồ sơ địa chính, chỉnh lý biến động đất sau GPMB và đăng ký tài sản công trình.
 
-### 27. 44/2025/TT-BNNMT — Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại (QCVN 07:2025/BNNMT)
+### 29. 44/2025/TT-BNNMT — Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại (QCVN 07:2025/BNNMT)
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (10 Điều/Mục) | Hiệu lực: 2026-02-09
 - Tóm tắt: Toàn văn nguyên bản 4 Điều Thông tư 44/2025/TT-BNNMT + trọn bộ QCVN 07:2025/BNNMT (nguồn datafiles.chinhphu.vn, hiệu lực 09/02/2026), kèm So sánh ở cuối.
 - PMU làm gì: Phân định ngưỡng nguy hại bùn thải và chất thải thi công nhóm KS từ 09/02/2026.
 
-### 28. 09/2024/TT-BTNMT — Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai
+### 30. 09/2024/TT-BTNMT — Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (17 Điều/Mục) | Hiệu lực: 2024-08-01
 - Tóm tắt: Toàn văn nguyên bản 16 Điều Thông tư 09/2024/TT-BTNMT về CSDL quốc gia về đất đai (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.
 - PMU làm gì: Kiểm soát quy chuẩn bàn giao dữ liệu đo đạc địa chính số dự án vào CSDL đất đai.
+
+### 31. 2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia
+- Loại: Quyết định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2020-10-09
+- Tóm tắt: Còn hiệu lực. Quyết định công bố các Tiêu chuẩn quốc gia (TCVN) thuộc lĩnh vực xây dựng và vật liệu xây dựng, phục vụ công tác quản lý chất lượng công trình.
+- PMU làm gì: Ban QLDA cần rà soát danh mục TCVN được công bố để áp dụng vào hồ sơ mời thầu và quản lý chất lượng vật liệu đầu vào tại công trường.
+
+### 32. 74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu
+- Loại: VBHN | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2020-07-02
+- Tóm tắt: Văn bản hợp nhất Luật Đấu thầu số 43/2013/QH13 và các Luật sửa đổi liên quan. Lưu ý: Luật Đấu thầu số 43/2013/QH13 đã hết hiệu lực toàn bộ từ ngày 01/01/2024 và được thay thế bởi Luật Đấu thầu số 22/2023/QH15.
+- PMU làm gì: Lưu ý: Văn bản này đã hết hiệu lực từ ngày 01/01/2024. Các Ban QLDA (PMU) khi thực hiện công tác đấu thầu từ năm 2024 bắt buộc phải áp dụng Luật Đấu thầu số 22/2023/QH15 và các văn bản hướng dẫn thi hành mới nhất (Nghị định số 24/2024/NĐ-CP), không áp dụng VBHN 74/VBHN-VPQH này nữa.
 
 ---
 Web tra cứu: https://pmu-legal-law-web.pages.dev/

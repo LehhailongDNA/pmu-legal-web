@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-15 00:58 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-15 02:30 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **32** (mới so với khung trước: **4**)
-- Tổng văn bản khung cập nhật: **37** | Tạo mới: **2** | Nâng cấp toàn văn: **30** (1078 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **32** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **37** | Tạo mới: **0** | Nâng cấp toàn văn: **32** (1078 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Bản chốt trọn ngày 14/12/2026 (đợt 11h) — 17 văn bản NGUYÊN VĂN 100% từ PDF chính thức datafiles.chinhphu.vn (tích hợp đủ 13 văn bản các đợt sáng + bổ sung mới 4 bộ trọng yếu đợt 11h: 89/2026/VBHN-TT-BXD chi phí xây dựng, 63/2026/VBHN-TT-BXD quản lý chất lượng, 21/VBHN-BNNMT Địa chất & Khoáng sản, 139/2026/VBHN-BXD chi phí bảo trì đường thủy). Mỗi văn bản đều đầy đủ 100% Điều nguyên văn trước rồi mới đến mục Đánh giá & So sánh luật cũ ở cuối.
 > **Lưu ý PMU:** - XÓA NGAY 2 văn bản sai số hiệu đang nằm trên web: 47/2026/QH16 (thực tế là NQ về KTXH 2027, KHÔNG phải Luật Đất đai 2026) và 56/2026/QH16 (thực tế là NQ chủ trương cao tốc Bảo Hà – Lai Châu, KHÔNG phải Luật Nhà ở 2026).
