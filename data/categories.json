@@ -552,8 +552,8 @@
             },
             {
               "id": "429_2026_nd_cp",
-              "docCode": "Nghị định 429/2026/NĐ-CP",
-              "title": "Sửa đổi Nghị định 33/2025/NĐ-CP về cơ cấu tổ chức Bộ Xây dựng",
+              "docCode": "429/2026/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CP quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -561,8 +561,8 @@
             },
             {
               "id": "356_2026_nd_cp",
-              "docCode": "Nghị định 356/2026/NĐ-CP",
-              "title": "Bãi bỏ toàn bộ 18 Nghị định và một phần 6 Nghị định của Chính phủ",
+              "docCode": "356/2026/NĐ-CP",
+              "title": "Nghị định bãi bỏ một số nghị định của Chính phủ",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -585,6 +585,69 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "124_2026_vbhn_bxd",
+              "docCode": "124/2026/VBHN-BXD",
+              "title": "Văn bản hợp nhất Nghị định 96/2024/NĐ-CP quy định chi tiết một số điều của Luật Kinh doanh bất động sản",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 43
+            },
+            {
+              "id": "24_vbhn_bxd",
+              "docCode": "24/VBHN-BXD",
+              "title": "Văn bản hợp nhất Nghị định 100/2024/NĐ-CP quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 80
+            },
+            {
+              "id": "41_vbhn_bnnmt",
+              "docCode": "41/VBHN-BNNMT",
+              "title": "Văn bản hợp nhất Nghị định 151/2025/NĐ-CP quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai (hợp nhất sửa đổi theo NĐ 226/2025 và NĐ 49/2026)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 32
+            },
+            {
+              "id": "46_vbhn_bnnmt",
+              "docCode": "46/VBHN-BNNMT",
+              "title": "Văn bản hợp nhất Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai (hợp nhất sửa đổi theo NĐ 175/2024, 151/2025, 226/2025 và 49/2026/NĐ-CP)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 145
+            },
+            {
+              "id": "49_vbhn_bnnmt",
+              "docCode": "49/VBHN-BNNMT",
+              "title": "Văn bản hợp nhất Nghị định 08/2022/NĐ-CP quy định chi tiết một số điều của Luật Bảo vệ môi trường (hợp nhất NĐ 05/2025/NĐ-CP và NĐ 48/2026/NĐ-CP)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 171
+            },
+            {
+              "id": "21_vbhn_bxd",
+              "docCode": "21/VBHN-BXD",
+              "title": "Văn bản hợp nhất Nghị định 95/2024/NĐ-CP quy định chi tiết một số điều của Luật Nhà ở (hợp nhất sửa đổi theo Nghị định 54/2026/NĐ-CP)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 100
+            },
+            {
+              "id": "21_vbhn_bnnmt",
+              "docCode": "21/VBHN-BNNMT",
+              "title": "Văn bản hợp nhất Nghị định 193/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản (hợp nhất sửa đổi theo NĐ 21/2026/NĐ-CP)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 169
             }
           ]
         },
@@ -615,6 +678,15 @@
               "id": "102_2026_qd_ubnd_hcm",
               "docCode": "Quyết định 102/2026/QĐ-UBND",
               "title": "Miễn giấy phép xây dựng tại TP.HCM",
+              "categoryId": "quyet-dinh",
+              "categoryName": "Quyết Định & Chỉ Thị",
+              "isDocx": false,
+              "articleCount": 3
+            },
+            {
+              "id": "2367_qd_ttg",
+              "docCode": "2367/QĐ-TTg",
+              "title": "Quyết định về việc giải thể Ban Chỉ đạo quy hoạch và đầu tư xây dựng vùng Thủ đô Hà Nội",
               "categoryId": "quyet-dinh",
               "categoryName": "Quyết Định & Chỉ Thị",
               "isDocx": false,
@@ -809,12 +881,12 @@
             },
             {
               "id": "31_2026_tt_bxd",
-              "docCode": "Thông tư 31/2026/TT-BXD",
-              "title": "Sửa đổi QCVN 04:2021/BXD về nhà chung cư (chỗ để xe điện, sạc/đổi pin)",
+              "docCode": "31/2026/TT-BXD",
+              "title": "Thông tư ban hành Sửa đổi 01:2026 QCVN 04:2021/BXD Quy chuẩn kỹ thuật quốc gia về Nhà chung cư",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 4
             },
             {
               "id": "73_2026_tt_bxd",
@@ -832,7 +904,106 @@
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "139_2026_vbhn_bxd",
+              "docCode": "139/2026/VBHN-BXD",
+              "title": "Văn bản hợp nhất Thông tư 45/2025/TT-BXD hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 11
+            },
+            {
+              "id": "141_vbhn_bct",
+              "docCode": "141/VBHN-BCT",
+              "title": "Văn bản hợp nhất Thông tư 09/2017/TT-BCT quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc Bộ Công Thương (hợp nhất Thông tư 77/2026/TT-BCT)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 20
+            },
+            {
+              "id": "74_2026_tt_bnnmt",
+              "docCode": "74/2026/TT-BNNMT",
+              "title": "Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám (QCVN 107:2026/BNNMT)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "78_2026_tt_bct",
+              "docCode": "78/2026/TT-BCT",
+              "title": "Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất (QCVN 12-32:2026/BCT)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 3
+            },
+            {
+              "id": "89_2026_vbhn_tt_bxd",
+              "docCode": "89/2026/VBHN-TT-BXD",
+              "title": "Văn bản hợp nhất Thông tư 36/2026/TT-BXD hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (hướng dẫn NĐ 206/2026/NĐ-CP & Luật XD 135/2025/QH15)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 17
+            },
+            {
+              "id": "63_2026_vbhn_tt_bxd",
+              "docCode": "63/2026/VBHN-TT-BXD",
+              "title": "Văn bản hợp nhất Thông tư hướng dẫn một số điều về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng (cập nhật sửa đổi theo TT 33/2026/TT-BXD)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 22
+            },
+            {
+              "id": "55_vbhn_bnnmt",
+              "docCode": "55/VBHN-BNNMT",
+              "title": "Văn bản hợp nhất Thông tư 02/2022/TT-BTNMT quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường (hợp nhất TT 07/2025/TT-BTNMT, TT 09/2026/TT-BNNMT, TT 22/2026/TT-BNNMT)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 101
+            },
+            {
+              "id": "09_2026_tt_bnnmt",
+              "docCode": "09/2026/TT-BNNMT",
+              "title": "Thông tư sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 29
+            },
+            {
+              "id": "32_vbhn_bnnmt",
+              "docCode": "32/VBHN-BNNMT",
+              "title": "Văn bản hợp nhất Thông tư 10/2024/TT-BTNMT quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 47
+            },
+            {
+              "id": "44_2025_tt_bnnmt",
+              "docCode": "44/2025/TT-BNNMT",
+              "title": "Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại (QCVN 07:2025/BNNMT)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 10
+            },
+            {
+              "id": "09_2024_tt_btnmt",
+              "docCode": "09/2024/TT-BTNMT",
+              "title": "Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 17
             }
           ]
         },
@@ -1067,11 +1238,11 @@
             {
               "id": "12327_vpcp_cn_2026",
               "docCode": "Công văn 12327/VPCP-CN",
-              "title": "Rà soát và hoàn thiện quy định pháp luật về xây dựng",
+              "title": "Công văn về việc kết quả rà soát và đề xuất hoàn thiện quy định pháp luật về xây dựng và ban hành các đề án",
               "categoryId": "cap-nhat-moi",
               "categoryName": "Cập nhật mới",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 4
             }
           ]
         }
