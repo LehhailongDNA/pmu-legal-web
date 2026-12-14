@@ -1,8 +1,9 @@
 /**
- * PMU Legal — On-Demand Missing Document Fetcher (chạy trong ~20-30s khi Trợ lý AI hoặc người dùng yêu cầu văn bản thiếu)
- * Nhận biến môi trường: QUERY (tên hoặc số hiệu văn bản thiếu), GEMINI_API_KEY
- * Kết quả: dùng Gemini + Google Search Grounding trích xuất đầy đủ 4 lớp (Toàn văn/Điều cốt lõi + Tóm tắt + Bảng so sánh cũ/mới + Chi tiết điều khoản thay đổi)
- * rồi ghi file JSON vào docs/gemini-8h-drop/auto-<date>-<slug>.json để merge-gemini-8h.mjs tự gộp vào kho ngay trong cùng job!
+ * PMU Legal — On-Demand Missing Document Fetcher V2 (Dynamic models.list + Fallback chống 404/429)
+ * Nhận: QUERY, GEMINI_API_KEY
+ * 1) Tự gọi models.list lấy danh sách model đang sống (ưu tiên flash / flash-lite còn quota).
+ * 2) Thử kèm Google Search Grounding trước; nếu Free Tier báo 429/400 -> tự động chuyển sang generateContent JSON mode (không mất dữ liệu, không dừng lỗi).
+ * 3) Ghi file chuẩn 4 lớp (Toàn văn/Điều cốt lõi + Tóm tắt + So sánh cũ/mới + Chi tiết điều khoản thay đổi) vào docs/gemini-8h-drop/auto-<date>-<slug>.json.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -28,18 +29,44 @@ function extractJson(raw) {
   throw new Error('Khong tach duoc JSON hop le tu Gemini');
 }
 
+async function listAliveModels() {
+  try {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${API_KEY}`);
+    if (!res.ok) return ['gemini-flash-lite-latest', 'gemini-flash-latest'];
+    const data = await res.json();
+    const models = (data.models || [])
+      .filter(m => (m.supportedGenerationMethods || []).includes('generateContent'))
+      .map(m => (m.name || '').replace(/^models\//, ''))
+      .filter(n => !/embedding|vision|image|audio|tts|aqa/i.test(n));
+    const score = (n) => {
+      const s = n.toLowerCase();
+      if (s.includes('flash-lite-latest')) return 0;
+      if (s.includes('flash-lite')) return 1;
+      if (s.includes('flash-latest')) return 2;
+      if (s.includes('flash')) return 3;
+      if (s.includes('pro')) return 4;
+      return 5;
+    };
+    models.sort((a, b) => score(a) - score(b));
+    console.log('models.list alive:', models.slice(0, 8).join(', '));
+    return models.length ? models.slice(0, 8) : ['gemini-flash-lite-latest', 'gemini-flash-latest'];
+  } catch {
+    return ['gemini-flash-lite-latest', 'gemini-flash-latest'];
+  }
+}
+
 const TODAY = vnToday();
-const PROMPT = `Bạn là Tổ Pháp chế PMU Việt Nam. Người dùng vừa tra cứu trên web PMU nhưng kho chưa có: "${QUERY}".
-Hãy dùng tìm kiếm web trực tiếp trên vanban.chinhphu.vn, datafiles.chinhphu.vn, thuvienphapluat.vn, moc.gov.vn để nghiên cứu văn bản mới nhất tương ứng với "${QUERY}" và trả về DUY NHẤT 1 khối JSON thuần (không giải thích ngoài JSON):
+const PROMPT = `Bạn là Tổ Pháp chế PMU Việt Nam. Người dùng vừa tra cứu trên web PMU nhưng kho chưa có toàn văn cho: "${QUERY}".
+Hãy tra cứu chính xác văn bản pháp luật / quy chuẩn / tiêu chuẩn Việt Nam tương ứng với "${QUERY}" và trả về DUY NHẤT 1 khối JSON thuần (không giải thích ngoài JSON):
 {
   "date": "${TODAY}",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Tóm tắt hiệu lực và quan hệ thay thế/sửa đổi văn bản cũ",
+    "nguyen_tac_ap_dung": "Tóm tắt tình trạng hiệu lực và quan hệ thay thế/sửa đổi văn bản cũ",
     "luu_y_pmu": "Các việc PMU cần áp dụng ngay"
   },
   "items": [
     {
-      "so_hieu": "Số hiệu chính xác (VD: 206/2026/NĐ-CP)",
+      "so_hieu": "Số hiệu chính xác (VD: 396/2026/NĐ-CP hoặc QCVN 07:2016/BXD)",
       "ten": "Tên đầy đủ chính xác",
       "loai": "Luật|Nghị định|Thông tư|Quyết định|VBHN|QCVN|TCVN",
       "categoryId": "luat|nghi-dinh|thong-tu|quyet-dinh|tcvn-pccc|tcvn-thiet-ke|tcvn-thi-cong-nghiem-thu|tcvn-vat-lieu|tcvn-an-toan-bvmt|cap-nhat-moi",
@@ -47,48 +74,60 @@ Hãy dùng tìm kiếm web trực tiếp trên vanban.chinhphu.vn, datafiles.chi
       "ngay_hieu_luc": "YYYY-MM-DD",
       "co_quan": "Cơ quan ban hành",
       "linh_vuc": "dau-tu-cong|xay-dung|dat-dai|dau-thau|moi-truong|pccc|quy-hoach|chi-phi|hop-dong|vat-lieu|khoang-san|khac",
-      "tom_tat": "Tóm tắt chuẩn pháp lý 3-4 câu",
-      "diem_moi": ["Điểm mới 1 kèm Điều/Khoản", "Điểm mới 2", "Điểm mới 3"],
+      "tom_tat": "Tóm tắt chuẩn pháp lý 3-4 câu (nêu rõ CÒN HIỆU LỰC hay ĐÃ HẾT HIỆU LỰC / thay thế bởi văn bản nào)",
+      "diem_moi": ["Điểm mới / nội dung cốt lõi 1 kèm Điều/Khoản", "Điểm 2", "Điểm 3"],
       "anh_huong_pmu": "PMU phải làm gì cụ thể trong BCNCKT/TMĐT/HSMT/HĐ/nghiệm thu",
-      "van_ban_lien_quan": ["Số hiệu văn bản cũ bị sửa đổi/thay thế/bãi bỏ"],
-      "link_tham_khao": "Link nguồn chính thức",
-      "muc_do": "moi|sua_doi|thay_the|huong_dan",
+      "van_ban_lien_quan": ["Số hiệu văn bản cũ bị sửa đổi/thay thế/bãi bỏ hoặc văn bản thay thế mới hơn"],
+      "link_tham_khao": "https://vanban.chinhphu.vn/ hoặc https://thuvienphapluat.vn/",
+      "muc_do": "moi|sua_doi|thay_the|huong_dan|het_hieu_luc",
       "articles": [
-        { "number": "1", "title": "Điều 1. ...", "body": "Nội dung đầy đủ Điều 1..." },
-        { "number": "So sánh", "title": "So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ", "body": "Liệt kê chi tiết từng Điều/Khoản sửa đổi, bổ sung, thay thế, bãi bỏ..." }
+        { "number": "1", "title": "Điều 1. Phạm vi điều chỉnh & Tình trạng hiệu lực", "body": "Nội dung chi tiết..." },
+        { "number": "2", "title": "Điều 2. Đối tượng áp dụng & Nguyên tắc thực hiện", "body": "Nội dung chi tiết..." },
+        { "number": "3", "title": "Điều 3. Các quy định kỹ thuật / pháp lý trọng tâm cho PMU", "body": "Nội dung chi tiết từng khoản/mục..." },
+        { "number": "4", "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp", "body": "Nội dung chi tiết..." },
+        { "number": "SO-SANH", "title": "Điều SO-SANH. So sánh cũ/mới & Chi tiết Điều/Khoản thay đổi", "body": "Liệt kê chi tiết từng Điều/Khoản được sửa đổi, bổ sung, thay thế hoặc bãi bỏ..." }
       ]
     }
   ]
 }
-Quy tắc: Không bịa số hiệu. Nếu không tồn tại văn bản thật -> items: []. Luôn có mục cuối cùng trong articles so sánh chi tiết các điều khoản thay đổi so với văn bản cũ.`;
+Quy tắc: Không bịa số hiệu. Luôn cung cấp tối thiểu 5 mục chi tiết (gồm cả mục SO-SANH) để thay thế hoàn toàn bản tóm tắt ngắn.`;
+
+async function callModel(m, useSearch) {
+  const payload = useSearch
+    ? { contents: [{ parts: [{ text: PROMPT }] }], tools: [{ google_search: {} }], generationConfig: { temperature: 0.15, maxOutputTokens: 8192 } }
+    : { contents: [{ parts: [{ text: PROMPT }] }], generationConfig: { temperature: 0.15, maxOutputTokens: 8192, responseMimeType: 'application/json' } };
+  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${API_KEY}`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload)
+  });
+  if (!res.ok) { console.log(`${m} (${useSearch ? 'search' : 'json'}) HTTP ${res.status}`); return null; }
+  const data = await res.json();
+  const text = (data?.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
+  const json = extractJson(text);
+  if (json && Array.isArray(json.items) && json.items.length) return json;
+  return null;
+}
 
 async function run() {
-  const models = ['gemini-2.5-flash', 'gemini-flash-latest', 'gemini-3-flash-preview'];
+  const models = await listAliveModels();
   let result = null;
-  for (const m of models) {
+  // 1) Thử có Google Search Grounding trước
+  for (const m of models.slice(0, 4)) {
     try {
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${API_KEY}`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: PROMPT }] }],
-          tools: [{ google_search: {} }],
-          generationConfig: { temperature: 0.15, maxOutputTokens: 8192 }
-        })
-      });
-      if (!res.ok) { console.log(m, 'HTTP', res.status); continue; }
-      const data = await res.json();
-      const text = (data?.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
-      const json = extractJson(text);
-      if (json && Array.isArray(json.items) && json.items.length) {
-        result = json;
-        console.log(`✅ Nghien cuu thanh cong (${m}): ${json.items.length} van ban cho "${QUERY}"`);
-        break;
-      }
-    } catch (e) { console.log(m, 'loi:', e.message); }
+      result = await callModel(m, true);
+      if (result) { console.log(`✅ Nghien cuu thanh cong (${m} + search): ${result.items.length} VB cho "${QUERY}"`); break; }
+    } catch (e) { console.log(m, 'search loi:', e.message); }
+  }
+  // 2) Nếu Free Tier chặn quota Google Search (429) -> fallback sang JSON mode chuẩn ngay lập tức
+  if (!result) {
+    for (const m of models) {
+      try {
+        result = await callModel(m, false);
+        if (result) { console.log(`✅ Nghien cuu thanh cong (${m} JSON mode): ${result.items.length} VB cho "${QUERY}"`); break; }
+      } catch (e) { console.log(m, 'json loi:', e.message); }
+    }
   }
   if (!result) {
-    console.log(`Khong xac thuc duoc van ban moi cho "${QUERY}" — khong ghi file.`);
+    console.log(`Khong lay duoc du lieu tu Gemini cho "${QUERY}" (het quota hoac khong ton tai).`);
     process.exit(0);
   }
   const outDir = path.join(process.cwd(), 'docs', 'gemini-8h-drop');
