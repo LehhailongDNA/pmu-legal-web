@@ -821,6 +821,34 @@
       "hasFullText": true
     },
     {
+      "id": "vbhn_74_vbhn-vpqh_dau_thau",
+      "so_hieu": "74/VBHN-VPQH",
+      "ten": "Văn bản hợp nhất Luật Đấu thầu",
+      "loai": "VBHN",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2023-12-29",
+      "ngay_hieu_luc": "2024-01-01",
+      "co_quan": "Văn phòng Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này hợp nhất Luật Đấu thầu số 22/2023/QH15 và các văn bản liên quan. Hiện nay đã được thay thế bởi Luật Đấu thầu 2023 và các Nghị định hướng dẫn thi hành (Nghị định 24/2024/NĐ-CP).",
+      "diem_moi": [
+        "Quy định chi tiết về đấu thầu qua mạng",
+        "Mở rộng phạm vi điều chỉnh đối với các dự án đầu tư kinh doanh",
+        "Siết chặt quy định về quản lý nhà nước trong hoạt động đấu thầu"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng Luật Đấu thầu 2023 và Nghị định 24/2024/NĐ-CP cho các gói thầu mới. Kiểm tra kỹ các điều khoản chuyển tiếp đối với các gói thầu đã phê duyệt kế hoạch trước ngày 01/01/2024.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu số 22/2023/QH15",
+        "Nghị định 24/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-drop:auto-heal-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "2682_qd-bkhcn",
       "so_hieu": "2682/QĐ-BKHCN",
       "ten": "Quyết định về việc công bố Tiêu chuẩn quốc gia",
@@ -832,42 +860,14 @@
       "linh_vuc": "xay-dung",
       "tom_tat": "Còn hiệu lực. Quyết định công bố các Tiêu chuẩn quốc gia (TCVN) thuộc lĩnh vực xây dựng và vật liệu xây dựng, phục vụ công tác quản lý chất lượng công trình.",
       "diem_moi": [
-        "Công bố danh mục các TCVN mới ban hành",
+        "Công bố danh mục các TCVN mới được ban hành",
         "Cập nhật các tiêu chuẩn kỹ thuật cho vật liệu xây dựng",
-        "Định hướng áp dụng tiêu chuẩn trong thiết kế và thi công"
+        "Quy định áp dụng cho các đơn vị tư vấn, thi công và quản lý dự án"
       ],
       "anh_huong_pmu": "Ban QLDA cần rà soát danh mục TCVN được công bố để áp dụng vào hồ sơ mời thầu và quản lý chất lượng vật liệu đầu vào tại công trường.",
       "van_ban_lien_quan": [],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-15",
-      "nguon": "gemini-drop:auto-heal-2026-12-15.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
-      "id": "vbhn_74_vbhn-vpqh_dau_thau",
-      "so_hieu": "74/VBHN-VPQH",
-      "ten": "Văn bản hợp nhất Luật Đấu thầu",
-      "loai": "VBHN",
-      "categoryId": "luat",
-      "ngay_ban_hanh": "2020-07-02",
-      "ngay_hieu_luc": "2020-07-02",
-      "co_quan": "Văn phòng Quốc hội",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hợp nhất Luật Đấu thầu số 43/2013/QH13 và các Luật sửa đổi liên quan. Lưu ý: Luật Đấu thầu số 43/2013/QH13 đã hết hiệu lực toàn bộ từ ngày 01/01/2024 và được thay thế bởi Luật Đấu thầu số 22/2023/QH15.",
-      "diem_moi": [
-        "Quy định về lập, thẩm định, phê duyệt kế hoạch lựa chọn nhà thầu",
-        "Các hình thức lựa chọn nhà thầu: đấu thầu rộng rãi, đấu thầu hạn chế, chỉ định thầu, chào hàng cạnh tranh, mua sắm trực tiếp, tự thực hiện, lựa chọn nhà thầu trong trường hợp đặc biệt",
-        "Quy trình đấu thầu đối với gói thầu xây lắp, tư vấn, phi tư vấn và hàng hóa"
-      ],
-      "anh_huong_pmu": "Lưu ý: Văn bản này đã hết hiệu lực từ ngày 01/01/2024. Các Ban QLDA (PMU) khi thực hiện công tác đấu thầu từ năm 2024 bắt buộc phải áp dụng Luật Đấu thầu số 22/2023/QH15 và các văn bản hướng dẫn thi hành mới nhất (Nghị định số 24/2024/NĐ-CP), không áp dụng VBHN 74/VBHN-VPQH này nữa.",
-      "van_ban_lien_quan": [
-        "Luật Đấu thầu số 22/2023/QH15",
-        "Nghị định số 24/2024/NĐ-CP"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-15",
       "nguon": "gemini-drop:auto-heal-2026-12-15.json",
       "articleCount": 5,

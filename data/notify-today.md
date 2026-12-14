@@ -1,4 +1,4 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-15 02:30 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-15 02:52 VN
 
 - Tổng văn bản trong đợt gộp Gemini: **32** (mới so với khung trước: **0**)
 - Tổng văn bản khung cập nhật: **37** | Tạo mới: **0** | Nâng cấp toàn văn: **32** (1078 Điều/Mục)
@@ -161,15 +161,15 @@
 - Tóm tắt: Toàn văn nguyên bản 16 Điều Thông tư 09/2024/TT-BTNMT về CSDL quốc gia về đất đai (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.
 - PMU làm gì: Kiểm soát quy chuẩn bàn giao dữ liệu đo đạc địa chính số dự án vào CSDL đất đai.
 
-### 31. 2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia
+### 31. 74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu
+- Loại: VBHN | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2024-01-01
+- Tóm tắt: Đã hết hiệu lực. Văn bản này hợp nhất Luật Đấu thầu số 22/2023/QH15 và các văn bản liên quan. Hiện nay đã được thay thế bởi Luật Đấu thầu 2023 và các Nghị định hướng dẫn thi hành (Nghị định 24/2024/NĐ-CP).
+- PMU làm gì: Ban QLDA cần áp dụng Luật Đấu thầu 2023 và Nghị định 24/2024/NĐ-CP cho các gói thầu mới. Kiểm tra kỹ các điều khoản chuyển tiếp đối với các gói thầu đã phê duyệt kế hoạch trước ngày 01/01/2024.
+
+### 32. 2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia
 - Loại: Quyết định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2020-10-09
 - Tóm tắt: Còn hiệu lực. Quyết định công bố các Tiêu chuẩn quốc gia (TCVN) thuộc lĩnh vực xây dựng và vật liệu xây dựng, phục vụ công tác quản lý chất lượng công trình.
 - PMU làm gì: Ban QLDA cần rà soát danh mục TCVN được công bố để áp dụng vào hồ sơ mời thầu và quản lý chất lượng vật liệu đầu vào tại công trường.
-
-### 32. 74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu
-- Loại: VBHN | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2020-07-02
-- Tóm tắt: Văn bản hợp nhất Luật Đấu thầu số 43/2013/QH13 và các Luật sửa đổi liên quan. Lưu ý: Luật Đấu thầu số 43/2013/QH13 đã hết hiệu lực toàn bộ từ ngày 01/01/2024 và được thay thế bởi Luật Đấu thầu số 22/2023/QH15.
-- PMU làm gì: Lưu ý: Văn bản này đã hết hiệu lực từ ngày 01/01/2024. Các Ban QLDA (PMU) khi thực hiện công tác đấu thầu từ năm 2024 bắt buộc phải áp dụng Luật Đấu thầu số 22/2023/QH15 và các văn bản hướng dẫn thi hành mới nhất (Nghị định số 24/2024/NĐ-CP), không áp dụng VBHN 74/VBHN-VPQH này nữa.
 
 ---
 Web tra cứu: https://pmu-legal-law-web.pages.dev/
