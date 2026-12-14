@@ -1,5 +1,5 @@
 {
-  "updated_vn": "2026-12-15 04:19 VN (Gemini V5 Fulltext Auto)",
+  "updated_vn": "2026-12-15 04:32 VN (Gemini V5 Fulltext Auto)",
   "total": 37,
   "by_linh_vuc": {
     "chi-phi": [
@@ -26,8 +26,8 @@
       "102/2026/QĐ-UBND — Quyết định về việc ban hành quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng trên địa bàn Thành phố Hồ Chí Minh",
       "Thông tư 73/2026/TT-BXD — Thông tư quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán trong các dự án đầu tư công",
       "135/2025/QH15 — Luật Xây dựng năm 2025",
-      "74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu",
-      "2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia"
+      "2682/QĐ-BKHCN — Quyết định về việc công bố tiêu chuẩn quốc gia",
+      "74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu"
     ],
     "khoang-san": [
       "419/2026/NĐ-CP — Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản"
@@ -992,53 +992,55 @@
       "hasFullText": true
     },
     {
-      "id": "vbhn_74_vbhn-vpqh_dau_thau",
-      "so_hieu": "74/VBHN-VPQH",
-      "ten": "Văn bản hợp nhất Luật Đấu thầu",
-      "loai": "VBHN",
-      "categoryId": "luat",
-      "ngay_ban_hanh": "2023-12-29",
-      "ngay_hieu_luc": "2024-01-01",
-      "co_quan": "Văn phòng Quốc hội",
+      "id": "2682_qd-bkhcn",
+      "so_hieu": "2682/QĐ-BKHCN",
+      "ten": "Quyết định về việc công bố tiêu chuẩn quốc gia",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2020-10-15",
+      "ngay_hieu_luc": "2020-10-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Đã hết hiệu lực. Văn bản này hợp nhất Luật Đấu thầu số 22/2023/QH15 và các văn bản liên quan. Hiện nay đã được thay thế bởi Luật Đấu thầu 2023 và các Nghị định hướng dẫn thi hành (Nghị định 24/2024/NĐ-CP).",
+      "tom_tat": "Quyết định công bố các Tiêu chuẩn quốc gia (TCVN) phục vụ công tác quản lý chất lượng và kỹ thuật ngành xây dựng. Tình trạng hiệu lực: Đang được áp dụng, một số nội dung có thể được dẫn chiếu trong các quy chuẩn kỹ thuật quốc gia hiện hành.",
       "diem_moi": [
-        "Quy định chi tiết về đấu thầu qua mạng",
-        "Mở rộng phạm vi điều chỉnh đối với các dự án đầu tư kinh doanh",
-        "Siết chặt quy định về quản lý nhà nước trong hoạt động đấu thầu"
+        "Công bố danh mục Tiêu chuẩn quốc gia mới thuộc lĩnh vực chuyên ngành.",
+        "Cung cấp căn cứ kỹ thuật để nghiệm thu vật liệu và cấu kiện xây dựng.",
+        "Đồng bộ hóa hệ thống tiêu chuẩn kỹ thuật với yêu cầu thực tế."
       ],
-      "anh_huong_pmu": "Ban QLDA cần áp dụng Luật Đấu thầu 2023 và Nghị định 24/2024/NĐ-CP cho các gói thầu mới. Kiểm tra kỹ các điều khoản chuyển tiếp đối với các gói thầu đã phê duyệt kế hoạch trước ngày 01/01/2024.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát các tiêu chuẩn được công bố trong quyết định để áp dụng đúng vào hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu vật liệu đầu vào.",
       "van_ban_lien_quan": [
-        "Luật Đấu thầu số 22/2023/QH15",
-        "Nghị định 24/2024/NĐ-CP"
+        "Các TCVN liên quan đến vật liệu và thi công xây dựng"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "het_hieu_luc",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-15",
       "nguon": "gemini-drop:auto-heal-2026-12-15.json",
       "articleCount": 5,
       "hasFullText": true
     },
     {
-      "id": "2682_qd-bkhcn",
-      "so_hieu": "2682/QĐ-BKHCN",
-      "ten": "Quyết định về việc công bố Tiêu chuẩn quốc gia",
-      "loai": "Quyết định",
-      "categoryId": "quyet-dinh",
-      "ngay_ban_hanh": "2020-10-09",
-      "ngay_hieu_luc": "2020-10-09",
-      "co_quan": "Bộ Khoa học và Công nghệ",
+      "id": "vbhn_74_vbhn-vpqh_dau_thau",
+      "so_hieu": "74/VBHN-VPQH",
+      "ten": "Văn bản hợp nhất Luật Đấu thầu",
+      "loai": "VBHN",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2020-07-08",
+      "ngay_hieu_luc": "2020-07-08",
+      "co_quan": "Văn phòng Quốc hội",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Còn hiệu lực. Quyết định công bố các Tiêu chuẩn quốc gia (TCVN) thuộc lĩnh vực xây dựng và vật liệu xây dựng, phục vụ công tác quản lý chất lượng công trình.",
+      "tom_tat": "Văn bản hợp nhất Luật Đấu thầu số 43/2013/QH13 và các Luật sửa đổi, bổ sung liên quan đến đầu tư công, đầu tư theo phương thức đối tác công tư. Lưu ý: Văn bản này đã hết hiệu lực và được thay thế toàn bộ bởi Luật Đấu thầu số 22/2023/QH15 có hiệu lực thi hành từ ngày 01/01/2024.",
       "diem_moi": [
-        "Công bố danh mục các TCVN mới được ban hành",
-        "Cập nhật các tiêu chuẩn kỹ thuật cho vật liệu xây dựng",
-        "Quy định áp dụng cho các đơn vị tư vấn, thi công và quản lý dự án"
+        "Đã bị thay thế bởi Luật Đấu thầu số 22/2023/QH15.",
+        "Quy định cũ về kế hoạch lựa chọn nhà thầu, phương thức đấu thầu, quy trình đấu thầu qua mạng.",
+        "Các điều khoản chi tiết về thẩm định, phê duyệt kết quả lựa chọn nhà thầu trong dự án PMU."
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát danh mục TCVN được công bố để áp dụng vào hồ sơ mời thầu và quản lý chất lượng vật liệu đầu vào tại công trường.",
-      "van_ban_lien_quan": [],
+      "anh_huong_pmu": "Văn bản này đã hết hiệu lực thi hành. Các Ban QLDA (PMU) tuyệt đối không áp dụng các quy định của VBHN 74/VBHN-VPQH cho các gói thầu mới từ ngày 01/01/2024, mà phải áp dụng Luật Đấu thầu số 22/2023/QH15 và các Nghị định hướng dẫn thi hành mới nhất (Nghị định số 24/2024/NĐ-CP).",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu số 22/2023/QH15",
+        "Nghị định số 24/2024/NĐ-CP"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-15",
       "nguon": "gemini-drop:auto-heal-2026-12-15.json",
       "articleCount": 5,

@@ -1,4 +1,4 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-15 04:19 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-15 04:32 VN
 
 - Tổng văn bản trong đợt gộp Gemini: **32** (mới so với khung trước: **0**)
 - Tổng văn bản khung cập nhật: **37** | Tạo mới: **0** | Nâng cấp toàn văn: **32** (1078 Điều/Mục)
@@ -161,15 +161,15 @@
 - Tóm tắt: Toàn văn nguyên bản 16 Điều Thông tư 09/2024/TT-BTNMT về CSDL quốc gia về đất đai (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.
 - PMU làm gì: Kiểm soát quy chuẩn bàn giao dữ liệu đo đạc địa chính số dự án vào CSDL đất đai.
 
-### 31. 74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu
-- Loại: VBHN | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2024-01-01
-- Tóm tắt: Đã hết hiệu lực. Văn bản này hợp nhất Luật Đấu thầu số 22/2023/QH15 và các văn bản liên quan. Hiện nay đã được thay thế bởi Luật Đấu thầu 2023 và các Nghị định hướng dẫn thi hành (Nghị định 24/2024/NĐ-CP).
-- PMU làm gì: Ban QLDA cần áp dụng Luật Đấu thầu 2023 và Nghị định 24/2024/NĐ-CP cho các gói thầu mới. Kiểm tra kỹ các điều khoản chuyển tiếp đối với các gói thầu đã phê duyệt kế hoạch trước ngày 01/01/2024.
+### 31. 2682/QĐ-BKHCN — Quyết định về việc công bố tiêu chuẩn quốc gia
+- Loại: Quyết định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2020-10-15
+- Tóm tắt: Quyết định công bố các Tiêu chuẩn quốc gia (TCVN) phục vụ công tác quản lý chất lượng và kỹ thuật ngành xây dựng. Tình trạng hiệu lực: Đang được áp dụng, một số nội dung có thể được dẫn chiếu trong các quy chuẩn kỹ thuật quốc gia hiện hành.
+- PMU làm gì: Ban QLDA cần rà soát các tiêu chuẩn được công bố trong quyết định để áp dụng đúng vào hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu vật liệu đầu vào.
 
-### 32. 2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia
-- Loại: Quyết định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2020-10-09
-- Tóm tắt: Còn hiệu lực. Quyết định công bố các Tiêu chuẩn quốc gia (TCVN) thuộc lĩnh vực xây dựng và vật liệu xây dựng, phục vụ công tác quản lý chất lượng công trình.
-- PMU làm gì: Ban QLDA cần rà soát danh mục TCVN được công bố để áp dụng vào hồ sơ mời thầu và quản lý chất lượng vật liệu đầu vào tại công trường.
+### 32. 74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu
+- Loại: VBHN | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2020-07-08
+- Tóm tắt: Văn bản hợp nhất Luật Đấu thầu số 43/2013/QH13 và các Luật sửa đổi, bổ sung liên quan đến đầu tư công, đầu tư theo phương thức đối tác công tư. Lưu ý: Văn bản này đã hết hiệu lực và được thay thế toàn bộ bởi Luật Đấu thầu số 22/2023/QH15 có hiệu lực thi hành từ ngày 01/01/2024.
+- PMU làm gì: Văn bản này đã hết hiệu lực thi hành. Các Ban QLDA (PMU) tuyệt đối không áp dụng các quy định của VBHN 74/VBHN-VPQH cho các gói thầu mới từ ngày 01/01/2024, mà phải áp dụng Luật Đấu thầu số 22/2023/QH15 và các Nghị định hướng dẫn thi hành mới nhất (Nghị định số 24/2024/NĐ-CP).
 
 ---
 Web tra cứu: https://pmu-legal-law-web.pages.dev/

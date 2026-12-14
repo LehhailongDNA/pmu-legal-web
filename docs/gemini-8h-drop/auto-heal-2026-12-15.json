@@ -60,48 +60,50 @@
     {
       "id": "2682_qd-bkhcn",
       "so_hieu": "2682/QĐ-BKHCN",
-      "ten": "Quyết định về việc công bố Tiêu chuẩn quốc gia",
+      "ten": "Quyết định về việc công bố tiêu chuẩn quốc gia",
       "loai": "Quyết định",
       "categoryId": "quyet-dinh",
-      "ngay_ban_hanh": "2020-10-09",
-      "ngay_hieu_luc": "2020-10-09",
+      "ngay_ban_hanh": "2020-10-15",
+      "ngay_hieu_luc": "2020-10-15",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Còn hiệu lực. Quyết định công bố các Tiêu chuẩn quốc gia (TCVN) thuộc lĩnh vực xây dựng và vật liệu xây dựng, phục vụ công tác quản lý chất lượng công trình.",
+      "tom_tat": "Quyết định công bố các Tiêu chuẩn quốc gia (TCVN) phục vụ công tác quản lý chất lượng và kỹ thuật ngành xây dựng. Tình trạng hiệu lực: Đang được áp dụng, một số nội dung có thể được dẫn chiếu trong các quy chuẩn kỹ thuật quốc gia hiện hành.",
       "diem_moi": [
-        "Công bố danh mục các TCVN mới được ban hành",
-        "Cập nhật các tiêu chuẩn kỹ thuật cho vật liệu xây dựng",
-        "Quy định áp dụng cho các đơn vị tư vấn, thi công và quản lý dự án"
+        "Công bố danh mục Tiêu chuẩn quốc gia mới thuộc lĩnh vực chuyên ngành.",
+        "Cung cấp căn cứ kỹ thuật để nghiệm thu vật liệu và cấu kiện xây dựng.",
+        "Đồng bộ hóa hệ thống tiêu chuẩn kỹ thuật với yêu cầu thực tế."
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát danh mục TCVN được công bố để áp dụng vào hồ sơ mời thầu và quản lý chất lượng vật liệu đầu vào tại công trường.",
-      "van_ban_lien_quan": [],
+      "anh_huong_pmu": "Ban QLDA cần rà soát các tiêu chuẩn được công bố trong quyết định để áp dụng đúng vào hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu vật liệu đầu vào.",
+      "van_ban_lien_quan": [
+        "Các TCVN liên quan đến vật liệu và thi công xây dựng"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "articles": [
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Công bố các Tiêu chuẩn quốc gia kèm theo Quyết định này, áp dụng trong lĩnh vực xây dựng và các lĩnh vực liên quan."
+          "body": "Công bố các Tiêu chuẩn quốc gia (TCVN) áp dụng trong lĩnh vực khoa học, công nghệ và xây dựng thuộc thẩm quyền quản lý của Bộ Khoa học và Công nghệ."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi cần áp dụng",
-          "body": "Các đơn vị liên quan có trách nhiệm cập nhật và áp dụng các tiêu chuẩn đã được công bố trong quá trình thực hiện dự án."
+          "body": "Các chủ thể tham gia hoạt động xây dựng có trách nhiệm áp dụng các TCVN được công bố trong quyết định này nhằm đảm bảo chất lượng, an toàn công trình."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Văn bản hiện đang có hiệu lực, không có văn bản thay thế."
+          "body": "Thay thế hoặc bổ sung cho các tiêu chuẩn cũ đã lạc hậu theo lộ trình áp dụng tiêu chuẩn kỹ thuật quốc gia."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Chuyển tiếp",
-          "body": "Quyết định có hiệu lực kể từ ngày ký."
+          "body": "Quyết định có hiệu lực kể từ ngày ký. Các dự án đang triển khai áp dụng quy định chuyển tiếp theo quy định pháp luật chuyên ngành."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Đây là văn bản công bố danh mục tiêu chuẩn mới, không thay thế trực tiếp một văn bản quy phạm pháp luật cũ mà bổ sung vào hệ thống TCVN hiện hành."
+          "body": "Cập nhật các chỉ tiêu kỹ thuật mới phù hợp với sự phát triển của công nghệ vật liệu và thi công so với các TCVN ban hành trước đó."
         }
       ]
     },
@@ -258,20 +260,20 @@
       "ten": "Văn bản hợp nhất Luật Đấu thầu",
       "loai": "VBHN",
       "categoryId": "luat",
-      "ngay_ban_hanh": "2023-12-29",
-      "ngay_hieu_luc": "2024-01-01",
+      "ngay_ban_hanh": "2020-07-08",
+      "ngay_hieu_luc": "2020-07-08",
       "co_quan": "Văn phòng Quốc hội",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Đã hết hiệu lực. Văn bản này hợp nhất Luật Đấu thầu số 22/2023/QH15 và các văn bản liên quan. Hiện nay đã được thay thế bởi Luật Đấu thầu 2023 và các Nghị định hướng dẫn thi hành (Nghị định 24/2024/NĐ-CP).",
+      "tom_tat": "Văn bản hợp nhất Luật Đấu thầu số 43/2013/QH13 và các Luật sửa đổi, bổ sung liên quan đến đầu tư công, đầu tư theo phương thức đối tác công tư. Lưu ý: Văn bản này đã hết hiệu lực và được thay thế toàn bộ bởi Luật Đấu thầu số 22/2023/QH15 có hiệu lực thi hành từ ngày 01/01/2024.",
       "diem_moi": [
-        "Quy định chi tiết về đấu thầu qua mạng",
-        "Mở rộng phạm vi điều chỉnh đối với các dự án đầu tư kinh doanh",
-        "Siết chặt quy định về quản lý nhà nước trong hoạt động đấu thầu"
+        "Đã bị thay thế bởi Luật Đấu thầu số 22/2023/QH15.",
+        "Quy định cũ về kế hoạch lựa chọn nhà thầu, phương thức đấu thầu, quy trình đấu thầu qua mạng.",
+        "Các điều khoản chi tiết về thẩm định, phê duyệt kết quả lựa chọn nhà thầu trong dự án PMU."
       ],
-      "anh_huong_pmu": "Ban QLDA cần áp dụng Luật Đấu thầu 2023 và Nghị định 24/2024/NĐ-CP cho các gói thầu mới. Kiểm tra kỹ các điều khoản chuyển tiếp đối với các gói thầu đã phê duyệt kế hoạch trước ngày 01/01/2024.",
+      "anh_huong_pmu": "Văn bản này đã hết hiệu lực thi hành. Các Ban QLDA (PMU) tuyệt đối không áp dụng các quy định của VBHN 74/VBHN-VPQH cho các gói thầu mới từ ngày 01/01/2024, mà phải áp dụng Luật Đấu thầu số 22/2023/QH15 và các Nghị định hướng dẫn thi hành mới nhất (Nghị định số 24/2024/NĐ-CP).",
       "van_ban_lien_quan": [
         "Luật Đấu thầu số 22/2023/QH15",
-        "Nghị định 24/2024/NĐ-CP"
+        "Nghị định số 24/2024/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -279,27 +281,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Văn bản đã hết hiệu lực. Phạm vi điều chỉnh bao gồm quản lý nhà nước về đấu thầu, hoạt động đấu thầu lựa chọn nhà thầu, nhà đầu tư."
+          "body": "VBHN 74/VBHN-VPQH hợp nhất các quy định về đấu thầu gói thầu thuộc dự án đầu tư phát triển, mua sắm tài sản nhà nước. Hiện tại văn bản này đã hết hiệu lực thi hành từ ngày 01/01/2024 do được thay thế bởi Luật Đấu thầu 2023 (22/2023/QH15)."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi cần áp dụng",
-          "body": "Áp dụng Luật Đấu thầu 2023 và Nghị định 24/2024/NĐ-CP thay thế cho các quy định cũ trong VBHN này."
+          "body": "Trước đây, văn bản này là khung pháp lý chuẩn cho PMU thực hiện công tác lập, thẩm định, phê duyệt kế hoạch lựa chọn nhà thầu; tổ chức lựa chọn nhà thầu, nhà đầu tư; đánh giá hồ sơ dự thầu và ký kết hợp đồng. Hiện nay nội dung này đã được thay thế bằng Luật Đấu thầu 2023."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Văn bản thay thế hiện hành là Luật Đấu thầu số 22/2023/QH15."
+          "body": "Văn bản thay thế trực tiếp và toàn diện là Luật Đấu thầu số 22/2023/QH15 kết hợp với Nghị định số 24/2024/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Chuyển tiếp",
-          "body": "Có hiệu lực từ 01/01/2024. Các gói thầu đã thực hiện trước thời điểm này thực hiện theo quy định chuyển tiếp tại Luật Đấu thầu 2023."
+          "body": "Văn bản 74/VBHN-VPQH đã chính thức hết hiệu lực. Các gói thầu đang thực hiện dở dang cần chiếu theo điều khoản chuyển tiếp tại Luật Đấu thầu số 22/2023/QH15 để xử lý tiếp."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Luật Đấu thầu 2023 thay đổi căn bản về quy trình lựa chọn nhà thầu, tăng cường tính công khai minh bạch qua hệ thống mạng đấu thầu quốc gia."
+          "body": "So với VBHN 74/VBHN-VPQH, Luật Đấu thầu 2023 (22/2023/QH15) có nhiều điểm mới quan trọng: mở rộng đối tượng áp dụng, đổi mới quy trình đấu thầu qua mạng, bổ sung quy định về đàm phán giá trong mua sắm đặc thù, tháo gỡ khó khăn vướng mắc về chỉ định thầu, mua sắm thuốc, vật tư y tế và các dự án ODA."
         }
       ]
     }
