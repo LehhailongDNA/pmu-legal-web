@@ -1,0 +1,48 @@
+name: PMU On-Demand Fetch (Tu dong tim van ban thieu & nap kho ngay)
+
+on:
+  workflow_dispatch:
+    inputs:
+      query:
+        description: 'So hieu hoac ten van ban thieu (VD: 206/2026/ND-CP)'
+        required: true
+        type: string
+  repository_dispatch:
+    types: [fetch-missing-doc]
+
+concurrency:
+  group: pmu-data-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-merge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Goi Gemini Google Search nghien cuu van ban thieu
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          QUERY: ${{ github.event.inputs.query || github.event.client_payload.query }}
+        run: node scripts/fetch-missing-doc.mjs
+
+      - name: Gop ngay vao data/docs + categories + search-index
+        env:
+          GEMINI_API_KEY: ''
+        run: node scripts/merge-gemini-8h.mjs
+
+      - name: Commit & Push ngay
+        run: |
+          git config user.name "pmu-legal-bot"
+          git config user.email "pmu-legal-bot@users.noreply.github.com"
+          git add docs/gemini-8h-drop/ data/ docs/thong-bao-7h.html docs/notify-today.md thong-bao-7h.html 2>/dev/null || true
+          git diff --staged --quiet && echo "Khong co thay doi" || (git commit -m "auto(on-demand): bo sung van ban thieu tu Gemini"; git pull --rebase origin main || true; git push || true)
