@@ -1,9 +1,12 @@
 {
   "date": "2026-12-14",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn kỹ thuật xây dựng mới được ban hành trong khoảng thời gian từ 2026-12-07 đến 2026-12-14 do mốc thời gian thuộc tương lai.",
-    "luu_y_pmu": "Tiếp tục tuân thủ và áp dụng hệ thống văn bản QPPL, QCVN, TCVN hiện hành; chủ động rà soát hồ sơ mời thầu, dự toán và thiết kế theo các quy định mới nhất có hiệu lực; theo dõi các dự thảo văn bản hướng dẫn thi hành các Luật chuyên ngành để chuẩn bị phương án điều chỉnh quy trình quản lý."
+    "nguyen_tac_ap_dung": "Áp dụng văn bản pháp luật và tiêu chuẩn xây dựng mới nhất có hiệu lực trong kỳ, ưu tiên văn bản hướng dẫn thi hành trực tiếp cho hoạt động của Ban QLDA.",
+    "luu_y_pmu": [
+      "- Rà soát danh mục văn bản pháp luật và TCVN/QCVN mới cập nhật để áp dụng ngay vào các gói thầu và hồ sơ thiết kế đang triển khai.",
+      "- Cập nhật các biểu mẫu đấu thầu và quy trình nghiệm thu theo tiêu chuẩn mới ban hành (nếu có)."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-flash-lite-latest"
 }
