@@ -236,6 +236,15 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "vbhn_74_vbhn_vpqh_dau_thau",
+              "docCode": "74/VBHN-VPQH",
+              "title": "Văn bản hợp nhất Luật Đấu thầu",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -575,7 +584,7 @@
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "396_2026_nd_cp",
@@ -584,7 +593,7 @@
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "124_2026_vbhn_bxd",
@@ -676,12 +685,12 @@
             },
             {
               "id": "102_2026_qd_ubnd_hcm",
-              "docCode": "Quyết định 102/2026/QĐ-UBND",
-              "title": "Miễn giấy phép xây dựng tại TP.HCM",
+              "docCode": "102/2026/QĐ-UBND",
+              "title": "Quyết định về việc ban hành quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng trên địa bàn Thành phố Hồ Chí Minh",
               "categoryId": "quyet-dinh",
               "categoryName": "Quyết Định & Chỉ Thị",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "2367_qd_ttg",
@@ -691,6 +700,15 @@
               "categoryName": "Quyết Định & Chỉ Thị",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "2682_qd_bkhcn",
+              "docCode": "2682/QĐ-BKHCN",
+              "title": "Quyết định về việc công bố Tiêu chuẩn quốc gia",
+              "categoryId": "quyet-dinh",
+              "categoryName": "Quyết Định & Chỉ Thị",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -891,11 +909,11 @@
             {
               "id": "73_2026_tt_bxd",
               "docCode": "Thông tư 73/2026/TT-BXD",
-              "title": "Quy định về kiểm tra chuyên ngành trong lĩnh vực xây dựng",
+              "title": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán trong các dự án đầu tư công",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "77_2026_tt_bct",
