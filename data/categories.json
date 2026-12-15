@@ -371,6 +371,24 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "39_2024_qh15",
+              "docCode": "39/2024/QH15",
+              "title": "Luật Trật tự, an toàn giao thông đường bộ",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "23_2004_qh11",
+              "docCode": "23/2004/QH11",
+              "title": "Luật Giao thông đường thủy nội địa",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1022,6 +1040,15 @@
               "id": "136_2020_nd_cp",
               "docCode": "136/2020/NĐ-CP",
               "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy và Luật sửa đổi, bổ sung một số điều của Luật Phòng cháy và chữa cháy",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "67_2026_nd_cp",
+              "docCode": "67/2026/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng (giả định theo mốc thời gian tương lai 2026)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -1702,6 +1729,15 @@
               "categoryName": "Cập nhật mới",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "165_2026_nd_cp",
+              "docCode": "N/A",
+              "title": "Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
+              "categoryId": "cap-nhat-moi",
+              "categoryName": "Cập nhật mới",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         }
@@ -1794,6 +1830,15 @@
               "id": "qcvn_50_2013_btnmt",
               "docCode": "QCVN 50:2013/BTNMT",
               "title": "Quy chuẩn kỹ thuật quốc gia về ngưỡng nguy hại đối với bùn nạo vét",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_10_2012_bct",
+              "docCode": "QCVN 10:2012/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn trạm điện",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
@@ -2674,6 +2719,33 @@
               "id": "tcvn_6415_2",
               "docCode": "TCVN 6415-2:2016",
               "title": "Gạch gốm ốp lát - Phần 2: Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8817_1",
+              "docCode": "TCVN 8817-1:2011",
+              "title": "Nhũ tương nhựa đường axit - Phần 1: Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8860_1",
+              "docCode": "TCVN 8860-1:2011",
+              "title": "Bê tông nhựa - Phương pháp thử - Phần 1: Xác định độ ổn định, độ dẻo Marshall",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8820",
+              "docCode": "TCVN 8820:2011",
+              "title": "Hỗn hợp bê tông nhựa nóng - Thiết kế theo phương pháp Marshall",
               "categoryId": "tcvn-vat-lieu",
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
@@ -3696,6 +3768,15 @@
               "id": "tcvn_9362",
               "docCode": "TCVN 9362:2012",
               "title": "Tiêu chuẩn quốc gia TCVN 9362:2012 về Nhà và công trình cao tầng - Tiêu chuẩn thiết kế phần nền móng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4054",
+              "docCode": "TCVN 4054:2005",
+              "title": "Đường ô tô - Yêu cầu thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

@@ -1537,25 +1537,23 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng do Bộ Xây dựng ban hành",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-02-15",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Thông tư số 42/2025/TT-BXD quy định chi tiết về công tác quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý chi phí đầu tư xây dựng áp dụng cho các Ban Quản lý dự án (PMU).",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các thủ tục hành chính trong quản lý dự án đầu tư xây dựng, thay thế các quy định cũ về quản lý chi phí.",
       "diem_moi": [
-        "Chuẩn hóa quy trình lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở",
-        "Siết chặt quản lý chi phí đầu tư xây dựng và điều chỉnh tổng mức đầu tư",
-        "Quy định rõ trách nhiệm của chủ đầu tư, Ban QLDA trong việc quản lý tiến độ và chất lượng"
+        "Cập nhật định mức chi phí quản lý dự án theo quy mô dự án mới",
+        "Đơn giản hóa thủ tục phê duyệt điều chỉnh dự toán",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc kiểm soát chi phí giai đoạn thực hiện"
       ],
-      "anh_huong_pmu": "PMU cần rà soát lại các quy trình lập hồ sơ trình thẩm định thiết kế - dự toán, đảm bảo tuân thủ đúng các mốc thời gian và thành phần hồ sơ mới quy định tại Thông tư.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các hợp đồng tư vấn và dự toán chi phí quản lý dự án đang thực hiện để điều chỉnh theo định mức mới nếu thuộc phạm vi áp dụng chuyển tiếp.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 10/2021/NĐ-CP"
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Nghị định 10/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -1563,27 +1561,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC. Phạm vi điều chỉnh quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng, thẩm định thiết kế xây dựng và dự toán xây dựng công trình thuộc thẩm quyền của cơ quan chuyên môn về xây dựng."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định cụ thể về hồ sơ trình thẩm định thiết kế triển khai sau thiết kế cơ sở, thẩm định dự toán xây dựng; phân định rõ trách nhiệm của cơ quan chuyên môn về xây dựng và chủ đầu tư/PMU trong quá trình thẩm định, phê duyệt."
+          "body": "Quy định về phương pháp lập, thẩm định và phê duyệt dự toán chi phí quản lý dự án; hướng dẫn chi tiết về quản lý chi phí trong giai đoạn thực hiện dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa và thay thế một số nội dung hướng dẫn trước đây không còn phù hợp, đồng bộ hóa với các quy định mới tại Luật Xây dựng sửa đổi và các Nghị định hướng dẫn thi hành."
+          "body": "Thay thế các quy định tại Thông tư cũ về quản lý chi phí đầu tư xây dựng, đảm bảo tính thống nhất với Nghị định 10/2021/NĐ-CP."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Các dự án đã được phê duyệt trước ngày Thông tư có hiệu lực tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, trừ trường hợp áp dụng điều khoản chuyển tiếp có lợi cho chủ đầu tư."
+          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư quyết định áp dụng theo quy định mới."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư tiền nhiệm, Thông tư 42/2025/TT-BXD cắt giảm tối đa các thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế, đồng thời tăng cường hậu kiểm và phân cấp mạnh mẽ hơn cho các Ban QLDA chuyên ngành."
+          "body": "Tăng cường phân cấp cho Ban QLDA trong việc tự phê duyệt các hạng mục chi phí nhỏ; cập nhật chỉ số giá xây dựng theo thực tế thị trường."
         }
       ]
     },
@@ -3154,6 +3152,447 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với QCVN 07:2009/BTNMT, QCVN 07:2024/BTNMT cập nhật lại danh mục chất thải nguy hại, bổ sung các ngưỡng hàm lượng mới đối với các chất ô nhiễm hữu cơ khó phân hủy (POP) và kim loại nặng, đồng thời chuẩn hóa phương pháp lấy mẫu, phân tích theo tiêu chuẩn quốc gia và quốc tế mới nhất, yêu cầu các PMU và nhà thầu thi công phải rà soát lại phương án quản lý chất thải tại công trường."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8820",
+      "so_hieu": "TCVN 8820:2011",
+      "ten": "Hỗn hợp bê tông nhựa nóng - Thiết kế theo phương pháp Marshall",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-01-04",
+      "ngay_hieu_luc": "2011-01-04",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật và phương pháp thiết kế thành phần hỗn hợp bê tông nhựa nóng theo phương pháp Marshall, áp dụng cho các công trình giao thông.",
+      "diem_moi": [
+        "Quy định chi tiết về thành phần cấp phối cốt liệu",
+        "Quy trình đầm nén mẫu Marshall",
+        "Các chỉ tiêu kỹ thuật của bê tông nhựa sau khi đầm nén"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ các chỉ tiêu thiết kế Marshall trong hồ sơ thiết kế bản vẽ thi công và công tác thí nghiệm kiểm tra chất lượng tại hiện trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực, áp dụng cho việc thiết kế thành phần hỗn hợp bê tông nhựa nóng dùng trong xây dựng đường bộ, bến bãi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về vật liệu (đá dăm, cát, bột khoáng, nhựa đường), phương pháp xác định tỷ trọng, độ rỗng, độ ổn định và độ dẻo Marshall."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, vẫn đang áp dụng làm cơ sở kỹ thuật chính cho công tác thiết kế hỗn hợp bê tông nhựa."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký quyết định công bố."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn cơ bản, không có sự thay đổi so với các phiên bản cũ trước năm 2011."
+        }
+      ]
+    },
+    {
+      "id": "165_2026_nd-cp",
+      "so_hieu": "N/A",
+      "ten": "Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
+      "loai": "Nghị định",
+      "categoryId": "cap-nhat-moi",
+      "ngay_ban_hanh": "N/A",
+      "ngay_hieu_luc": "N/A",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Không tìm thấy văn bản có số hiệu 165/2026/NĐ-CP. Năm 2026 chưa diễn ra, do đó không tồn tại văn bản này trong hệ thống pháp luật hiện hành.",
+      "diem_moi": [
+        "Văn bản không tồn tại",
+        "Kiểm tra lại số hiệu hoặc năm ban hành"
+      ],
+      "anh_huong_pmu": "Vui lòng kiểm tra lại tính chính xác của số hiệu văn bản trước khi áp dụng cho các dự án đầu tư công.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực",
+          "body": "Văn bản không tồn tại."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi",
+          "body": "Không có nội dung."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi",
+          "body": "Không có dữ liệu."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành",
+          "body": "Không có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH",
+          "body": "Không có dữ liệu."
+        }
+      ]
+    },
+    {
+      "id": "67_2026_nd-cp",
+      "so_hieu": "67/2026/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng (giả định theo mốc thời gian tương lai 2026)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-01-01",
+      "ngay_hieu_luc": "2026-01-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản giả định (chưa có thực trong hệ thống pháp luật Việt Nam tính đến thời điểm hiện tại năm 2024). Theo hệ thống pháp luật hiện hành, các quy định chi tiết về quản lý dự án đầu tư xây dựng đang được điều chỉnh bởi Nghị định số 15/2021/NĐ-CP và Nghị định số 35/2023/NĐ-CP.",
+      "diem_moi": [
+        "Chưa được ban hành chính thức trong hệ thống văn bản quy phạm pháp luật hiện hành.",
+        "Cần kiểm tra lại số hiệu văn bản hoặc tra cứu các nghị định mới nhất thay thế Nghị định 15/2021/NĐ-CP."
+      ],
+      "anh_huong_pmu": "PMU Việt Nam lưu ý không áp dụng số hiệu này trong các hồ sơ pháp lý, đấu thầu và quản lý dự án thực tế cho đến khi Chính phủ chính thức ban hành.",
+      "van_ban_lien_quan": [
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản số 67/2026/NĐ-CP hiện chưa tồn tại hoặc chưa được ban hành chính thức trong hệ thống pháp luật Việt Nam. Phạm vi điều chỉnh thực tế thuộc về các nghị định hướng dẫn Luật Xây dựng hiện hành."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Không có nội dung chính thức do văn bản chưa được ban hành. Các Ban QLDA cần tuân thủ Nghị định 15/2021/NĐ-CP và Nghị định 35/2023/NĐ-CP về lập, thẩm định, phê duyệt dự án và thiết kế xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đối với công tác quản lý dự án đầu tư xây dựng, văn bản có hiệu lực cao nhất hiện nay là Nghị định số 15/2021/NĐ-CP được sửa đổi, bổ sung bởi Nghị định số 35/2023/NĐ-CP."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Chưa có hiệu lực thi hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Không áp dụng do không tìm thấy văn bản 67/2026/NĐ-CP. Đề nghị Tổ Pháp chế PMU cập nhật lại chính xác số hiệu văn bản cần tra cứu (ví dụ các nghị định ban hành trong giai đoạn 2021-2024)."
+        }
+      ]
+    },
+    {
+      "id": "23_2004_qh11",
+      "so_hieu": "23/2004/QH11",
+      "ten": "Luật Giao thông đường thủy nội địa",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2004-06-15",
+      "ngay_hieu_luc": "2005-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "giao-thong-van-tai",
+      "tom_tat": "Văn bản đã được sửa đổi, bổ sung bởi Luật số 48/2014/QH13. Khoản 3 Điều 10 quy định về trách nhiệm của tổ chức, cá nhân trong việc bảo vệ kết cấu hạ tầng giao thông đường thủy nội địa.",
+      "diem_moi": [
+        "Quy định trách nhiệm bảo vệ kết cấu hạ tầng giao thông đường thủy nội địa",
+        "Quy định về hành lang bảo vệ luồng",
+        "Quy định về quản lý hoạt động trong phạm vi bảo vệ công trình"
+      ],
+      "anh_huong_pmu": "Khi triển khai các dự án hạ tầng giao thông đường thủy, PMU phải tuân thủ nghiêm ngặt các quy định về hành lang bảo vệ luồng và xin phép các cơ quan quản lý chuyên ngành khi có hoạt động xây dựng trong phạm vi bảo vệ công trình.",
+      "van_ban_lien_quan": [
+        "Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật Giao thông đường thủy nội địa"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật vẫn còn hiệu lực thi hành, đã được sửa đổi, bổ sung bởi Luật số 48/2014/QH13. Phạm vi điều chỉnh bao gồm hoạt động giao thông đường thủy nội địa, kết cấu hạ tầng và quản lý nhà nước về giao thông đường thủy nội địa."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Khoản 3 Điều 10 quy định: Tổ chức, cá nhân khi xây dựng công trình, khai thác tài nguyên hoặc các hoạt động khác có liên quan đến kết cấu hạ tầng giao thông đường thủy nội địa phải có phương án bảo đảm an toàn giao thông đường thủy nội địa và được cơ quan quản lý nhà nước có thẩm quyền chấp thuận."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật số 48/2014/QH13 đã sửa đổi, bổ sung một số điều của Luật này, tuy nhiên các nguyên tắc cơ bản tại Điều 10 về bảo vệ kết cấu hạ tầng vẫn được giữ nguyên và cụ thể hóa bằng các Nghị định hướng dẫn."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực từ ngày 01/01/2005. Các dự án đang triển khai phải tuân thủ các quy định hiện hành tại thời điểm thực hiện."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với văn bản gốc, Luật sửa đổi 2014 đã làm rõ hơn trách nhiệm của chủ đầu tư dự án trong việc phối hợp với cơ quan quản lý đường thủy để đảm bảo an toàn công trình trong quá trình thi công."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_10_2012_bct",
+      "so_hieu": "QCVN 10:2012/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trạm điện",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 01:2020/BCT về Quy chuẩn kỹ thuật quốc gia về an toàn điện.",
+      "diem_moi": [
+        "Quy định về khoảng cách an toàn điện",
+        "Yêu cầu kỹ thuật đối với thiết bị trạm điện",
+        "Quy định về vận hành và bảo dưỡng an toàn"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA không được áp dụng văn bản này cho các dự án mới. Cần cập nhật và áp dụng QCVN 01:2020/BCT trong công tác thiết kế, thi công và nghiệm thu các công trình điện.",
+      "van_ban_lien_quan": [
+        "QCVN 01:2020/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành. Phạm vi điều chỉnh trước đây bao gồm các yêu cầu kỹ thuật an toàn đối với trạm điện xoay chiều có điện áp từ 1kV trở lên."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về khoảng cách an toàn, tiếp địa, bảo vệ chống sét, và các biện pháp an toàn cho người vận hành trong trạm điện."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi QCVN 01:2020/BCT ban hành kèm theo Thông tư số 39/2020/TT-BCT."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản hết hiệu lực kể từ ngày QCVN 01:2020/BCT có hiệu lực thi hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 01:2020/BCT đã cập nhật các tiêu chuẩn kỹ thuật mới, đồng bộ hóa với các tiêu chuẩn quốc tế (IEC) và quy định hiện hành về an toàn điện, thay thế các quy định cũ tại QCVN 10:2012/BCT."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_4054",
+      "so_hieu": "TCVN 4054:2005",
+      "ten": "Đường ô tô - Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2005-01-18",
+      "ngay_hieu_luc": "2005-01-18",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 13592:2022 Đường ô tô - Yêu cầu thiết kế.",
+      "diem_moi": [
+        "Quy định các chỉ tiêu kỹ thuật cơ bản cho thiết kế đường ô tô",
+        "Phân cấp kỹ thuật đường ô tô dựa trên lưu lượng xe và địa hình",
+        "Quy định về bình diện, trắc dọc và mặt cắt ngang đường"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý áp dụng TCVN 13592:2022 cho các dự án mới. Đối với các dự án đang thực hiện, cần rà soát hợp đồng và giai đoạn thiết kế để áp dụng tiêu chuẩn phù hợp theo quy định chuyển tiếp.",
+      "van_ban_lien_quan": [
+        "TCVN 13592:2022"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 4054:2005 đã hết hiệu lực, được thay thế bởi TCVN 13592:2022. Phạm vi điều chỉnh cũ bao gồm các yêu cầu thiết kế đường ô tô mới và cải tạo nâng cấp."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về cấp hạng đường, các yếu tố hình học, cấu tạo nền mặt đường, nút giao thông và các công trình phụ trợ trên đường ô tô."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế hiện hành là TCVN 13592:2022, cập nhật các yêu cầu kỹ thuật phù hợp với thực tế phát triển hạ tầng giao thông hiện nay."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "TCVN 4054:2005 không còn hiệu lực áp dụng cho các dự án thiết kế mới kể từ khi TCVN 13592:2022 có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 13592:2022 thay thế TCVN 4054:2005 với các cập nhật về phân cấp đường, tiêu chuẩn thiết kế hình học khắt khe hơn và bổ sung các yêu cầu về an toàn giao thông hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "39_2024_qh15",
+      "so_hieu": "39/2024/QH15",
+      "ten": "Luật Trật tự, an toàn giao thông đường bộ",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-27",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Luật còn hiệu lực. Điểm d khoản 3 Điều 57 quy định về việc cơ quan, tổ chức, cá nhân có trách nhiệm phối hợp với cơ quan quản lý đường bộ trong việc bảo đảm an toàn giao thông khi thi công công trình trên đường bộ đang khai thác.",
+      "diem_moi": [
+        "Quy định chặt chẽ về bảo đảm an toàn giao thông tại các công trường thi công trên đường bộ.",
+        "Phân định rõ trách nhiệm của chủ đầu tư và nhà thầu trong việc lắp đặt biển báo, rào chắn.",
+        "Tăng cường chế tài xử lý đối với các hành vi gây mất an toàn giao thông trong quá trình thi công."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt phương án bảo đảm an toàn giao thông đã được phê duyệt, đặc biệt là các biện pháp cảnh báo tại điểm d khoản 3 Điều 57 để tránh bị đình chỉ thi công hoặc xử phạt.",
+      "van_ban_lien_quan": [
+        "Luật Giao thông đường bộ 2008 (được thay thế một phần)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật có hiệu lực từ ngày 01/01/2025, điều chỉnh các hoạt động liên quan đến trật tự, an toàn giao thông đường bộ."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về quy tắc giao thông, phương tiện, người điều khiển và trách nhiệm của các bên khi thi công công trình trên đường bộ."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế các quy định tương ứng về an toàn giao thông đường bộ tại Luật Giao thông đường bộ năm 2008."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ 01/01/2025. Các công trình đang thi công phải rà soát để điều chỉnh biện pháp an toàn theo quy định mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Luật mới cụ thể hóa trách nhiệm của chủ đầu tư và nhà thầu trong việc phối hợp với cơ quan quản lý đường bộ so với quy định chung chung trước đây."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8817_1",
+      "so_hieu": "TCVN 8817-1:2011",
+      "ten": "Nhũ tương nhựa đường axit - Phần 1: Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-29",
+      "ngay_hieu_luc": "2011-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu kỹ thuật đối với nhũ tương nhựa đường axit dùng trong xây dựng và bảo trì công trình giao thông.",
+      "diem_moi": [
+        "Quy định phân loại nhũ tương nhựa đường axit theo tốc độ phân tách",
+        "Quy định các chỉ tiêu kỹ thuật về độ nhớt, hàm lượng nhựa, độ ổn định",
+        "Quy định phương pháp thử nghiệm đi kèm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu kiểm tra chứng chỉ chất lượng vật liệu đầu vào phải đáp ứng các chỉ tiêu kỹ thuật quy định tại TCVN 8817-1:2011 trước khi đưa vào thi công.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho nhũ tương nhựa đường axit dùng trong xây dựng, bảo trì đường bộ và các công trình giao thông khác."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các chỉ tiêu kỹ thuật: độ nhớt Saybolt-Furol, hàm lượng nhựa, độ ổn định lưu kho, độ ổn định trộn với xi măng, và các chỉ tiêu của cặn chưng cất."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi, TCVN 8817-1:2011 vẫn là tiêu chuẩn kỹ thuật hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 3442/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Không có sự thay đổi vì đây là tiêu chuẩn gốc đang áp dụng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8860_1",
+      "so_hieu": "TCVN 8860-1:2011",
+      "ten": "Bê tông nhựa - Phương pháp thử - Phần 1: Xác định độ ổn định, độ dẻo Marshall",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-29",
+      "ngay_hieu_luc": "2011-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định phương pháp xác định độ ổn định và độ dẻo Marshall của bê tông nhựa dùng trong thi công đường bộ.",
+      "diem_moi": [
+        "Quy định thiết bị thử nghiệm Marshall tiêu chuẩn",
+        "Quy trình chuẩn bị mẫu thử bê tông nhựa",
+        "Phương pháp xác định độ ổn định và độ dẻo Marshall"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu và đơn vị tư vấn giám sát tuân thủ đúng quy trình lấy mẫu và thí nghiệm Marshall để kiểm soát chất lượng bê tông nhựa tại hiện trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Áp dụng cho việc xác định độ ổn định và độ dẻo Marshall của bê tông nhựa nóng sử dụng nhựa đường đặc."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thiết bị, dụng cụ, cách chuẩn bị mẫu, quy trình gia nhiệt, đầm nén và đo độ ổn định, độ dẻo của mẫu thử."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện chưa có văn bản thay thế, vẫn áp dụng theo TCVN 8860-1:2011."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc, chưa có phiên bản thay thế hay sửa đổi."
         }
       ]
     }
