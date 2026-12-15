@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-15 18:06 VN (Gemini V5 Fulltext Auto)",
-  "total": 93,
+  "updated_vn": "2026-12-15 18:47 VN (Gemini V5 Fulltext Auto)",
+  "total": 98,
   "by_linh_vuc": {
     "chi-phi": [
       "139/2026/VBHN-BXD — Văn bản hợp nhất Thông tư 45/2025/TT-BXD hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa",
@@ -83,7 +83,9 @@
       "41/VBHN-BNNMT — Văn bản hợp nhất Nghị định 151/2025/NĐ-CP quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai (hợp nhất sửa đổi theo NĐ 226/2025 và NĐ 49/2026)",
       "46/VBHN-BNNMT — Văn bản hợp nhất Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai (hợp nhất sửa đổi theo NĐ 175/2024, 151/2025, 226/2025 và 49/2026/NĐ-CP)",
       "32/VBHN-BNNMT — Văn bản hợp nhất Thông tư 10/2024/TT-BTNMT quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất",
-      "09/2024/TT-BTNMT — Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai"
+      "09/2024/TT-BTNMT — Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai",
+      "Nghị định 102/2024/NĐ-CP — Quy định chi tiết thi hành một số điều của Luật Đất đai",
+      "Nghị định 71/2024/NĐ-CP — Quy định về giá đất"
     ],
     "moi-truong": [
       "112/2026/VBHN-NĐ-BNNMT — Văn bản hợp nhất Nghị định quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn (hợp nhất NĐ 06/2022, 119/2025 và 396/2026/NĐ-CP)",
@@ -103,13 +105,16 @@
       "QCVN 07:2016/BXD — Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật (ban hành kèm Thông tư 01/2016/TT-BXD — ĐÃ HẾT HIỆU LỰC)"
     ],
     "dau-thau": [
-      "74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu (hợp nhất Luật Đấu thầu số 22/2023/QH15 và các luật sửa đổi, bổ sung đến năm 2026)"
+      "74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu (hợp nhất Luật Đấu thầu số 22/2023/QH15 và các luật sửa đổi, bổ sung đến năm 2026)",
+      "Nghị định 115/2024/NĐ-CP — Quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu thực hiện dự án đầu tư có sử dụng đất",
+      "Thông tư 06/2024/TT-BKHĐT — Hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia"
+    ],
+    "pccc": [
+      "TCVN 13967:2024 — Phòng cháy chữa cháy - Hệ thống chữa cháy bằng bột - Yêu cầu thiết kế, lắp đặt, kiểm tra và bảo dưỡng",
+      "2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia (15 TCVN lĩnh vực giống cây lâm nghiệp và công trình phòng cháy, chữa cháy rừng)"
     ],
     "tai-nguyen-moi-truong": [
       "28/2023/QH15 — Luật Tài nguyên nước"
-    ],
-    "pccc": [
-      "2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia (15 TCVN lĩnh vực giống cây lâm nghiệp và công trình phòng cháy, chữa cháy rừng)"
     ],
     "giao-thong-van-tai": [
       "06/2017/QH14 — Luật Đường sắt"
@@ -1472,6 +1477,32 @@
       "hasFullText": true
     },
     {
+      "so_hieu": "Nghị định 115/2024/NĐ-CP",
+      "ten": "Quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu thực hiện dự án đầu tư có sử dụng đất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-09-16",
+      "ngay_hieu_luc": "2024-09-16",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "dau-thau",
+      "tom_tat": "Quy định chi tiết trình tự, thủ tục lựa chọn nhà thầu đối với các dự án đầu tư có sử dụng đất, bao gồm cả các dự án thuộc trường hợp đấu thầu rộng rãi và đấu thầu hạn chế.",
+      "diem_moi": [
+        "Làm rõ phương pháp đánh giá hồ sơ dự thầu dựa trên tiêu chuẩn năng lực, kinh nghiệm và hiệu quả sử dụng đất.",
+        "Quy định cụ thể về việc công khai thông tin dự án trên hệ thống mạng đấu thầu quốc gia."
+      ],
+      "anh_huong_pmu": "PMU cần điều chỉnh quy trình lập hồ sơ yêu cầu đối với các dự án khu đô thị hoặc dự án có cấu phần sử dụng đất lớn.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu 2023",
+        "Luật Đất đai 2024"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
       "so_hieu": "09/2024/TT-BTNMT",
       "ten": "Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai",
       "loai": "Thông tư",
@@ -1497,6 +1528,31 @@
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
       "articleCount": 17,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "Nghị định 102/2024/NĐ-CP",
+      "ten": "Quy định chi tiết thi hành một số điều của Luật Đất đai",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-07-30",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Hướng dẫn chi tiết về thu hồi đất, bồi thường, hỗ trợ tái định cư và đăng ký đất đai, cấp Giấy chứng nhận quyền sử dụng đất.",
+      "diem_moi": [
+        "Quy định mới về trình tự thu hồi đất vì mục đích quốc phòng, an ninh, phát triển kinh tế - xã hội.",
+        "Cơ chế thỏa thuận về nhận quyền sử dụng đất để thực hiện dự án đầu tư."
+      ],
+      "anh_huong_pmu": "Ảnh hưởng trực tiếp đến công tác giải phóng mặt bằng và chuẩn bị quỹ đất cho các dự án đầu tư công.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai 2024"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "96_2024_nd-cp",
@@ -1613,6 +1669,31 @@
       "hasFullText": true
     },
     {
+      "so_hieu": "Nghị định 71/2024/NĐ-CP",
+      "ten": "Quy định về giá đất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-06-27",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Quy định về phương pháp định giá đất, xây dựng bảng giá đất và định giá đất cụ thể.",
+      "diem_moi": [
+        "Loại bỏ phương pháp chiết trừ trong định giá đất.",
+        "Quy định chi tiết về việc áp dụng phương pháp thặng dư để định giá các khu đất có tiềm năng phát triển."
+      ],
+      "anh_huong_pmu": "Thay đổi cách tính toán chi phí bồi thường và tiền sử dụng đất trong tổng mức đầu tư dự án.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai 2024"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
       "id": "69_2024_nd-cp",
       "so_hieu": "69/2024/NĐ-CP",
       "ten": "Nghị định quy định về định danh và xác thực điện tử",
@@ -1639,6 +1720,56 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "Thông tư 06/2024/TT-BKHĐT",
+      "ten": "Hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-04-26",
+      "ngay_hieu_luc": "2024-04-26",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "dau-thau",
+      "tom_tat": "Hướng dẫn chi tiết việc sử dụng các mẫu hồ sơ mời thầu (E-HSMT) cho các gói thầu xây lắp, mua sắm hàng hóa, dịch vụ tư vấn qua mạng.",
+      "diem_moi": [
+        "Cập nhật các biểu mẫu đấu thầu qua mạng theo Luật Đấu thầu 2023.",
+        "Quy định về việc đánh giá hồ sơ dự thầu tự động trên hệ thống."
+      ],
+      "anh_huong_pmu": "Bắt buộc áp dụng các mẫu E-HSMT mới cho tất cả các gói thầu triển khai từ thời điểm thông tư có hiệu lực.",
+      "van_ban_lien_quan": [
+        "Nghị định 24/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://muasamcong.mpi.gov.vn",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "TCVN 13967:2024",
+      "ten": "Phòng cháy chữa cháy - Hệ thống chữa cháy bằng bột - Yêu cầu thiết kế, lắp đặt, kiểm tra và bảo dưỡng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2024-01-15",
+      "ngay_hieu_luc": "2024-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "pccc",
+      "tom_tat": "Tiêu chuẩn quốc gia quy định các yêu cầu kỹ thuật đối với hệ thống chữa cháy bằng bột khô cố định.",
+      "diem_moi": [
+        "Cập nhật các yêu cầu về nồng độ bột chữa cháy tối thiểu.",
+        "Quy định chi tiết về quy trình thử nghiệm nghiệm thu hệ thống."
+      ],
+      "anh_huong_pmu": "Cần yêu cầu đơn vị tư vấn thiết kế cập nhật tiêu chuẩn này vào hồ sơ thiết kế bản vẽ thi công các hạng mục PCCC.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://tieuchuan.vsqi.gov.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "175_2024_nd-cp",

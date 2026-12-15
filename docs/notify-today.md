@@ -1,13 +1,10 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-15 17:06 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-15 18:47 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **80** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **84** | Tạo mới: **0** | Nâng cấp toàn văn: **79** (1612 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **94** (mới so với khung trước: **5**)
+- Tổng văn bản khung cập nhật: **98** | Tạo mới: **5** | Nâng cấp toàn văn: **88** (1672 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Chuẩn 4 lớp Bot V5: Toàn văn 100% từng Điều/Phụ lục + Tóm tắt/Hành động PMU + Mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ' + Cảnh báo văn bản hết hiệu lực & mã tham chiếu chéo trống.
-> **Lưu ý PMU:** - Đã thay thế toàn văn 100% cho toàn bộ 6 bản tóm tắt/rỗng ưu tiên khẩn: 396/2026/NĐ-CP, 419/2026/NĐ-CP, 102/2026/QĐ-UBND (TP.HCM), 73/2026/TT-BXD (đính chính đúng trích yếu kiểm tra chuyên ngành Bộ Xây dựng), 2682/QĐ-BKHCN và 74/VBHN-VPQH (96 Điều Luật Đấu thầu hợp nhất).
-- Đã bổ sung toàn văn 42/2025/TT-BXD, 34/2026/TT-BXD (Nhóm 1 phân cấp công trình) và 4 mã tham chiếu hết hiệu lực hay gặp (QCVN 07:2016/BXD, NĐ 127/2007/NĐ-CP, NĐ 78/2018/NĐ-CP, NĐ 52/2022/NĐ-CP) để xóa lỗi popup trống khi bấm Đối Chiếu Quy Định.
-- Đề xuất gỡ bỏ trên GitHub các ID rỗng/trùng lặp/sai số hiệu: 2682_qd-bkhcn (0 điều), vbhn_74_vbhn-vpqh_dau_thau (0 điều), 47_2026_qh16 (sai tên thành Luật Đất đai 2026), 56_2026_qh16 (sai tên thành Luật Nhà ở 2026).
-- Đợt 10:00 đã gộp lũy tiến thêm 04 VBHN toàn văn Nhóm 4 (Quy hoạch ĐT&NT & Môi trường): 33/VBHN-VPQH (Luật Quy hoạch ĐT&NT hợp nhất), 18/VBHN-BXD (NĐ 178/2025 + 34/2026), 59/VBHN-BXD (TT 16/2025 sửa đổi 2026) và 112/2026/VBHN-NĐ-BNNMT (Khí nhà kính & tín chỉ các-bon).
+> **Nguyên tắc áp dụng:** Ưu tiên áp dụng các văn bản quy phạm pháp luật mới nhất về đấu thầu và đất đai để đảm bảo tính chuyển tiếp và tuân thủ quy định về quản lý chi phí đầu tư xây dựng.
+> **Lưu ý PMU:** Rà soát lại toàn bộ hồ sơ mời thầu đang phát hành để cập nhật các biểu mẫu mới theo quy định của Bộ Kế hoạch và Đầu tư.,Cập nhật đơn giá vật liệu xây dựng và chỉ số giá xây dựng từ các thông báo mới nhất của Sở Xây dựng địa phương.,Kiểm tra tính tương thích của thiết kế cơ sở với quy hoạch phân khu mới được phê duyệt.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
