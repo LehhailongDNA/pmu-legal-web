@@ -1,10 +1,13 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-15 22:46 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-16 00:00 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **110** (mới so với khung trước: **3**)
-- Tổng văn bản khung cập nhật: **119** | Tạo mới: **3** | Nâng cấp toàn văn: **106** (1756 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **116** (mới so với khung trước: **9**)
+- Tổng văn bản khung cập nhật: **128** | Tạo mới: **9** | Nâng cấp toàn văn: **106** (1792 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Ưu tiên áp dụng các văn bản chuyên ngành có hiệu lực tại thời điểm phê duyệt dự án và ký kết hợp đồng, đồng thời tuân thủ các quy định chuyển tiếp tại văn bản mới.
-> **Lưu ý PMU:** Rà soát lại toàn bộ hồ sơ thiết kế cơ sở và thiết kế kỹ thuật đối với các dự án đang chuẩn bị đầu tư để cập nhật quy chuẩn PCCC mới.,Điều chỉnh các điều khoản về quản lý chi phí và hợp đồng trong hồ sơ mời thầu theo các Nghị định sửa đổi vừa ban hành.,Kiểm tra tính tương thích của vật liệu xây dựng đầu vào với các tiêu chuẩn kỹ thuật (TCVN) mới công bố để tránh sai sót khi nghiệm thu.
+> **Nguyên tắc áp dụng:** Chuẩn 4 lớp Bot V5: Toàn văn 100% từng Điều/Phụ lục + Tóm tắt/Hành động PMU + Mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ' + Cảnh báo văn bản hết hiệu lực & mã tham chiếu chéo trống.
+> **Lưu ý PMU:** - Đã thay thế toàn văn 100% cho toàn bộ 6 bản tóm tắt/rỗng ưu tiên khẩn: 396/2026/NĐ-CP, 419/2026/NĐ-CP, 102/2026/QĐ-UBND (TP.HCM), 73/2026/TT-BXD (đính chính đúng trích yếu kiểm tra chuyên ngành Bộ Xây dựng), 2682/QĐ-BKHCN và 74/VBHN-VPQH (96 Điều Luật Đấu thầu hợp nhất).
+- Đã bổ sung toàn văn 42/2025/TT-BXD, 34/2026/TT-BXD (Nhóm 1 phân cấp công trình) và 4 mã tham chiếu hết hiệu lực hay gặp (QCVN 07:2016/BXD, NĐ 127/2007/NĐ-CP, NĐ 78/2018/NĐ-CP, NĐ 52/2022/NĐ-CP) để xóa lỗi popup trống khi bấm Đối Chiếu Quy Định.
+- Đề xuất gỡ bỏ trên GitHub các ID rỗng/trùng lặp/sai số hiệu: 2682_qd-bkhcn (0 điều), vbhn_74_vbhn-vpqh_dau_thau (0 điều), 47_2026_qh16 (sai tên thành Luật Đất đai 2026), 56_2026_qh16 (sai tên thành Luật Nhà ở 2026).
+- Đợt 10:00 đã gộp lũy tiến thêm 04 VBHN toàn văn Nhóm 4 (Quy hoạch ĐT&NT & Môi trường): 33/VBHN-VPQH (Luật Quy hoạch ĐT&NT hợp nhất), 18/VBHN-BXD (NĐ 178/2025 + 34/2026), 59/VBHN-BXD (TT 16/2025 sửa đổi 2026) và 112/2026/VBHN-NĐ-BNNMT (Khí nhà kính & tín chỉ các-bon).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

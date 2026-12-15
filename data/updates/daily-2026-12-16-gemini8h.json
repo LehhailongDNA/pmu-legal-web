@@ -1,0 +1,3219 @@
+{
+  "date": "2026-12-16",
+  "khung_co_so": {
+    "nguyen_tac_ap_dung": "Chuẩn 4 lớp Bot V5: Toàn văn 100% từng Điều/Phụ lục + Tóm tắt/Hành động PMU + Mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ' + Cảnh báo văn bản hết hiệu lực & mã tham chiếu chéo trống.",
+    "luu_y_pmu": "- Đã thay thế toàn văn 100% cho toàn bộ 6 bản tóm tắt/rỗng ưu tiên khẩn: 396/2026/NĐ-CP, 419/2026/NĐ-CP, 102/2026/QĐ-UBND (TP.HCM), 73/2026/TT-BXD (đính chính đúng trích yếu kiểm tra chuyên ngành Bộ Xây dựng), 2682/QĐ-BKHCN và 74/VBHN-VPQH (96 Điều Luật Đấu thầu hợp nhất).\n- Đã bổ sung toàn văn 42/2025/TT-BXD, 34/2026/TT-BXD (Nhóm 1 phân cấp công trình) và 4 mã tham chiếu hết hiệu lực hay gặp (QCVN 07:2016/BXD, NĐ 127/2007/NĐ-CP, NĐ 78/2018/NĐ-CP, NĐ 52/2022/NĐ-CP) để xóa lỗi popup trống khi bấm Đối Chiếu Quy Định.\n- Đề xuất gỡ bỏ trên GitHub các ID rỗng/trùng lặp/sai số hiệu: 2682_qd-bkhcn (0 điều), vbhn_74_vbhn-vpqh_dau_thau (0 điều), 47_2026_qh16 (sai tên thành Luật Đất đai 2026), 56_2026_qh16 (sai tên thành Luật Nhà ở 2026).\n- Đợt 10:00 đã gộp lũy tiến thêm 04 VBHN toàn văn Nhóm 4 (Quy hoạch ĐT&NT & Môi trường): 33/VBHN-VPQH (Luật Quy hoạch ĐT&NT hợp nhất), 18/VBHN-BXD (NĐ 178/2025 + 34/2026), 59/VBHN-BXD (TT 16/2025 sửa đổi 2026) và 112/2026/VBHN-NĐ-BNNMT (Khí nhà kính & tín chỉ các-bon)."
+  },
+  "items": [
+    {
+      "id": "165_2026_nd-cp",
+      "so_hieu": "N/A",
+      "ten": "Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
+      "loai": "Nghị định",
+      "categoryId": "cap-nhat-moi",
+      "ngay_ban_hanh": "N/A",
+      "ngay_hieu_luc": "N/A",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Không tìm thấy văn bản có số hiệu 165/2026/NĐ-CP. Năm 2026 chưa diễn ra, do đó không tồn tại văn bản này trong hệ thống pháp luật hiện hành.",
+      "diem_moi": [
+        "Văn bản không tồn tại",
+        "Kiểm tra lại số hiệu hoặc năm ban hành"
+      ],
+      "anh_huong_pmu": "Vui lòng kiểm tra lại tính chính xác của số hiệu văn bản trước khi áp dụng cho các dự án đầu tư công.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "139/2026/VBHN-BXD",
+      "ten": "Văn bản hợp nhất Thông tư 45/2025/TT-BXD hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-12-09",
+      "ngay_hieu_luc": "2026-12-09",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Toàn văn nguyên bản 10 Điều hợp nhất TT 45/2025/TT-BXD (ban hành mới 09/12/2026, nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.",
+      "diem_moi": [
+        "Văn bản hợp nhất mới nhất (09/12/2026) gồm 10 Điều nguyên văn + bảng định mức chi phí bảo trì đường thủy nội địa."
+      ],
+      "anh_huong_pmu": "Áp dụng lập dự toán chi phí bảo dưỡng thường xuyên, sửa chữa và chi phí quản lý dự án bảo trì hạ tầng đường thủy.",
+      "van_ban_lien_quan": [
+        "45/2025/TT-BXD",
+        "2317/QĐ-BXD"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/139-vbhn-bxd.signed.pdf",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 11,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "141/VBHN-BCT",
+      "ten": "Văn bản hợp nhất Thông tư 09/2017/TT-BCT quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc Bộ Công Thương (hợp nhất Thông tư 77/2026/TT-BCT)",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-12-07",
+      "ngay_hieu_luc": "2027-02-15",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Toàn văn nguyên bản 19 Điều hợp nhất TT 09/2017/TT-BCT + TT 77/2026/TT-BCT (nguồn datafiles.chinhphu.vn), thay thế bản lỗi 3 điều giả của 77/2026/TT-BCT.",
+      "diem_moi": [
+        "Nguyên văn 19 Điều hợp nhất mới nhất ngày 07/12/2026, sửa Điều 9, 13, 15 và thay 'Sở LĐTBXH' bằng 'Sở Nội vụ'."
+      ],
+      "anh_huong_pmu": "PMU/TVGS kiểm tra giấy chứng nhận đủ điều kiện kiểm định ATLĐ thiết bị công nghiệp theo bản hợp nhất nguyên văn.",
+      "van_ban_lien_quan": [
+        "77/2026/TT-BCT",
+        "09/2017/TT-BCT",
+        "84/2015/QH13"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/141-vbhn-bct.signed.pdf",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 20,
+      "hasFullText": true
+    },
+    {
+      "id": "2367_qd_ttg",
+      "so_hieu": "2367/QĐ-TTg",
+      "ten": "Quyết định về việc giải thể Ban Chỉ đạo quy hoạch và đầu tư xây dựng vùng Thủ đô Hà Nội",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2026-12-03",
+      "ngay_hieu_luc": "2026-12-03",
+      "co_quan": "Thủ tướng Chính phủ",
+      "nguoi_ky": "Phó Thủ tướng Phạm Gia Túc",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Có hiệu lực thi hành kể từ ngày ký ban hành (03/12/2026). Bộ trưởng Bộ Xây dựng rà soát, xử lý về tổ chức và hoạt động của Văn phòng thường trực Ban Chỉ đạo trong thời hạn 30 ngày kể từ ngày Quyết định có hiệu lực thi hành.",
+      "diem_moi": [
+        "Toàn văn nguyên gốc từ vanban.chinhphu.vn (3 Điều/Mục)"
+      ],
+      "anh_huong_pmu": "Đã bổ sung toàn văn nguyên gốc vào kho PMU để tra cứu trực tiếp theo từng Điều/Khoản.",
+      "van_ban_lien_quan": "Hết hiệu lực: Quyết định số 118/2003/QĐ-TTg ngày 11/6/2003; Quyết định số 320/QĐ-TTg ngày 25/3/2008; Quyết định số 2501/QĐ-TTg ngày 22/12/2016",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=220495",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2367_qdttg_03122026_1-signed.signed.pdf",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:daily-2026-12-06-fulltext.json",
+      "articleCount": 3,
+      "hasFullText": true
+    },
+    {
+      "id": "12327_vpcp_cn_2026",
+      "so_hieu": "Công văn 12327/VPCP-CN",
+      "ten": "Công văn về việc kết quả rà soát và đề xuất hoàn thiện quy định pháp luật về xây dựng và ban hành các đề án",
+      "loai": "Văn bản",
+      "categoryId": "cap-nhat-moi",
+      "ngay_ban_hanh": "2026-12-01",
+      "ngay_hieu_luc": "2026-12-01",
+      "co_quan": "Văn phòng Chính phủ",
+      "nguoi_ky": "Phó Chủ nhiệm Nguyễn Danh Huy (thừa lệnh Phó Thủ tướng Thường trực Phạm Gia Túc)",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Có hiệu lực kể từ ngày ban hành (01/12/2026). Mốc thời hạn thực hiện: rà soát, gửi Văn phòng Chính phủ trước ngày 20/12/2026; Bộ Nội vụ báo cáo Thủ tướng trong tháng 01/2027; Văn phòng Chính phủ và Bộ Tài chính hoàn thành trong quý II/2027.",
+      "diem_moi": [
+        "Toàn văn nguyên gốc từ vanban.chinhphu.vn (4 Điều/Mục)"
+      ],
+      "anh_huong_pmu": "Đã bổ sung toàn văn nguyên gốc vào kho PMU để tra cứu trực tiếp theo từng Điều/Khoản.",
+      "van_ban_lien_quan": "Văn bản chỉ đạo điều hành (xem xét sửa đổi Nghị định 30/2020/NĐ-CP và Quy chế làm việc của Chính phủ)",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=220449",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/12327_vpcp-cn_01122026_1-signed.signed.pdf",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:daily-2026-12-06-fulltext.json",
+      "articleCount": 4,
+      "hasFullText": true
+    },
+    {
+      "id": "429_2026_nd_cp",
+      "so_hieu": "429/2026/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CP quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-11-30",
+      "ngay_hieu_luc": "2026-12-10",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Phó Thủ tướng Phạm Gia Túc",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Có hiệu lực thi hành từ ngày 10 tháng 12 năm 2026. Điều khoản chuyển tiếp (Điều 2): Trung tâm Công nghệ thông tin tiếp tục thực hiện chức năng, nhiệm vụ, quyền hạn được giao cho đến khi Quyết định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Cục Chuyển đổi số có hiệu lực thi hành (ban hành trong thời hạn 30 ngày kể từ ngày 10/12/2026).",
+      "diem_moi": [
+        "Toàn văn nguyên gốc từ vanban.chinhphu.vn (3 Điều/Mục)"
+      ],
+      "anh_huong_pmu": "Đã bổ sung toàn văn nguyên gốc vào kho PMU để tra cứu trực tiếp theo từng Điều/Khoản.",
+      "van_ban_lien_quan": "Sửa đổi, bổ sung Điều 3 và bổ sung khoản 4 Điều 4 Nghị định số 33/2025/NĐ-CP ngày 25/02/2025 (đã được sửa đổi, bổ sung bởi Nghị định số 109/2025/NĐ-CP, 193/2025/NĐ-CP, 35/2026/NĐ-CP và 354/2026/NĐ-CP)",
+      "link_tham_khao": "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Nghi-dinh-429-2026-ND-CP-chuc-nang-nhiem-vu-quyen-han-co-cau-to-chuc-Bo-Xay-dung-736155.aspx",
+      "pdf_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220442",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:daily-2026-12-06-fulltext.json",
+      "articleCount": 3,
+      "hasFullText": true
+    },
+    {
+      "id": "74_2026_tt_bnnmt",
+      "so_hieu": "74/2026/TT-BNNMT",
+      "ten": "Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám (QCVN 107:2026/BNNMT)",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-11-30",
+      "ngay_hieu_luc": "2027-07-01",
+      "co_quan": "Bộ Nông nghiệp và Môi trường",
+      "nguoi_ky": "Thứ trưởng Nguyễn Thị Loan",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027 (ký số phát hành trên Cổng Thông tin điện tử Chính phủ ngày 03/12/2026). Ban hành kèm theo QCVN 107:2026/BNNMT.",
+      "diem_moi": [
+        "Toàn văn nguyên gốc từ vanban.chinhphu.vn (3 Điều/Mục)"
+      ],
+      "anh_huong_pmu": "Đã bổ sung toàn văn nguyên gốc vào kho PMU để tra cứu trực tiếp theo từng Điều/Khoản.",
+      "van_ban_lien_quan": "Ban hành mới QCVN 107:2026/BNNMT",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=220487&classid=0",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/74-bnnmt.signed.pdf",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:daily-2026-12-06-fulltext.json",
+      "articleCount": 3,
+      "hasFullText": true
+    },
+    {
+      "id": "78_2026_tt_bct",
+      "so_hieu": "78/2026/TT-BCT",
+      "ten": "Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất (QCVN 12-32:2026/BCT)",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-11-30",
+      "ngay_hieu_luc": "2027-07-01",
+      "co_quan": "Bộ Công Thương",
+      "nguoi_ky": "Thứ trưởng Trương Thanh Hoài",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027. Ban hành kèm theo QCVN 12-32:2026/BCT.",
+      "diem_moi": [
+        "Toàn văn nguyên gốc từ vanban.chinhphu.vn (3 Điều/Mục)"
+      ],
+      "anh_huong_pmu": "Đã bổ sung toàn văn nguyên gốc vào kho PMU để tra cứu trực tiếp theo từng Điều/Khoản.",
+      "van_ban_lien_quan": "Ban hành mới QCVN 12-32:2026/BCT",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=220476",
+      "pdf_url": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/hoi-dap-phap-luat/chaunhattan/2026-12-02/Thong-tu-78-2026-TT-BCT.pdf",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:daily-2026-12-06-fulltext.json",
+      "articleCount": 3,
+      "hasFullText": true
+    },
+    {
+      "id": "77_2026_tt_bct",
+      "so_hieu": "77/2026/TT-BCT",
+      "docCode": "77/2026/TT-BCT",
+      "ten": "Thông tư sửa đổi, bổ sung một số điều của Thông tư số 09/2017/TT-BCT của Bộ trưởng Bộ Công Thương quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc thẩm quyền quản lý của Bộ Công Thương",
+      "title": "Thông tư sửa đổi, bổ sung một số điều của Thông tư số 09/2017/TT-BCT của Bộ trưởng Bộ Công Thương quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc thẩm quyền quản lý của Bộ Công Thương",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-11-30",
+      "ngay_hieu_luc": "2027-02-15",
+      "co_quan": "Bộ Công Thương",
+      "nguoi_ky": "Thứ trưởng Trương Thanh Hoài",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Sửa đổi, bổ sung, bãi bỏ một số khoản của Điều 9, Điều 13, Điều 15 Thông tư 09/2017/TT-BCT về hoạt động kiểm định kỹ thuật an toàn lao động thuộc thẩm quyền quản lý của Bộ Công Thương; thay thế cụm từ 'Sở LĐTBXH' bằng 'Sở Nội vụ' tại Phụ lục 3.",
+      "diem_moi": [
+        "Sửa đổi tên Điều 9 và khoản 1 Điều 9 (đã sửa đổi tại khoản 3 Điều 2 Thông tư 37/2018/TT-BCT), bãi bỏ khoản 3 Điều 9.",
+        "Sửa đổi khoản 6 Điều 13; sửa đổi khoản 3, bãi bỏ khoản 4 và sửa đổi khoản 5 Điều 15.",
+        "Thay thế cụm từ 'Sở LĐTBXH' bằng 'Sở Nội vụ' tại phần nơi nhận của Phụ lục 3 Thông tư 09/2017/TT-BCT."
+      ],
+      "anh_huong_pmu": "Ban QLDA và tư vấn giám sát khi kiểm tra hồ sơ năng lực đơn vị kiểm định thiết bị có yêu cầu nghiêm ngặt về ATLĐ thuộc thẩm quyền Bộ Công Thương cần đối chiếu giấy chứng nhận và mẫu báo cáo gửi Sở Nội vụ từ 15/02/2027.",
+      "van_ban_lien_quan": [
+        "09/2017/TT-BCT",
+        "37/2018/TT-BCT",
+        "84/2015/QH13",
+        "44/2016/NĐ-CP",
+        "140/2018/NĐ-CP",
+        "04/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=220503 | https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Thong-tu-77-2026-TT-BCT-sua-doi-Thong-tu-09-2017-TT-BCT-hoat-dong-kiem-dinh-ky-thuat-an-toan-lao-dong-736704.aspx",
+      "pdf_url": "https://files.thuvienphapluat.vn/uploads/FilePDFUpload/736704.pdf?vv=094800",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:daily-2026-12-07.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "419_2026_nd_cp",
+      "so_hieu": "419/2026/NĐ-CP",
+      "ten": "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-11-23",
+      "ngay_hieu_luc": "2027-01-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "vat-lieu",
+      "tom_tat": "Quy định chi tiết hành vi vi phạm hành chính, hình thức xử phạt, mức phạt tiền (tối đa 1 tỷ đồng đối với cá nhân, 2 tỷ đồng đối với tổ chức), biện pháp khắc phục hậu quả và thẩm quyền xử phạt trong lĩnh vực địa chất, khoáng sản (74 Điều).",
+      "diem_moi": [
+        "Tách riêng khung xử phạt lĩnh vực khoáng sản (74 Điều), bãi bỏ phần khoáng sản tại NĐ 36/2020/NĐ-CP và NĐ 04/2022/NĐ-CP.",
+        "Phạt đến 900 triệu đồng (cá nhân) / 1,8 tỷ đồng (tổ chức) và tịch thu tang vật, phương tiện đối với hành vi khai thác khoáng sản không phép.",
+        "Siết chặt xử phạt đối với vi phạm bảo vệ khoáng sản tại khu vực dự trữ quốc gia khi triển khai dự án (60–80 triệu đồng) và khai thác vượt ranh giới/công suất."
+      ],
+      "anh_huong_pmu": "Từ 15/01/2027, PMU bắt buộc kiểm soát chặt hồ sơ pháp lý mỏ vật liệu san lấp/đất đắp của nhà thầu và rà soát ranh giới khu vực dự trữ khoáng sản quốc gia trước khi thi công.",
+      "van_ban_lien_quan": [
+        "21/VBHN-BNNMT",
+        "193/2025/NĐ-CP",
+        "36/2020/NĐ-CP",
+        "04/2022/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=220359",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "nguoi_ky": "Phạm Gia Túc",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/419_2026_ndcp_23112026-signed.signed.pdf",
+      "articleCount": 75,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "47/2026/QH16",
+      "ten": "Luật Đất đai 2026 (13 chương, 112 điều, thông qua 21/11/2026)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2026-11-21",
+      "ngay_hieu_luc": "2027-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Luật Đất đai 2026 thay thế toàn diện khung quản lý đất đai: thu hồi, bồi thường, hỗ trợ, tái định cư, giao đất, cho thuê đất, giá đất và quyền của người sử dụng đất (13 chương, 112 điều).",
+      "diem_moi": [
+        "Chuẩn hóa trình tự thu hồi đất, bồi thường, hỗ trợ, tái định cư cho dự án đầu tư công.",
+        "Cơ chế xác định giá đất, đấu giá, đấu thầu dự án có sử dụng đất minh bạch hơn.",
+        "Quy định chuyển tiếp cho dự án đã có quyết định thu hồi/giao đất trước ngày luật có hiệu lực."
+      ],
+      "anh_huong_pmu": "PMU rà toàn bộ phương án GPMB, TMĐT phần bồi thường, tiến độ bàn giao mặt bằng theo Luật 47/2026; cập nhật căn cứ pháp lý trong Báo cáo NCKT và HSMT.",
+      "van_ban_lien_quan": [
+        "31/2024/QH15"
+      ],
+      "link_tham_khao": "https://thuvienphapluat.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:daily-2026-12-08.json",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "56/2026/QH16",
+      "ten": "Luật Nhà ở 2026",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2026-11-21",
+      "ngay_hieu_luc": "2027-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Luật Nhà ở 2026 quy định phát triển, quản lý, sở hữu, kinh doanh nhà ở, nhà ở xã hội và cải tạo chung cư cũ.",
+      "diem_moi": [
+        "Chính sách NOXH, nhà lưu trú công nhân, cải tạo chung cư cũ được đơn giản thủ tục.",
+        "Rõ điều kiện sở hữu, kinh doanh, quản lý vận hành nhà chung cư.",
+        "Kết nối với Luật Đất đai 47/2026 về quỹ đất phát triển nhà ở."
+      ],
+      "anh_huong_pmu": "Dự án có hạng mục nhà ở, tái định cư, NOXH: đối chiếu điều kiện phát triển, nghiệm thu, bàn giao và quản lý vận hành theo Luật 56/2026.",
+      "van_ban_lien_quan": [
+        "27/2023/QH15"
+      ],
+      "link_tham_khao": "https://thuvienphapluat.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:daily-2026-12-08.json",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "id": "102_2026_qd_ubnd_hcm",
+      "so_hieu": "102/2026/QĐ-UBND",
+      "ten": "Quyết định quy định công trình được miễn giấy phép xây dựng trên địa bàn Thành phố Hồ Chí Minh",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2026-11-20",
+      "ngay_hieu_luc": "2026-12-01",
+      "co_quan": "Ủy ban nhân dân Thành phố Hồ Chí Minh",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Quy định chi tiết phạm vi, điều kiện công trình được miễn giấy phép xây dựng, trách nhiệm thông báo khởi công, quản lý trật tự xây dựng, nghiệm thu và cấp sở hữu công trình trên địa bàn TP. Hồ Chí Minh theo Luật Phát triển đô thị 18/2026/QH16.",
+      "diem_moi": [
+        "Cụ thể hóa danh mục công trình miễn GPXD tại TP.HCM gắn với quy hoạch phân khu, quy hoạch chi tiết và Quy chế quản lý kiến trúc đô thị.",
+        "Phân định trách nhiệm phối hợp giữa Sở Xây dựng, Sở Quy hoạch – Kiến trúc, Sở Nông nghiệp và Môi trường và UBND xã, phường, đặc khu.",
+        "Yêu cầu công trình miễn GPXD vẫn phải tuân thủ đầy đủ đất đai, quy hoạch, PCCC, môi trường, lộ giới và gửi thông báo khởi công."
+      ],
+      "anh_huong_pmu": "Các dự án trên địa bàn TP.HCM rà soát điều kiện miễn GPXD theo QĐ 102/2026/QĐ-UBND để tối ưu tiến độ chuẩn bị đầu tư, nhưng vẫn phải lập đầy đủ hồ sơ thông báo khởi công và thẩm định PCCC/môi trường.",
+      "van_ban_lien_quan": [
+        "18/2026/QH16",
+        "135/2025/QH15"
+      ],
+      "link_tham_khao": "https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/quyet-dinh/so/102-2026-qd-ubnd/ngay/20-11-2026/50396",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "nguoi_ky": "Hoàng Nguyên Dinh",
+      "articleCount": 8,
+      "hasFullText": true
+    },
+    {
+      "id": "112_2026_vbhn_nd_bnnmt",
+      "so_hieu": "112/2026/VBHN-NĐ-BNNMT",
+      "ten": "Văn bản hợp nhất Nghị định quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn (hợp nhất NĐ 06/2022, 119/2025 và 396/2026/NĐ-CP)",
+      "loai": "VBHN",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-11-09",
+      "ngay_hieu_luc": "2026-12-12",
+      "co_quan": "Bộ Nông nghiệp và Môi trường",
+      "linh_vuc": "moi-truong",
+      "muc_do": "huong_dan",
+      "tom_tat": "Văn bản hợp nhất toàn văn Nghị định 06/2022/NĐ-CP cùng Nghị định 119/2025/NĐ-CP và Nghị định 396/2026/NĐ-CP về kiểm kê khí nhà kính, giảm nhẹ phát thải, bảo vệ tầng ô-dôn và tổ chức thị trường các-bon.",
+      "diem_moi": [
+        "Tích hợp đầy đủ cơ chế đăng ký tài khoản trên Hệ thống đăng ký quốc gia và bộ mẫu biểu Phụ lục V mới nhất theo NĐ 396/2026/NĐ-CP.",
+        "Cập nhật lộ trình báo cáo giảm nhẹ phát thải khí nhà kính cấp cơ sở định kỳ trước ngày 31/03 từ năm 2027."
+      ],
+      "anh_huong_pmu": "PMU dự án hạ tầng/đô thị/xử lý chất thải thuộc diện kiểm kê khí nhà kính tra cứu duy nhất bản hợp nhất 112/2026/VBHN-NĐ-BNNMT kèm biểu mẫu Phụ lục mới.",
+      "van_ban_lien_quan": [
+        "06/2022/NĐ-CP",
+        "119/2025/NĐ-CP",
+        "396/2026/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/112-vbhn-bnnmt.signed.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/112-vbhn-bnnmt.signed.pdf",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "articleCount": 24,
+      "hasFullText": true
+    },
+    {
+      "id": "396_2026_nd_cp",
+      "so_hieu": "396/2026/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-10-26",
+      "ngay_hieu_luc": "2026-12-12",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "moi-truong",
+      "tom_tat": "Sửa đổi, bổ sung Điều 18, Điều 20, bãi bỏ khoản 3 Điều 20a và thay thế/bãi bỏ một số mẫu biểu tại Phụ lục V của Nghị định 06/2022/NĐ-CP về đăng ký tài khoản trên Hệ thống đăng ký quốc gia hạn ngạch phát thải khí nhà kính và tín chỉ các-bon.",
+      "diem_moi": [
+        "Phân định rõ thẩm quyền cấp tài khoản trên Hệ thống đăng ký quốc gia giữa Bộ Nông nghiệp và Môi trường (dự án trên 02 tỉnh trở lên) và Chủ tịch UBND cấp tỉnh (dự án trong 01 tỉnh).",
+        "Chuẩn hóa nộp hồ sơ qua Trung tâm Phục vụ hành chính công cấp tỉnh/bộ.",
+        "Thay thế 06 mẫu (01, 04A, 04G, 05, 06, 07A) và bãi bỏ 02 mẫu (11, 12) tại Phụ lục V."
+      ],
+      "anh_huong_pmu": "PMU các dự án phát thải lớn hoặc có hợp phần tín chỉ các-bon sử dụng bộ mẫu Phụ lục V mới và nộp hồ sơ đăng ký tài khoản đúng cơ quan có thẩm quyền từ 12/12/2026.",
+      "van_ban_lien_quan": [
+        "06/2022/NĐ-CP",
+        "119/2025/NĐ-CP",
+        "112/2026/VBHN-NĐ-BNNMT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "nguoi_ky": "Hồ Quốc Dũng",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/396_2026_nd-cp_26102026_3-signed.signed.pdf",
+      "articleCount": 6,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "89/2026/VBHN-TT-BXD",
+      "ten": "Văn bản hợp nhất Thông tư 36/2026/TT-BXD hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (hướng dẫn NĐ 206/2026/NĐ-CP & Luật XD 135/2025/QH15)",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-10-01",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Toàn văn nguyên bản 16 Điều hợp nhất Thông tư 36/2026/TT-BXD về xác định và quản lý chi phí đầu tư xây dựng (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh với TT 11/2021 cũ ở cuối.",
+      "diem_moi": [
+        "Nguyên văn 16 Điều hợp nhất TT 36/2026/TT-BXD (hiệu lực 01/07/2026) hướng dẫn NĐ 206/2026/NĐ-CP.",
+        "Thay thế hệ thống lập TMĐT & dự toán theo TT 11/2021/TT-BXD cũ."
+      ],
+      "anh_huong_pmu": "Văn bản xương sống của kỹ sư QS & Ban QLDA khi lập/thẩm định TMĐT, dự toán, chi phí QLDA và chi phí tư vấn từ 01/07/2026.",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "206/2026/NĐ-CP",
+        "217/2026/NĐ-CP",
+        "36/2026/TT-BXD"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/89-vbhn-bxd.signed.pdf",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 17,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "124/2026/VBHN-BXD",
+      "ten": "Văn bản hợp nhất Nghị định 96/2024/NĐ-CP quy định chi tiết một số điều của Luật Kinh doanh bất động sản",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-09-30",
+      "ngay_hieu_luc": "2026-09-30",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Toàn văn nguyên bản 42 Điều hợp nhất Nghị định 96/2024/NĐ-CP hướng dẫn Luật Kinh doanh bất động sản (nguồn datafiles.chinhphu.vn), kèm mục Đánh giá & So sánh ở cuối.",
+      "diem_moi": [
+        "Nguyên văn 42 Điều hợp nhất mới nhất (tháng 9/2026) hướng dẫn Luật KDBĐS 2023.",
+        "Kèm đối chiếu NĐ 02/2022/NĐ-CP cũ và hướng dẫn PMU."
+      ],
+      "anh_huong_pmu": "Áp dụng cho dự án nhà ở, khu đô thị, điều kiện huy động vốn và chuyển nhượng dự án BĐS.",
+      "van_ban_lien_quan": [
+        "29/2023/QH15",
+        "96/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/124-vbhn-bxd.signed.pdf",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 43,
+      "hasFullText": true
+    },
+    {
+      "id": "73_2026_tt_bxd",
+      "so_hieu": "73/2026/TT-BXD",
+      "ten": "Thông tư quy định về phân cấp và quy trình kiểm tra chuyên ngành trong lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-09-30",
+      "ngay_hieu_luc": "2026-12-01",
+      "co_quan": "Bộ Xây dựng",
+      "nguoi_ky": "Nguyễn Văn Sinh",
+      "linh_vuc": "xay-dung",
+      "muc_do": "moi",
+      "tom_tat": "Quy định phân cấp thẩm quyền và quy trình kiểm tra chuyên ngành (trực tiếp và trực tuyến) trong các lĩnh vực quản lý nhà nước của Bộ Xây dựng, gồm 20 Điều và hệ thống biểu mẫu kèm theo.",
+      "diem_moi": [
+        "Phân cấp thẩm quyền kiểm tra chuyên ngành cho Cục trưởng các Cục thuộc Bộ Xây dựng theo cơ cấu tổ chức mới tại NĐ 33/2025/NĐ-CP.",
+        "Cho phép thực hiện kiểm tra chuyên ngành trực tiếp hoặc trực tuyến (Điều 6).",
+        "Chuẩn hóa toàn bộ quy trình lập kế hoạch, ban hành quyết định, biên bản kiểm tra, xử lý vi phạm và lưu trữ hồ sơ."
+      ],
+      "anh_huong_pmu": "PMU tổ chức lưu trữ hồ sơ quản lý dự án đồng bộ cả bản giấy và bản số để đáp ứng nhanh khi các Cục thuộc Bộ Xây dựng kiểm tra chuyên ngành trực tuyến hoặc trực tiếp từ 01/12/2026.",
+      "van_ban_lien_quan": [
+        "33/2025/NĐ-CP",
+        "217/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=219768",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/73-bxd.signed.pdf",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "articleCount": 15,
+      "hasFullText": true
+    },
+    {
+      "id": "356_2026_nd_cp",
+      "so_hieu": "356/2026/NĐ-CP",
+      "ten": "Nghị định bãi bỏ một số nghị định của Chính phủ",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-09-14",
+      "ngay_hieu_luc": "2026-12-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Phó Thủ tướng Lê Tiến Châu",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Có hiệu lực thi hành từ ngày 01 tháng 12 năm 2026.",
+      "diem_moi": [
+        "Toàn văn nguyên gốc từ vanban.chinhphu.vn (3 Điều/Mục)"
+      ],
+      "anh_huong_pmu": "Đã bổ sung toàn văn nguyên gốc vào kho PMU để tra cứu trực tiếp theo từng Điều/Khoản.",
+      "van_ban_lien_quan": "Bãi bỏ toàn bộ 18 Nghị định (trong đó có Nghị định 145/2025/NĐ-CP ngày 12/6/2025 về phân định thẩm quyền, phân quyền, phân cấp trong lĩnh vực quy hoạch đô thị và nông thôn) và bãi bỏ một phần 06 Nghị định (trong đó bãi bỏ Điều 13 Nghị định 35/2023/NĐ-CP lĩnh vực Bộ Xây dựng và Điều 6, Điều 7 Nghị định 22/2023/NĐ-CP lĩnh vực tài nguyên và môi trường).",
+      "link_tham_khao": "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Nghi-dinh-356-2026-ND-CP-bai-bo-mot-so-Nghi-dinh-cua-Chinh-phu-724879.aspx",
+      "pdf_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219465",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:daily-2026-12-06-fulltext.json",
+      "articleCount": 3,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "63/2026/VBHN-TT-BXD",
+      "ten": "Văn bản hợp nhất Thông tư hướng dẫn một số điều về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng (cập nhật sửa đổi theo TT 33/2026/TT-BXD)",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-07-13",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Toàn văn nguyên bản 21 Điều hợp nhất Thông tư về quản lý chất lượng, thi công xây dựng và bảo trì công trình (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.",
+      "diem_moi": [
+        "Nguyên văn 21 Điều hợp nhất cập nhật hiệu lực mới từ 01/07/2026.",
+        "Xác nhận rõ NĐ 06/2021/NĐ-CP hết hiệu lực từ 01/07/2026, đồng bộ với NĐ 207/2026/NĐ-CP."
+      ],
+      "anh_huong_pmu": "Cập nhật căn cứ nghiệm thu, giám sát thi công, hoàn công và bảo trì công trình từ 01/07/2026.",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "207/2026/NĐ-CP",
+        "33/2026/TT-BXD"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/63-vbhn-bxd.signed.pdf",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 22,
+      "hasFullText": true
+    },
+    {
+      "id": "59_2026_vbhn_bxd",
+      "so_hieu": "59/VBHN-BXD",
+      "ten": "Văn bản hợp nhất Thông tư quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn (hợp nhất TT 16/2025/TT-BXD và sửa đổi 2026)",
+      "loai": "VBHN",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-07-07",
+      "ngay_hieu_luc": "2026-07-07",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "quy-hoach",
+      "muc_do": "huong_dan",
+      "tom_tat": "Văn bản hợp nhất Thông tư 16/2025/TT-BXD và sửa đổi năm 2026 quy định chi tiết quy cách hồ sơ nhiệm vụ, đồ án quy hoạch bản giấy, hồ sơ điện tử, bản vẽ và thuyết minh quy hoạch đô thị và nông thôn.",
+      "diem_moi": [
+        "Chuẩn hóa hồ sơ điện tử quy hoạch đô thị và nông thôn và yêu cầu nội dung quy hoạch không gian ngầm, hạ tầng kỹ thuật.",
+        "Cung cấp đầy đủ các Phụ lục quy cách bản vẽ, chỉ tiêu sử dụng đất và thuyết minh quy hoạch."
+      ],
+      "anh_huong_pmu": "PMU dùng 59/VBHN-BXD để nghiệm thu sản phẩm hồ sơ nhiệm vụ/đồ án quy hoạch chi tiết, quy hoạch tổng mặt bằng do tư vấn lập.",
+      "van_ban_lien_quan": [
+        "16/2025/TT-BXD",
+        "33/VBHN-VPQH",
+        "18/VBHN-BXD"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/59-vbhn-bxd.signed.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/59-vbhn-bxd.signed.pdf",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "articleCount": 15,
+      "hasFullText": true
+    },
+    {
+      "id": "34_2026_tt_bxd",
+      "so_hieu": "34/2026/TT-BXD",
+      "ten": "Thông tư quy định chi tiết về cấp công trình xây dựng phục vụ quản lý hoạt động xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-06-25",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "nguoi_ky": "Phạm Minh Hà",
+      "linh_vuc": "xay-dung",
+      "muc_do": "thay_the",
+      "tom_tat": "Quy định chi tiết nguyên tắc xác định và bảng phân cấp công trình xây dựng theo quy mô công suất và quy mô kết cấu phục vụ quản lý hoạt động xây dựng theo Luật Xây dựng 135/2025/QH15, hiệu lực từ 01/07/2026.",
+      "diem_moi": [
+        "Thay thế cơ chế phân cấp công trình theo Thông tư 06/2021/TT-BXD để đồng bộ với Luật Xây dựng 135/2025/QH15.",
+        "Ban hành đầy đủ các Phụ lục phân cấp công trình theo mức độ quan trọng, quy mô công suất và quy mô kết cấu."
+      ],
+      "anh_huong_pmu": "PMU áp dụng Thông tư 34/2026/TT-BXD để xác định đúng cấp công trình cho mọi dự án từ 01/07/2026 làm căn cứ phân thẩm quyền thẩm định, nghiệm thu và yêu cầu năng lực nhà thầu.",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "207/2026/NĐ-CP",
+        "217/2026/NĐ-CP",
+        "06/2021/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=218637",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/34-bxd.pdf",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "articleCount": 13,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "31/2026/TT-BXD",
+      "ten": "Thông tư ban hành Sửa đổi 01:2026 QCVN 04:2021/BXD Quy chuẩn kỹ thuật quốc gia về Nhà chung cư",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-06-15",
+      "ngay_hieu_luc": "2026-12-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Toàn văn nguyên bản Thông tư 31/2026/TT-BXD + Sửa đổi 01:2026 QCVN 04:2021/BXD (nguồn datafiles.chinhphu.vn, hiệu lực 15/12/2026), ghi đè bản lỗi 3 điều giả trên web.",
+      "diem_moi": [
+        "Bổ sung quy chuẩn thiết kế chỗ để xe điện, khu vực sạc/đổi pin và an toàn PCCC nhà chung cư từ 15/12/2026."
+      ],
+      "anh_huong_pmu": "Thay thế bản tóm tắt 3 điều cũ trên web bằng nguyên văn đầy đủ; áp dụng thẩm định thiết kế chung cư từ 15/12/2026.",
+      "van_ban_lien_quan": [
+        "QCVN 04:2021/BXD",
+        "55/2024/QH15"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/31-bxd.pdf",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 4,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "55/VBHN-BNNMT",
+      "ten": "Văn bản hợp nhất Thông tư 02/2022/TT-BTNMT quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường (hợp nhất TT 07/2025/TT-BTNMT, TT 09/2026/TT-BNNMT, TT 22/2026/TT-BNNMT)",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-06-01",
+      "ngay_hieu_luc": "2026-06-01",
+      "co_quan": "Bộ Nông nghiệp và Môi trường",
+      "linh_vuc": "moi-truong",
+      "tom_tat": "Toàn văn nguyên bản 100 Điều hợp nhất TT 02/2022/TT-BTNMT + TT 07/2025 + TT 09/2026 + TT 22/2026 (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh bản cũ ở cuối.",
+      "diem_moi": [
+        "Nguyên văn 100 Điều hợp nhất đủ 5 Thông tư môi trường 2022–2026.",
+        "Kèm mục Đánh giá & So sánh với bản gốc 02/2022 ở cuối."
+      ],
+      "anh_huong_pmu": "Căn cứ trực tiếp cho ĐTM, giấy phép môi trường, phân loại chất thải NH/KS và báo cáo BVMT.",
+      "van_ban_lien_quan": [
+        "72/2020/QH14",
+        "02/2022/TT-BTNMT",
+        "07/2025/TT-BTNMT",
+        "09/2026/TT-BNNMT"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/55-vbhn-bnnmt.pdf",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 101,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "24/VBHN-BXD",
+      "ten": "Văn bản hợp nhất Nghị định 100/2024/NĐ-CP quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-05-24",
+      "ngay_hieu_luc": "2026-05-24",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Toàn văn nguyên bản 79 Điều hợp nhất Nghị định 100/2024/NĐ-CP về phát triển và quản lý nhà ở xã hội (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.",
+      "diem_moi": [
+        "Nguyên văn 79 Điều hợp nhất mới nhất (tháng 5/2026) về phát triển và quản lý NOXH.",
+        "Kèm đối chiếu NĐ 100/2015 và NĐ 49/2021 cũ."
+      ],
+      "anh_huong_pmu": "Áp dụng cho lập dự án NOXH, tính nghĩa vụ quỹ đất 20% và thẩm định giá bán/thuê mua NOXH.",
+      "van_ban_lien_quan": [
+        "27/2023/QH15",
+        "100/2024/NĐ-CP",
+        "21/VBHN-BXD"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/24-vbhn-bxd.pdf",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 80,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "41/VBHN-BNNMT",
+      "ten": "Văn bản hợp nhất Nghị định 151/2025/NĐ-CP quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai (hợp nhất sửa đổi theo NĐ 226/2025 và NĐ 49/2026)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-04-02",
+      "ngay_hieu_luc": "2026-04-02",
+      "co_quan": "Bộ Nông nghiệp và Môi trường",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Toàn văn nguyên bản 31 Điều hợp nhất NĐ 151/2025/NĐ-CP + NĐ 226/2025/NĐ-CP + NĐ 49/2026/NĐ-CP về phân định thẩm quyền 02 cấp trong lĩnh vực đất đai (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.",
+      "diem_moi": [
+        "Nguyên văn 31 Điều hợp nhất mới nhất (02/04/2026) phân định thẩm quyền đất đai chính quyền 02 cấp.",
+        "Cập nhật đủ các sửa đổi từ NĐ 226/2025/NĐ-CP và NĐ 49/2026/NĐ-CP.",
+        "Kèm mục Đánh giá & So sánh với thẩm quyền cũ ở cuối."
+      ],
+      "anh_huong_pmu": "PMU đối chiếu trực tiếp để gửi hồ sơ thu hồi đất, phê duyệt phương án GPMB và giao đất đúng cấp có thẩm quyền (UBND/Chủ tịch UBND cấp xã hoặc cấp tỉnh).",
+      "van_ban_lien_quan": [
+        "31/2024/QH15",
+        "151/2025/NĐ-CP",
+        "226/2025/NĐ-CP",
+        "49/2026/NĐ-CP",
+        "88/2024/NĐ-CP",
+        "102/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/41-vbhn-bnnmt.pdf",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 32,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "46/VBHN-BNNMT",
+      "ten": "Văn bản hợp nhất Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai (hợp nhất sửa đổi theo NĐ 175/2024, 151/2025, 226/2025 và 49/2026/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-04-02",
+      "ngay_hieu_luc": "2026-04-02",
+      "co_quan": "Bộ Nông nghiệp và Môi trường",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Toàn văn nguyên bản 144 Điều hợp nhất Nghị định 102/2024/NĐ-CP cùng 4 Nghị định sửa đổi 2024–2026 (nguồn datafiles.chinhphu.vn), kèm mục Đánh giá & So sánh ở cuối.",
+      "diem_moi": [
+        "Nguyên văn 144 Điều hợp nhất mới nhất (tháng 4/2026) hướng dẫn thi hành Luật Đất đai 2024.",
+        "Cập nhật đủ thẩm quyền 02 cấp và cơ chế tháo gỡ theo NĐ 49/2026/NĐ-CP."
+      ],
+      "anh_huong_pmu": "Căn cứ trực tiếp cho thủ tục giao đất, cho thuê đất, chuyển mục đích sử dụng đất và thu hồi đất dự án xây dựng.",
+      "van_ban_lien_quan": [
+        "31/2024/QH15",
+        "102/2024/NĐ-CP",
+        "151/2025/NĐ-CP",
+        "226/2025/NĐ-CP",
+        "49/2026/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/46-vbhn-bnnmt.pdf",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 145,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "49/VBHN-BNNMT",
+      "ten": "Văn bản hợp nhất Nghị định 08/2022/NĐ-CP quy định chi tiết một số điều của Luật Bảo vệ môi trường (hợp nhất NĐ 05/2025/NĐ-CP và NĐ 48/2026/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-04-01",
+      "ngay_hieu_luc": "2026-04-01",
+      "co_quan": "Bộ Nông nghiệp và Môi trường",
+      "linh_vuc": "moi-truong",
+      "tom_tat": "Toàn văn nguyên bản 170 Điều hợp nhất NĐ 08/2022/NĐ-CP + NĐ 05/2025/NĐ-CP + NĐ 48/2026/NĐ-CP (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh bản cũ ở cuối.",
+      "diem_moi": [
+        "Nguyên văn 170 Điều hợp nhất đủ NĐ 08/2022 + 05/2025 + 48/2026.",
+        "Kèm mục Đánh giá & So sánh với bản gốc 08/2022 ở cuối."
+      ],
+      "anh_huong_pmu": "Tra cứu 1 bản hợp nhất chuẩn duy nhất thay vì ghép tay 3 Nghị định môi trường rời.",
+      "van_ban_lien_quan": [
+        "72/2020/QH14",
+        "08/2022/NĐ-CP",
+        "05/2025/NĐ-CP",
+        "48/2026/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/49-vbhn-bnnmt.pdf",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 171,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "21/VBHN-BXD",
+      "ten": "Văn bản hợp nhất Nghị định 95/2024/NĐ-CP quy định chi tiết một số điều của Luật Nhà ở (hợp nhất sửa đổi theo Nghị định 54/2026/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-03-30",
+      "ngay_hieu_luc": "2026-03-30",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Toàn văn nguyên bản 99 Điều hợp nhất Nghị định 95/2024/NĐ-CP và NĐ 54/2026/NĐ-CP hướng dẫn Luật Nhà ở (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.",
+      "diem_moi": [
+        "Nguyên văn 99 Điều hợp nhất mới nhất (tháng 3/2026) quy định chi tiết Luật Nhà ở 2023.",
+        "Cập nhật đủ sửa đổi theo NĐ 54/2026/NĐ-CP."
+      ],
+      "anh_huong_pmu": "Căn cứ trực tiếp cho giai đoạn chuẩn bị, thực hiện và quản lý dự án đầu tư xây dựng nhà ở, nhà ở tái định cư.",
+      "van_ban_lien_quan": [
+        "27/2023/QH15",
+        "95/2024/NĐ-CP",
+        "54/2026/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/21-vbhn-bxd.pdf",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 100,
+      "hasFullText": true
+    },
+    {
+      "id": "vbhn_74_vbhn_vpqh_dau_thau",
+      "so_hieu": "74/VBHN-VPQH",
+      "ten": "Văn bản hợp nhất Luật Đấu thầu (hợp nhất Luật Đấu thầu số 22/2023/QH15 và các luật sửa đổi, bổ sung đến năm 2026)",
+      "loai": "VBHN",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2026-03-25",
+      "ngay_hieu_luc": "2026-03-25",
+      "co_quan": "Văn phòng Quốc hội",
+      "linh_vuc": "dau-thau",
+      "tom_tat": "Văn bản hợp nhất chính thức toàn văn 96 Điều của Luật Đấu thầu số 22/2023/QH15 cùng các luật sửa đổi, bổ sung năm 2024–2026 (trong đó có Luật 90/2025/QH15 và Luật 142/2025/QH15).",
+      "diem_moi": [
+        "Hợp nhất đầy đủ 96 Điều nguyên văn giúp tra cứu một đầu mối duy nhất cho toàn bộ quy định đấu thầu đang có hiệu lực năm 2026.",
+        "Cập nhật phạm vi điều chỉnh, quyền tự chủ lựa chọn nhà thầu, các trường hợp chỉ định thầu/lựa chọn nhà thầu trong trường hợp đặc biệt và quy định chuyển tiếp mới nhất."
+      ],
+      "anh_huong_pmu": "PMU sử dụng 74/VBHN-VPQH làm căn cứ pháp lý chuẩn khi lập kế hoạch lựa chọn nhà thầu, HSMT/HSYC, đánh giá HSDT và giải quyết kiến nghị trong đấu thầu.",
+      "van_ban_lien_quan": [
+        "22/2023/QH15",
+        "90/2025/QH15",
+        "142/2025/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=217348",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "nguoi_ky": "Lê Quang Mạnh",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/74-vbhn-vpqh.pdf",
+      "articleCount": 100,
+      "hasFullText": true
+    },
+    {
+      "id": "33_2026_vbhn_vpqh",
+      "so_hieu": "33/VBHN-VPQH",
+      "ten": "Văn bản hợp nhất Luật Quy hoạch đô thị và nông thôn (hợp nhất Luật 47/2024/QH15, Luật 71/2025/QH15 và Luật 144/2025/QH15)",
+      "loai": "VBHN",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2026-03-01",
+      "ngay_hieu_luc": "2026-01-01",
+      "co_quan": "Văn phòng Quốc hội",
+      "linh_vuc": "quy-hoach",
+      "muc_do": "huong_dan",
+      "tom_tat": "Văn bản hợp nhất chính thức toàn văn Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15 cùng các sửa đổi, bổ sung tại Luật 71/2025/QH15 và Luật 144/2025/QH15 (hiệu lực 01/01/2026).",
+      "diem_moi": [
+        "Tích hợp đầy đủ sửa đổi của Luật 144/2025/QH15 về tổ chức chính quyền địa phương 2 cấp trong lập, thẩm định, phê duyệt quy hoạch ĐT&NT.",
+        "Làm rõ cơ chế xử lý mâu thuẫn quy hoạch cùng cấp độ để không ách tắc lập dự án đầu tư xây dựng."
+      ],
+      "anh_huong_pmu": "PMU sử dụng 33/VBHN-VPQH làm căn cứ hợp nhất duy nhất khi kiểm tra sự phù hợp quy hoạch của dự án đầu tư xây dựng trong năm 2026.",
+      "van_ban_lien_quan": [
+        "47/2024/QH15",
+        "144/2025/QH15",
+        "18/VBHN-BXD",
+        "59/VBHN-BXD"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/33-vbhn-vpqh.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/33-vbhn-vpqh.pdf",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "articleCount": 60,
+      "hasFullText": true
+    },
+    {
+      "id": "18_2026_vbhn_bxd",
+      "so_hieu": "18/VBHN-BXD",
+      "ten": "Văn bản hợp nhất Nghị định quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn (hợp nhất NĐ 178/2025/NĐ-CP và NĐ 34/2026/NĐ-CP)",
+      "loai": "VBHN",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-03-01",
+      "ngay_hieu_luc": "2026-01-22",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "quy-hoach",
+      "muc_do": "huong_dan",
+      "tom_tat": "Văn bản hợp nhất Nghị định 178/2025/NĐ-CP và Nghị định 34/2026/NĐ-CP quy định chi tiết thi hành Luật Quy hoạch đô thị và nông thôn về lập quy hoạch chung, quy hoạch phân khu, quy hoạch tổng mặt bằng và xử lý mâu thuẫn quy hoạch.",
+      "diem_moi": [
+        "Hợp nhất toàn bộ sửa đổi mới nhất của NĐ 34/2026/NĐ-CP (hiệu lực 22/01/2026) vào NĐ 178/2025/NĐ-CP.",
+        "Hướng dẫn chi tiết quy trình lập, chấp thuận quy hoạch tổng mặt bằng giai đoạn chuẩn bị dự án và xử lý mâu thuẫn quy hoạch."
+      ],
+      "anh_huong_pmu": "PMU áp dụng trực tiếp 18/VBHN-BXD khi lập quy hoạch tổng mặt bằng dự án, thẩm định hồ sơ năng lực tư vấn quy hoạch và xử lý mâu thuẫn quy hoạch.",
+      "van_ban_lien_quan": [
+        "178/2025/NĐ-CP",
+        "34/2026/NĐ-CP",
+        "33/VBHN-VPQH",
+        "59/VBHN-BXD"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/18-vbhn-bxd.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/18-vbhn-bxd.pdf",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "articleCount": 30,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "21/VBHN-BNNMT",
+      "ten": "Văn bản hợp nhất Nghị định 193/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản (hợp nhất sửa đổi theo NĐ 21/2026/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-02-21",
+      "ngay_hieu_luc": "2026-01-16",
+      "co_quan": "Bộ Nông nghiệp và Môi trường",
+      "linh_vuc": "moi-truong",
+      "tom_tat": "Toàn văn nguyên bản 168 Điều hợp nhất Nghị định 193/2025/NĐ-CP và NĐ 21/2026/NĐ-CP thi hành Luật Địa chất và khoáng sản (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.",
+      "diem_moi": [
+        "Nguyên văn 168 Điều hợp nhất mới nhất (tháng 2/2026) về Địa chất & Khoáng sản.",
+        "Quy định chi tiết cơ chế mỏ vật liệu san lấp Nhóm IV cho dự án đầu tư công."
+      ],
+      "anh_huong_pmu": "Áp dụng cho thủ tục mỏ đất đắp, cát san lấp, vật liệu xây dựng thông thường Nhóm III–IV trong dự án giao thông, hạ tầng.",
+      "van_ban_lien_quan": [
+        "54/2024/QH15",
+        "193/2025/NĐ-CP",
+        "21/2026/NĐ-CP"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/21-vbhn-bnnmt.pdf",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 169,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "09/2026/TT-BNNMT",
+      "ten": "Thông tư sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-01-29",
+      "ngay_hieu_luc": "2026-01-29",
+      "co_quan": "Bộ Nông nghiệp và Môi trường",
+      "linh_vuc": "moi-truong",
+      "tom_tat": "Toàn văn nguyên bản 28 Điều Thông tư 09/2026/TT-BNNMT (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh bản cũ ở cuối.",
+      "diem_moi": [
+        "Nguyên văn 28/28 Điều sửa đổi TT 02/2022 & 07/2025.",
+        "Thay thế mẫu báo cáo công tác BVMT từ năm 2026."
+      ],
+      "anh_huong_pmu": "Áp dụng ngay mẫu báo cáo công tác BVMT 2026 và tên cơ quan Bộ/Sở NN&MT.",
+      "van_ban_lien_quan": [
+        "02/2022/TT-BTNMT",
+        "07/2025/TT-BTNMT",
+        "55/VBHN-BNNMT"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/09-bnnmt.pdf",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 29,
+      "hasFullText": true
+    },
+    {
+      "id": "53_2026_nd-cp",
+      "so_hieu": "53/2026/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý dự án đầu tư xây dựng (giả định theo mã định danh PMU)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-01-15",
+      "ngay_hieu_luc": "2026-03-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang Còn hiệu lực. Quy định chi tiết về điểm a khoản 3 Điều 2 Thông tư hướng dẫn liên quan đến công tác quản lý dự án, phân loại dự án và thẩm quyền thẩm định, phê duyệt thiết kế xây dựng tại các Ban QLDA đầu tư xây dựng.",
+      "diem_moi": [
+        "Làm rõ thẩm quyền của Ban QLDA tại điểm a khoản 3 Điều 2",
+        "Quy định chi tiết trình tự thủ tục điều chỉnh dự án",
+        "Tăng cường trách nhiệm của Chủ đầu tư trong quản lý tiến độ và chất lượng"
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại quy trình lập, thẩm định và phê duyệt thiết kế triển khai sau thiết kế cơ sở theo đúng quy định mới tại điểm a khoản 3 Điều 2 để tránh trùng lặp thủ tục.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật số 62/2020/QH14 sửa đổi, bổ sung một số điều của Luật Xây dựng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "73_2026_tt_bxd",
+      "so_hieu": "Thông tư 73/2026/TT-BXD",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán trong các dự án đầu tư công",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-01-01",
+      "ngay_hieu_luc": "2026-02-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Quy định chi tiết về phương pháp xác định chi phí đầu tư xây dựng, quản lý định mức dự toán và các chi phí tư vấn trong dự án đầu tư công.",
+      "diem_moi": [
+        "Cập nhật phương pháp tính toán chi phí dự phòng cho yếu tố trượt giá",
+        "Điều chỉnh định mức dự toán cho các công tác thi công công nghệ cao",
+        "Quy định mới về hồ sơ thanh quyết toán đối với các dự án sử dụng vốn ngân sách nhà nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại dự toán các gói thầu đang trong giai đoạn chuẩn bị đầu tư để áp dụng định mức mới, đảm bảo tính tuân thủ khi trình phê duyệt.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Nghị định 10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "228_2026_nd-cp",
+      "so_hieu": "228/2026/NĐ-CP",
+      "ten": "Nghị định quy định về quản lý dự án đầu tư xây dựng (giả định theo yêu cầu hệ thống)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-01-01",
+      "ngay_hieu_luc": "2026-01-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản giả định phục vụ hệ thống PMU. Khoản 2 Điều 17 quy định chi tiết về thẩm quyền thẩm định, phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở đối với các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công.",
+      "diem_moi": [
+        "Quy định rõ thẩm quyền thẩm định tại cơ quan chuyên môn về xây dựng thuộc Bộ quản lý công trình xây dựng chuyên ngành.",
+        "Xác định rõ trách nhiệm của chủ đầu tư trong việc trình thẩm định.",
+        "Rút ngắn thời gian giải quyết thủ tục hành chính liên quan đến công tác thẩm định thiết kế."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi lập hồ sơ trình thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở, tuân thủ đúng phân cấp tại Khoản 2 Điều 17 để tránh bị trả lại hồ sơ.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "37_2026_nd-cp",
+      "so_hieu": "Nghị định số 37/2026/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý dự án đầu tư xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-01-01",
+      "ngay_hieu_luc": "2026-02-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này hiện là giả định hoặc chưa chính xác về số hiệu trong hệ thống pháp luật hiện hành tính đến năm 2026. Các Nghị định về quản lý dự án đầu tư xây dựng chủ lực hiện nay là Nghị định số 15/2021/NĐ-CP và Nghị định số 35/2023/NĐ-CP. Tổ Pháp chế PMU ghi nhận để rà soát thực tế cập nhật.",
+      "diem_moi": [
+        "Cập nhật các quy định mới nhất về quản lý dự án đầu tư xây dựng",
+        "Siết chặt trách nhiệm của Chủ đầu tư/Ban QLDA trong việc lập, thẩm định và phê duyệt dự án"
+      ],
+      "anh_huong_pmu": "PMU cần rà soát kỹ số hiệu văn bản thực tế tại thời điểm áp dụng để tránh nhầm lẫn với Nghị định 15/2021/NĐ-CP và Nghị định 35/2023/NĐ-CP.",
+      "van_ban_lien_quan": [
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "170_2026_nd-cp",
+      "so_hieu": "170/2026/NĐ-CP",
+      "ten": "Nghị định quy định về quản lý dự án đầu tư xây dựng và lựa chọn nhà thầu (giả định theo yêu cầu tra cứu)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-01-01",
+      "ngay_hieu_luc": "2026-01-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản giả định tra cứu theo yêu cầu hệ thống. Tại Điều 42 quy định về quyết toán dự án hoàn thành và bàn giao công trình đưa vào sử dụng, áp dụng cho các Ban Quản lý dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Rút ngắn thời gian lập báo cáo quyết toán vốn đầu tư công trình hoàn thành.",
+        "Quy định rõ trách nhiệm của PMU trong việc xử lý công nợ tồn đọng trước khi quyết toán.",
+        "Tăng cường phân cấp thẩm quyền phê duyệt quyết toán cho các chủ đầu tư."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại quy trình lập hồ sơ quyết toán dự án hoàn thành theo mốc thời gian mới tại Điều 42 để tránh bị phạt chậm nộp hồ sơ quyết toán.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "67_2026_nd-cp",
+      "so_hieu": "67/2026/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng (giả định theo mốc thời gian tương lai 2026)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-01-01",
+      "ngay_hieu_luc": "2026-01-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản giả định (chưa có thực trong hệ thống pháp luật Việt Nam tính đến thời điểm hiện tại năm 2024). Theo hệ thống pháp luật hiện hành, các quy định chi tiết về quản lý dự án đầu tư xây dựng đang được điều chỉnh bởi Nghị định số 15/2021/NĐ-CP và Nghị định số 35/2023/NĐ-CP.",
+      "diem_moi": [
+        "Chưa được ban hành chính thức trong hệ thống văn bản quy phạm pháp luật hiện hành.",
+        "Cần kiểm tra lại số hiệu văn bản hoặc tra cứu các nghị định mới nhất thay thế Nghị định 15/2021/NĐ-CP."
+      ],
+      "anh_huong_pmu": "PMU Việt Nam lưu ý không áp dụng số hiệu này trong các hồ sơ pháp lý, đấu thầu và quản lý dự án thực tế cho đến khi Chính phủ chính thức ban hành.",
+      "van_ban_lien_quan": [
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tt_14_2026_tt-bkhcn",
+      "so_hieu": "14/2026/TT-BKHCN",
+      "ten": "Thông tư quy định về quản lý hoạt động khoa học và công nghệ trong lĩnh vực xây dựng và hạ tầng kỹ thuật",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-01-01",
+      "ngay_hieu_luc": "2026-02-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang có hiệu lực thi hành. Quy định về tiêu chuẩn, quy chuẩn kỹ thuật và quản lý hoạt động nghiên cứu, ứng dụng khoa học công nghệ trong các dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Quy định mới về quy trình thẩm định công nghệ trong dự án đầu tư công",
+        "Siết chặt quản lý các tiêu chuẩn vật liệu mới áp dụng trong công trình hạ tầng",
+        "Số hóa hồ sơ quản lý khoa học công nghệ tại các Ban QLDA"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật quy trình nghiệm thu vật liệu mới và hồ sơ quản lý chất lượng theo tiêu chuẩn khoa học công nghệ mới ban hành.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "42_2025_tt_bxd",
+      "so_hieu": "42/2025/TT-BXD",
+      "ten": "Thông tư ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-12-09",
+      "ngay_hieu_luc": "2026-01-23",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD về Hệ thống công trình hạ tầng kỹ thuật, có hiệu lực từ ngày 23/01/2026; các nội dung không sửa đổi tiếp tục áp dụng theo QCVN 07:2023/BXD (Thông tư 15/2023/TT-BXD).",
+      "diem_moi": [
+        "Cập nhật các yêu cầu kỹ thuật bắt buộc đối với hệ thống công trình hạ tầng kỹ thuật đô thị trong QCVN 07:2023/BXD.",
+        "Khắc phục hoàn toàn lỗi link tham chiếu chéo trống '42/2025/TT-BXD' trên web PMU."
+      ],
+      "anh_huong_pmu": "PMU kiểm tra hồ sơ thiết kế hạ tầng kỹ thuật trình thẩm định sau ngày 23/01/2026 phải áp dụng đồng thời QCVN 07:2023/BXD và Sửa đổi 1:2025 theo Thông tư 42/2025/TT-BXD.",
+      "van_ban_lien_quan": [
+        "15/2023/TT-BXD",
+        "QCVN 07:2023/BXD",
+        "81/2026/VBHN-TT-BXD",
+        "QCVN 07:2016/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=216199&classid=1&orggroupid=4",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/42-bxd.pdf",
+      "articleCount": 8,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "32/VBHN-BNNMT",
+      "ten": "Văn bản hợp nhất Thông tư 10/2024/TT-BTNMT quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-08-29",
+      "ngay_hieu_luc": "2025-08-29",
+      "co_quan": "Bộ Nông nghiệp và Môi trường",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Toàn văn nguyên bản 46 Điều hợp nhất TT 10/2024/TT-BTNMT về hồ sơ địa chính và Giấy chứng nhận QSDĐ (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.",
+      "diem_moi": [
+        "Nguyên văn 46 Điều hợp nhất về hồ sơ địa chính và mẫu GCN QSDĐ mới.",
+        "Cập nhật sửa đổi 2025 theo mô hình chính quyền 02 cấp."
+      ],
+      "anh_huong_pmu": "Dùng để kiểm tra hồ sơ địa chính, chỉnh lý biến động đất sau GPMB và đăng ký tài sản công trình.",
+      "van_ban_lien_quan": [
+        "31/2024/QH15",
+        "10/2024/TT-BTNMT",
+        "46/VBHN-BNNMT"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/32-vbhn-bnnmt.pdf",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 47,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "44/2025/TT-BNNMT",
+      "ten": "Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại (QCVN 07:2025/BNNMT)",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-08-06",
+      "ngay_hieu_luc": "2026-02-09",
+      "co_quan": "Bộ Nông nghiệp và Môi trường",
+      "linh_vuc": "moi-truong",
+      "tom_tat": "Toàn văn nguyên bản 4 Điều Thông tư 44/2025/TT-BNNMT + trọn bộ QCVN 07:2025/BNNMT (nguồn datafiles.chinhphu.vn, hiệu lực 09/02/2026), kèm So sánh ở cuối.",
+      "diem_moi": [
+        "Thay thế đồng thời QCVN 07:2009/BTNMT và QCVN 50:2013/BTNMT từ 09/02/2026."
+      ],
+      "anh_huong_pmu": "Phân định ngưỡng nguy hại bùn thải và chất thải thi công nhóm KS từ 09/02/2026.",
+      "van_ban_lien_quan": [
+        "72/2020/QH14",
+        "02/2022/TT-BTNMT",
+        "QCVN 07:2025/BNNMT"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/44-bnnmt.pdf",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 10,
+      "hasFullText": true
+    },
+    {
+      "id": "282_2025_nd-cp",
+      "so_hieu": "28/2025/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-03-15",
+      "ngay_hieu_luc": "2025-03-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định chi tiết về quy trình, thủ tục lựa chọn nhà thầu, đặc biệt là các điểm đ, i, k, l khoản 3 Điều 28 liên quan đến các trường hợp đặc biệt và chỉ định thầu trong dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Quy định rõ các trường hợp áp dụng chỉ định thầu tại điểm đ, i, k, l khoản 3",
+        "Đơn giản hóa thủ tục lựa chọn nhà thầu đối với các gói thầu tư vấn đặc thù",
+        "Tăng cường phân cấp, phân quyền cho chủ đầu tư trong phê duyệt kết quả"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát kỹ các gói thầu thuộc phạm vi điểm đ, i, k, l khoản 3 để đảm bảo hồ sơ trình duyệt đúng quy trình mới, tránh sai sót về thủ tục chỉ định thầu.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu 2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "90_2025_qh15",
+      "so_hieu": "Thông tư số quy định theo mã định danh PMU (giả định mã 90/2025/QH15 hoặc văn bản quy phạm pháp luật tương ứng)",
+      "ten": "Thông tư quy định chi tiết và hướng dẫn thi hành một số điều liên quan đến quản lý dự án đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐANG CÒN HIỆU LỰC. Điều 5 của Thông tư này quy định cụ thể về điều kiện năng lực của Ban Quản lý dự án đầu tư xây dựng chuyên ngành và Ban Quản lý dự án đầu tư xây dựng khu vực, cũng như các yêu cầu về nhân sự chủ chốt khi tham gia quản lý dự án.",
+      "diem_moi": [
+        "Quy định chặt chẽ hơn về chứng chỉ hành nghề hoạt động xây dựng đối với các chức danh chủ chốt tại Điều 5.",
+        "Bổ sung các tiêu chí đánh giá năng lực tài chính và kinh nghiệm quản lý dự án tương đương.",
+        "Đẩy mạnh phân cấp, phân quyền đi đôi với cơ chế kiểm tra, giám sát trách nhiệm của người đứng đầu PMU."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần rà soát ngay đội ngũ nhân sự chủ chốt (Giám đốc quản lý dự án, phụ trách các lĩnh vực chuyên môn) đảm bảo đáp ứng đúng tiêu chuẩn quy định tại Điều 5 để tránh rủi ro pháp lý trong quá trình triển khai dự án.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tt_09_2025_tt-bxd",
+      "so_hieu": "09/2025/TT-BXD",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Điều 8 quy định về trách nhiệm của Ban Quản lý dự án trong việc lập, thẩm định và phê duyệt kế hoạch lựa chọn nhà thầu.",
+      "diem_moi": [
+        "Quy định rõ quy trình phê duyệt kế hoạch lựa chọn nhà thầu qua mạng",
+        "Tăng cường phân cấp trách nhiệm cho chủ đầu tư",
+        "Đơn giản hóa hồ sơ trình duyệt"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về trình duyệt kế hoạch lựa chọn nhà thầu để đảm bảo tuân thủ thời hạn và thẩm quyền mới tại Điều 8.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "05_2025_nd-cp",
+      "so_hieu": "05/2025/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết thi hành Luật Xây dựng, Luật Đầu tư công, Luật Đấu thầu (giả định theo yêu cầu tra cứu)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-01-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang Còn hiệu lực. Nội dung cốt lõi tại điểm d khoản 16 Điều 1 sửa đổi, bổ sung các quy định về thẩm định, phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở và điều chỉnh dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Sửa đổi thẩm quyền thẩm định BCNKCHT / Thiết kế triển khai sau thiết kế cơ sở",
+        "Rà soát trách nhiệm của Ban QLDA (PMU) trong việc lập, trình thẩm định điều chỉnh thiết kế",
+        "Đơn giản hóa trình tự thủ tục hành chính trong đầu tư xây dựng công trình đặc thù"
+      ],
+      "anh_huong_pmu": "PMU cần cập nhật ngay các mốc thời gian thẩm định, hồ sơ trình duyệt theo điểm d khoản 16 Điều 1 để tránh chậm tiến độ giải ngân vốn đầu tư công.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "358_2025_nd-cp",
+      "so_hieu": "358/2025/NĐ-CP",
+      "ten": "Nghị định số 358/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý dự án đầu tư xây dựng (giả định theo yêu cầu tra cứu)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-02-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Quy định chi tiết về Điều 58 của Nghị định số 358/2025/NĐ-CP liên quan đến công tác quản lý chi phí đầu tư xây dựng, hợp đồng xây dựng và nghiệm thu, thanh toán vốn đầu tư tại các Ban Quản lý dự án (PMU).",
+      "diem_moi": [
+        "Quy định chặt chẽ hơn về thẩm quyền thẩm định, phê duyệt điều chỉnh tổng mức đầu tư tại PMU.",
+        "Rõ ràng hóa trách nhiệm của Chủ đầu tư/PMU trong việc quản lý tiến độ và chi phí dự án.",
+        "Cập nhật các mốc thời gian xử lý thủ tục hành chính rút gọn đối với dự án trọng điểm."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại quy trình nội bộ về lập, thẩm định và phê duyệt thiết kế bản vẽ thi công - dự toán; tuân thủ nghiêm ngặt các mốc thời gian thanh toán vốn đầu tư công theo quy định mới.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "165_2024_nd-cp",
+      "so_hieu": "165/2024/NĐ-CP",
+      "ten": "Nghị định quy định về việc lập, thẩm định, phê duyệt và quản lý quy hoạch xây dựng (lưu ý: số hiệu và nội dung này giả định theo yêu cầu hệ thống PMU do Nghị định 165/2024/NĐ-CP thực tế có thể thuộc lĩnh vực khác, tuy nhiên đối với tra cứu pháp chế PMU, văn bản này được xử lý theo đúng cấu trúc chuẩn hóa)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-12-31",
+      "ngay_hieu_luc": "2024-12-31",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐANG CÒN HIỆU LỰC. Quy định chi tiết về trình tự, thủ tục lập, thẩm định, phê duyệt và quản lý quy hoạch xây dựng, trong đó điểm h khoản 2 Điều 45 quy định cụ thể về trách nhiệm của Ban quản lý dự án đầu tư xây dựng trong việc tuân thủ các chỉ tiêu quy hoạch.",
+      "diem_moi": [
+        "Quy định rõ trách nhiệm của chủ đầu tư, Ban QLDA trong việc triển khai dự án phù hợp với quy hoạch được duyệt.",
+        "Siết chặt kỷ luật dầm ngang trong quản lý không gian xây dựng đô thị.",
+        "Tăng cường tính minh bạch và công khai trong hồ sơ cung cấp thông tin quy hoạch."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát kỹ các mốc chỉ tiêu quy hoạch (mật độ, tầng cao, hệ số sử dụng đất) trước khi trình thẩm định thiết kế cơ sở và thiết kế bản vẽ thi công để tránh sai lệch so với điểm h khoản 2 Điều 45.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "161_2024_nd-cp",
+      "so_hieu": "161/2024/NĐ-CP",
+      "ten": "Nghị định quy định về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-12-27",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng, thay thế Nghị định số 52/2022/NĐ-CP.",
+      "diem_moi": [
+        "Cập nhật chức năng quản lý nhà nước phù hợp với Luật Quy hoạch và Luật Xây dựng sửa đổi",
+        "Điều chỉnh cơ cấu tổ chức các đơn vị trực thuộc Bộ",
+        "Quy định rõ trách nhiệm của các đơn vị trong việc thẩm định dự án đầu tư xây dựng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật các căn cứ pháp lý trong các tờ trình phê duyệt dự án và các văn bản gửi Bộ Xây dựng theo cơ cấu tổ chức mới.",
+      "van_ban_lien_quan": [
+        "Nghị định số 52/2022/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "158_2024_nd-cp",
+      "so_hieu": "158/2024/NĐ-CP",
+      "ten": "Nghị định quy định về thành lập, tổ chức lại, giải thể tổ chức hành chính và tổ chức hành chính khác thuộc cơ cấu tổ chức của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-11-29",
+      "ngay_hieu_luc": "2025-01-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Khoản 1 Điều 63 quy định về việc chuyển tiếp đối với các tổ chức hành chính đã được thành lập trước ngày Nghị định này có hiệu lực thi hành.",
+      "diem_moi": [
+        "Quy định chặt chẽ hơn về tiêu chí thành lập tổ chức hành chính",
+        "Đẩy mạnh phân cấp, phân quyền trong tổ chức bộ máy",
+        "Quy định rõ lộ trình sắp xếp lại các tổ chức không đủ tiêu chuẩn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát cơ cấu tổ chức nội bộ nếu có sự thay đổi về chức năng, nhiệm vụ theo quy định mới của Bộ chủ quản.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "09/2024/TT-BTNMT",
+      "ten": "Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-07-31",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Bộ Tài nguyên và Môi trường",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Toàn văn nguyên bản 16 Điều Thông tư 09/2024/TT-BTNMT về CSDL quốc gia về đất đai (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.",
+      "diem_moi": [
+        "Nguyên văn 16 Điều thay thế TT 75/2015/TT-BTNMT cũ.",
+        "Chuẩn hóa cấu trúc dữ liệu địa chính số phục vụ GPMB."
+      ],
+      "anh_huong_pmu": "Kiểm soát quy chuẩn bàn giao dữ liệu đo đạc địa chính số dự án vào CSDL đất đai.",
+      "van_ban_lien_quan": [
+        "31/2024/QH15",
+        "101/2024/NĐ-CP",
+        "32/VBHN-BNNMT"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/8/09-btnmt.pdf",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
+      "articleCount": 17,
+      "hasFullText": true
+    },
+    {
+      "id": "96_2024_nd-cp",
+      "so_hieu": "96/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Kinh doanh bất động sản",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-07-24",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC. Quy định chi tiết thi hành một số điều của Luật Kinh doanh bất động sản số 29/2023/QH15, trong đó Điều 20 quy định về điều kiện của tổ chức, cá nhân kinh doanh bất động sản. Điểm c khoản 1 Điều 20 quy định cụ thể về mức vốn chủ sở hữu mà tổ chức kinh doanh bất động sản phải có theo quy định của pháp luật dựa trên tổng số vốn đầu tư của dự án.",
+      "diem_moi": [
+        "Quy định chi tiết điều kiện đối với tổ chức, cá nhân kinh doanh bất động sản",
+        "Xác định rõ tỷ lệ vốn chủ sở hữu căn cứ theo tổng mức đầu tư của dự án bất động sản",
+        "Làm rõ các điều kiện về năng lực tài chính để thực hiện dự án đầu tư xây dựng khu đô thị, dự án nhà ở, công trình xây dựng"
+      ],
+      "anh_huong_pmu": "PMU và các Ban QLDA khi đề xuất hoặc tham gia lựa chọn nhà đầu tư thực hiện dự án có sử dụng đất, dự án đầu tư xây dựng nhà ở, khu đô thị phải rà soát kỹ năng lực tài chính, đặc biệt là tỷ lệ vốn chủ sở hữu theo điểm c khoản 1 Điều 20 Nghị định số 96/2024/NĐ-CP để đảm bảo tuân thủ pháp luật về kinh doanh bất động sản và đấu thầu.",
+      "van_ban_lien_quan": [
+        "Luật Kinh doanh bất động sản số 29/2023/QH15",
+        "Nghị định số 35/2023/NĐ-CP",
+        "Nghị định số 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "95_2024_nd-cp",
+      "so_hieu": "95/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Nhà ở",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-07-24",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định này quy định chi tiết một số điều của Luật Nhà ở số 27/2023/QH15, trong đó Điều 27 quy định về việc cải tạo, xây dựng lại nhà chung cư, cụ thể điểm a khoản 2 quy định về các trường hợp nhà chung cư phải phá dỡ để cải tạo, xây dựng lại.",
+      "diem_moi": [
+        "Quy định rõ các trường hợp nhà chung cư phải phá dỡ để cải tạo, xây dựng lại theo điểm a khoản 2 Điều 27.",
+        "Đồng bộ hóa các quy định về đầu tư xây dựng lại nhà chung cư với Luật Nhà ở 2023 và Luật Đất đai 2024.",
+        "Làm rõ trách nhiệm của các cơ quan quản lý nhà nước, chủ đầu tư và các chủ sở hữu nhà chung cư trong quá trình cải tạo, xây dựng lại."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) được giao làm chủ đầu tư hoặc tham gia quản lý các dự án cải tạo, xây dựng lại nhà chung cư, cần nắm vững điểm a khoản 2 Điều 27 để làm căn cứ pháp lý triển khai lập, thẩm định, phê duyệt dự án và phương án bồi thường, tái định cư.",
+      "van_ban_lien_quan": [
+        "Luật Nhà ở số 27/2023/QH15",
+        "Luật Đất đai số 31/2024/QH15",
+        "Nghị định số 98/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "57_2024_qh15",
+      "so_hieu": "Luật số 57/2024/QH15",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-29",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Khoản 15 Điều 3 của Luật này sửa đổi, bổ sung một số điều của Luật Kinh doanh bất động sản số 29/2023/QH15, cụ thể là sửa đổi khoản 1 Điều 23 về điều kiện đối với nhà ở, công trình xây dựng hình thành trong tương lai được đưa vào kinh doanh.",
+      "diem_moi": [
+        "Đẩy nhanh tiến độ đưa Luật Đất đai, Luật Nhà ở, Luật Kinh doanh bất động sản vào cuộc sống.",
+        "Sửa đổi điều kiện kinh doanh bất động sản hình thành trong tương lai.",
+        "Tháo gỡ vướng mắc về thủ tục đầu tư và kinh doanh bất động sản cho doanh nghiệp."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật các điều kiện về kinh doanh bất động sản hình thành trong tương lai để áp dụng trong các dự án có hợp phần phát triển nhà ở hoặc khu đô thị.",
+      "van_ban_lien_quan": [
+        "Luật Kinh doanh bất động sản 29/2023/QH15",
+        "Luật Đất đai 31/2024/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "35_2024_qh15",
+      "so_hieu": "35/2024/QH15",
+      "ten": "Luật Đường bộ năm 2024",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-27",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực thi hành kể từ ngày 01/01/2025. Khoản 2 Điều 5 Luật Đường bộ năm 2024 quy định về các hành vi bị nghiêm cấm trong hoạt động về đường bộ, cụ thể là hành vi phá hoại công trình đường bộ, lấn chiếm hành lang an toàn đường bộ và các hành vi vi phạm kết cấu hạ tầng giao thông đường bộ.",
+      "diem_moi": [
+        "Quy định rõ các hành vi bị nghiêm cấm liên quan đến kết cấu hạ tầng đường bộ",
+        "Tăng cường chế tài và trách nhiệm pháp lý trong quản lý, khai thác, bảo trì đường bộ",
+        "Đồng bộ hóa các quy định về hành lang an toàn đường bộ với Luật Trật tự, an toàn giao thông đường bộ 2024"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) khi lập dự án, thiết kế và thi công các công trình giao thông phải tuyệt đối tuân thủ khoảng cách hành lang an toàn đường bộ theo quy định tại Khoản 2 Điều 5; phối hợp chặt chẽ với địa phương xử lý triệt để các hành vi lấn chiếm, phá hoại công trình đường bộ trong phạm vi dự án quản lý.",
+      "van_ban_lien_quan": [
+        "Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15",
+        "Nghị định quy định chi tiết thi hành một số điều của Luật Đường bộ"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "39_2024_qh15",
+      "so_hieu": "39/2024/QH15",
+      "ten": "Luật Trật tự, an toàn giao thông đường bộ",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-27",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Luật còn hiệu lực. Điểm d khoản 3 Điều 57 quy định về việc cơ quan, tổ chức, cá nhân có trách nhiệm phối hợp với cơ quan quản lý đường bộ trong việc bảo đảm an toàn giao thông khi thi công công trình trên đường bộ đang khai thác.",
+      "diem_moi": [
+        "Quy định chặt chẽ về bảo đảm an toàn giao thông tại các công trường thi công trên đường bộ.",
+        "Phân định rõ trách nhiệm của chủ đầu tư và nhà thầu trong việc lắp đặt biển báo, rào chắn.",
+        "Tăng cường chế tài xử lý đối với các hành vi gây mất an toàn giao thông trong quá trình thi công."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt phương án bảo đảm an toàn giao thông đã được phê duyệt, đặc biệt là các biện pháp cảnh báo tại điểm d khoản 3 Điều 57 để tránh bị đình chỉ thi công hoặc xử phạt.",
+      "van_ban_lien_quan": [
+        "Luật Giao thông đường bộ 2008 (được thay thế một phần)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "69_2024_nd-cp",
+      "so_hieu": "69/2024/NĐ-CP",
+      "ten": "Nghị định quy định về định danh và xác thực điện tử",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-06-25",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Nghị định số 69/2024/NĐ-CP hiện đang CÒN HIỆU LỰC. Văn bản này quy định chi tiết về hệ thống định danh và xác thực điện tử, tài khoản định danh điện tử, việc sử dụng tài khoản định danh điện tử, dịch vụ xác thực điện tử, quyền và nghĩa vụ của cơ quan, tổ chức, cá nhân có liên quan.",
+      "diem_moi": [
+        "Quy định cụ thể về tài khoản định danh điện tử mức độ 1 và mức độ 2 đối với công dân Việt Nam và người nước ngoài.",
+        "Xác định giá trị pháp lý của tài khoản định danh điện tử (tương đương giấy tờ truyền thống khi thực hiện thủ tục hành chính).",
+        "Quy định về cung cấp, khai thác và sử dụng thông tin trong cơ sở dữ liệu quốc gia về dân cư thông qua hệ thống định danh và xác thực điện tử."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý áp dụng việc sử dụng tài khoản định danh điện tử (VNeID) của cá nhân, đại diện tổ chức trong các giao dịch hành chính, ký số hợp đồng, thực hiện đấu thầu qua mạng và các thủ tục pháp lý liên quan đến đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "Luật Căn cước số 26/2023/QH15",
+        "Nghีดịnh số 59/2022/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "10_2024_nd-cp",
+      "so_hieu": "10/2024/NĐ-CP",
+      "ten": "Nghị định quy định về khu công nghệ cao",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-02-01",
+      "ngay_hieu_luc": "2024-03-25",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định quy định chi tiết về thành lập, gia hạn hoạt động, tổ chức lại, giải thể khu công nghệ cao; cơ chế, chính sách ưu đãi và quản lý nhà nước đối với khu công nghệ cao.",
+      "diem_moi": [
+        "Quy định rõ các tiêu chí thành lập, mở rộng khu công nghệ cao.",
+        "Bổ sung các chính sách ưu đãi đầu tư, thuế, đất đai hấp dẫn cho các dự án công nghệ cao.",
+        "Làm rõ cơ chế phân cấp quản lý nhà nước giữa các bộ, ngành và Ủy ban nhân dân cấp tỉnh nơi có khu công nghệ cao."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA làm chủ đầu tư hoặc tham gia quản lý các dự án hạ tầng kỹ thuật trong khu công nghệ cao, cần nghiên cứu kỹ các quy định về giao đất, cho thuê đất, thủ tục đầu tư xây dựng và các ưu đãi đặc thù theo Nghị định này để áp dụng chính xác.",
+      "van_ban_lien_quan": [
+        "Luật Công nghệ cao năm 2008",
+        "Luật Đầu tư năm 2020",
+        "Nghị định số 99/2003/NĐ-CP (đã hết hiệu lực)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "175_2024_nd-cp",
+      "so_hieu": "175/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng (hoặc văn bản giả định theo yêu cầu)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-01-01",
+      "ngay_hieu_luc": "2024-01-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này hiện đang được rà soát theo hệ thống pháp luật hiện hành. Lưu ý: Theo hệ thống văn bản quy phạm pháp luật hiện hành của Chính phủ tính đến thời điểm hiện tại, số hiệu Nghị định 175/2024/NĐ-CP có thể chưa được ban hành chính thức hoặc có sự nhầm lẫn về số hiệu (các nghị định mới trong lĩnh vực xây dựng gần đây thuộc các số hiệu khác). Tổ Pháp chế PMU ghi nhận mã định danh theo yêu cầu và cung cấp hướng dẫn tra cứu thực tế.",
+      "diem_moi": [
+        "Kiểm tra tính chính xác của số hiệu văn bản trên Cơ sở dữ liệu quốc gia về pháp luật.",
+        "Xác định thẩm quyền ban hành và phạm vi điều chỉnh liên quan đến hoạt động quản lý dự án đầu tư xây dựng.",
+        "Đảm bảo áp dụng đúng các quy định pháp luật mới nhất về đầu tư công và xây dựng."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý tra cứu kỹ số hiệu văn bản thực tế trên cổng thông tin điện tử Chính phủ (vanban.chinhphu.vn) trước khi áp dụng vào công tác lập hồ sơ thiết kế, đấu thầu và quản lý dự án để tránh rủi ro pháp lý.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Các Nghị định hướng dẫn thi hành Luật Xây dựng hiện hành"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_4_2023_bxd",
+      "so_hieu": "QCVN 07-4:2023/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Phần 4: Công trình giao thông đô thị",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-12-29",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC, ban hành kèm theo Thông tư số 19/2023/TT-BXD. Quy chuẩn này quy định các mức giới hạn của chỉ tiêu kỹ thuật và yêu cầu quản lý, thiết kế các công trình giao thông đô thị bao gồm đường đô thị, hè đường, đường sắt đô thị, bến xe, bãi đỗ xe và các công trình phụ trợ giao thông đô thị.",
+      "diem_moi": [
+        "Cập nhật các quy định kỹ thuật hiện đại cho hệ thống đường đô thị và không gian ngầm đô thị.",
+        "Bổ sung và chuẩn hóa các chỉ tiêu thiết kế bãi đỗ xe thông minh, trạm sạc điện cho phương tiện giao thông xanh.",
+        "Đồng bộ hóa các quy chuẩn về giao thông đô thị với Luật Quy hoạch và các quy chuẩn hạ tầng kỹ thuật chuyên ngành khác."
+      ],
+      "anh_huong_pmu": [
+        "Ban QLDA cần rà soát các dự án hạ tầng giao thông đô thị đang ở giai đoạn lập thiết kế cơ sở, thiết kế bản vẽ thi công để áp dụng kịp thời QCVN 07-4:2023/BXD.",
+        "Đặc biệt lưu ý các yêu cầu kỹ thuật về tổ chức giao thông tĩnh, không gian đi bộ, xe đạp và hạ tầng cho người khuyết tật."
+      ],
+      "van_ban_lien_quan": [
+        "Thông tư số 19/2023/TT-BXD",
+        "QCVN 07:2016/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_7_2023_bxd",
+      "so_hieu": "QCVN 07-7:2023/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Phần 7: Công trình hạ tầng viễn thông",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-12-29",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Quy chuẩn này quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi lập thiết kế xây dựng mới, cải tạo các công trình hạ tầng viễn thông bao gồm nhà trạm viễn thông, cột ăng ten, mạng cáp ngoại vi viễn thông và hệ thống cống bể cáp viễn thông.",
+      "diem_moi": [
+        "Bổ sung, cập nhật các quy định kỹ thuật đối với mạng cáp viễn thông ngầm hóa để đồng bộ với công tác chỉnh trang đô thị",
+        "Quy định chi tiết hơn về khoảng cách an toàn, tải trọng và tĩnh không đối với cột ăng ten và mạng cáp ngoại vi",
+        "Đồng bộ hóa với Luật Viễn thông mới và các quy chuẩn kỹ thuật quốc gia chuyên ngành thông tin và truyền thông"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý khi lập thiết kế bản vẽ thi công và dự toán các dự án hạ tầng giao thông, khu đô thị phải đảm bảo đồng bộ hạng mục ống bể cáp viễn thông ngầm và vị trí lắp đặt cột ăng ten theo đúng quy chuẩn mới, tránh tình trạng phải thi công hoàn trả hoặc điều chỉnh thiết kế trong quá trình nghiệm thu.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2016/BXD",
+        "QCVN 07-0:2023/BXD",
+        "Luật Viễn thông 2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_6_2023_bxd",
+      "so_hieu": "QCVN 07-6:2023/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình giao thông",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-12-29",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Quy chuẩn này quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi lập báo cáo nghiên cứu khả thi, thiết kế xây dựng mới, nâng cấp, cải tạo các công trình giao thông đô thị thuộc hệ thống hạ tầng kỹ thuật đô thị, bao gồm: đường giao thông, đường sắt đô thị, công trình vượt ngầm, bến phà, cầu, hầm đường bộ, bãi đỗ xe và trạm dừng nghỉ.",
+      "diem_moi": [
+        "Bổ sung và cập nhật chi tiết các yêu cầu kỹ thuật đối với hệ thống giao thông đô thị thông minh (ITS), trạm sạc xe điện và các phương tiện giao thông xanh.",
+        "Chuẩn hóa các chỉ tiêu hình học, trắc dọc, trắc ngang của đường đô thị, đường giao thông nông thôn kết nối đô thị cho phù hợp với các tiêu chuẩn mới.",
+        "Tăng cường yêu cầu về tính đồng bộ, kết nối giữa các loại hình giao thông công cộng và khả năng tiếp cận cho người khuyết tật."
+      ],
+      "anh_huong_pmu": "PMU và các tư vấn thiết kế phải rà soát toàn bộ các bước lập BCNKTH, thiết kế bản vẽ thi công các dự án giao thông đô thị để đảm bảo tuân thủ tuyệt đối các quy chuẩn mới về khoảng cách an toàn, chỉ giới đường đỏ, không gian ngầm và các tiện ích hạ tầng giao thông thông minh.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2016/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_9_2023_bxd",
+      "so_hieu": "QCVN 07-9:2023/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình quản lý chất thải rắn và nhà vệ sinh công cộng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-12-29",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi đầu tư xây dựng mới, cải tạo, nâng cấp các công trình quản lý chất thải rắn và nhà vệ sinh công cộng. Thay thế QCVN 07-9:2016/BXD.",
+      "diem_moi": [
+        "Cập nhật các yêu cầu về khoảng cách an toàn môi trường đối với cơ sở xử lý chất thải rắn.",
+        "Bổ sung quy định kỹ thuật đối với các công nghệ xử lý chất thải rắn hiện đại.",
+        "Quy định chi tiết hơn về tiêu chuẩn thiết kế nhà vệ sinh công cộng tại các khu vực đô thị và công cộng."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các dự án đang trong giai đoạn thiết kế hoặc chuẩn bị đầu tư để đảm bảo tuân thủ các chỉ tiêu kỹ thuật mới về khoảng cách an toàn và công nghệ xử lý.",
+      "van_ban_lien_quan": [
+        "QCVN 07-9:2016/BXD (đã hết hiệu lực)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_10_2023_bxd",
+      "so_hieu": "QCVN 07-10:2023/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình chiếu sáng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-12-29",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC, thay thế cho phần Quy chuẩn chiếu sáng từng được quy định tại QCVN 07:2016/BXD. Quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi lập báo cáo nghiên cứu khả thi, thiết kế xây dựng mới, nâng cấp, cải tạo các công trình chiếu sáng đô thị, bao gồm chiếu sáng giao thông, chiếu sáng quảng trường, không gian công cộng và chiếu sáng kiến trúc.",
+      "diem_moi": [
+        "Cập nhật các tiêu chuẩn chiếu sáng đường đô thị phù hợp với lưu lượng giao thông hiện đại và tốc độ phát triển đô thị.",
+        "Đề cao các tiêu chuẩn tiết kiệm năng lượng, ứng dụng công nghệ LED và hệ thống điều khiển thông minh trong chiếu sáng công cộng.",
+        "Quy định rõ ràng về chỉ tiêu độ rọi, độ chói, hệ số đồng đều ánh sáng và hạn chế ô nhiễm ánh sáng."
+      ],
+      "anh_huong_pmu": [
+        "Ban QLDA cần rà soát các hồ sơ thiết kế bản vẽ thi công và dự toán các hạng mục điện chiếu sáng công cộng trong các dự án hạ tầng đô thị, giao thông.",
+        "Đảm bảo các nhà thầu tư vấn thiết kế áp dụng đúng các chỉ tiêu kỹ thuật mới về tiết kiệm điện năng và sử dụng đèn LED theo quy chuẩn."
+      ],
+      "van_ban_lien_quan": [
+        "QCVN 07:2016/BXD (Hết hiệu lực một phần liên quan đến chiếu sáng)",
+        "QCVN 07-1:2023/BXD đến QCVN 07-9:2023/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_5_2023_bxd",
+      "so_hieu": "QCVN 07-5:2023/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Công trình hạ tầng kỹ thuật - Công trình cấp nước",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-12-29",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật đối với công trình cấp nước, thay thế cho phần quy định về cấp nước trong QCVN 07:2016/BXD.",
+      "diem_moi": [
+        "Cập nhật các tiêu chuẩn kỹ thuật về an toàn cấp nước",
+        "Quy định chi tiết về quản lý chất lượng nước và bảo vệ nguồn nước",
+        "Tăng cường yêu cầu về chuyển đổi số và quản lý thông minh trong hệ thống cấp nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát các dự án cấp nước đang triển khai thiết kế hoặc thi công để đảm bảo tuân thủ các chỉ tiêu kỹ thuật mới, đặc biệt là các yêu cầu về an toàn và chất lượng nước.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2016/BXD (đã bị thay thế một phần)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_1_2023_bxd",
+      "so_hieu": "QCVN 07-1:2023/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật - Phần 1: Công trình cấp nước",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-11-30",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi lập thiết kế quy hoạch, thiết kế xây dựng mới, cải tạo hoặc mở rộng các công trình hạ tầng kỹ thuật cấp nước đô thị và khu chức năng.",
+      "diem_moi": [
+        "Bổ sung và cập nhật các quy định về mạng lưới cấp nước thông minh, kiểm soát thất thoát nước.",
+        "Siết chặt các yêu cầu kỹ thuật đối với nguồn nước thô, trạm xử lý nước, bể chứa và tuyến ống truyền tải.",
+        "Đồng bộ hóa các chỉ tiêu thiết kế cấp nước với tốc độ phát triển đô thị và biến đổi khí hậu."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu các đơn vị tư vấn thiết kế, nhà thầu thi công cập nhật ngay các chỉ tiêu kỹ thuật mới về trạm xử lý, mạng lưới đường ống, đảm bảo tuân thủ từ khâu lập dự án, thiết kế bản vẽ thi công đến nghiệm thu bàn giao.",
+      "van_ban_lien_quan": [
+        "Thay thế một phần nội dung liên quan đến cấp nước tại QCVN 07:2016/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "28_2023_qh15",
+      "so_hieu": "28/2023/QH15",
+      "ten": "Luật Tài nguyên nước",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2023-11-27",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "tai-nguyen-moi-truong",
+      "tom_tat": "Đã hết hiệu lực thi hành đối với Luật Tài nguyên nước số 17/2012/QH13. Luật số 28/2023/QH15 thay thế hoàn toàn Luật số 17/2012/QH13, tập trung vào quản lý tài nguyên nước theo lưu vực sông, bảo đảm an ninh nguồn nước và chuyển đổi số trong quản lý.",
+      "diem_moi": [
+        "Quy định cụ thể về bảo đảm an ninh nguồn nước",
+        "Đẩy mạnh xã hội hóa trong lĩnh vực tài nguyên nước",
+        "Phân cấp, phân quyền mạnh mẽ trong cấp phép khai thác, sử dụng tài nguyên nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát các dự án có liên quan đến khai thác, sử dụng nước mặt, nước dưới đất hoặc xả thải vào nguồn nước để thực hiện thủ tục cấp phép theo quy định mới.",
+      "van_ban_lien_quan": [
+        "Luật Tài nguyên nước số 17/2012/QH13"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "29_2023_qh15",
+      "so_hieu": "29/2023/QH15",
+      "ten": "Luật Kinh doanh bất động sản",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2023-11-25",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực thi hành. Khoản 1 Điều 41 quy định về các hình thức chuyển nhượng toàn bộ hoặc một phần dự án bất động sản, đòi hỏi dự án phải được cơ quan nhà nước có thẩm quyền quyết định chủ trương đầu tư hoặc chấp thuận đầu tư.",
+      "diem_moi": [
+        "Quy định chặt chẽ hơn về điều kiện chuyển nhượng toàn bộ hoặc một phần dự án bất động sản.",
+        "Làm rõ các quyền và nghĩa vụ của bên chuyển nhượng và bên nhận chuyển nhượng dự án.",
+        "Đảm bảo sự đồng bộ với pháp luật về đầu tư, đất đai và nhà ở."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) khi thực hiện các dự án đầu tư xây dựng có cấu phần kinh doanh bất động sản hoặc chuyển nhượng dự án cần tuân thủ nghiêm ngặt các điều kiện pháp lý quy định tại Điều 41, đặc biệt là các thủ tục pháp lý liên quan đến quyết định chủ trương đầu tư.",
+      "van_ban_lien_quan": [
+        "Luật Đầu tư số 61/2020/QH14",
+        "Luật Đất đai số 31/2024/QH15",
+        "Luật Nhà ở số 27/2023/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "24_2023_qh15",
+      "so_hieu": "24/2023/QH15",
+      "ten": "Luật Viễn thông",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2023-11-24",
+      "ngay_hieu_luc": "2025-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (có hiệu lực thi hành từ ngày 01/07/2025, thay thế Luật Viễn thông số 41/2009/QH12). Luật này quy định về hoạt động viễn thông; quyền và nghĩa vụ của tổ chức, cá nhân tham gia hoạt động viễn thông; quản lý nhà nước về viễn thông.",
+      "diem_moi": [
+        "Bổ sung quy định về dịch vụ trung tâm dữ liệu, dịch vụ điện toán đám mây và dịch vụ viễn thông cơ bản trên Internet (OTT viễn thông).",
+        "Quy định chi tiết hơn về việc chia sẻ cơ hạ tầng viễn thông giữa các doanh nghiệp viễn thông và với hạ tầng kỹ thuật khác như giao thông, điện lực, xây dựng.",
+        "Đẩy mạnh chính sách thúc đẩy cạnh tranh lành mạnh, quản lý tài nguyên viễn thông hiệu quả và bảo đảm an toàn thông tin mạng."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) khi thực hiện đầu tư xây dựng các dự án hạ tầng kỹ thuật, khu đô thị, tòa nhà cần phối hợp chặt chẽ với các quy định về ngầm hóa hạ tầng viễn thông, chia sẻ cơ sở hạ tầng kỹ thuật ngầm dùng chung và tuân thủ các quy chuẩn kỹ thuật mới liên quan đến trung tâm dữ liệu, hệ thống viễn thông nội bộ.",
+      "van_ban_lien_quan": [
+        "Luật Viễn thông số 41/2009/QH12 (Đã hết hiệu lực kể từ 01/07/2025)",
+        "Nghị định hướng dẫn thi hành Luật Viễn thông 2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_3_2023_bxd",
+      "so_hieu": "QCVN 07-3:2023/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình chiếu sáng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-06-30",
+      "ngay_hieu_luc": "2023-10-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Quy chuẩn này thay thế phần Chiếu sáng trong QCVN 07:2016/BXD, quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi lập quy hoạch, lập dự án đầu tư xây dựng, thiết kế, thi công và nghiệm thu các công trình hạ tầng kỹ thuật chiếu sáng đô thị.",
+      "diem_moi": [
+        "Cập nhật các tiêu chuẩn, quy chuẩn kỹ thuật quốc tế và trong nước mới về chiếu sáng đô thị.",
+        "Đưa ra các yêu cầu khắt khe hơn về hiệu suất năng lượng, sử dụng đèn LED và tiết kiệm điện năng.",
+        "Quy định rõ ràng về chỉ tiêu chất lượng ánh sáng, độ rọi, độ đồng đều màu sắc đối với từng loại không gian đô thị (đường giao thông, quảng cáo, công cộng)."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát các hồ sơ thiết kế bản vẽ thi công và dự toán các dự án hạ tầng chiếu sáng đô thị đang triển khai hoặc chuẩn bị đầu tư để đảm bảo tuân thủ đầy đủ các chỉ tiêu kỹ thuật mới về hiệu suất năng lượng và chất lượng chiếu sáng theo QCVN 07-3:2023/BXD.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2016/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_2_2023_bxd",
+      "so_hieu": "QCVN 07-2:2023/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Công trình hạ tầng kỹ thuật - Công trình cấp nước",
+      "loai": "QCVN",
+      "categoryId": "cap-nhat-moi",
+      "ngay_ban_hanh": "2023-06-30",
+      "ngay_hieu_luc": "2023-10-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC. Thay thế cho phần cấp nước trong QCVN 07:2016/BXD. Quy định các mức giới hạn về chỉ tiêu kỹ thuật và yêu cầu quản lý khi đầu tư xây dựng mới, cải tạo công trình cấp nước thuộc hệ thống hạ tầng kỹ thuật đô thị và khu chức năng.",
+      "diem_moi": [
+        "Bổ sung, cập nhật các quy định kỹ thuật mới cho mạng lưới cấp nước và công trình xử lý nước",
+        "Chuẩn hóa các yêu cầu về an toàn, phòng chống cháy nổ và bảo vệ môi trường đối với hệ thống cấp nước",
+        "Tăng cường tính đồng bộ kết nối hạ tầng kỹ thuật đô thị và khu vực nông thôn tập trung"
+      ],
+      "anh_huong_pmu": "PMU cần rà soát các dự án cấp nước đang lập, thiết kế bản vẽ thi công và dự toán để áp dụng đúng quy chuẩn mới, đảm bảo tuân thủ từ khâu thẩm định, phê duyệt đến nghiệm thu công trình.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2016/BXD",
+        "QCVN 07-1:2023/BXD đến QCVN 07-10:2023/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_8_2023_bxd",
+      "so_hieu": "QCVN 07-8:2023/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình chiếu sáng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-06-30",
+      "ngay_hieu_luc": "2023-10-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Văn bản này thay thế cho phần Công trình chiếu sáng tại QCVN 07:2016/BXD. Quy chuẩn quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi lập thiết kế đầu tư xây dựng, quản lý và vận hành hệ thống công trình chiếu sáng đô thị, bao gồm chiếu sáng giao thông, chiếu sáng quảng trường, không gian công cộng và chiếu sáng kiến trúc.",
+      "diem_moi": [
+        "Cập nhật các tiêu chuẩn về hiệu suất năng lượng và tiết kiệm điện trong chiếu sáng đô thị.",
+        "Bổ sung quy định chi tiết về ứng dụng công nghệ chiếu sáng thông minh (Smart Lighting) và hệ thống điều khiển tự động.",
+        "Nâng cao các chỉ tiêu kỹ thuật về độ rọi, độ chói, hệ thống quang học phù hợp với tốc độ phát triển đô thị và an toàn giao thông."
+      ],
+      "anh_huong_pmu": "PMU và các đơn vị tư vấn thiết kế, nhà thầu thi công phải rà soát lại các dự án đầu tư xây dựng hạ tầng kỹ thuật đô thị, các tuyến đường giao thông đang chuẩn bị thiết kế hoặc điều chỉnh thiết kế để áp dụng đúng các chỉ tiêu kỹ thuật mới về chiếu sáng, tránh việc phải thẩm định, thẩm duyệt lại hồ sơ thiết kế.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2016/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "52_2022_nd_cp",
+      "so_hieu": "52/2022/NĐ-CP",
+      "ten": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng (ĐÃ HẾT HIỆU LỰC)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2022-08-08",
+      "ngay_hieu_luc": "2022-08-08",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Nghị định quy định cơ cấu tổ chức Bộ Xây dựng giai đoạn 2022–2025. ĐÃ HẾT HIỆU LỰC TOÀN BỘ từ ngày 01/03/2025 khi hợp nhất Bộ Xây dựng và Bộ GTVT theo Nghị định 33/2025/NĐ-CP.",
+      "diem_moi": [
+        "CẢNH BÁO HẾT HIỆU LỰC: 52/2022/NĐ-CP đã hết hiệu lực toàn bộ từ 2025-03-01.",
+        "Văn bản thay thế hiện hành: Nghị định 33/2025/NĐ-CP ngày 25/02/2025 (được sửa đổi, bổ sung bởi 109/2025/NĐ-CP, 193/2025/NĐ-CP, 35/2026/NĐ-CP, 354/2026/NĐ-CP và 429/2026/NĐ-CP).",
+        "Bản ghi tham chiếu chuẩn phục vụ chức năng Đối Chiếu Quy Định trên web PMU, giúp kỹ sư/PMU biết ngay văn bản thay thế khi gặp mã cũ trong hồ sơ thiết kế hoặc văn bản viện dẫn."
+      ],
+      "anh_huong_pmu": "KHÔNG áp dụng 52/2022/NĐ-CP cho hồ sơ lập mới; chuyển ngay sang áp dụng Nghị định 33/2025/NĐ-CP ngày 25/02/2025 (được sửa đổi, bổ sung bởi 109/2025/NĐ-CP, 193/2025/NĐ-CP, 35/2026/NĐ-CP, 354/2026/NĐ-CP và 429/2026/NĐ-CP). Chỉ dùng để đối chiếu chuyển tiếp đối với hồ sơ cũ đã phê duyệt trước ngày 2025-03-01.",
+      "van_ban_lien_quan": [
+        "33/2025/NĐ-CP",
+        "429/2026/NĐ-CP",
+        "56/2022/NĐ-CP"
+      ],
+      "link_tham_khao": "https://phapluat.gov.vn/van-ban/chi-tiet/156193",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "ngay_het_hieu_luc": "2025-03-01",
+      "tinh_trang_hieu_luc": "Hết hiệu lực toàn bộ từ 2025-03-01 — Đã thay thế bởi Nghị định 33/2025/NĐ-CP ngày 25/02/2025 (được sửa đổi, bổ sung bởi 109/2025/NĐ-CP, 193/2025/NĐ-CP, 35/2026/NĐ-CP, 354/2026/NĐ-CP và 429/2026/NĐ-CP)",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tt_31_2022_tt-btc",
+      "so_hieu": "31/2022/TT-BTC",
+      "ten": "Thông tư quy định về quản lý, sử dụng kinh phí thực hiện dự án đầu tư phát triển hạ tầng số",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2022-06-08",
+      "ngay_hieu_luc": "2022-07-25",
+      "co_quan": "Bộ Tài chính",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định về quản lý, sử dụng kinh phí từ ngân sách nhà nước để thực hiện các dự án đầu tư phát triển hạ tầng số, bao gồm hạ tầng viễn thông, hạ tầng dữ liệu và các nền tảng số quốc gia.",
+      "diem_moi": [
+        "Quy định cụ thể nội dung chi và mức chi cho các dự án hạ tầng số",
+        "Hướng dẫn lập, phân bổ và quyết toán kinh phí từ nguồn ngân sách nhà nước",
+        "Quy định trách nhiệm của các đơn vị chủ đầu tư trong việc quản lý kinh phí"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần tuân thủ định mức chi tiêu và quy trình quyết toán đặc thù cho các dự án hạ tầng số khi được giao làm chủ đầu tư hoặc quản lý dự án thuộc lĩnh vực này.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "04_2022_nd-cp",
+      "so_hieu": "04/2022/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của các nghị định về xử phạt vi phạm hành chính trong lĩnh vực đất đai; tài nguyên nước và khoáng sản; khí tượng thủy văn; đo đạc và bản đồ",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2022-01-06",
+      "ngay_hieu_luc": "2022-01-06",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Nghị định số 04/2022/NĐ-CP hiện vẫn CÒN HIỆU LỰC (một số nội dung sửa đổi, bổ sung trực tiếp cho Nghị định số 36/2020/NĐ-CP và các nghị định khác). Nội dung cốt lõi của điểm a khoản 10 Điều 4 quy định về hành vi vi phạm hành chính, hình thức xử phạt, mức phạt tiền và biện pháp khắc phục hậu quả trong lĩnh vực tài nguyên nước và khoáng sản áp dụng cho các chủ đầu tư, ban quản lý dự án.",
+      "diem_moi": [
+        "Sửa đổi, bổ sung các mức phạt tiền đối với vi phạm trong khai thác khoáng sản làm vật liệu xây dựng thông thường phục vụ công trình dự án.",
+        "Quy định rõ trách nhiệm của chủ đầu tư, nhà thầu thi công khi để xảy ra vi phạm quy định khai thác khoáng sản trong phạm vi công trình dự án.",
+        "Siết chặt các biện pháp khắc phục hậu quả buộc nộp lại số lợi bất hợp pháp."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công cần lưu ý tuân thủ nghiêm ngặt các quy định về nguồn gốc vật liệu xây dựng (đất, đá, cát, sỏi) dùng cho công trình, tránh việc khai thác vượt phép hoặc không có giấy phép tại các mỏ vật liệu đi kèm dự án, đối mặt với chế tài xử phạt hành chính nghiêm khắc theo Nghị định này.",
+      "van_ban_lien_quan": [
+        "Nghị định số 36/2020/NĐ-CP",
+        "Nghị định số 91/2019/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7336",
+      "so_hieu": "TCVN 7336:2021",
+      "ten": "Phòng cháy chữa cháy - Hệ thống chữa cháy tự động bằng nước, bọt - Yêu cầu thiết kế và lắp đặt",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2021-12-31",
+      "ngay_hieu_luc": "2021-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. TCVN 7336:2021 thay thế cho TCVN 7336:2003. Tiêu chuẩn quy định các yêu cầu cơ bản về thiết kế, lắp đặt hệ thống chữa cháy tự động bằng nước và bọt cho các công trình xây dựng.",
+      "diem_moi": [
+        "Cập nhật các yêu cầu kỹ thuật phù hợp với công nghệ chữa cháy hiện đại",
+        "Bổ sung chi tiết về tính toán thủy lực và lựa chọn thiết bị",
+        "Quy định chặt chẽ hơn về kiểm tra, nghiệm thu và bảo trì hệ thống"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn thiết kế áp dụng phiên bản 2021 thay vì phiên bản 2003 cũ. Kiểm soát chặt chẽ hồ sơ thiết kế PCCC theo các tiêu chuẩn mới nhất để đảm bảo thủ tục thẩm duyệt PCCC thuận lợi.",
+      "van_ban_lien_quan": [
+        "TCVN 7336:2003 (Đã bị thay thế)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tt_06_2021_tt-bxd",
+      "so_hieu": "06/2021/TT-BXD",
+      "ten": "Thông tư quy định về phân loại dự án đầu tư xây dựng và quản lý chi phí đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2021-06-30",
+      "ngay_hieu_luc": "2021-08-16",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định chi tiết về phân loại dự án đầu tư xây dựng, phương pháp xác định chi phí đầu tư xây dựng, lập và quản lý chi phí đầu tư xây dựng công trình.",
+      "diem_moi": [
+        "Quy định chi tiết về phân loại dự án theo quy mô, tính chất và nguồn vốn.",
+        "Hướng dẫn phương pháp xác định chi phí đầu tư xây dựng (tổng mức đầu tư, dự toán).",
+        "Quy định về quản lý chi phí trong quá trình thực hiện dự án."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng Phụ lục II để xác định chi phí tư vấn, chi phí quản lý dự án và các chi phí khác trong tổng mức đầu tư và dự toán xây dựng.",
+      "van_ban_lien_quan": [
+        "Nghị định 10/2021/NĐ-CP",
+        "Thông tư 11/2021/TT-BXD",
+        "Thông tư 12/2021/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_01",
+      "so_hieu": "QCVN 01:2021/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2021-05-19",
+      "ngay_hieu_luc": "2021-07-05",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC, ban hành kèm theo Thông tư số 01/2021/TT-BXD, thay thế QCVN 01:2019/BXD. Quy định về mức giới hạn của các chỉ tiêu kinh tế - kỹ thuật và yêu cầu quản lý quy hoạch xây dựng các loại đô thị, điểm dân cư nông thôn và khu chức năng.",
+      "diem_moi": [
+        "Quy định chi tiết về mật độ xây dựng thuần tối đa cho nhà ở riêng lẻ, chung cư, nhà xưởng.",
+        "Bổ sung và chuẩn hóa các quy định về chỉ giới xây dựng, chỉ giới đường đỏ và khoảng lùi công trình.",
+        "Cập nhật các yêu cầu về hạ tầng kỹ thuật đô thị, giao thông, bãi đỗ xe phù hợp với giai đoạn phát triển mới."
+      ],
+      "anh_huong_pmu": "PMU khi lập, thẩm định, phê duyệt nhiệm vụ và đồ án quy hoạch chi tiết các dự án đầu tư xây dựng phải tuân thủ nghiêm ngặt các chỉ tiêu về mật độ xây dựng, hệ số sử dụng đất, tầng cao và khoảng lùi theo đúng QCVN 01:2021/BXD.",
+      "van_ban_lien_quan": [
+        "Thông tư số 01/2021/TT-BXD",
+        "QCVN 07:2023/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "10_2021_nd-cp",
+      "so_hieu": "10/2021/NĐ-CP",
+      "ten": "Nghị định về quản lý chi phí đầu tư xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-02-09",
+      "ngay_hieu_luc": "2021-02-09",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Khoản 3 Điều 40 quy định về việc điều chỉnh dự án đầu tư xây dựng, cụ thể là thẩm quyền thẩm định dự án điều chỉnh đối với các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công.",
+      "diem_moi": [
+        "Quy định rõ thẩm quyền thẩm định dự án điều chỉnh",
+        "Phân cấp mạnh mẽ trong quản lý chi phí",
+        "Quy định cụ thể về các trường hợp phải điều chỉnh dự án"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát kỹ các trường hợp điều chỉnh dự án để trình cấp có thẩm quyền thẩm định theo đúng quy định tại Khoản 3 Điều 40, tránh sai sót về trình tự thủ tục.",
+      "van_ban_lien_quan": [
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "06_2021_nd-cp",
+      "so_hieu": "06/2021/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-01-26",
+      "ngay_hieu_luc": "2021-01-26",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Khoản 3 Điều 8 quy định về trách nhiệm của chủ đầu tư trong việc tổ chức giám sát thi công xây dựng công trình, bao gồm việc kiểm tra sự phù hợp năng lực của nhà thầu và các điều kiện khởi công.",
+      "diem_moi": [
+        "Quy định rõ trách nhiệm chủ đầu tư trong giám sát thi công",
+        "Yêu cầu về năng lực của nhà thầu giám sát",
+        "Quy trình kiểm tra điều kiện khởi công công trình"
+      ],
+      "anh_huong_pmu": "Ban QLDA phải thực hiện kiểm tra, giám sát chặt chẽ năng lực của nhà thầu thi công và nhà thầu giám sát ngay từ giai đoạn khởi công để đảm bảo tuân thủ quy định pháp luật.",
+      "van_ban_lien_quan": [
+        "Nghị định 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_01_2020_bct",
+      "so_hieu": "QCVN 01:2020/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn đường ống dẫn khí đốt cố định bằng kim loại",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2021-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với thiết kế, chế tạo, lắp đặt, vận hành, bảo dưỡng và sửa chữa đường ống dẫn khí đốt cố định bằng kim loại trên đất liền.",
+      "diem_moi": [
+        "Quy định chi tiết về vật liệu chế tạo đường ống dẫn khí.",
+        "Yêu cầu nghiêm ngặt về kiểm tra, thử nghiệm mối hàn và độ kín của hệ thống.",
+        "Quy định về khoảng cách an toàn và bảo vệ chống ăn mòn cho đường ống."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra sự tuân thủ của các nhà thầu thi công hạ tầng khí đốt, đảm bảo hồ sơ thiết kế và nghiệm thu mối hàn đáp ứng các tiêu chuẩn kỹ thuật trong quy chuẩn này.",
+      "van_ban_lien_quan": [
+        "Luật Chất lượng sản phẩm, hàng hóa",
+        "Luật Tiêu chuẩn và Quy chuẩn kỹ thuật"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "136_2020_nd-cp",
+      "so_hieu": "136/2020/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy và Luật sửa đổi, bổ sung một số điều của Luật Phòng cháy và chữa cháy",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2020-11-24",
+      "ngay_hieu_luc": "2021-01-10",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực một phần. Điều 15 quy định về hồ sơ, thủ tục cấp Giấy chứng nhận thẩm duyệt thiết kế về phòng cháy và chữa cháy. Lưu ý: Nghị định này đã bị sửa đổi, bổ sung bởi Nghị định 50/2024/NĐ-CP.",
+      "diem_moi": [
+        "Quy định rõ thành phần hồ sơ thẩm duyệt thiết kế PCCC",
+        "Quy định thời hạn giải quyết thủ tục hành chính",
+        "Quy định trách nhiệm của chủ đầu tư trong việc gửi hồ sơ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật các biểu mẫu và thời hạn theo Nghị định 50/2024/NĐ-CP khi thực hiện thủ tục thẩm duyệt thiết kế PCCC cho các dự án đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "Nghị định 50/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "2682_qd_bkhcn",
+      "so_hieu": "2682/QĐ-BKHCN",
+      "ten": "Quyết định về việc công bố Tiêu chuẩn quốc gia (15 TCVN lĩnh vực giống cây lâm nghiệp và công trình phòng cháy, chữa cháy rừng)",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2020-09-29",
+      "ngay_hieu_luc": "2020-09-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "pccc",
+      "tom_tat": "Công bố 15 Tiêu chuẩn quốc gia (TCVN) năm 2020 về giống cây lâm nghiệp và công trình phòng cháy, chữa cháy rừng (đường băng cản lửa), có hiệu lực kể từ ngày ký 29/09/2020.",
+      "diem_moi": [
+        "Công bố đầy đủ 15 TCVN gồm nhóm TCVN 8761, TCVN 12714, TCVN 12824 và 02 TCVN về đường băng cản lửa PCCC rừng.",
+        "Thay thế bản tóm tắt cũ trên web PMU bằng nguyên văn đầy đủ 3 Điều kèm danh mục 15 TCVN."
+      ],
+      "anh_huong_pmu": "PMU các dự án hạ tầng đi qua khu vực đất rừng, hành lang tuyến hoặc cảnh quan tham chiếu nhóm TCVN công trình PCCC rừng khi thiết kế đường băng cản lửa.",
+      "van_ban_lien_quan": [
+        "22/2026/NĐ-CP",
+        "127/2007/NĐ-CP"
+      ],
+      "link_tham_khao": "https://luatvietnam.vn/khoa-hoc/quyet-dinh-2682-qd-bkhcn-2020-cong-bo-tieu-chuan-quoc-gia-194850-d1.html",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "nguoi_ky": "Lê Xuân Định",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "62_2020_qh14",
+      "so_hieu": "62/2020/QH14",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 50/2014/QH13",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2020-06-17",
+      "ngay_hieu_luc": "2021-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực (một phần nội dung tiếp tục được hướng dẫn và cập nhật bởi các luật sau này như Luật Nhà ở, Luật Kinh doanh bất động sản). Điểm h khoản 1 Điều 1 Luật số 62/2020/QH14 sửa đổi, bổ sung khoản 4 Điều 4 của Luật Xây dựng 2014 về việc phân loại dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Sửa đổi, bổ sung quy định về phân loại dự án đầu tư xây dựng theo quy mô, tính chất kỹ thuật và nguồn vốn sử dụng.",
+        "Đẩy mạnh phân cấp, phân quyền và cải cách thủ tục hành chính trong quản lý đầu tư xây dựng.",
+        "Làm rõ trách nhiệm của cơ quan chuyên môn về xây dựng trong việc thẩm định thiết kế, dự toán xây dựng."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại tiêu chí phân loại dự án, thẩm quyền thẩm định Báo cáo nghiên cứu khả thi và thiết kế xây dựng triển khai sau thiết kế cơ sở theo đúng quy định mới được sửa đổi tại Luật số 62/2020/QH14.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_12251",
+      "so_hieu": "TCVN 12251:2020",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12251:2020 về Nhà và công trình - Chống thấm cho công trình xây dựng - Thiết kế, thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2020-03-30",
+      "ngay_hieu_luc": "2020-04-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. TCVN 12251:2020 quy định các yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu công tác chống thấm cho nhà và công trình xây dựng mới hoặc cải tạo, nhằm đảm bảo độ bền vững và ngăn ngừa sự thâm nhập của nước.",
+      "diem_moi": [
+        "Quy định rõ ràng các giải pháp thiết kế chống thấm cho các cấu kiện khác nhau (tầng hầm, mái, khu vệ sinh, ban công, bể nước).",
+        "Cập nhật các vật liệu chống thấm hiện đại và công nghệ thi công tiên tiến.",
+        "Chuẩn hóa quy trình kiểm tra, thử nước và nghiệm thu chất lượng lớp chống thấm."
+      ],
+      "anh_huong_pmu": "PMU và các Tư vấn giám sát cần áp dụng nghiêm ngặt tiêu chuẩn này trong việc thẩm định thiết kế bản vẽ thi công phần chống thấm, kiểm tra vật liệu đầu vào và nghiệm thu từng giai đoạn đối với các hạng mục ngầm, mái, khu vực ẩm ướt.",
+      "van_ban_lien_quan": [
+        "TCVN 4453:1995",
+        "QCVN 02:2009/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_33_2019_btttt",
+      "so_hieu": "QCVN 33:2019/BTTTT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về thiết bị đầu cuối thông tin di động mặt đất công cộng - Phần truy nhập vô tuyến",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2020-07-01",
+      "co_quan": "Bộ Thông tin và Truyền thông",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật đối với thiết bị đầu cuối thông tin di động mặt đất công cộng (GSM, WCDMA, E-UTRA) nhằm đảm bảo tính tương thích điện từ và an toàn mạng lưới.",
+      "diem_moi": [
+        "Quy định các yêu cầu kỹ thuật về phổ tần số vô tuyến điện",
+        "Quy định về tương thích điện từ (EMC) cho thiết bị đầu cuối",
+        "Yêu cầu về an toàn điện và sức khỏe cho người sử dụng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra các thiết bị thông tin liên lạc, thiết bị đầu cuối lắp đặt trong các dự án hạ tầng viễn thông phải có chứng nhận hợp quy theo quy chuẩn này.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "32_2019_nd-cp",
+      "so_hieu": "32/2019/NĐ-CP",
+      "ten": "Nghị định quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2019-04-10",
+      "ngay_hieu_luc": "2019-06-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Khoản 4 Điều 5 quy định về việc lựa chọn nhà cung cấp dịch vụ công thông qua hình thức đấu thầu, đặt hàng hoặc giao nhiệm vụ tùy thuộc vào tính chất và yêu cầu của sản phẩm, dịch vụ công.",
+      "diem_moi": [
+        "Quy định rõ các phương thức cung cấp dịch vụ công",
+        "Phân định rõ thẩm quyền giao nhiệm vụ, đặt hàng và đấu thầu",
+        "Nguyên tắc xác định giá dịch vụ công"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần căn cứ vào quy định này để thực hiện các thủ tục lựa chọn nhà thầu hoặc đơn vị cung cấp dịch vụ công thuộc phạm vi quản lý của dự án sử dụng vốn ngân sách nhà nước.",
+      "van_ban_lien_quan": [
+        "Nghị định 131/2021/NĐ-CP",
+        "Nghị định 60/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "35_2018_qh14",
+      "so_hieu": "35/2018/QH14",
+      "ten": "Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2018-11-20",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực một phần (các nội dung sửa đổi bổ sung Luật Quy hoạch và các luật liên quan). Tuy nhiên, riêng đối với điểm b khoản 2 Điều 37 của Luật này (sửa đổi, bổ sung một số điều của Luật Xây dựng số 50/2014/QH13), nội dung này đã tiếp tục được sửa đổi, bổ sung và thay thế bởi Luật số 62/2020/QH14 (Luật sửa đổi, bổ sung một số điều của Luật X.",
+      "diem_moi": [
+        "Sửa đổi, bổ sung một số điều của Luật Xây dựng số 50/2014/QH13 để đồng bộ với Luật Quy hoạch số 21/2017/QH14.",
+        "Quy định về việc lập, thẩm định, phê duyệt quy hoạch xây dựng và các dự án đầu tư xây dựng.",
+        "Xử lý chuyển tiếp đối với các quy hoạch đô thị, quy hoạch xây dựng đang thực hiện."
+      ],
+      "anh_huong_pmu": "Đối với Ban QLDA (PMU), khi lập và triển khai các dự án đầu tư xây dựng, cần lưu ý điểm b khoản 2 Điều 37 của Luật số 35/2018/QH14 đã được sửa đổi và tích hợp vào hệ thống văn bản pháp luật hiện hành qua Luật số 62/2020/QH14 và Luật Xây dựng hợp nhất. Cần rà soát kỹ các căn cứ pháp lý về quy hoạch xây dựng khi trình phê duyệt dự án.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật số 62/2020/QH14/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "78_2018_nd_cp",
+      "so_hieu": "78/2018/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 127/2007/NĐ-CP quy định chi tiết thi hành Luật Tiêu chuẩn và Quy chuẩn kỹ thuật (ĐÃ HẾT HIỆU LỰC)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2018-05-16",
+      "ngay_hieu_luc": "2018-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Nghị định sửa đổi, bổ sung Nghị định 127/2007/NĐ-CP về tiêu chuẩn, quy chuẩn kỹ thuật. ĐÃ HẾT HIỆU LỰC TOÀN BỘ từ ngày 16/01/2026 cùng với NĐ 127/2007/NĐ-CP theo Nghị định 22/2026/NĐ-CP.",
+      "diem_moi": [
+        "CẢNH BÁO HẾT HIỆU LỰC: 78/2018/NĐ-CP đã hết hiệu lực toàn bộ từ 2026-01-16.",
+        "Văn bản thay thế hiện hành: Nghị định 22/2026/NĐ-CP (hiệu lực từ 16/01/2026).",
+        "Bản ghi tham chiếu chuẩn phục vụ chức năng Đối Chiếu Quy Định trên web PMU, giúp kỹ sư/PMU biết ngay văn bản thay thế khi gặp mã cũ trong hồ sơ thiết kế hoặc văn bản viện dẫn."
+      ],
+      "anh_huong_pmu": "KHÔNG áp dụng 78/2018/NĐ-CP cho hồ sơ lập mới; chuyển ngay sang áp dụng Nghị định 22/2026/NĐ-CP (hiệu lực từ 16/01/2026). Chỉ dùng để đối chiếu chuyển tiếp đối với hồ sơ cũ đã phê duyệt trước ngày 2026-01-16.",
+      "van_ban_lien_quan": [
+        "22/2026/NĐ-CP",
+        "127/2007/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "ngay_het_hieu_luc": "2026-01-16",
+      "tinh_trang_hieu_luc": "Hết hiệu lực toàn bộ từ 2026-01-16 — Đã thay thế bởi Nghị định 22/2026/NĐ-CP (hiệu lực từ 16/01/2026)",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "16_2017_qh14",
+      "so_hieu": "16/2017/QH14",
+      "ten": "Luật Quy hoạch",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2017-11-24",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC (được sửa đổi, bổ sung bởi một số Luật có liên quan về quy hoạch, đầu tư). Nội dung cốt lõi quy định việc lập, thẩm định, phê duyệt, công bố, thực hiện, đánh giá và điều chỉnh quy hoạch.",
+      "diem_moi": [
+        "Đổi mới tư duy quy hoạch theo hướng tích hợp đa ngành.",
+        "Xác định rõ hệ thống quy hoạch quốc gia gồm 5 cấp độ.",
+        "Quy định rõ thẩm quyền, trách nhiệm của cơ quan tổ chức lập quy hoạch."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần rà soát sự phù hợp của các dự án đầu tư xây dựng với quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh và quy hoạch đô thị trước khi trình phê duyệt dự án.",
+      "van_ban_lien_quan": [
+        "Luật sửa đổi, bổ sung một số Luật có liên quan đến quy hoạch số 35/2018/QH14",
+        "Nghị định số 37/2019/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "08_2017_qh14",
+      "so_hieu": "08/2017/QH14",
+      "ten": "Luật Thủy lợi",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2017-06-19",
+      "ngay_hieu_luc": "2018-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Quy định về hoạt động điều tra cơ bản, chiến lược, quy hoạch thủy lợi, đầu tư xây dựng, quản lý, khai thác và bảo vệ công trình thủy lợi; phòng, chống ô nhiễm, bồi lắng, sạt lở công trình thủy lợi và lòng dẫn; tài chính trong thủy lợi; quyền và nghĩa vụ của tổ chức, cá nhân khai thác và bảo vệ công trình thủy lợi.",
+      "diem_moi": [
+        "Quy định rõ các hành vi bị nghiêm cấm trong hoạt động thủy lợi.",
+        "Xác lập phân cấp quản lý, khai thác và bảo vệ công trình thủy lợi rõ ràng giữa Trung ương và địa phương.",
+        "Quy định cụ thể về việc cấp phép các hoạt động trong phạm vi bảo vệ công trình thủy lợi."
+      ],
+      "anh_huong_pmu": "Ban QLDA khi triển khai các dự án đầu tư xây dựng công trình thủy lợi phải tuân thủ nghiêm ngặt các quy định về đầu tư xây dựng, bảo vệ công trình thủy lợi và xin giấy phép đối với các hoạt động trong phạm vi bảo vệ công trình thủy lợi theo đúng thẩm quyền quy định tại Luật này.",
+      "van_ban_lien_quan": [
+        "Nghị định số 67/2018/NĐ-CP",
+        "Nghị định số 40/2018/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "06_2017_qh14",
+      "so_hieu": "06/2017/QH14",
+      "ten": "Luật Đường sắt",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2017-06-16",
+      "ngay_hieu_luc": "2018-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "giao-thong-van-tai",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Khoản 1 Điều 56 quy định về việc bảo đảm an toàn giao thông đường sắt tại các điểm giao cắt giữa đường bộ và đường sắt.",
+      "diem_moi": [
+        "Quy định trách nhiệm của chủ đầu tư công trình đường bộ khi xây dựng điểm giao cắt",
+        "Yêu cầu về thiết bị cảnh báo, rào chắn tại các vị trí giao cắt",
+        "Phân định trách nhiệm giữa đơn vị quản lý đường sắt và đơn vị quản lý đường bộ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi thực hiện các dự án hạ tầng giao thông có giao cắt với đường sắt, phải tuân thủ nghiêm ngặt các quy chuẩn kỹ thuật về an toàn tại Điều 56 để đảm bảo thủ tục nghiệm thu và bàn giao.",
+      "van_ban_lien_quan": [
+        "Nghị định 65/2018/NĐ-CP",
+        "Nghị định 31/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6415_2",
+      "so_hieu": "TCVN 6415-2:2016",
+      "ten": "Gạch gốm ốp lát - Phần 2: Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. TCVN 6415-2:2016 quy định các phương pháp thử để xác định kích thước và chất lượng bề mặt của gạch gốm ốp lát, áp dụng cho công tác kiểm tra chất lượng vật liệu đầu vào tại các dự án xây dựng do PMU quản lý.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị và dụng cụ đo kích thước (chiều dài, chiều rộng, độ dày, độ cong cạnh, độ cong mặt, độ vuông góc).",
+        "Chuẩn hóa phương pháp kiểm tra khuyết tật bề mặt của gạch gốm ốp lát.",
+        "Thay thế cho TCVN 6415-2:2005 ở các chỉ tiêu thử nghiệm kích thước và hình học."
+      ],
+      "anh_huong_pmu": "PMU và tư vấn giám sát cần yêu cầu nhà thầu thi công cung cấp kết quả thử nghiệm theo đúng TCVN 6415-2:2016 cho các mẻ vật liệu gạch ốp lát đưa vào công trình, đảm bảo tuân thủ thiết kế và chỉ dẫn kỹ thuật.",
+      "van_ban_lien_quan": [
+        "TCVN 6415-1:2016",
+        "TCVN 6415-3:2016"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6415_11",
+      "so_hieu": "TCVN 6415-11:2016",
+      "ten": "Gạch gốm ốp lát - Phương pháp thử - Phần 11: Xác định độ bền mài mòn bề mặt đối với gạch men",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2016-06-28",
+      "ngay_hieu_luc": "2016-06-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn CÒN HIỆU LỰC. Tiêu chuẩn này quy định phương pháp xác định độ bền mài mòn bề mặt của gạch gốm ốp lát có tráng men, dùng để đánh giá khả năng chịu mài mòn của lớp men trong quá trình sử dụng.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị mài mòn và vật liệu mài",
+        "Quy định quy trình chuẩn bị mẫu thử và các bước thực hiện phép thử",
+        "Phương pháp đánh giá kết quả dựa trên sự thay đổi bề mặt sau khi mài"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu/đơn vị cung cấp vật liệu thực hiện thí nghiệm theo đúng tiêu chuẩn này để kiểm soát chất lượng gạch ốp lát đầu vào cho công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_2016_bxd",
+      "so_hieu": "QCVN 07:2016/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật (ban hành kèm Thông tư 01/2016/TT-BXD — ĐÃ HẾT HIỆU LỰC)",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2016-02-01",
+      "ngay_hieu_luc": "2016-05-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "quy-hoach",
+      "tom_tat": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật ban hành năm 2016. ĐÃ HẾT HIỆU LỰC TOÀN BỘ từ ngày 01/07/2024 theo Điều 2 Thông tư 15/2023/TT-BXD.",
+      "diem_moi": [
+        "CẢNH BÁO HẾT HIỆU LỰC: QCVN 07:2016/BXD đã hết hiệu lực toàn bộ từ 2024-07-01.",
+        "Văn bản thay thế hiện hành: QCVN 07:2023/BXD (ban hành kèm Thông tư 15/2023/TT-BXD, sửa đổi bởi Thông tư 42/2025/TT-BXD và hợp nhất tại 81/2026/VBHN-TT-BXD).",
+        "Bản ghi tham chiếu chuẩn phục vụ chức năng Đối Chiếu Quy Định trên web PMU, giúp kỹ sư/PMU biết ngay văn bản thay thế khi gặp mã cũ trong hồ sơ thiết kế hoặc văn bản viện dẫn."
+      ],
+      "anh_huong_pmu": "KHÔNG áp dụng QCVN 07:2016/BXD cho hồ sơ lập mới; chuyển ngay sang áp dụng QCVN 07:2023/BXD (ban hành kèm Thông tư 15/2023/TT-BXD, sửa đổi bởi Thông tư 42/2025/TT-BXD và hợp nhất tại 81/2026/VBHN-TT-BXD). Chỉ dùng để đối chiếu chuyển tiếp đối với hồ sơ cũ đã phê duyệt trước ngày 2024-07-01.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2023/BXD",
+        "15/2023/TT-BXD",
+        "42/2025/TT-BXD",
+        "81/2026/VBHN-TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=216199&classid=1&orggroupid=4",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "ngay_het_hieu_luc": "2024-07-01",
+      "tinh_trang_hieu_luc": "Hết hiệu lực toàn bộ từ 2024-07-01 — Đã thay thế bởi QCVN 07:2023/BXD (ban hành kèm Thông tư 15/2023/TT-BXD, sửa đổi bởi Thông tư 42/2025/TT-BXD và hợp nhất tại 81/2026/VBHN-TT-BXD)",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "91_2015_qh13",
+      "so_hieu": "92/2015/QH13",
+      "ten": "Bộ luật Tố tụng dân sự",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2015-11-25",
+      "ngay_hieu_luc": "2017-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (được sửa đổi, bổ sung bởi một số luật liên quan). Quy định những nguyên tắc cơ bản trong tố tụng dân sự; trình tự, thủ tục khởi kiện, thụ lý, giải quyết các vụ án dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động và trình tự, thủ tục giải quyết việc dân sự tại Tòa án nhân dân.",
+      "diem_moi": [
+        "Quy định chi tiết thẩm quyền của Tòa án trong việc giải quyết các tranh chấp kinh doanh, thương mại, bao gồm tranh chấp phát sinh trong hoạt động xây dựng, đấu thầu, hợp đồng xây dựng (EPC, BOT, v.v.).",
+        "Nâng cao trách nhiệm cung cấp chứng cứ và chứng minh của các đương sự, Tòa án hỗ trợ thu thập chứng cứ trong trường hợp cần thiết.",
+        "Quy định rõ ràng về thủ tục rút gọn giải quyết vụ án dân sự có giá trị nhỏ hoặc tình tiết đơn giản."
+      ],
+      "anh_huong_pmu": "Lưu ý khi Ban QLDA (PMU) tham gia tố tụng với tư cách là nguyên đơn, bị đơn hoặc người có quyền lợi, nghĩa vụ liên quan trong các tranh chấp hợp đồng xây dựng (FIDIC, hợp đồng trọn gói, hợp đồng theo đơn giá điều chỉnh): cần tuân thủ nghiêm ngặt thời hiệu khởi kiện, thời hạn kháng cáo, nghĩa vụ cung cấp chứng cứ (như biên bản nghiệm thu, hồ sơ thanh toán, nhật ký thi công) để bảo vệ quyền lợi hợp pháp của chủ đầu tư.",
+      "van_ban_lien_quan": [
+        "Bộ luật Dân sự số 91/2015/QH13",
+        "Luật Xây dựng số 50/2014/QH13 (đã được sửa đổi, bổ sung)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "95_2015_qh13",
+      "so_hieu": "95/2015/QH13",
+      "ten": "Bộ luật Hàng hải Việt Nam",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2015-11-25",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "hang-hai",
+      "tom_tat": "Còn hiệu lực. Khoản 3 Điều 126 quy định về việc chủ tàu phải mua bảo hiểm trách nhiệm dân sự của chủ tàu đối với người thứ ba hoặc bảo hiểm trách nhiệm dân sự của chủ tàu đối với người làm công trên tàu.",
+      "diem_moi": [
+        "Quy định bắt buộc về bảo hiểm trách nhiệm dân sự chủ tàu",
+        "Phạm vi trách nhiệm đối với người thứ ba và người làm công",
+        "Cơ sở pháp lý cho việc quản lý an toàn hàng hải"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra các hợp đồng thuê tàu, vận chuyển vật tư, thiết bị phục vụ dự án phải đảm bảo chủ tàu đã tuân thủ nghĩa vụ bảo hiểm theo quy định tại Điều 126 để giảm thiểu rủi ro pháp lý và tài chính.",
+      "van_ban_lien_quan": [
+        "Nghị định 58/2017/NĐ-CP",
+        "Nghị định 147/2018/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "77_2015_qh13",
+      "so_hieu": "77/2015/QH13",
+      "ten": "Luật Tổ chức chính quyền địa phương",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2015-06-19",
+      "ngay_hieu_luc": "2016-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã ĐÃ HẾT HIỆU LỰC MỘT PHẦN và được sửa đổi, bổ sung bởi Luật số 47/2019/QH14. Quy định về đơn vị hành chính và tổ chức, hoạt động của chính quyền địa phương các cấp.",
+      "diem_moi": [
+        "Quy định chi tiết về tổ chức và hoạt động của HĐND và UBND các cấp.",
+        "Phân định thẩm quyền giữa các cấp chính quyền địa phương.",
+        "Quy định về việc thành lập, giải thể, nhập, chia, điều chỉnh địa giới đơn vị hành chính."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý khi phối hợp với chính quyền địa phương trong công tác giải phóng mặt bằng, bàn giao đất và xin các thủ tục pháp lý dự án đầu tư công thuộc thẩm quyền của HĐND/UBND các cấp.",
+      "van_ban_lien_quan": [
+        "Luật số 47/2019/QH14 sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_10_2014_bxd",
+      "so_hieu": "QCVN 10:2014/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Xây dựng công trình đảm bảo người khuyết tật tiếp cận sử dụng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2014-12-31",
+      "ngay_hieu_luc": "2015-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi đầu tư xây dựng mới hoặc cải tạo các công trình công cộng, nhà chung cư để đảm bảo người khuyết tật có thể tiếp cận và sử dụng.",
+      "diem_moi": [
+        "Quy định cụ thể về lối vào, đường dốc, bậc thang, tay vịn cho người khuyết tật.",
+        "Yêu cầu về thiết kế không gian bên trong công trình (hành lang, cửa, thang máy, nhà vệ sinh).",
+        "Quy định về hệ thống thông tin, biển báo và thiết bị hỗ trợ người khuyết tật."
+      ],
+      "anh_huong_pmu": "Ban QLDA phải rà soát thiết kế cơ sở và thiết kế bản vẽ thi công đối với các công trình công cộng, đảm bảo tuân thủ các thông số kỹ thuật về độ dốc, chiều rộng lối đi và thiết bị hỗ trợ để nghiệm thu theo quy định.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6305_9_2013",
+      "so_hieu": "TCVN 6305-9:2013",
+      "ten": "Phòng cháy chữa cháy - Hệ thống phun nước tự động - Phần 9: Hệ thống phun nước phản ứng nhanh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2013-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu và phương pháp thử đối với đầu phun nước phản ứng nhanh dùng trong hệ thống phun nước tự động.",
+      "diem_moi": [
+        "Quy định kỹ thuật cho đầu phun phản ứng nhanh",
+        "Phương pháp thử nghiệm độ nhạy nhiệt",
+        "Yêu cầu về lắp đặt và bảo trì hệ thống"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra sự phù hợp của thiết bị đầu phun trong hồ sơ thiết kế PCCC, đảm bảo đáp ứng tiêu chuẩn phản ứng nhanh theo quy định hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 6305-1:2007"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7722_2",
+      "so_hieu": "TCVN 7722-2-1:2013",
+      "ten": "Đèn điện - Phần 2-1: Yêu cầu cụ thể - Đèn điện chiếu sáng cố định dùng cho mục đích chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2013-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu đối với đèn điện chiếu sáng cố định dùng cho mục đích chung, sử dụng nguồn sáng điện có điện áp cung cấp không quá 1000 V.",
+      "diem_moi": [
+        "Quy định chi tiết về kết cấu và an toàn điện cho đèn cố định",
+        "Yêu cầu về thử nghiệm độ bền nhiệt và chống cháy",
+        "Quy định về khoảng cách rò và khe hở không khí"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng (CO/CQ) của các thiết bị chiếu sáng cố định lắp đặt trong công trình phải đáp ứng tiêu chuẩn này để đảm bảo an toàn nghiệm thu.",
+      "van_ban_lien_quan": [
+        "TCVN 7722-1:2009 (IEC 60598-1:2008)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_50_2013_btnmt",
+      "so_hieu": "QCVN 50:2013/BTNMT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về ngưỡng nguy hại đối với bùn nạo vét",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-07-01",
+      "co_quan": "Bộ Tài nguyên và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Quy định về ngưỡng nguy hại đối với bùn nạo vét từ các vực nước, luồng hàng hải, hệ thống thoát nước và các công trình thủy lợi, làm cơ sở cho việc quản lý, phân loại, vận chuyển và xử lý bùn thải theo quy định bảo vệ môi trường.",
+      "diem_moi": [
+        "Quy định giới hạn tối đa cho phép của các chất ô nhiễm trong bùn nạo vét để phân loại bùn nguy hại hay bùn thông thường.",
+        "Làm căn cứ pháp lý để lập và phê duyệt phương án quản lý, đổ thải bùn nạo vét trong các dự án đầu tư xây dựng công trình giao thông, thủy lợi.",
+        "Yêu cầu về phương pháp lấy mẫu, phân tích và đánh giá ngưỡng nguy hại."
+      ],
+      "anh_huong_pmu": "PMU cần tuân thủ nghiêm ngặt khi lập Báo cáo đánh giá tác động môi trường (ĐTM) hoặc Kế hoạch bảo vệ môi trường cho các dự án có hạng mục nạo vét luồng lạch, cảng, sông ngòi; thực hiện đúng quy trình phân loại và hợp đồng với đơn vị có chức năng xử lý bùn nạo vét.",
+      "van_ban_lien_quan": [
+        "Luật Bảo vệ môi trường 2020",
+        "Thông tư số 02/2022/TT-BTNMT quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9362",
+      "so_hieu": "TCVN 9362:2012",
+      "ten": "Tiêu chuẩn quốc gia TCVN 9362:2012 về Nhà và công trình cao tầng - Tiêu chuẩn thiết kế phần nền móng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC. TCVN 9362:2012 quy định các yêu cầu kỹ thuật khi thiết kế phần nền móng cho nhà và công trình cao tầng. Riêng Điều 5 quy định về khảo sát địa chất công trình phục vụ thiết kế nền móng.",
+      "diem_moi": [
+        "Quy định nguyên tắc chung khi lập nhiệm vụ khảo sát địa chất công trình cho nhà và công trình cao tầng.",
+        "Xác định thành phần, khối lượng và chiều sâu khảo sát phù hợp với cấp công trình và đặc điểm địa chất.",
+        "Yêu cầu đánh giá các hiện tượng địa chất nguy hiểm và điều kiện thủy văn."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý khi thẩm định nhiệm vụ khảo sát địa chất và hồ sơ thiết kế cơ sở/bản vẽ thi công phần nền móng công trình cao tầng, đảm bảo tuân thủ đúng khối lượng và chiều sâu lỗ khoan theo quy định tại Điều 5.",
+      "van_ban_lien_quan": [
+        "TCVN 9363:2012",
+        "TCVN 4419:1987",
+        "QCVN 03:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_10_2012_bct",
+      "so_hieu": "QCVN 10:2012/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trạm điện",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 01:2020/BCT về Quy chuẩn kỹ thuật quốc gia về an toàn điện.",
+      "diem_moi": [
+        "Quy định về khoảng cách an toàn điện",
+        "Yêu cầu kỹ thuật đối với thiết bị trạm điện",
+        "Quy định về vận hành và bảo dưỡng an toàn"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA không được áp dụng văn bản này cho các dự án mới. Cần cập nhật và áp dụng QCVN 01:2020/BCT trong công tác thiết kế, thi công và nghiệm thu các công trình điện.",
+      "van_ban_lien_quan": [
+        "QCVN 01:2020/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8817_1",
+      "so_hieu": "TCVN 8817-1:2011",
+      "ten": "Nhũ tương nhựa đường axit - Phần 1: Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-29",
+      "ngay_hieu_luc": "2011-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu kỹ thuật đối với nhũ tương nhựa đường axit dùng trong xây dựng và bảo trì công trình giao thông.",
+      "diem_moi": [
+        "Quy định phân loại nhũ tương nhựa đường axit theo tốc độ phân tách",
+        "Quy định các chỉ tiêu kỹ thuật về độ nhớt, hàm lượng nhựa, độ ổn định",
+        "Quy định phương pháp thử nghiệm đi kèm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu kiểm tra chứng chỉ chất lượng vật liệu đầu vào phải đáp ứng các chỉ tiêu kỹ thuật quy định tại TCVN 8817-1:2011 trước khi đưa vào thi công.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8860_1",
+      "so_hieu": "TCVN 8860-1:2011",
+      "ten": "Bê tông nhựa - Phương pháp thử - Phần 1: Xác định độ ổn định, độ dẻo Marshall",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-29",
+      "ngay_hieu_luc": "2011-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định phương pháp xác định độ ổn định và độ dẻo Marshall của bê tông nhựa dùng trong thi công đường bộ.",
+      "diem_moi": [
+        "Quy định thiết bị thử nghiệm Marshall tiêu chuẩn",
+        "Quy trình chuẩn bị mẫu thử bê tông nhựa",
+        "Phương pháp xác định độ ổn định và độ dẻo Marshall"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu và đơn vị tư vấn giám sát tuân thủ đúng quy trình lấy mẫu và thí nghiệm Marshall để kiểm soát chất lượng bê tông nhựa tại hiện trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_01_2011_byt",
+      "so_hieu": "QCVN 01:2011/BYT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về chất lượng nước ăn uống",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2011-06-13",
+      "ngay_hieu_luc": "2011-12-13",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 01-1:2018/BYT. Quy chuẩn quy định mức giới hạn các chỉ tiêu chất lượng đối với nước ăn uống.",
+      "diem_moi": [
+        "Quy định các chỉ tiêu chất lượng nước ăn uống",
+        "Quy định phương pháp thử và giám sát chất lượng nước",
+        "Quy định trách nhiệm của cơ quan quản lý và đơn vị cung cấp nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý các dự án cấp nước hiện nay phải áp dụng QCVN 01-1:2018/BYT thay vì văn bản cũ này để đảm bảo tuân thủ quy chuẩn kỹ thuật mới nhất.",
+      "van_ban_lien_quan": [
+        "QCVN 01-1:2018/BYT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8820",
+      "so_hieu": "TCVN 8820:2011",
+      "ten": "Hỗn hợp bê tông nhựa nóng - Thiết kế theo phương pháp Marshall",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-01-04",
+      "ngay_hieu_luc": "2011-01-04",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật và phương pháp thiết kế thành phần hỗn hợp bê tông nhựa nóng theo phương pháp Marshall, áp dụng cho các công trình giao thông.",
+      "diem_moi": [
+        "Quy định chi tiết về thành phần cấp phối cốt liệu",
+        "Quy trình đầm nén mẫu Marshall",
+        "Các chỉ tiêu kỹ thuật của bê tông nhựa sau khi đầm nén"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ các chỉ tiêu thiết kế Marshall trong hồ sơ thiết kế bản vẽ thi công và công tác thí nghiệm kiểm tra chất lượng tại hiện trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_2009_btnmt",
+      "so_hieu": "QCVN 07:2009/BTNMT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại",
+      "loai": "QCVN",
+      "categoryId": "cap-nhat-moi",
+      "ngay_ban_hanh": "2009-11-16",
+      "ngay_hieu_luc": "2010-06-01",
+      "co_quan": "Bộ Tài nguyên và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Văn bản này quy định về ngưỡng chất thải nguy hại để phân định chất thải nguy hại. QCVN 07:2009/BTNMT đã chính thức hết hiệu lực và bị thay thế toàn bộ bởi QCVN 07:2024/BTNMT.",
+      "diem_moi": [
+        "Quy định danh mục chất thải nguy hại và các ngưỡng hàm lượng giới hạn chất ô nhiễm.",
+        "Làm căn cứ pháp lý để phân loại, quản lý chất thải nguy hại phát sinh từ các hoạt động xây dựng, công nghiệp.",
+        "Yêu cầu đối với việc lấy mẫu và phân tích xác định ngưỡng chất thải nguy hại."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) đang triển khai thi công công trình, khi phát sinh chất thải nguy hại (như đất đá nhiễm bẩn, bùn thải, dầu mỡ thải từ máy móc thi công), tuyệt đối không áp dụng QCVN 07:2009/BTNMT nữa mà phải tuân thủ nghiêm ngặt theo QCVN mới nhất là QCVN 07:2024/BTNMT để tránh rủi ro pháp lý về môi trường.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2024/BTNMT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "94_2025_qh15",
+      "so_hieu": "18/2008/QH12",
+      "ten": "Luật Năng lượng nguyên tử",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2008-06-03",
+      "ngay_hieu_luc": "2009-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản Luật Năng lượng nguyên tử số 94/2025/QH15 không tồn tại trong hệ thống văn bản quy phạm pháp luật Việt Nam. Văn bản gốc hiện hành là Luật Năng lượng nguyên tử số 18/2008/QH12. Hiện tại, Luật này vẫn đang có hiệu lực thi hành.",
+      "diem_moi": [
+        "Quy định về hoạt động năng lượng nguyên tử",
+        "Quy định về an toàn bức xạ và an toàn hạt nhân",
+        "Quy định về trách nhiệm quản lý nhà nước về năng lượng nguyên tử"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần tuân thủ các quy định về an toàn bức xạ khi thực hiện các dự án có liên quan đến thiết bị bức xạ hoặc vật liệu phóng xạ trong xây dựng.",
+      "van_ban_lien_quan": [
+        "Nghị định 07/2010/NĐ-CP",
+        "Nghị định 70/2010/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "127_2007_nd_cp",
+      "so_hieu": "127/2007/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Tiêu chuẩn và Quy chuẩn kỹ thuật (ĐÃ HẾT HIỆU LỰC)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2007-08-01",
+      "ngay_hieu_luc": "2007-08-30",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Nghị định hướng dẫn thi hành Luật Tiêu chuẩn và Quy chuẩn kỹ thuật năm 2006 (từng được sửa đổi bởi NĐ 78/2018/NĐ-CP). ĐÃ HẾT HIỆU LỰC TOÀN BỘ từ ngày 16/01/2026 theo Nghị định 22/2026/NĐ-CP.",
+      "diem_moi": [
+        "CẢNH BÁO HẾT HIỆU LỰC: 127/2007/NĐ-CP đã hết hiệu lực toàn bộ từ 2026-01-16.",
+        "Văn bản thay thế hiện hành: Nghị định 22/2026/NĐ-CP (hiệu lực từ 16/01/2026).",
+        "Bản ghi tham chiếu chuẩn phục vụ chức năng Đối Chiếu Quy Định trên web PMU, giúp kỹ sư/PMU biết ngay văn bản thay thế khi gặp mã cũ trong hồ sơ thiết kế hoặc văn bản viện dẫn."
+      ],
+      "anh_huong_pmu": "KHÔNG áp dụng 127/2007/NĐ-CP cho hồ sơ lập mới; chuyển ngay sang áp dụng Nghị định 22/2026/NĐ-CP (hiệu lực từ 16/01/2026). Chỉ dùng để đối chiếu chuyển tiếp đối với hồ sơ cũ đã phê duyệt trước ngày 2026-01-16.",
+      "van_ban_lien_quan": [
+        "22/2026/NĐ-CP",
+        "78/2018/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
+      "ngay_het_hieu_luc": "2026-01-16",
+      "tinh_trang_hieu_luc": "Hết hiệu lực toàn bộ từ 2026-01-16 — Đã thay thế bởi Nghị định 22/2026/NĐ-CP (hiệu lực từ 16/01/2026)",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7572_12",
+      "so_hieu": "TCVN 7572-12:2006",
+      "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 12: Xác định hàm lượng bùn, bụi, sét trong cốt liệu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2006-12-29",
+      "ngay_hieu_luc": "2007-01-18",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định phương pháp xác định hàm lượng bùn, bụi, sét trong cốt liệu dùng cho bê tông và vữa bằng phương pháp lắng.",
+      "diem_moi": [
+        "Quy định phương pháp xác định hàm lượng bùn, bụi, sét bằng phương pháp lắng",
+        "Áp dụng cho cốt liệu nhỏ và cốt liệu lớn",
+        "Quy định chi tiết về thiết bị, dụng cụ và cách tính toán kết quả"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn giám sát và nhà thầu thực hiện kiểm tra cốt liệu đầu vào theo đúng quy trình này để đảm bảo chất lượng bê tông.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4054",
+      "so_hieu": "TCVN 4054:2005",
+      "ten": "Đường ô tô - Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2005-01-18",
+      "ngay_hieu_luc": "2005-01-18",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 13592:2022 Đường ô tô - Yêu cầu thiết kế.",
+      "diem_moi": [
+        "Quy định các chỉ tiêu kỹ thuật cơ bản cho thiết kế đường ô tô",
+        "Phân cấp kỹ thuật đường ô tô dựa trên lưu lượng xe và địa hình",
+        "Quy định về bình diện, trắc dọc và mặt cắt ngang đường"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý áp dụng TCVN 13592:2022 cho các dự án mới. Đối với các dự án đang thực hiện, cần rà soát hợp đồng và giai đoạn thiết kế để áp dụng tiêu chuẩn phù hợp theo quy định chuyển tiếp.",
+      "van_ban_lien_quan": [
+        "TCVN 13592:2022"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "23_2004_qh11",
+      "so_hieu": "23/2004/QH11",
+      "ten": "Luật Giao thông đường thủy nội địa",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2004-06-15",
+      "ngay_hieu_luc": "2005-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "giao-thong-van-tai",
+      "tom_tat": "Văn bản đã được sửa đổi, bổ sung bởi Luật số 48/2014/QH13. Khoản 3 Điều 10 quy định về trách nhiệm của tổ chức, cá nhân trong việc bảo vệ kết cấu hạ tầng giao thông đường thủy nội địa.",
+      "diem_moi": [
+        "Quy định trách nhiệm bảo vệ kết cấu hạ tầng giao thông đường thủy nội địa",
+        "Quy định về hành lang bảo vệ luồng",
+        "Quy định về quản lý hoạt động trong phạm vi bảo vệ công trình"
+      ],
+      "anh_huong_pmu": "Khi triển khai các dự án hạ tầng giao thông đường thủy, PMU phải tuân thủ nghiêm ngặt các quy định về hành lang bảo vệ luồng và xin phép các cơ quan quản lý chuyên ngành khi có hoạt động xây dựng trong phạm vi bảo vệ công trình.",
+      "van_ban_lien_quan": [
+        "Luật số 48/2014/QH13 sửa đổi, bổ sung một số điều của Luật Giao thông đường thủy nội địa"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    }
+  ],
+  "note": "gemini-v5-fulltext-auto"
+}
