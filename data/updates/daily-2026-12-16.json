@@ -1,8 +1,12 @@
 {
   "date": "2026-12-16",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Văn bản quy phạm pháp luật mới ban hành được áp dụng theo nguyên tắc hiệu lực về thời gian và quy định chuyển tiếp tại văn bản đó, ưu tiên áp dụng văn bản có giá trị pháp lý cao hơn hoặc văn bản ban hành sau trong cùng một cấp.",
-    "luu_y_pmu": "- Rà soát danh mục văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật mới để cập nhật vào hệ thống quản lý chất lượng của Ban.\n- Đánh giá sự tương thích của các quy định mới đối với các dự án đang trong giai đoạn chuẩn bị đầu tư và thực hiện đầu tư.\n- Chủ động tham mưu cho lãnh đạo Ban về việc điều chỉnh dự toán, hồ sơ mời thầu hoặc biện pháp thi công nếu có thay đổi về định mức hoặc tiêu chuẩn kỹ thuật."
+    "nguyen_tac_ap_dung": "Do mốc thời gian yêu cầu (tháng 12/2026) nằm trong tương lai, hiện chưa có văn bản quy phạm pháp luật chính thức nào được ban hành.",
+    "luu_y_pmu": [
+      "Kiểm tra lại mốc thời gian tra cứu văn bản (có thể là nhầm lẫn với năm 2023 hoặc 2024).",
+      "Tiếp tục áp dụng hệ thống văn bản quy phạm pháp luật hiện hành tính đến thời điểm thực tế của năm 2024.",
+      "Cập nhật các quy định mới về Luật Đất đai 2024 và Luật Nhà ở 2023 dự kiến có hiệu lực từ 01/08/2024."
+    ]
   },
   "items": [],
   "note": "gemini:gemini-3-flash-preview"
