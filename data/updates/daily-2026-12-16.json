@@ -1,13 +1,9 @@
 {
   "date": "2026-12-16",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Do mốc thời gian yêu cầu (tháng 12/2026) nằm trong tương lai, hiện chưa có văn bản quy phạm pháp luật chính thức nào được ban hành.",
-    "luu_y_pmu": [
-      "Kiểm tra lại mốc thời gian tra cứu văn bản (có thể là nhầm lẫn với năm 2023 hoặc 2024).",
-      "Tiếp tục áp dụng hệ thống văn bản quy phạm pháp luật hiện hành tính đến thời điểm thực tế của năm 2024.",
-      "Cập nhật các quy định mới về Luật Đất đai 2024 và Luật Nhà ở 2023 dự kiến có hiệu lực từ 01/08/2024."
-    ]
+    "nguyen_tac_ap_dung": "Khoảng thời gian yêu cầu tra cứu (09/12/2026 - 16/12/2026) thuộc thời gian trong tương lai, chưa có văn bản QPPL hoặc tiêu chuẩn xây dựng nào được ban hành.",
+    "luu_y_pmu": "Tiếp tục thực hiện quản lý dự án theo hệ thống văn bản quy phạm pháp luật và tiêu chuẩn, quy chuẩn kỹ thuật hiện hành; chủ động theo dõi các dự thảo văn bản QPPL sửa đổi có hiệu lực trong tương lai để xây dựng lộ trình chuyển tiếp phù hợp."
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-flash-latest"
 }
