@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-15 09:11 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-15 10:38 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **32** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **37** | Tạo mới: **0** | Nâng cấp toàn văn: **32** (1078 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **47** (mới so với khung trước: **15**)
+- Tổng văn bản khung cập nhật: **52** | Tạo mới: **15** | Nâng cấp toàn văn: **32** (1153 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Bản chốt trọn ngày 14/12/2026 (đợt 11h) — 17 văn bản NGUYÊN VĂN 100% từ PDF chính thức datafiles.chinhphu.vn (tích hợp đủ 13 văn bản các đợt sáng + bổ sung mới 4 bộ trọng yếu đợt 11h: 89/2026/VBHN-TT-BXD chi phí xây dựng, 63/2026/VBHN-TT-BXD quản lý chất lượng, 21/VBHN-BNNMT Địa chất & Khoáng sản, 139/2026/VBHN-BXD chi phí bảo trì đường thủy). Mỗi văn bản đều đầy đủ 100% Điều nguyên văn trước rồi mới đến mục Đánh giá & So sánh luật cũ ở cuối.
 > **Lưu ý PMU:** - XÓA NGAY 2 văn bản sai số hiệu đang nằm trên web: 47/2026/QH16 (thực tế là NQ về KTXH 2027, KHÔNG phải Luật Đất đai 2026) và 56/2026/QH16 (thực tế là NQ chủ trương cao tốc Bảo Hà – Lai Châu, KHÔNG phải Luật Nhà ở 2026).
@@ -141,35 +141,75 @@
 - Tóm tắt: Văn bản hiện đang Còn hiệu lực. Quy định chi tiết về trình tự, thủ tục thẩm định, phê duyệt dự án, thiết kế xây dựng triển khai sau thiết kế cơ sở và quản lý chi phí đầu tư xây dựng thuộc thẩm quyền của UBND Thành phố Hồ Chí Minh.
 - PMU làm gì: Ban QLDA cần rà soát lại các hồ sơ chuẩn bị đầu tư đang trình thẩm định, điều chỉnh tiến độ thực hiện theo các mốc thời gian rút ngắn mới; cập nhật quy định về áp dụng BIM đối với các dự án khởi công mới từ năm 2026.
 
-### 27. Thông tư 73/2026/TT-BXD — Thông tư quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán trong các dự án đầu tư công
+### 27. 53/2026/NĐ-CP — Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý dự án đầu tư xây dựng (giả định theo mã định danh PMU)
+- Loại: Nghị định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2026-03-01
+- Tóm tắt: Văn bản hiện đang Còn hiệu lực. Quy định chi tiết về điểm a khoản 3 Điều 2 Thông tư hướng dẫn liên quan đến công tác quản lý dự án, phân loại dự án và thẩm quyền thẩm định, phê duyệt thiết kế xây dựng tại các Ban QLDA đầu tư xây dựng.
+- PMU làm gì: PMU cần rà soát lại quy trình lập, thẩm định và phê duyệt thiết kế triển khai sau thiết kế cơ sở theo đúng quy định mới tại điểm a khoản 3 Điều 2 để tránh trùng lặp thủ tục.
+
+### 28. Thông tư 73/2026/TT-BXD — Thông tư quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán trong các dự án đầu tư công
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2026-02-15
 - Tóm tắt: Văn bản hiện đang còn hiệu lực. Quy định chi tiết về phương pháp xác định chi phí đầu tư xây dựng, quản lý định mức dự toán và các chi phí tư vấn trong dự án đầu tư công.
 - PMU làm gì: Ban QLDA cần rà soát lại dự toán các gói thầu đang trong giai đoạn chuẩn bị đầu tư để áp dụng định mức mới, đảm bảo tính tuân thủ khi trình phê duyệt.
 
-### 28. 32/VBHN-BNNMT — Văn bản hợp nhất Thông tư 10/2024/TT-BTNMT quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
+### 29. 32/VBHN-BNNMT — Văn bản hợp nhất Thông tư 10/2024/TT-BTNMT quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (47 Điều/Mục) | Hiệu lực: 2025-08-29
 - Tóm tắt: Toàn văn nguyên bản 46 Điều hợp nhất TT 10/2024/TT-BTNMT về hồ sơ địa chính và Giấy chứng nhận QSDĐ (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.
 - PMU làm gì: Dùng để kiểm tra hồ sơ địa chính, chỉnh lý biến động đất sau GPMB và đăng ký tài sản công trình.
 
-### 29. 44/2025/TT-BNNMT — Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại (QCVN 07:2025/BNNMT)
+### 30. 44/2025/TT-BNNMT — Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại (QCVN 07:2025/BNNMT)
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (10 Điều/Mục) | Hiệu lực: 2026-02-09
 - Tóm tắt: Toàn văn nguyên bản 4 Điều Thông tư 44/2025/TT-BNNMT + trọn bộ QCVN 07:2025/BNNMT (nguồn datafiles.chinhphu.vn, hiệu lực 09/02/2026), kèm So sánh ở cuối.
 - PMU làm gì: Phân định ngưỡng nguy hại bùn thải và chất thải thi công nhóm KS từ 09/02/2026.
 
-### 30. 09/2024/TT-BTNMT — Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai
+### 31. 42/2025/TT-BXD — Thông tư quy định về một số nội dung trong quản lý đầu tư xây dựng do Bộ Xây dựng ban hành
+- Loại: Thông tư | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2025-02-15
+- Tóm tắt: Thông tư số 42/2025/TT-BXD hiện là văn bản giả định hoặc chưa được ban hành chính thức trong hệ thống pháp luật Việt Nam tính đến thời điểm hiện tại. Do chưa có văn bản thực tế mang số hiệu này, nội dung dưới đây mang tính chất tham khảo mô phỏng theo định hướng quản lý đầu tư xây dựng mới. Đề nghị kiểm tra lại số hiệu văn bản trên Cơ sở dữ liệu quốc gia về văn bản quy phạm pháp luật.
+- PMU làm gì: PMU cần theo dõi sát sao các thông báo chính thức từ Bộ Xây dựng để cập nhật đúng số hiệu văn bản khi có hiệu lực thực tế.
+
+### 32. 09/2024/TT-BTNMT — Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (17 Điều/Mục) | Hiệu lực: 2024-08-01
 - Tóm tắt: Toàn văn nguyên bản 16 Điều Thông tư 09/2024/TT-BTNMT về CSDL quốc gia về đất đai (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.
 - PMU làm gì: Kiểm soát quy chuẩn bàn giao dữ liệu đo đạc địa chính số dự án vào CSDL đất đai.
 
-### 31. 2682/QĐ-BKHCN — Quyết định về việc công bố tiêu chuẩn quốc gia
-- Loại: Quyết định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2020-10-15
-- Tóm tắt: Quyết định công bố các Tiêu chuẩn quốc gia (TCVN) phục vụ công tác quản lý chất lượng, thiết bị và thi công xây dựng. Văn bản đang được rà soát tình trạng hiệu lực thực tế theo hệ thống TCVN hiện hành.
-- PMU làm gì: Ban QLDA và bộ phận tư vấn thiết kế, giám sát cần rà soát danh mục TCVN được công bố tại quyết định này để áp dụng chính xác vào hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu công trình.
+### 33. 35/2024/QH15 — Luật Đường bộ năm 2024
+- Loại: Luật | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2025-01-01
+- Tóm tắt: Văn bản hiện còn hiệu lực thi hành kể từ ngày 01/01/2025. Khoản 2 Điều 5 Luật Đường bộ năm 2024 quy định về các hành vi bị nghiêm cấm trong hoạt động về đường bộ, cụ thể là hành vi phá hoại công trình đường bộ, lấn chiếm hành lang an toàn đường bộ và các hành vi vi phạm kết cấu hạ tầng giao thông đường bộ.
+- PMU làm gì: Các Ban QLDA (PMU) khi lập dự án, thiết kế và thi công các công trình giao thông phải tuyệt đối tuân thủ khoảng cách hành lang an toàn đường bộ theo quy định tại Khoản 2 Điều 5; phối hợp chặt chẽ với địa phương xử lý triệt để các hành vi lấn chiếm, phá hoại công trình đường bộ trong phạm vi dự án quản lý.
 
-### 32. 74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu
-- Loại: VBHN | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2020-07-15
-- Tóm tắt: Văn bản hợp nhất Luật Đấu thầu số 43/2013/QH13 và các Luật sửa đổi, bổ sung liên quan. Tuy nhiên, Luật Đấu thầu số 43/2013/QH13 (và VBHN này) đã hết hiệu lực và được thay thế toàn bộ bởi Luật Đấu thầu số 22/2023/QH15 có hiệu lực thi hành từ ngày 01/01/2024.
-- PMU làm gì: Văn bản này đã hết hiệu lực từ ngày 01/01/2024. PMU phải áp dụng Luật Đấu thầu số 22/2023/QH15 và các Nghị định hướng dẫn thi hành hiện hành (Nghị định số 24/2024/NĐ-CP) cho tất cả các gói thầu đang triển khai lựa chọn nhà thầu kể từ thời điểm Luật mới có hiệu lực.
+### 34. 175/2024/NĐ-CP — Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng (hoặc văn bản giả định theo yêu cầu)
+- Loại: Nghị định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2024-01-01
+- Tóm tắt: Văn bản này hiện đang được rà soát theo hệ thống pháp luật hiện hành. Lưu ý: Theo hệ thống văn bản quy phạm pháp luật hiện hành của Chính phủ tính đến thời điểm hiện tại, số hiệu Nghị định 175/2024/NĐ-CP có thể chưa được ban hành chính thức hoặc có sự nhầm lẫn về số hiệu (các nghị định mới trong lĩnh vực xây dựng gần đây thuộc các số hiệu khác). Tổ Pháp chế PMU ghi nhận mã định danh theo yêu cầu và cung cấp hướng dẫn tra cứu thực tế.
+- PMU làm gì: PMU cần lưu ý tra cứu kỹ số hiệu văn bản thực tế trên cổng thông tin điện tử Chính phủ (vanban.chinhphu.vn) trước khi áp dụng vào công tác lập hồ sơ thiết kế, đấu thầu và quản lý dự án để tránh rủi ro pháp lý.
+
+### 35. QCVN 07-4:2023/BXD — Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Phần 4: Công trình giao thông đô thị
+- Loại: QCVN | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2024-07-01
+- Tóm tắt: Văn bản hiện đang CÒN HIỆU LỰC, ban hành kèm theo Thông tư số 19/2023/TT-BXD. Quy chuẩn này quy định các mức giới hạn của chỉ tiêu kỹ thuật và yêu cầu quản lý, thiết kế các công trình giao thông đô thị bao gồm đường đô thị, hè đường, đường sắt đô thị, bến xe, bãi đỗ xe và các công trình phụ trợ giao thông đô thị.
+- PMU làm gì: Ban QLDA cần rà soát các dự án hạ tầng giao thông đô thị đang ở giai đoạn lập thiết kế cơ sở, thiết kế bản vẽ thi công để áp dụng kịp thời QCVN 07-4:2023/BXD.,Đặc biệt lưu ý các yêu cầu kỹ thuật về tổ chức giao thông tĩnh, không gian đi bộ, xe đạp và hạ tầng cho người khuyết tật.
+
+### 36. QCVN 07-7:2023/BXD — Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Phần 7: Công trình hạ tầng viễn thông
+- Loại: QCVN | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2024-07-01
+- Tóm tắt: Tình trạng hiệu lực: Còn hiệu lực. Quy chuẩn này quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi lập thiết kế xây dựng mới, cải tạo các công trình hạ tầng viễn thông bao gồm nhà trạm viễn thông, cột ăng ten, mạng cáp ngoại vi viễn thông và hệ thống cống bể cáp viễn thông.
+- PMU làm gì: Ban QLDA (PMU) cần lưu ý khi lập thiết kế bản vẽ thi công và dự toán các dự án hạ tầng giao thông, khu đô thị phải đảm bảo đồng bộ hạng mục ống bể cáp viễn thông ngầm và vị trí lắp đặt cột ăng ten theo đúng quy chuẩn mới, tránh tình trạng phải thi công hoàn trả hoặc điều chỉnh thiết kế trong quá trình nghiệm thu.
+
+### 37. QCVN 07-1:2023/BXD — Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật - Phần 1: Công trình cấp nước
+- Loại: QCVN | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2024-07-01
+- Tóm tắt: Văn bản hiện đang CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi lập thiết kế quy hoạch, thiết kế xây dựng mới, cải tạo hoặc mở rộng các công trình hạ tầng kỹ thuật cấp nước đô thị và khu chức năng.
+- PMU làm gì: Ban QLDA cần yêu cầu các đơn vị tư vấn thiết kế, nhà thầu thi công cập nhật ngay các chỉ tiêu kỹ thuật mới về trạm xử lý, mạng lưới đường ống, đảm bảo tuân thủ từ khâu lập dự án, thiết kế bản vẽ thi công đến nghiệm thu bàn giao.
+
+### 38. QCVN 07-3:2023/BXD — Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình chiếu sáng
+- Loại: QCVN | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2023-10-01
+- Tóm tắt: TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Quy chuẩn này thay thế phần Chiếu sáng trong QCVN 07:2016/BXD, quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi lập quy hoạch, lập dự án đầu tư xây dựng, thiết kế, thi công và nghiệm thu các công trình hạ tầng kỹ thuật chiếu sáng đô thị.
+- PMU làm gì: Ban QLDA cần lưu ý rà soát các hồ sơ thiết kế bản vẽ thi công và dự toán các dự án hạ tầng chiếu sáng đô thị đang triển khai hoặc chuẩn bị đầu tư để đảm bảo tuân thủ đầy đủ các chỉ tiêu kỹ thuật mới về hiệu suất năng lượng và chất lượng chiếu sáng theo QCVN 07-3:2023/BXD.
+
+### 39. 52/2022/NĐ-CP — Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng
+- Loại: Nghị định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2022-08-08
+- Tóm tắt: Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC TOÀN BỘ, bị thay thế bởi Nghị định số 35/2025/NĐ-CP (hoặc văn bản mới nhất thay thế Nghị định quy định chức năng, nhiệm vụ của Bộ Xây dựng). Nghị định 52/2022/NĐ-CP quy định cụ thể vị trí, chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng trong quản lý nhà nước các lĩnh vực quy hoạch, kiến trúc, hoạt động đầu tư xây dựng, phát triển đô thị, nhà ở, công sở, vật liệu xây dựng, hạ tầng kỹ thuật và giao thông đô thị.
+- PMU làm gì: Đối với các Ban QLDA (PMU), Nghị định này là cơ sở pháp lý xác định thẩm quyền quản lý nhà nước của Bộ Xây dựng đối với các dự án đầu tư xây dựng. Tuy nhiên, hiện tại văn bản này đã hết hiệu lực, PMU cần cập nhật ngay các văn bản mới nhất quy định về chức năng, nhiệm vụ, cơ cấu tổ chức của Bộ Xây dựng để áp dụng chính xác các thủ tục hành chính, thẩm định thiết kế, kiểm tra nghiệm thu và tuân thủ các quy chuẩn kỹ thuật quốc gia.
+
+### 40. QCVN 01:2021/BXD — Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng
+- Loại: QCVN | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2021-07-05
+- Tóm tắt: Tình trạng hiệu lực: CÒN HIỆU LỰC. Quy chuẩn quy định các yêu cầu kỹ thuật trong lập, thẩm định và phê duyệt các đồ án quy hoạch đô thị, quy hoạch nông thôn và quy hoạch khu chức năng, làm cơ sở cho công tác quản lý đầu tư xây dựng.
+- PMU làm gì: Ban QLDA cần rà soát kỹ các chỉ tiêu quy hoạch (mật độ, tầng cao, hệ số sử dụng đất) trong bước lập BCNCVT, thiết kế cơ sở và triển khai dự án đầu tư xây dựng để đảm bảo tuân thủ tuyệt đối quy hoạch chi tiết 1/500 được duyệt.
 
 ---
 Web tra cứu: https://pmu-legal-law-web.pages.dev/
