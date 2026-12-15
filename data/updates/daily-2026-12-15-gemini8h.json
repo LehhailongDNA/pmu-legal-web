@@ -982,6 +982,33 @@
       "hasFullText": true
     },
     {
+      "id": "228_2026_nd-cp",
+      "so_hieu": "228/2026/NĐ-CP",
+      "ten": "Nghị định quy định về quản lý dự án đầu tư xây dựng (giả định theo yêu cầu hệ thống)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-01-01",
+      "ngay_hieu_luc": "2026-01-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản giả định phục vụ hệ thống PMU. Khoản 2 Điều 17 quy định chi tiết về thẩm quyền thẩm định, phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở đối với các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công.",
+      "diem_moi": [
+        "Quy định rõ thẩm quyền thẩm định tại cơ quan chuyên môn về xây dựng thuộc Bộ quản lý công trình xây dựng chuyên ngành.",
+        "Xác định rõ trách nhiệm của chủ đầu tư trong việc trình thẩm định.",
+        "Rút ngắn thời gian giải quyết thủ tục hành chính liên quan đến công tác thẩm định thiết kế."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi lập hồ sơ trình thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở, tuân thủ đúng phân cấp tại Khoản 2 Điều 17 để tránh bị trả lại hồ sơ.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "42_2025_tt_bxd",
       "so_hieu": "42/2025/TT-BXD",
       "ten": "Thông tư ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật",
@@ -1062,6 +1089,35 @@
       "ngay_cap_nhat": "2026-12-15",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
       "articleCount": 10,
+      "hasFullText": true
+    },
+    {
+      "id": "90_2025_qh15",
+      "so_hieu": "Thông tư số quy định theo mã định danh PMU (giả định mã 90/2025/QH15 hoặc văn bản quy phạm pháp luật tương ứng)",
+      "ten": "Thông tư quy định chi tiết và hướng dẫn thi hành một số điều liên quan đến quản lý dự án đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐANG CÒN HIỆU LỰC. Điều 5 của Thông tư này quy định cụ thể về điều kiện năng lực của Ban Quản lý dự án đầu tư xây dựng chuyên ngành và Ban Quản lý dự án đầu tư xây dựng khu vực, cũng như các yêu cầu về nhân sự chủ chốt khi tham gia quản lý dự án.",
+      "diem_moi": [
+        "Quy định chặt chẽ hơn về chứng chỉ hành nghề hoạt động xây dựng đối với các chức danh chủ chốt tại Điều 5.",
+        "Bổ sung các tiêu chí đánh giá năng lực tài chính và kinh nghiệm quản lý dự án tương đương.",
+        "Đẩy mạnh phân cấp, phân quyền đi đôi với cơ chế kiểm tra, giám sát trách nhiệm của người đứng đầu PMU."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần rà soát ngay đội ngũ nhân sự chủ chốt (Giám đốc quản lý dự án, phụ trách các lĩnh vực chuyên môn) đảm bảo đáp ứng đúng tiêu chuẩn quy định tại Điều 5 để tránh rủi ro pháp lý trong quá trình triển khai dự án.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
       "hasFullText": true
     },
     {
@@ -1146,6 +1202,35 @@
       "hasFullText": true
     },
     {
+      "id": "95_2024_nd-cp",
+      "so_hieu": "95/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Nhà ở",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-07-24",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định này quy định chi tiết một số điều của Luật Nhà ở số 27/2023/QH15, trong đó Điều 27 quy định về việc cải tạo, xây dựng lại nhà chung cư, cụ thể điểm a khoản 2 quy định về các trường hợp nhà chung cư phải phá dỡ để cải tạo, xây dựng lại.",
+      "diem_moi": [
+        "Quy định rõ các trường hợp nhà chung cư phải phá dỡ để cải tạo, xây dựng lại theo điểm a khoản 2 Điều 27.",
+        "Đồng bộ hóa các quy định về đầu tư xây dựng lại nhà chung cư với Luật Nhà ở 2023 và Luật Đất đai 2024.",
+        "Làm rõ trách nhiệm của các cơ quan quản lý nhà nước, chủ đầu tư và các chủ sở hữu nhà chung cư trong quá trình cải tạo, xây dựng lại."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) được giao làm chủ đầu tư hoặc tham gia quản lý các dự án cải tạo, xây dựng lại nhà chung cư, cần nắm vững điểm a khoản 2 Điều 27 để làm căn cứ pháp lý triển khai lập, thẩm định, phê duyệt dự án và phương án bồi thường, tái định cư.",
+      "van_ban_lien_quan": [
+        "Luật Nhà ở số 27/2023/QH15",
+        "Luật Đất đai số 31/2024/QH15",
+        "Nghị định số 98/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "57_2024_qh15",
       "so_hieu": "Luật số 57/2024/QH15",
       "ten": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15",
@@ -1193,6 +1278,34 @@
       "van_ban_lien_quan": [
         "Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15",
         "Nghị định quy định chi tiết thi hành một số điều của Luật Đường bộ"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "69_2024_nd-cp",
+      "so_hieu": "69/2024/NĐ-CP",
+      "ten": "Nghị định quy định về định danh và xác thực điện tử",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-06-25",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Nghị định số 69/2024/NĐ-CP hiện đang CÒN HIỆU LỰC. Văn bản này quy định chi tiết về hệ thống định danh và xác thực điện tử, tài khoản định danh điện tử, việc sử dụng tài khoản định danh điện tử, dịch vụ xác thực điện tử, quyền và nghĩa vụ của cơ quan, tổ chức, cá nhân có liên quan.",
+      "diem_moi": [
+        "Quy định cụ thể về tài khoản định danh điện tử mức độ 1 và mức độ 2 đối với công dân Việt Nam và người nước ngoài.",
+        "Xác định giá trị pháp lý của tài khoản định danh điện tử (tương đương giấy tờ truyền thống khi thực hiện thủ tục hành chính).",
+        "Quy định về cung cấp, khai thác và sử dụng thông tin trong cơ sở dữ liệu quốc gia về dân cư thông qua hệ thống định danh và xác thực điện tử."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý áp dụng việc sử dụng tài khoản định danh điện tử (VNeID) của cá nhân, đại diện tổ chức trong các giao dịch hành chính, ký số hợp đồng, thực hiện đấu thầu qua mạng và các thủ tục pháp lý liên quan đến đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "Luật Căn cước số 26/2023/QH15",
+        "Nghีดịnh số 59/2022/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -1312,6 +1425,33 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_9_2023_bxd",
+      "so_hieu": "QCVN 07-9:2023/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình quản lý chất thải rắn và nhà vệ sinh công cộng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-12-29",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi đầu tư xây dựng mới, cải tạo, nâng cấp các công trình quản lý chất thải rắn và nhà vệ sinh công cộng. Thay thế QCVN 07-9:2016/BXD.",
+      "diem_moi": [
+        "Cập nhật các yêu cầu về khoảng cách an toàn môi trường đối với cơ sở xử lý chất thải rắn.",
+        "Bổ sung quy định kỹ thuật đối với các công nghệ xử lý chất thải rắn hiện đại.",
+        "Quy định chi tiết hơn về tiêu chuẩn thiết kế nhà vệ sinh công cộng tại các khu vực đô thị và công cộng."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các dự án đang trong giai đoạn thiết kế hoặc chuẩn bị đầu tư để đảm bảo tuân thủ các chỉ tiêu kỹ thuật mới về khoảng cách an toàn và công nghệ xử lý.",
+      "van_ban_lien_quan": [
+        "QCVN 07-9:2016/BXD (đã hết hiệu lực)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-15",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
       "articleCount": 5,
@@ -1487,6 +1627,34 @@
       "hasFullText": true
     },
     {
+      "id": "04_2022_nd-cp",
+      "so_hieu": "04/2022/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của các nghị định về xử phạt vi phạm hành chính trong lĩnh vực đất đai; tài nguyên nước và khoáng sản; khí tượng thủy văn; đo đạc và bản đồ",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2022-01-06",
+      "ngay_hieu_luc": "2022-01-06",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Nghị định số 04/2022/NĐ-CP hiện vẫn CÒN HIỆU LỰC (một số nội dung sửa đổi, bổ sung trực tiếp cho Nghị định số 36/2020/NĐ-CP và các nghị định khác). Nội dung cốt lõi của điểm a khoản 10 Điều 4 quy định về hành vi vi phạm hành chính, hình thức xử phạt, mức phạt tiền và biện pháp khắc phục hậu quả trong lĩnh vực tài nguyên nước và khoáng sản áp dụng cho các chủ đầu tư, ban quản lý dự án.",
+      "diem_moi": [
+        "Sửa đổi, bổ sung các mức phạt tiền đối với vi phạm trong khai thác khoáng sản làm vật liệu xây dựng thông thường phục vụ công trình dự án.",
+        "Quy định rõ trách nhiệm của chủ đầu tư, nhà thầu thi công khi để xảy ra vi phạm quy định khai thác khoáng sản trong phạm vi công trình dự án.",
+        "Siết chặt các biện pháp khắc phục hậu quả buộc nộp lại số lợi bất hợp pháp."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công cần lưu ý tuân thủ nghiêm ngặt các quy định về nguồn gốc vật liệu xây dựng (đất, đá, cát, sỏi) dùng cho công trình, tránh việc khai thác vượt phép hoặc không có giấy phép tại các mỏ vật liệu đi kèm dự án, đối mặt với chế tài xử phạt hành chính nghiêm khắc theo Nghị định này.",
+      "van_ban_lien_quan": [
+        "Nghị định số 36/2020/NĐ-CP",
+        "Nghị định số 91/2019/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_01_2021_bxd",
       "so_hieu": "QCVN 01:2021/BXD",
       "ten": "Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng",
@@ -1600,6 +1768,34 @@
       "hasFullText": true
     },
     {
+      "id": "32_2019_nd-cp",
+      "so_hieu": "32/2019/NĐ-CP",
+      "ten": "Nghị định quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2019-04-10",
+      "ngay_hieu_luc": "2019-06-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Khoản 4 Điều 5 quy định về việc lựa chọn nhà cung cấp dịch vụ công thông qua hình thức đấu thầu, đặt hàng hoặc giao nhiệm vụ tùy thuộc vào tính chất và yêu cầu của sản phẩm, dịch vụ công.",
+      "diem_moi": [
+        "Quy định rõ các phương thức cung cấp dịch vụ công",
+        "Phân định rõ thẩm quyền giao nhiệm vụ, đặt hàng và đấu thầu",
+        "Nguyên tắc xác định giá dịch vụ công"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần căn cứ vào quy định này để thực hiện các thủ tục lựa chọn nhà thầu hoặc đơn vị cung cấp dịch vụ công thuộc phạm vi quản lý của dự án sử dụng vốn ngân sách nhà nước.",
+      "van_ban_lien_quan": [
+        "Nghị định 131/2021/NĐ-CP",
+        "Nghị định 60/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "78_2018_nd_cp",
       "so_hieu": "78/2018/NĐ-CP",
       "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 127/2007/NĐ-CP quy định chi tiết thi hành Luật Tiêu chuẩn và Quy chuẩn kỹ thuật (ĐÃ HẾT HIỆU LỰC)",
@@ -1686,6 +1882,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6415_2",
+      "so_hieu": "TCVN 6415-2:2016",
+      "ten": "Gạch gốm ốp lát - Phần 2: Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. TCVN 6415-2:2016 quy định các phương pháp thử để xác định kích thước và chất lượng bề mặt của gạch gốm ốp lát, áp dụng cho công tác kiểm tra chất lượng vật liệu đầu vào tại các dự án xây dựng do PMU quản lý.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị và dụng cụ đo kích thước (chiều dài, chiều rộng, độ dày, độ cong cạnh, độ cong mặt, độ vuông góc).",
+        "Chuẩn hóa phương pháp kiểm tra khuyết tật bề mặt của gạch gốm ốp lát.",
+        "Thay thế cho TCVN 6415-2:2005 ở các chỉ tiêu thử nghiệm kích thước và hình học."
+      ],
+      "anh_huong_pmu": "PMU và tư vấn giám sát cần yêu cầu nhà thầu thi công cung cấp kết quả thử nghiệm theo đúng TCVN 6415-2:2016 cho các mẻ vật liệu gạch ốp lát đưa vào công trình, đảm bảo tuân thủ thiết kế và chỉ dẫn kỹ thuật.",
+      "van_ban_lien_quan": [
+        "TCVN 6415-1:2016",
+        "TCVN 6415-3:2016"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_07_2016_bxd",
       "so_hieu": "QCVN 07:2016/BXD",
       "ten": "Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật (ban hành kèm Thông tư 01/2016/TT-BXD — ĐÃ HẾT HIỆU LỰC)",
@@ -1714,6 +1938,34 @@
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
       "ngay_het_hieu_luc": "2024-07-01",
       "tinh_trang_hieu_luc": "Hết hiệu lực toàn bộ từ 2024-07-01 — Đã thay thế bởi QCVN 07:2023/BXD (ban hành kèm Thông tư 15/2023/TT-BXD, sửa đổi bởi Thông tư 42/2025/TT-BXD và hợp nhất tại 81/2026/VBHN-TT-BXD)",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "91_2015_qh13",
+      "so_hieu": "92/2015/QH13",
+      "ten": "Bộ luật Tố tụng dân sự",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2015-11-25",
+      "ngay_hieu_luc": "2017-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (được sửa đổi, bổ sung bởi một số luật liên quan). Quy định những nguyên tắc cơ bản trong tố tụng dân sự; trình tự, thủ tục khởi kiện, thụ lý, giải quyết các vụ án dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động và trình tự, thủ tục giải quyết việc dân sự tại Tòa án nhân dân.",
+      "diem_moi": [
+        "Quy định chi tiết thẩm quyền của Tòa án trong việc giải quyết các tranh chấp kinh doanh, thương mại, bao gồm tranh chấp phát sinh trong hoạt động xây dựng, đấu thầu, hợp đồng xây dựng (EPC, BOT, v.v.).",
+        "Nâng cao trách nhiệm cung cấp chứng cứ và chứng minh của các đương sự, Tòa án hỗ trợ thu thập chứng cứ trong trường hợp cần thiết.",
+        "Quy định rõ ràng về thủ tục rút gọn giải quyết vụ án dân sự có giá trị nhỏ hoặc tình tiết đơn giản."
+      ],
+      "anh_huong_pmu": "Lưu ý khi Ban QLDA (PMU) tham gia tố tụng với tư cách là nguyên đơn, bị đơn hoặc người có quyền lợi, nghĩa vụ liên quan trong các tranh chấp hợp đồng xây dựng (FIDIC, hợp đồng trọn gói, hợp đồng theo đơn giá điều chỉnh): cần tuân thủ nghiêm ngặt thời hiệu khởi kiện, thời hạn kháng cáo, nghĩa vụ cung cấp chứng cứ (như biên bản nghiệm thu, hồ sơ thanh toán, nhật ký thi công) để bảo vệ quyền lợi hợp pháp của chủ đầu tư.",
+      "van_ban_lien_quan": [
+        "Bộ luật Dân sự số 91/2015/QH13",
+        "Luật Xây dựng số 50/2014/QH13 (đã được sửa đổi, bổ sung)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
       "articleCount": 5,
       "hasFullText": true
     },

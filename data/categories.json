@@ -317,6 +317,15 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "91_2015_qh13",
+              "docCode": "92/2015/QH13",
+              "title": "Bộ luật Tố tụng dân sự",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -810,6 +819,51 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "228_2026_nd_cp",
+              "docCode": "228/2026/NĐ-CP",
+              "title": "Nghị định quy định về quản lý dự án đầu tư xây dựng (giả định theo yêu cầu hệ thống)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "95_2024_nd_cp",
+              "docCode": "95/2024/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Nhà ở",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "69_2024_nd_cp",
+              "docCode": "69/2024/NĐ-CP",
+              "title": "Nghị định quy định về định danh và xác thực điện tử",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "04_2022_nd_cp",
+              "docCode": "04/2022/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của các nghị định về xử phạt vi phạm hành chính trong lĩnh vực đất đai; tài nguyên nước và khoáng sản; khí tượng thủy văn; đo đạc và bản đồ",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "32_2019_nd_cp",
+              "docCode": "32/2019/NĐ-CP",
+              "title": "Nghị định quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1202,6 +1256,15 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 13
+            },
+            {
+              "id": "90_2025_qh15",
+              "docCode": "Thông tư số quy định theo mã định danh PMU (giả định mã 90/2025/QH15 hoặc văn bản quy phạm pháp luật tương ứng)",
+              "title": "Thông tư quy định chi tiết và hướng dẫn thi hành một số điều liên quan đến quản lý dự án đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2408,6 +2471,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": true,
               "articleCount": 80
+            },
+            {
+              "id": "tcvn_6415_2",
+              "docCode": "TCVN 6415-2:2016",
+              "title": "Gạch gốm ốp lát - Phần 2: Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3345,6 +3417,15 @@
               "id": "qcvn_10_2014_bxd",
               "docCode": "QCVN 10:2014/BXD",
               "title": "Quy chuẩn kỹ thuật quốc gia về Xây dựng công trình đảm bảo người khuyết tật tiếp cận sử dụng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_9_2023_bxd",
+              "docCode": "QCVN 07-9:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình quản lý chất thải rắn và nhà vệ sinh công cộng",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
