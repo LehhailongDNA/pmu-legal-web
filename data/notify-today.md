@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-15 11:01 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-15 12:51 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **63** (mới so với khung trước: **10**)
-- Tổng văn bản khung cập nhật: **67** | Tạo mới: **10** | Nâng cấp toàn văn: **52** (1527 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **63** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **67** | Tạo mới: **0** | Nâng cấp toàn văn: **62** (1527 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Chuẩn 4 lớp Bot V5: Toàn văn 100% từng Điều/Phụ lục + Tóm tắt/Hành động PMU + Mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ' + Cảnh báo văn bản hết hiệu lực & mã tham chiếu chéo trống.
 > **Lưu ý PMU:** - Đã thay thế toàn văn 100% cho toàn bộ 6 bản tóm tắt/rỗng ưu tiên khẩn: 396/2026/NĐ-CP, 419/2026/NĐ-CP, 102/2026/QĐ-UBND (TP.HCM), 73/2026/TT-BXD (đính chính đúng trích yếu kiểm tra chuyên ngành Bộ Xây dựng), 2682/QĐ-BKHCN và 74/VBHN-VPQH (96 Điều Luật Đấu thầu hợp nhất).
