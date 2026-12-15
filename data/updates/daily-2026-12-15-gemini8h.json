@@ -830,14 +830,16 @@
       "ngay_hieu_luc": "2020-10-15",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Quyết định của Bộ Khoa học và Công nghệ về việc công bố các Tiêu chuẩn quốc gia (TCVN). Tình trạng hiệu lực cụ thể phụ thuộc vào danh mục TCVN đi kèm nhưng nhìn chung phục vụ công tác tiêu chuẩn hóa kỹ thuật.",
+      "tom_tat": "Quyết định công bố các Tiêu chuẩn quốc gia (TCVN) phục vụ công tác quản lý chất lượng, thiết bị và thi công xây dựng. Văn bản đang được rà soát tình trạng hiệu lực thực tế theo hệ thống TCVN hiện hành.",
       "diem_moi": [
-        "Công bố danh mục tiêu chuẩn quốc gia mới thuộc lĩnh vực chuyên ngành.",
-        "Làm căn cứ kỹ thuật để áp dụng trong thiết kế, thi công và nghiệm thu các dự án đầu tư xây dựng.",
-        "Cập nhật hệ thống tiêu chuẩn kỹ thuật áp dụng cho các Ban Quản lý dự án."
+        "Công bố danh mục Tiêu chuẩn quốc gia mới thuộc lĩnh vực chuyên ngành.",
+        "Làm căn cứ pháp lý để áp dụng trong thiết kế, nghiệm thu vật liệu và thiết bị.",
+        "Cập nhật các chỉ tiêu kỹ thuật phù hợp với tiêu chuẩn quốc tế và khu vực."
       ],
-      "anh_huong_pmu": "PMU cần rà soát các TCVN được công bố trong quyết định này để áp dụng đúng vào hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu công trình.",
-      "van_ban_lien_quan": [],
+      "anh_huong_pmu": "Ban QLDA và bộ phận tư vấn thiết kế, giám sát cần rà soát danh mục TCVN được công bố tại quyết định này để áp dụng chính xác vào hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu công trình.",
+      "van_ban_lien_quan": [
+        "Các Tiêu chuẩn quốc gia (TCVN) được dẫn chiếu trong quyết định"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-15",
@@ -851,17 +853,17 @@
       "ten": "Văn bản hợp nhất Luật Đấu thầu",
       "loai": "VBHN",
       "categoryId": "luat",
-      "ngay_ban_hanh": "2020-07-02",
-      "ngay_hieu_luc": "2020-07-02",
+      "ngay_ban_hanh": "2020-07-15",
+      "ngay_hieu_luc": "2020-07-15",
       "co_quan": "Văn phòng Quốc hội",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hợp nhất Luật Đấu thầu số 43/2013/QH13 và các Luật sửa đổi, bổ sung liên quan đến đầu tư công, đầu tư hợp tác công tư. (Lưu ý: Luật Đấu thầu 43/2013/QH13 và các văn bản hợp nhất trước đó đã hết hiệu lực và được thay thế toàn bộ bởi Luật Đấu thầu số 22/2023/QH15 có hiệu lực từ ngày 01/01/2024).",
+      "tom_tat": "Văn bản hợp nhất Luật Đấu thầu số 43/2013/QH13 và các Luật sửa đổi, bổ sung liên quan. Tuy nhiên, Luật Đấu thầu số 43/2013/QH13 (và VBHN này) đã hết hiệu lực và được thay thế toàn bộ bởi Luật Đấu thầu số 22/2023/QH15 có hiệu lực thi hành từ ngày 01/01/2024.",
       "diem_moi": [
-        "Quy định về lập, thẩm định, phê duyệt kế hoạch lựa chọn nhà thầu",
-        "Các hình thức lựa chọn nhà thầu: Đấu thầu rộng rãi, đấu thầu hạn chế, chỉ định thầu, chào hàng cạnh tranh, mua sắm trực tiếp, tự thực hiện, lựa chọn nhà thầu trong trường hợp đặc biệt",
-        "Quy trình, thủ tục đấu thầu gói thầu xây lắp, mua sắm hàng hóa, tư vấn và phi tư vấn"
+        "Quy định về lập kế hoạch lựa chọn nhà thầu, nhà đầu tư.",
+        "Quy định các hình thức lựa chọn nhà thầu (đấu thầu rộng rãi, hạn chế, chỉ định thầu, chào hàng cạnh tranh, mua sắm trực tiếp, tự thực hiện, lựa chọn nhà thầu trong trường hợp đặc biệt).",
+        "Quy định trình tự, thủ tục lựa chọn nhà thầu đối với gói thầu xây lắp, tư vấn, phi tư vấn, hàng hóa."
       ],
-      "anh_huong_pmu": "Văn bản này đã hết hiệu lực thi hành từ ngày 01/01/2024. Các Ban QLDA (PMU) tuyệt đối không áp dụng VBHN này cho các dự án mới khởi công từ 2024 trở đi. Phải áp dụng Luật Đấu thầu mới số 22/2023/QH15 và các Nghị định hướng dẫn thi hành (Nghị định số 24/2024/NĐ-CP).",
+      "anh_huong_pmu": "Văn bản này đã hết hiệu lực từ ngày 01/01/2024. PMU phải áp dụng Luật Đấu thầu số 22/2023/QH15 và các Nghị định hướng dẫn thi hành hiện hành (Nghị định số 24/2024/NĐ-CP) cho tất cả các gói thầu đang triển khai lựa chọn nhà thầu kể từ thời điểm Luật mới có hiệu lực.",
       "van_ban_lien_quan": [
         "Luật Đấu thầu số 22/2023/QH15",
         "Nghị định số 24/2024/NĐ-CP"
