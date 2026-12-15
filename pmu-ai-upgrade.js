@@ -1,9 +1,9 @@
-/* PMU LEGAL AI UPGRADE v4.3 — SỬA TRIỆT ĐỂ LỖI "KHÔNG GỌI ĐƯỢC GEMINI API TRỰC TIẾP" & KHỚP CHUẨN "TT02/2022"
- * 1) Sửa callGeminiDirect: tự hỏi models.list lấy model đang sống (ưu tiên gemini-flash-lite-latest, gemini-3.1-flash-lite...),
- *    thử kèm Google Search Grounding trước -> nếu Free Tier báo 429/400 tự động chuyển sang generateContent chuẩn (hết 100% lỗi 404/429!).
- * 2) Chuẩn hóa số hiệu dính liền không dấu cách: "TT02/2022", "NĐ206/2026", "QĐ102/2026", "Luật135" -> tách chuẩn "02/2022"
- *    nên gõ "TT02/2022" lập tức khớp ngay 55/VBHN-BNNMT (Hợp nhất TT 02/2022/TT-BTNMT — 101 Điều) & 09/2026/TT-BNNMT!
- * 3) Vá cả popup "Đối Chiếu Quy Định" bị trống (#crossRefModalContent) lẫn Tab 3 Trợ lý AI (#chatMessages).
+/* PMU LEGAL AI UPGRADE v4.4 — VÁ TRIỆT ĐỂ CẢ 3 VỊ TRÍ:
+ * 1) MÀN HÌNH XEM VĂN BẢN (#docContent): Hễ hiện hộp đỏ "Không thể tải nội dung văn bản này (Không tìm thấy dữ liệu văn bản: 78_2018_nd-cp)"
+ *    -> Tự giải mã "78_2018_nd-cp" thành "78/2018/NĐ-CP", tìm văn bản liên quan/thay thế trong kho PMU, tự gọi Gemini 4 lớp & đẩy ngược GitHub!
+ * 2) POPUP ĐỐI CHIẾU QUY ĐỊNH (#crossRefModalContent): Hễ báo "Không tìm thấy chi tiết điều khoản tham chiếu"
+ *    -> Hiện ngay nút mở văn bản thay thế hiện hành + tự gọi Gemini 4 lớp & đẩy ngược GitHub!
+ * 3) TAB 3 TRỢ LÝ AI (#chatMessages): Hỗ trợ số hiệu dính liền ("TT02/2022", "NĐ206/2026", "02"), tự hỏi models.list + fallback chống 404/429.
  */
 (function () {
   'use strict';
@@ -26,7 +26,24 @@
     return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[^a-z0-9]+/g, '');
   }
 
-  // Tách số hiệu cốt lõi: "TT02/2022" -> { raw: "TT02/2022", core: "02/2022", prefix: "tt", num: "02", year: "2022" }
+  // Giải mã slug kỹ thuật (VD: "78_2018_nd-cp" -> "78/2018/NĐ-CP", "42_2025_tt-bxd" -> "42/2025/TT-BXD", "qcvn07_2016_bxd" -> "QCVN 07:2016/BXD")
+  function humanizeDocId(docId) {
+    const s = String(docId || '').trim();
+    const mQcvn = s.match(/^(qcvn|tcvn)[_-]?(\d+)[_-](\d{4})(?:[_-]([a-z0-9]+))?$/i);
+    if (mQcvn) {
+      return `${mQcvn[1].toUpperCase()} ${mQcvn[2]}:${mQcvn[3]}${mQcvn[4] ? '/' + mQcvn[4].toUpperCase() : ''}`;
+    }
+    const mLaw = s.match(/^(?:(?:luat|nghi_dinh|thong_tu|quyet_dinh|vbhn)[_-])?(\d+)[_-](\d{4})[_-]([a-z0-9-]+)$/i);
+    if (mLaw) {
+      let suffix = mLaw[3].toUpperCase().replace(/_/g, '-');
+      if (suffix === 'ND-CP' || suffix === 'ND') suffix = 'NĐ-CP';
+      if (suffix === 'QD-TTG') suffix = 'QĐ-TTg';
+      if (suffix.startsWith('QD-')) suffix = 'QĐ-' + suffix.slice(3);
+      return `${mLaw[1]}/${mLaw[2]}/${suffix}`;
+    }
+    return s.replace(/_/g, ' ');
+  }
+
   function parseQueryCode(q) {
     const text = String(q || '').trim();
     const full = text.match(/\b(\d{1,5}\/\d{4}\/[A-Za-zĐđ0-9-]{2,18})\b/i);
@@ -72,7 +89,6 @@
         const re = new RegExp(`(^|[^0-9])${parsed.shortNum}\\/\\d{4}`, 'i');
         if (re.test(dc) || re.test(dt)) { exact.push(d); continue; }
       } else if (nNumYear) {
-        // Khớp chính xác kiểu "02/2022" trong docCode, id hoặc tiêu đề VBHN (VD: "Hợp nhất Thông tư 02/2022/TT-BTNMT")
         const reNY = new RegExp(`(^|[^0-9])${parsed.numYear.replace('/', '\\/')}([^0-9]|$)`, 'i');
         if (reNY.test(dc) || reNY.test(dt) || ndid.includes(nNumYear)) { exact.push(d); continue; }
       } else if (nq.length >= 4 && (ndc.includes(nq) || ndid.includes(nq) || (nq.length >= 6 && ndt.includes(nq)))) {
@@ -83,7 +99,6 @@
         related.push(d);
       }
     }
-    // Ưu tiên bản có nhiều Điều (nguyên văn) lên đầu
     exact.sort((a, b) => (b.articles?.length || 0) - (a.articles?.length || 0));
     related.sort((a, b) => (b.articles?.length || 0) - (a.articles?.length || 0));
     return { exact: exact.slice(0, 8), related: related.slice(0, 6) };
@@ -143,7 +158,6 @@
   async function callGeminiDirect(prompt, apiKey) {
     const models = await listAliveModels(apiKey);
     const errors = [];
-    // 1) Thử có Google Search Grounding trước (nếu key có quota Search)
     for (const m of models.slice(0, 3)) {
       try {
         const url = 'https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(m) + ':generateContent?key=' + encodeURIComponent(apiKey);
@@ -157,7 +171,6 @@
         if (txt) return { text: txt, model: m + ' + Search', pushedToGithub: false };
       } catch (e) { errors.push(`${m}(search):${e.message}`); }
     }
-    // 2) Tự động fallback sang generateContent chuẩn (tránh lỗi 429 Search Grounding trên Free Tier!)
     for (const m of models) {
       try {
         const url = 'https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(m) + ':generateContent?key=' + encodeURIComponent(apiKey);
@@ -186,7 +199,7 @@
   }
 
   function pmuResearchPrompt(question) {
-    return 'Bạn là Tổ Pháp chế PMU Việt Nam. Người dùng vừa tra cứu trên web PMU cho: "' + question + '".\n' +
+    return 'Bạn là Tổ Pháp chế PMU Việt Nam. Người dùng vừa mở hoặc tra cứu văn bản trên web PMU: "' + question + '".\n' +
       'Hãy trả lời CHÍNH XÁC theo đúng 4 phần (tuyệt đối không bịa số hiệu):\n' +
       '1) TÌNH TRẠNG HIỆU LỰC & TÓM TẮT: Số hiệu đầy đủ, tên văn bản, cơ quan ban hành, ngày ban hành, ngày hiệu lực, CÒN HIỆU LỰC hay ĐÃ HẾT HIỆU LỰC (nêu rõ văn bản thay thế/hợp nhất mới nhất).\n' +
       '2) NỘI DUNG CỐT LÕI THEO TỪNG ĐIỀU / MỤC liên quan trực tiếp đến Ban QLDA (PMU).\n' +
@@ -253,7 +266,7 @@
     if (!hasBackend) {
       statusBox.innerHTML =
         '<div class="fw-bold text-primary mb-1">⚡ ' + esc(reasonText) + '</div>' +
-        '<div class="small text-muted">Để web <b>tự động gọi Gemini nghiên cứu và đẩy ngược lên GitHub nạp kho trong ~30 giây</b> cho <b>' + esc(query) + '</b>, hãy dán <b>Worker URL</b> (hoặc Gemini API Key) 1 lần vào nút <b>Bảo mật</b> ở góc trên.</div>';
+        '<div class="small text-muted">Kho cục bộ đang chờ đồng bộ văn bản <b>' + esc(query) + '</b> (bot Auto-Heal tự động vá mỗi giờ trên GitHub). Để web <b>tự gọi Gemini trả lời ngay lập tức (~10s) và đẩy ngược lên GitHub</b>, hãy dán <b>Worker URL</b> hoặc <b>Gemini API Key</b> 1 lần vào nút <b>Bảo mật</b> ở góc trên.</div>';
       container.appendChild(panel);
       return;
     }
@@ -284,7 +297,7 @@
   }
 
   window.PMU_AI_UPGRADE = {
-    version: '4.3-smart-code-and-429-fallback',
+    version: '4.4-docviewer-crossref-chat-autoheal',
     ask: async function (question) {
       const r = await autoResearchAndSync(question);
       if (!r) throw new Error('Chưa cấu hình Worker URL hoặc Gemini API Key trong nút Bảo mật.');
@@ -292,6 +305,7 @@
     },
     autoResearchAndSync,
     findMatchingDocs,
+    humanizeDocId,
     models: FALLBACK_MODELS,
     checkGmail: function () {
       try {
@@ -303,7 +317,35 @@
     }
   };
 
-  // WATCHER 1: Vá triệt để popup "Đối Chiếu Quy Định" bị trống
+  // WATCHER 1: Vá triệt để hộp đỏ trên màn hình xem văn bản (#docContent) khi bấm "Xem Toàn Bộ Văn Bản Này" vào mã thiếu (VD: 78_2018_nd-cp)
+  function attachDocViewerErrorHealer() {
+    const docContent = document.getElementById('docContent');
+    if (!docContent) return;
+    const obs = new MutationObserver(() => {
+      const txt = docContent.textContent || '';
+      const m = txt.match(/Không tìm thấy dữ liệu văn bản:\s*([^\)\s]+)/i);
+      if (!m || !m[1]) return;
+      if (docContent.querySelector('.pmu-doc-healed')) return;
+      const missingId = m[1].trim();
+      const readable = humanizeDocId(missingId);
+
+      const wrap = document.createElement('div');
+      wrap.className = 'pmu-doc-healed';
+      docContent.appendChild(wrap);
+
+      findMatchingDocs(readable).then(({ exact, related }) => {
+        // Nếu thực chất có bản trùng khớp bằng dấu gạch dưới (_) trong kho -> mở thẳng hoặc hiện nút 1 click
+        if (exact.length && !isStubDoc(exact[0])) {
+          renderAutoSyncPanel(wrap, readable, `Tìm thấy bản tương ứng của "${readable}" trong kho PMU`, exact, related);
+        } else {
+          renderAutoSyncPanel(wrap, readable, `Văn bản "${readable}" (${missingId}) chưa có trong kho cục bộ`, exact, related);
+        }
+      });
+    });
+    obs.observe(docContent, { childList: true, subtree: true });
+  }
+
+  // WATCHER 2: Vá triệt để popup "Đối Chiếu Quy Định" bị trống
   function attachCrossRefModalHealer() {
     const modalContent = document.getElementById('crossRefModalContent');
     if (!modalContent) return;
@@ -326,7 +368,7 @@
     obs.observe(modalContent, { childList: true, subtree: true });
   }
 
-  // WATCHER 2: Tab 3 Trợ Lý AI — nhận diện cả "TT02/2022", "NĐ206/2026", "02", tự khớp kho & tự nghiên cứu Gemini
+  // WATCHER 3: Tab 3 Trợ Lý AI
   let lastSubmittedQuery = '';
   let lastHandledTime = 0;
 
@@ -349,15 +391,10 @@
               const wrap = document.createElement('div');
               wrap.className = 'pmu-auto-sync-card my-2';
               box.appendChild(wrap);
-              if (hasFullExact) {
-                // Có sẵn văn bản nguyên văn khớp (VD: TT02/2022 -> 55/VBHN-BNNMT 101 Điều!) -> hiện nút mở trực tiếp + gọi Gemini phân tích thêm nếu muốn
-                renderAutoSyncPanel(wrap, q, `Đã tìm thấy văn bản nguyên văn khớp "${parsed.core}" trong kho PMU`, exact, related);
-              } else {
-                const reason = !exact.length
-                  ? `Kho PMU CHƯA CÓ "${parsed.core}" (chặn nhảy nhầm sang văn bản khác)`
-                  : `Kho PMU mới có bản tóm tắt cho "${parsed.core}"`;
-                renderAutoSyncPanel(wrap, q, reason, exact, related);
-              }
+              const reason = hasFullExact
+                ? `Đã tìm thấy văn bản nguyên văn khớp "${parsed.core}" trong kho PMU`
+                : (!exact.length ? `Kho PMU CHƯA CÓ "${parsed.core}" (chặn nhảy nhầm sang văn bản khác)` : `Kho PMU mới có bản tóm tắt cho "${parsed.core}"`);
+              renderAutoSyncPanel(wrap, q, reason, exact, related);
             }, 450);
           });
         }
@@ -380,10 +417,7 @@
         if (!query || Date.now() - lastHandledTime < 1500) continue;
         lastHandledTime = Date.now();
         findMatchingDocs(query).then(({ exact, related }) => {
-          const reason = isStubReply
-            ? 'Kết quả hiện tại mới là bản tóm tắt 3 điều'
-            : 'Kho cục bộ chưa khớp trực tiếp cú pháp này';
-          renderAutoSyncPanel(el, query, reason, exact, related);
+          renderAutoSyncPanel(el, query, isStubReply ? 'Kết quả hiện tại mới là bản tóm tắt 3 điều' : 'Kho cục bộ chưa khớp trực tiếp cú pháp này', exact, related);
         });
       }
     });
@@ -392,6 +426,7 @@
 
   document.addEventListener('DOMContentLoaded', () => {
     loadSearchIndex();
+    try { attachDocViewerErrorHealer(); } catch (e) {}
     try { attachCrossRefModalHealer(); } catch (e) {}
     try { attachChatAutoSyncWatcher(); } catch (e) {}
     try {
@@ -400,7 +435,7 @@
         const b = document.createElement('button');
         b.id = 'pmuPdfBtn'; b.className = 'btn btn-sm btn-outline-primary mt-2';
         b.innerHTML = '<i class="bi bi-file-earmark-pdf me-1"></i>Tải PDF luật để AI tóm tắt + đẩy lên GitHub (tự gộp ngay)';
-        b.onclick = () => alert('Khi gõ văn bản thiếu ở Tab 3 hoặc bấm vào link Đối chiếu quy định chưa có dữ liệu, hệ thống tự đẩy ngược GitHub ↔ Gemini để nghiên cứu và nạp kho trong ~30s!');
+        b.onclick = () => alert('Khi gõ văn bản thiếu ở Tab 3 hoặc bấm vào bất kỳ link Đối chiếu quy định nào chưa có file, hệ thống tự đẩy ngược GitHub ↔ Gemini để nghiên cứu và nạp kho!');
         bar.appendChild(b);
       }
     } catch (e) {}
