@@ -240,11 +240,11 @@
             {
               "id": "vbhn_74_vbhn_vpqh_dau_thau",
               "docCode": "74/VBHN-VPQH",
-              "title": "Văn bản hợp nhất Luật Đấu thầu",
+              "title": "Văn bản hợp nhất Luật Đấu thầu (hợp nhất Luật Đấu thầu số 22/2023/QH15 và các luật sửa đổi, bổ sung đến năm 2026)",
               "categoryId": "luat",
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 100
             },
             {
               "id": "35_2024_qh15",
@@ -263,6 +263,15 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "33_2026_vbhn_vpqh",
+              "docCode": "33/VBHN-VPQH",
+              "title": "Văn bản hợp nhất Luật Quy hoạch đô thị và nông thôn (hợp nhất Luật 47/2024/QH15, Luật 71/2025/QH15 và Luật 144/2025/QH15)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 60
             }
           ]
         },
@@ -602,16 +611,16 @@
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 75
             },
             {
               "id": "396_2026_nd_cp",
               "docCode": "396/2026/NĐ-CP",
-              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP về giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 6
             },
             {
               "id": "124_2026_vbhn_bxd",
@@ -697,7 +706,7 @@
             {
               "id": "52_2022_nd_cp",
               "docCode": "52/2022/NĐ-CP",
-              "title": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng",
+              "title": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng (ĐÃ HẾT HIỆU LỰC)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -706,7 +715,7 @@
             {
               "id": "78_2018_nd_cp",
               "docCode": "78/2018/NĐ-CP",
-              "title": "Nghị định sửa đổi, bổ sung một số điều của các Nghị định quy định về điều kiện đầu tư kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Xây dựng",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 127/2007/NĐ-CP quy định chi tiết thi hành Luật Tiêu chuẩn và Quy chuẩn kỹ thuật (ĐÃ HẾT HIỆU LỰC)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -715,11 +724,29 @@
             {
               "id": "127_2007_nd_cp",
               "docCode": "127/2007/NĐ-CP",
-              "title": "Nghị định quy định chi tiết thi hành một số điều của Luật Giáo dục và quy định về tổ chức và hoạt động của trường đại học",
+              "title": "Nghị định quy định chi tiết thi hành một số điều của Luật Tiêu chuẩn và Quy chuẩn kỹ thuật (ĐÃ HẾT HIỆU LỰC)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "112_2026_vbhn_nd_bnnmt",
+              "docCode": "112/2026/VBHN-NĐ-BNNMT",
+              "title": "Văn bản hợp nhất Nghị định quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn (hợp nhất NĐ 06/2022, 119/2025 và 396/2026/NĐ-CP)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 24
+            },
+            {
+              "id": "18_2026_vbhn_bxd",
+              "docCode": "18/VBHN-BXD",
+              "title": "Văn bản hợp nhất Nghị định quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn (hợp nhất NĐ 178/2025/NĐ-CP và NĐ 34/2026/NĐ-CP)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 30
             }
           ]
         },
@@ -749,11 +776,11 @@
             {
               "id": "102_2026_qd_ubnd_hcm",
               "docCode": "102/2026/QĐ-UBND",
-              "title": "Quyết định về việc ban hành quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng trên địa bàn Thành phố Hồ Chí Minh",
+              "title": "Quyết định quy định công trình được miễn giấy phép xây dựng trên địa bàn Thành phố Hồ Chí Minh",
               "categoryId": "quyet-dinh",
               "categoryName": "Quyết Định & Chỉ Thị",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 8
             },
             {
               "id": "2367_qd_ttg",
@@ -767,7 +794,7 @@
             {
               "id": "2682_qd_bkhcn",
               "docCode": "2682/QĐ-BKHCN",
-              "title": "Quyết định về việc công bố tiêu chuẩn quốc gia",
+              "title": "Quyết định về việc công bố Tiêu chuẩn quốc gia (15 TCVN lĩnh vực giống cây lâm nghiệp và công trình phòng cháy, chữa cháy rừng)",
               "categoryId": "quyet-dinh",
               "categoryName": "Quyết Định & Chỉ Thị",
               "isDocx": false,
@@ -971,12 +998,12 @@
             },
             {
               "id": "73_2026_tt_bxd",
-              "docCode": "Thông tư 73/2026/TT-BXD",
-              "title": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán trong các dự án đầu tư công",
+              "docCode": "73/2026/TT-BXD",
+              "title": "Thông tư quy định về phân cấp và quy trình kiểm tra chuyên ngành trong lĩnh vực quản lý nhà nước của Bộ Xây dựng",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 15
             },
             {
               "id": "77_2026_tt_bct",
@@ -1089,11 +1116,29 @@
             {
               "id": "42_2025_tt_bxd",
               "docCode": "42/2025/TT-BXD",
-              "title": "Thông tư quy định về một số nội dung trong quản lý đầu tư xây dựng do Bộ Xây dựng ban hành",
+              "title": "Thông tư ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 8
+            },
+            {
+              "id": "59_2026_vbhn_bxd",
+              "docCode": "59/VBHN-BXD",
+              "title": "Văn bản hợp nhất Thông tư quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn (hợp nhất TT 16/2025/TT-BXD và sửa đổi 2026)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 15
+            },
+            {
+              "id": "34_2026_tt_bxd",
+              "docCode": "34/2026/TT-BXD",
+              "title": "Thông tư quy định chi tiết về cấp công trình xây dựng phục vụ quản lý hoạt động xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 13
             }
           ]
         },
@@ -3201,6 +3246,15 @@
               "id": "qcvn07_2016_bxd",
               "docCode": "QCVN 07:2016/BXD",
               "title": "Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_2016_bxd",
+              "docCode": "QCVN 07:2016/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật (ban hành kèm Thông tư 01/2016/TT-BXD — ĐÃ HẾT HIỆU LỰC)",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
