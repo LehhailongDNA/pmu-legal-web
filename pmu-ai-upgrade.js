@@ -334,12 +334,14 @@
       docContent.appendChild(wrap);
 
       findMatchingDocs(readable).then(({ exact, related }) => {
-        // Nếu thực chất có bản trùng khớp bằng dấu gạch dưới (_) trong kho -> mở thẳng hoặc hiện nút 1 click
+        // Nếu kho đã có sẵn bản nguyên văn (chỉ khác dấu - vs _ như 78_2018_nd-cp vs 78_2018_nd_cp) -> mở thẳng ngay, xóa hộp đỏ!
         if (exact.length && !isStubDoc(exact[0])) {
-          renderAutoSyncPanel(wrap, readable, `Tìm thấy bản tương ứng của "${readable}" trong kho PMU`, exact, related);
-        } else {
-          renderAutoSyncPanel(wrap, readable, `Văn bản "${readable}" (${missingId}) chưa có trong kho cục bộ`, exact, related);
+          const danger = docContent.querySelector('.alert-danger');
+          if (danger) danger.style.display = 'none';
+          openDocById(exact[0].id);
+          return;
         }
+        renderAutoSyncPanel(wrap, readable, `Văn bản "${readable}" (${missingId}) chưa có trong kho cục bộ`, exact, related);
       });
     });
     obs.observe(docContent, { childList: true, subtree: true });
@@ -362,6 +364,16 @@
       modalContent.appendChild(wrap);
 
       findMatchingDocs(refText).then(({ exact, related }) => {
+        if (exact.length && !isStubDoc(exact[0])) {
+          const warn = modalContent.querySelector('.alert-warning');
+          if (warn) warn.style.display = 'none';
+          renderLocalMatchesBar(wrap, exact, `Đã tìm thấy toàn văn "${refText}" trong kho PMU (bấm để mở ngay):`);
+          const openBtn = document.getElementById('crossRefOpenDocBtn');
+          if (openBtn) {
+            openBtn.onclick = () => openDocById(exact[0].id);
+          }
+          return;
+        }
         renderAutoSyncPanel(wrap, refText, `Văn bản tham chiếu "${refText}" chưa có toàn văn trong kho cục bộ`, exact, related);
       });
     });
