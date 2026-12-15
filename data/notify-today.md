@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-15 10:46 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-15 11:01 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **53** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **57** | Tạo mới: **0** | Nâng cấp toàn văn: **52** (1477 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **63** (mới so với khung trước: **10**)
+- Tổng văn bản khung cập nhật: **67** | Tạo mới: **10** | Nâng cấp toàn văn: **52** (1527 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Chuẩn 4 lớp Bot V5: Toàn văn 100% từng Điều/Phụ lục + Tóm tắt/Hành động PMU + Mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ' + Cảnh báo văn bản hết hiệu lực & mã tham chiếu chéo trống.
 > **Lưu ý PMU:** - Đã thay thế toàn văn 100% cho toàn bộ 6 bản tóm tắt/rỗng ưu tiên khẩn: 396/2026/NĐ-CP, 419/2026/NĐ-CP, 102/2026/QĐ-UBND (TP.HCM), 73/2026/TT-BXD (đính chính đúng trích yếu kiểm tra chuyên ngành Bộ Xây dựng), 2682/QĐ-BKHCN và 74/VBHN-VPQH (96 Điều Luật Đấu thầu hợp nhất).
@@ -202,15 +202,15 @@
 - Tóm tắt: Toàn văn nguyên bản 4 Điều Thông tư 44/2025/TT-BNNMT + trọn bộ QCVN 07:2025/BNNMT (nguồn datafiles.chinhphu.vn, hiệu lực 09/02/2026), kèm So sánh ở cuối.
 - PMU làm gì: Phân định ngưỡng nguy hại bùn thải và chất thải thi công nhóm KS từ 09/02/2026.
 
-### 39. 09/2024/TT-BTNMT — Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai
+### 39. 158/2024/NĐ-CP — Nghị định quy định về thành lập, tổ chức lại, giải thể tổ chức hành chính và tổ chức hành chính khác thuộc cơ cấu tổ chức của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ
+- Loại: Nghị định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2025-01-15
+- Tóm tắt: Văn bản còn hiệu lực. Khoản 1 Điều 63 quy định về việc chuyển tiếp đối với các tổ chức hành chính đã được thành lập trước ngày Nghị định này có hiệu lực thi hành.
+- PMU làm gì: Ban QLDA cần rà soát cơ cấu tổ chức nội bộ nếu có sự thay đổi về chức năng, nhiệm vụ theo quy định mới của Bộ chủ quản.
+
+### 40. 09/2024/TT-BTNMT — Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (17 Điều/Mục) | Hiệu lực: 2024-08-01
 - Tóm tắt: Toàn văn nguyên bản 16 Điều Thông tư 09/2024/TT-BTNMT về CSDL quốc gia về đất đai (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.
 - PMU làm gì: Kiểm soát quy chuẩn bàn giao dữ liệu đo đạc địa chính số dự án vào CSDL đất đai.
-
-### 40. 35/2024/QH15 — Luật Đường bộ năm 2024
-- Loại: Luật | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2025-01-01
-- Tóm tắt: Văn bản hiện còn hiệu lực thi hành kể từ ngày 01/01/2025. Khoản 2 Điều 5 Luật Đường bộ năm 2024 quy định về các hành vi bị nghiêm cấm trong hoạt động về đường bộ, cụ thể là hành vi phá hoại công trình đường bộ, lấn chiếm hành lang an toàn đường bộ và các hành vi vi phạm kết cấu hạ tầng giao thông đường bộ.
-- PMU làm gì: Các Ban QLDA (PMU) khi lập dự án, thiết kế và thi công các công trình giao thông phải tuyệt đối tuân thủ khoảng cách hành lang an toàn đường bộ theo quy định tại Khoản 2 Điều 5; phối hợp chặt chẽ với địa phương xử lý triệt để các hành vi lấn chiếm, phá hoại công trình đường bộ trong phạm vi dự án quản lý.
 
 ---
 Web tra cứu: https://pmu-legal-law-web.pages.dev/
