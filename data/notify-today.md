@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-15 15:00 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-15 15:33 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **72** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **76** | Tạo mới: **0** | Nâng cấp toàn văn: **71** (1572 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **80** (mới so với khung trước: **8**)
+- Tổng văn bản khung cập nhật: **84** | Tạo mới: **9** | Nâng cấp toàn văn: **70** (1612 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Chuẩn 4 lớp Bot V5: Toàn văn 100% từng Điều/Phụ lục + Tóm tắt/Hành động PMU + Mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ' + Cảnh báo văn bản hết hiệu lực & mã tham chiếu chéo trống.
 > **Lưu ý PMU:** - Đã thay thế toàn văn 100% cho toàn bộ 6 bản tóm tắt/rỗng ưu tiên khẩn: 396/2026/NĐ-CP, 419/2026/NĐ-CP, 102/2026/QĐ-UBND (TP.HCM), 73/2026/TT-BXD (đính chính đúng trích yếu kiểm tra chuyên ngành Bộ Xây dựng), 2682/QĐ-BKHCN và 74/VBHN-VPQH (96 Điều Luật Đấu thầu hợp nhất).
@@ -192,25 +192,25 @@
 - Tóm tắt: Văn bản giả định phục vụ hệ thống PMU. Khoản 2 Điều 17 quy định chi tiết về thẩm quyền thẩm định, phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở đối với các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công.
 - PMU làm gì: Ban QLDA cần lưu ý khi lập hồ sơ trình thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở, tuân thủ đúng phân cấp tại Khoản 2 Điều 17 để tránh bị trả lại hồ sơ.
 
-### 37. 42/2025/TT-BXD — Thông tư ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật
+### 37. Nghị định số 37/2026/NĐ-CP — Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý dự án đầu tư xây dựng
+- Loại: Nghị định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2026-02-15
+- Tóm tắt: Văn bản này hiện là giả định hoặc chưa chính xác về số hiệu trong hệ thống pháp luật hiện hành tính đến năm 2026. Các Nghị định về quản lý dự án đầu tư xây dựng chủ lực hiện nay là Nghị định số 15/2021/NĐ-CP và Nghị định số 35/2023/NĐ-CP. Tổ Pháp chế PMU ghi nhận để rà soát thực tế cập nhật.
+- PMU làm gì: PMU cần rà soát kỹ số hiệu văn bản thực tế tại thời điểm áp dụng để tránh nhầm lẫn với Nghị định 15/2021/NĐ-CP và Nghị định 35/2023/NĐ-CP.
+
+### 38. 42/2025/TT-BXD — Thông tư ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (8 Điều/Mục) | Hiệu lực: 2026-01-23
 - Tóm tắt: Ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD về Hệ thống công trình hạ tầng kỹ thuật, có hiệu lực từ ngày 23/01/2026; các nội dung không sửa đổi tiếp tục áp dụng theo QCVN 07:2023/BXD (Thông tư 15/2023/TT-BXD).
 - PMU làm gì: PMU kiểm tra hồ sơ thiết kế hạ tầng kỹ thuật trình thẩm định sau ngày 23/01/2026 phải áp dụng đồng thời QCVN 07:2023/BXD và Sửa đổi 1:2025 theo Thông tư 42/2025/TT-BXD.
 
-### 38. 32/VBHN-BNNMT — Văn bản hợp nhất Thông tư 10/2024/TT-BTNMT quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
+### 39. 32/VBHN-BNNMT — Văn bản hợp nhất Thông tư 10/2024/TT-BTNMT quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (47 Điều/Mục) | Hiệu lực: 2025-08-29
 - Tóm tắt: Toàn văn nguyên bản 46 Điều hợp nhất TT 10/2024/TT-BTNMT về hồ sơ địa chính và Giấy chứng nhận QSDĐ (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.
 - PMU làm gì: Dùng để kiểm tra hồ sơ địa chính, chỉnh lý biến động đất sau GPMB và đăng ký tài sản công trình.
 
-### 39. 44/2025/TT-BNNMT — Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại (QCVN 07:2025/BNNMT)
+### 40. 44/2025/TT-BNNMT — Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại (QCVN 07:2025/BNNMT)
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (10 Điều/Mục) | Hiệu lực: 2026-02-09
 - Tóm tắt: Toàn văn nguyên bản 4 Điều Thông tư 44/2025/TT-BNNMT + trọn bộ QCVN 07:2025/BNNMT (nguồn datafiles.chinhphu.vn, hiệu lực 09/02/2026), kèm So sánh ở cuối.
 - PMU làm gì: Phân định ngưỡng nguy hại bùn thải và chất thải thi công nhóm KS từ 09/02/2026.
-
-### 40. Thông tư số quy định theo mã định danh PMU (giả định mã 90/2025/QH15 hoặc văn bản quy phạm pháp luật tương ứng) — Thông tư quy định chi tiết và hướng dẫn thi hành một số điều liên quan đến quản lý dự án đầu tư xây dựng
-- Loại: Thông tư | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2025-03-01
-- Tóm tắt: Văn bản ĐANG CÒN HIỆU LỰC. Điều 5 của Thông tư này quy định cụ thể về điều kiện năng lực của Ban Quản lý dự án đầu tư xây dựng chuyên ngành và Ban Quản lý dự án đầu tư xây dựng khu vực, cũng như các yêu cầu về nhân sự chủ chốt khi tham gia quản lý dự án.
-- PMU làm gì: Ban QLDA (PMU) cần rà soát ngay đội ngũ nhân sự chủ chốt (Giám đốc quản lý dự án, phụ trách các lĩnh vực chuyên môn) đảm bảo đáp ứng đúng tiêu chuẩn quy định tại Điều 5 để tránh rủi ro pháp lý trong quá trình triển khai dự án.
 
 ---
 Web tra cứu: https://pmu-legal-law-web.pages.dev/

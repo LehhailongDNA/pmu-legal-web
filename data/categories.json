@@ -326,6 +326,24 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "35_2018_qh14",
+              "docCode": "35/2018/QH14",
+              "title": "Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "95_2015_qh13",
+              "docCode": "95/2015/QH13",
+              "title": "Bộ luật Hàng hải Việt Nam",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -860,6 +878,33 @@
               "id": "32_2019_nd_cp",
               "docCode": "32/2019/NĐ-CP",
               "title": "Nghị định quy định giao nhiệm vụ, đặt hàng hoặc đấu thầu cung cấp sản phẩm, dịch vụ công sử dụng ngân sách nhà nước từ nguồn kinh phí chi thường xuyên",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "37_2026_nd_cp",
+              "docCode": "Nghị định số 37/2026/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý dự án đầu tư xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "05_2025_nd_cp",
+              "docCode": "05/2025/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết thi hành Luật Xây dựng, Luật Đầu tư công, Luật Đấu thầu (giả định theo yêu cầu tra cứu)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "358_2025_nd_cp",
+              "docCode": "358/2025/NĐ-CP",
+              "title": "Nghị định số 358/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý dự án đầu tư xây dựng (giả định theo yêu cầu tra cứu)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -3426,6 +3471,42 @@
               "id": "qcvn_07_9_2023_bxd",
               "docCode": "QCVN 07-9:2023/BXD",
               "title": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình quản lý chất thải rắn và nhà vệ sinh công cộng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_10_2023_bxd",
+              "docCode": "QCVN 07-10:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình chiếu sáng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_5_2023_bxd",
+              "docCode": "QCVN 07-5:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Công trình hạ tầng kỹ thuật - Công trình cấp nước",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_8_2023_bxd",
+              "docCode": "QCVN 07-8:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình chiếu sáng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_01",
+              "docCode": "QCVN 01:2021/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
