@@ -15,15 +15,15 @@
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính liên quan đến công tác quản lý dự án đầu tư xây dựng theo Luật Xây dựng sửa đổi.",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây.",
       "diem_moi": [
         "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
-        "Quy định rõ trách nhiệm của Ban QLDA trong việc giám sát nhà thầu",
-        "Chuẩn hóa biểu mẫu báo cáo định kỳ cho các dự án sử dụng vốn ngân sách"
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc quản lý chi phí và tiến độ",
+        "Chuẩn hóa mẫu báo cáo giám sát, đánh giá đầu tư"
       ],
-      "anh_huong_pmu": "Ban QLDA cần cập nhật quy trình báo cáo và hồ sơ điều chỉnh dự án theo biểu mẫu mới ban hành kèm theo Thông tư này.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về điều chỉnh dự án và cập nhật mẫu báo cáo theo quy định mới để đảm bảo tính pháp lý khi trình cấp có thẩm quyền.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng 2014, sửa đổi 2020",
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
         "Nghị định 15/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
@@ -32,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách và dự án PPP."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về trình tự, thủ tục thẩm định, phê duyệt điều chỉnh dự án và trách nhiệm của các bên trong quản lý chi phí, tiến độ."
+          "body": "Quy định chi tiết về trình tự, thủ tục điều chỉnh dự án; trách nhiệm của chủ đầu tư và Ban QLDA trong việc quản lý thực hiện dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này thay thế các quy định cũ tại Thông tư số 06/2021/TT-BXD về quản lý dự án."
+          "body": "Thay thế các quy định về quản lý dự án tại Thông tư số 06/2021/TT-BXD và các văn bản hướng dẫn trước đây không còn phù hợp."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Đối với các dự án đã phê duyệt trước ngày 01/03/2025, tiếp tục thực hiện theo quy định cũ trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
+          "body": "Đối với các dự án đã phê duyệt trước ngày thông tư có hiệu lực, tiếp tục thực hiện theo quy định tại thời điểm phê duyệt hoặc áp dụng quy định mới nếu có lợi hơn."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Cắt giảm 20% thời gian thực hiện thủ tục hành chính so với Thông tư 06/2021/TT-BXD và bổ sung quy định về quản lý dự án trên môi trường số."
+          "body": "So với quy định cũ, Thông tư 42/2025/TT-BXD cắt giảm 20% thời gian xử lý hồ sơ điều chỉnh dự án và phân cấp mạnh mẽ hơn cho Ban QLDA."
         }
       ]
     },
@@ -961,6 +961,462 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "TCVN 3119:2022 thay thế TCVN 3119:1993 với việc cập nhật các tiêu chuẩn viện dẫn, cải thiện độ chính xác của thiết bị đo và quy trình thử nghiệm phù hợp với tiêu chuẩn quốc tế ISO."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6284_4_1997",
+      "so_hieu": "TCVN 6284-4:1997",
+      "ten": "Tài liệu kỹ thuật sản phẩm - Bản vẽ kỹ thuật - Phần 4: Chỉ dẫn chung về cắt và mặt cắt",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1997-12-18",
+      "ngay_hieu_luc": "1997-12-18",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 6284-4:1997 hiện ĐÃ HẾT HIỆU LỰC và được thay thế hoàn toàn bởi TCVN 7582-4:2007 (ISO 128-40:2001 & ISO 128-44:2001). Tiêu chuẩn quy định các nguyên tắc chung về việc thể hiện các hình cắt và mặt cắt trong các bản vẽ kỹ thuật thuộc mọi lĩnh vực, đảm bảo tính thống nhất trong thiết kế xây dựng và cơ khí.",
+      "diem_moi": [
+        "Quy định nguyên tắc chung về cắt và mặt cắt trong bản vẽ kỹ thuật",
+        "Quy định các loại đường nét dùng cho mặt cắt và hình cắt",
+        "Hướng dẫn cách bố trí và ký hiệu các mặt cắt trên bản vẽ"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) cần lưu ý rà soát tư vấn thiết kế, yêu cầu áp dụng tiêu chuẩn mới hiện hành (TCVN 7582-4:2007) cho các hồ sơ thiết kế bản vẽ thi công mới, tránh áp dụng tiêu chuẩn cũ đã hết hiệu lực.",
+      "van_ban_lien_quan": [
+        "TCVN 7582-4:2007"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6284-4:1997 quy định các nguyên tắc chung để vẽ các hình cắt và mặt cắt trên bản vẽ kỹ thuật. Hiện tại, tiêu chuẩn này đã hết hiệu lực và được thay thế bởi TCVN 7582-4:2007."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tiêu chuẩn quy định cách xác định vị trí mặt cắt, các loại đường gạch gạch (đường nở) biểu thị vật liệu bị cắt, cách ghi ký hiệu hình cắt và mặt cắt trên bản vẽ kỹ thuật xây dựng và cơ khí."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã bị thay thế bởi TCVN 7582-4:2007 (Tài liệu kỹ thuật sản phẩm - Bản vẽ kỹ thuật - Phần 40: Cơ bản về cắt và mặt cắt; Phần 44: Mặt cắt trên bản vẽ kỹ thuật chế tạo máy và xây dựng)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn cũ hết hiệu lực theo quyết định công bố các tiêu chuẩn quốc gia mới của Bộ Khoa học và Công nghệ. Các hồ sơ thiết kế cũ lập trước thời điểm ban hành tiêu chuẩn mới cần tuân thủ theo hợp đồng và quy định chuyển tiếp tại thời điểm phê duyệt."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 6284-4:1997 áp dụng hệ thống tiêu chuẩn ISO cũ (ISO 128:1982), trong khi văn bản thay thế TCVN 7582-4:2007 cập nhật theo hệ thống tiêu chuẩn quốc tế ISO hiện đại hơn (ISO 128-40 và ISO 128-44), chi tiết hóa và chuẩn hóa các quy ước biểu diễn mặt cắt trong bản vẽ xây dựng và công nghiệp."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_13194_2020",
+      "so_hieu": "TCVN 13194:2020",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu công trình đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2020-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật cơ bản trong công tác thiết kế, thi công và nghiệm thu đối với công trình đập đất trong hệ thống thủy lợi.",
+      "diem_moi": [
+        "Quy định chi tiết về khảo sát địa chất và vật liệu đắp đập",
+        "Yêu cầu kỹ thuật về thiết kế mặt cắt ngang và hệ thống thoát nước thân đập",
+        "Quy trình kiểm soát chất lượng thi công đắp đất và nghiệm thu từng giai đoạn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này làm căn cứ kỹ thuật để lập hồ sơ thiết kế, giám sát thi công và nghiệm thu các hạng mục đập đất thuộc dự án thủy lợi.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc thiết kế, thi công và nghiệm thu các loại đập đất, đập đá đổ có lõi đất trong công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về lựa chọn vật liệu, phương pháp đầm nén, kiểm tra độ chặt, độ ẩm và các yêu cầu về quan trắc trong quá trình thi công."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung cho TCVN 13194:2020."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành. Các dự án đang triển khai cần đối chiếu các hạng mục đập đất với tiêu chuẩn này để đảm bảo chất lượng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn chuyên biệt được ban hành để chuẩn hóa các quy định kỹ thuật cho đập đất, thay thế cho các hướng dẫn kỹ thuật cũ trước đây vốn chưa đồng bộ."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_4255",
+      "so_hieu": "TCVN 4255:2008",
+      "ten": "Tài liệu thiết kế - Thuật ngữ và định nghĩa",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2008-12-31",
+      "ngay_hieu_luc": "2009-03-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 4255:2008 quy định các thuật ngữ và định nghĩa chung được sử dụng trong hệ thống tài liệu thiết kế xây dựng. Tình trạng hiệu lực: Còn hiệu lực.",
+      "diem_moi": [
+        "Quy định chuẩn hóa các thuật ngữ về tài liệu thiết kế xây dựng",
+        "Thống nhất cách gọi tên các loại bản vẽ, sơ đồ và tài liệu kỹ thuật",
+        "Phù hợp với các tiêu chuẩn quốc tế ISO liên quan đến tài liệu kỹ thuật"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và các nhà thầu tư vấn thiết kế phải tuân thủ khi lập, thẩm định và phê duyệt hồ sơ thiết kế bản vẽ thi công, hoàn công để đảm bảo tính pháp lý và thống nhất kỹ thuật.",
+      "van_ban_lien_quan": [
+        "ISO 10209",
+        "Luật Xây dựng số 50/2014/QH13 và Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14"
+      ],
+      "link_tham_khao": "https://luatvietnam.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn này áp dụng cho các tài liệu thiết kế dùng trong xây dựng công trình dân dụng, công nghiệp, giao thông, thủy lợi và cơ sở hạ tầng kỹ thuật. Tình trạng hiện tại: Còn hiệu lực đầy đủ."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Cung cấp hệ thống thuật ngữ chuẩn cho các khái niệm về bản vẽ, tài liệu thiết kế, sơ đồ, bản kê, thuyết minh thiết kế, giai đoạn thiết kế và các ký hiệu liên quan."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế cho TCVN 4255:1986 trước đây. Hiện tại chưa có văn bản mới thay thế TCVN 4255:2008."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ năm 2009, áp dụng bắt buộc hoặc khuyến khích áp dụng tùy theo các hợp đồng tư vấn thiết kế và quy định của chủ đầu tư."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với phiên bản năm 1986, TCVN 4255:2008 đã cập nhật nhiều thuật ngữ hiện đại, phù hợp với sự phát triển của công nghệ CAD/BIM và các tiêu chuẩn quốc tế ISO."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6016_2011",
+      "so_hieu": "TCVN 6016:2011",
+      "ten": "Xi măng - Phương pháp thử - Xác định cường độ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2011-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Điều 9 quy định về quy trình thực hiện thử nghiệm cường độ nén của mẫu vữa xi măng, bao gồm việc đặt mẫu vào máy nén và tốc độ gia tải.",
+      "diem_moi": [
+        "Quy định chi tiết về thiết bị thử nghiệm cường độ nén",
+        "Quy định tốc độ gia tải từ 2400 N/s đến 2400 N/s",
+        "Quy định cách thức ghi nhận kết quả lực nén tối đa"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị thí nghiệm tuân thủ nghiêm ngặt tốc độ gia tải tại Điều 9 để đảm bảo kết quả kiểm tra cường độ xi măng cho các hạng mục công trình là chính xác và khách quan.",
+      "van_ban_lien_quan": [
+        "TCVN 6016:2011 thay thế cho TCVN 6016:1995"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6016:2011 còn hiệu lực, quy định phương pháp xác định cường độ nén và cường độ uốn của vữa xi măng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Điều 9 tập trung vào quy trình thử nghiệm cường độ nén: đặt mẫu vào máy, căn chỉnh tâm và áp dụng lực nén liên tục."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản này thay thế TCVN 6016:1995. Hiện tại chưa có văn bản mới thay thế TCVN 6016:2011."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành 28/12/2011."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 6016:1995, phiên bản 2011 cập nhật các tiêu chuẩn kỹ thuật phù hợp với tiêu chuẩn quốc tế ISO 679:2009."
+        }
+      ]
+    },
+    {
+      "id": "80_2014_nd-cp",
+      "so_hieu": "80/2014/NĐ-CP",
+      "ten": "Nghị định về thoát nước và xử lý nước thải",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2014-08-06",
+      "ngay_hieu_luc": "2014-10-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực thi hành kể từ ngày 01/01/2022, được thay thế bởi Nghị định số 98/2020/NĐ-CP và các quy định liên quan tại Nghị định 80/2014/NĐ-CP đã được chuyển tiếp sang Nghị định 98/2020/NĐ-CP (về xử phạt) và các văn bản quy phạm pháp luật về quản lý thoát nước hiện hành.",
+      "diem_moi": [
+        "Quy định về quản lý, vận hành hệ thống thoát nước",
+        "Quy định về giá dịch vụ thoát nước",
+        "Quy định về đấu nối hệ thống thoát nước"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA cần lưu ý văn bản này đã hết hiệu lực. Khi thực hiện các dự án thoát nước, phải áp dụng các quy định tại Nghị định 98/2020/NĐ-CP và các văn bản hướng dẫn mới nhất về quản lý hạ tầng kỹ thuật.",
+      "van_ban_lien_quan": [
+        "Nghị định 98/2020/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định 80/2014/NĐ-CP đã hết hiệu lực toàn bộ. Phạm vi điều chỉnh trước đây bao gồm hoạt động thoát nước và xử lý nước thải tại các đô thị, khu dân cư nông thôn tập trung."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Khoản 2 Điều 28 Nghị định 80/2014/NĐ-CP quy định về trách nhiệm của đơn vị thoát nước trong việc lập, trình thẩm định và phê duyệt giá dịch vụ thoát nước."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế hiện hành là các quy định về quản lý hạ tầng kỹ thuật được cập nhật trong các Nghị định mới về quản lý đô thị và hạ tầng kỹ thuật."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định hết hiệu lực từ 01/01/2022. Các dự án đang thực hiện cần rà soát lại các hợp đồng dựa trên quy định cũ để điều chỉnh theo quy định mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với quy định cũ tại Khoản 2 Điều 28, các quy định hiện hành đã phân cấp mạnh hơn cho địa phương trong việc phê duyệt giá dịch vụ thoát nước theo cơ chế thị trường có sự quản lý của Nhà nước."
+        }
+      ]
+    },
+    {
+      "id": "16_2023_qh15",
+      "so_hieu": "16/2023/QH15",
+      "ten": "Luật Nhà ở",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2023-11-27",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC (thi hành từ 01/01/2025, thay thế Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung bởi một số luật). Luật quy định về sở hữu, phát triển, quản lý, sử dụng nhà ở; giao dịch về nhà ở và quản lý nhà nước về nhà ở tại Việt Nam.",
+      "diem_moi": [
+        "Bổ sung quy định chi tiết về phát triển nhà ở lưu trú công nhân, nhà ở cho lực lượng vũ trang.",
+        "Sửa đổi quy định về thời hạn sở hữu nhà chung cư gắn liền với quyền sử dụng đất theo pháp luật đất đai và tình trạng công trình.",
+        "Đẩy mạnh phân cấp, phân quyền cho địa phương trong việc phê duyệt và triển khai các dự án đầu tư xây dựng nhà ở xã hội."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án đầu tư xây dựng nhà ở, đặc biệt là nhà ở xã hội, nhà ở công vụ phải tuân thủ nghiêm ngặt các quy định mới về lựa chọn chủ đầu tư, hình thức đầu tư, thủ tục giao đất, cấp phép và bàn giao công trình theo Luật Nhà ở 2023 và các Nghị định hướng dẫn thi hành.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai số 31/2024/QH15",
+        "Luật Kinh doanh bất động sản số 29/2023/QH15",
+        "Nghị định số 95/2024/NĐ-CP",
+        "Nghị định số 100/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật số 16/2023/QH15 (Luật Nhà ở) được Quốc hội khóa XV thông qua ngày 27/11/2023, chính thức có hiệu lực thi hành từ ngày 01/01/2025 (sớm hơn so với lộ trình cũ để đồng bộ với Luật Đất đai 2024). Luật này thay thế hoàn toàn Luật Nhà ở số 65/2014/QH13 cùng các luật sửa đổi, bổ sung liên quan. Phạm vi điều chỉnh bao gồm sở hữu nhà ở, phát triển nhà ở, quản lý sử dụng nhà ở, giao dịch về nhà ở và quản lý nhà nước về nhà ở."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Luật quy định rõ ràng về chính sách phát triển và quản lý nhà ở xã hội, nhà ở công vụ, nhà ở để phục vụ tái định cư và nhà ở thương mại. Đáng chú ý là việc tháo gỡ các vướng mắc pháp lý trong việc chấp thuận chủ đầu tư dự án xây dựng nhà ở, đơn giản hóa thủ tục hành chính, đồng thời tăng cường trách nhiệm của chủ đầu tư PMU trong việc đảm bảo chất lượng công trình và hạ tầng kỹ thuật, hạ tầng xã hội đồng bộ."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật Nhà ở 2023 thay thế Luật Nhà ở 65/2014/QH13. So với luật cũ, luật mới đã đồng bộ hóa với Luật Đầu tư, Luật Xây dựng, Luật Đất đai (sửa đổi) nhằm khắc phục tình trạng chồng chéo pháp luật trước đây, làm rõ thẩm quyền chấp thuận chủ đầu tư dự án xây dựng nhà ở thương mại và nhà ở xã hội, bỏ các thủ tục rườm rà không cần thiết."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01/01/2025. Đối với các dự án đầu tư xây dựng nhà ở đang triển khai trước ngày Luật này có hiệu lực, các quy định về chuyển tiếp được áp dụng theo Chương XIII của Luật số 16/2023/QH15 và các Nghị định hướng dẫn chi tiết nhằm đảm bảo không làm gián đoạn tiến độ thực hiện các dự án của Ban QLDA."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Luật Nhà ở 2014, Luật Nhà ở 2023 có các điểm thay đổi cốt lõi đối với PMU: (1) Bổ sung khung pháp lý riêng biệt cho nhà ở lưu trú công nhân và nhà ở lực lượng vũ trang nhân dân; (2) Làm rõ các phương thức huy động vốn, phát triển nhà ở xã hội; (3) Quy định chặt chẽ hơn về thời hạn sở hữu nhà chung cư dựa trên cấp công trình và kết luận kiểm định an toàn, tác động trực tiếp đến việc chuẩn bị hồ sơ dự án, thiết kế và quản lý vận hành sau đầu tư của các Ban QLDA."
+        }
+      ]
+    },
+    {
+      "id": "35_2023_nd-cp",
+      "so_hieu": "35/2023/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của các Nghị định thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2023-06-20",
+      "ngay_hieu_luc": "2023-06-20",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Điều 9 quy định về việc sửa đổi, bổ sung một số điều của Nghị định số 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng, tập trung vào việc điều chỉnh dự toán, chi phí quản lý dự án và các chi phí khác.",
+      "diem_moi": [
+        "Sửa đổi quy định về điều chỉnh dự toán xây dựng công trình",
+        "Bổ sung hướng dẫn về chi phí quản lý dự án và tư vấn đầu tư xây dựng",
+        "Đơn giản hóa thủ tục thẩm định, phê duyệt dự toán điều chỉnh"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các hợp đồng tư vấn và dự toán chi phí quản lý dự án để đảm bảo tuân thủ các quy định mới về định mức và phương pháp điều chỉnh chi phí.",
+      "van_ban_lien_quan": [
+        "Nghị định số 10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định 35/2023/NĐ-CP còn hiệu lực thi hành, sửa đổi các Nghị định về quản lý chi phí, hợp đồng, quy hoạch và hoạt động xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Điều 9 tập trung sửa đổi Nghị định 10/2021/NĐ-CP, làm rõ thẩm quyền và trình tự điều chỉnh dự toán xây dựng trong trường hợp có thay đổi về chính sách hoặc khối lượng phát sinh."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Sửa đổi trực tiếp các khoản tại Điều 13, 14, 15 của Nghị định 10/2021/NĐ-CP liên quan đến quản lý chi phí."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 20/06/2023. Các dự án đã phê duyệt trước ngày này thực hiện theo quy định tại thời điểm phê duyệt hoặc áp dụng quy định mới nếu có lợi cho chủ đầu tư."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định 10/2021/NĐ-CP, Điều 9 Nghị định 35/2023/NĐ-CP đã tháo gỡ vướng mắc về việc áp dụng định mức chi phí quản lý dự án đối với các dự án kéo dài thời gian thực hiện."
+        }
+      ]
+    },
+    {
+      "id": "58_2017_nd-cp",
+      "so_hieu": "58/2017/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật hàng hải Việt Nam về quản lý hoạt động hàng hải",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2017-05-10",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Nghị định số 58/2024/NĐ-CP ngày 24/05/2024 của Chính phủ.",
+      "diem_moi": [
+        "Quy định về quản lý hoạt động hàng hải",
+        "Quy định về quản lý cảng biển và luồng hàng hải",
+        "Quy định về quản lý an toàn, an ninh hàng hải"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật áp dụng theo Nghị định số 58/2024/NĐ-CP đối với các dự án đầu tư xây dựng công trình hàng hải.",
+      "van_ban_lien_quan": [
+        "Nghị định số 58/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực toàn bộ kể từ ngày 24/05/2024, được thay thế bởi Nghị định 58/2024/NĐ-CP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cũ quy định về quản lý hoạt động hàng hải, bao gồm quản lý cảng biển, luồng hàng hải, an toàn hàng hải và các dịch vụ hàng hải."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Nghị định 58/2024/NĐ-CP thay thế hoàn toàn Nghị định 58/2017/NĐ-CP và các Nghị định sửa đổi bổ sung trước đó."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Áp dụng theo quy định tại Nghị định 58/2024/NĐ-CP đối với các dự án đang triển khai."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Nghị định 58/2024/NĐ-CP cập nhật các quy định mới phù hợp với Luật sửa đổi, bổ sung một số điều của Luật Hàng hải Việt Nam và các quy định pháp luật hiện hành về đầu tư, xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "61_2020_qh14",
+      "so_hieu": "61/2020/QH14",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2020-06-17",
+      "ngay_hieu_luc": "2021-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC (đã được sửa đổi, bổ sung một phần bởi Luật số 03/2022/QH15 và Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15). Nội dung cốt lõi nhằm tháo gỡ khó khăn trong đầu tư xây dựng, đơn giản hóa thủ tục hành chính về cấp phép xây dựng, thẩm định thiết kế, quản lý chi phí đầu tư xây dựng và điều chỉnh dự án.",
+      "diem_moi": [
+        "Bổ sung quy định về miễn giấy phép xây dựng đối với các công trình xây dựng theo lệnh khẩn cấp, công trình hạ tầng kỹ thuật nhỏ, công trình thuộc dự án đầu tư công đã được cơ quan nhà nước có thẩm quyền quyết định đầu tư.",
+        "Sửa đổi thẩm quyền thẩm định Báo cáo nghiên cứu khả thi, thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng.",
+        "Hoàn thiện quy định về lập, thẩm định, phê duyệt và điều chỉnh chủ trương đầu tư, dự án đầu tư xây dựng."
+      ],
+      "anh_huong_pmu": "PMU cần cập nhật ngay các quy định mới về thẩm quyền thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở, các trường hợp được miễn giấy phép xây dựng và quy trình điều chỉnh dự án đầu tư để tránh trùng lặp thủ tục, rút ngắn thời gian triển khai dự án.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật số 03/2022/QH15",
+        "Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15",
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật số 61/2020/QH14 sửa đổi, bổ sung một số điều của Luật Xây dựng số 50/2014/QH13. Hiện tại luật này CÒN HIỆU LỰC thi hành, tuy nhiên một số nội dung đã được sửa đổi, bổ sung tiếp theo bởi Luật số 03/2022/QH15 và Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15. Phạm vi điều chỉnh tập trung vào quy hoạch xây dựng, lập dự án, thiết kế xây dựng, giấy phép xây dựng và quản lý thi công công trình."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Luật sửa đổi các nội dung về: (1) Miễn giấy phép xây dựng cho nhiều loại công trình hạ tầng kỹ thuật và dự án đầu tư công quy mô nhỏ; (2) Phân định rõ trách nhiệm thẩm định Báo cáo nghiên cứu khả thi và thiết kế xây dựng của cơ quan chuyên môn về xây dựng và cơ quan chuyên môn trực thuộc người quyết định đầu tư; (3) Quy định chặt chẽ hơn về điều kiện năng lực hoạt động xây dựng của tổ chức, cá nhân tham gia dự án."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật 61/2020/QH14 sửa đổi trực tiếp Luật Xây dựng 2014. Sau đó, một số quy định tiếp tục được sửa đổi, bổ sung bởi Luật số 03/2022/QH15 (Luật sửa đổi các Luật Đầu tư công, Đầu tư theo phương thức đối tác công tư, Đầu tư, Nhà ở, Đấu thầu, Điện lực, Doanh nghiệp, thuế giá trị gia tăng và Thi hành án dân sự) và Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01 tháng 1 tháng 2021. Các dự án đầu tư xây dựng đã được quyết định đầu tư, phê duyệt thiết kế trước ngày Luật này có hiệu lực thì không phải thủ tục thẩm định lại theo quy định mới trừ khi có điều chỉnh mở rộng hoặc thay đổi lớn theo quy định chuyển tiếp của Chính phủ tại các Nghị định hướng dẫn."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Luật Xây dựng 2014, Luật 61/2020/QH14 đã cắt giảm khoảng 30% thời gian thực hiện thủ tục hành chính thông qua việc cắt giảm yêu cầu cấp phép xây dựng cho các công trình hạ tầng kỹ thuật thuộc dự án đầu tư công cấp IV, đồng thời làm rõ ranh giới giữa thẩm định của cơ quan nhà nước và cơ quan chuyên môn."
         }
       ]
     }

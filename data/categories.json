@@ -434,6 +434,24 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "16_2023_qh15",
+              "docCode": "16/2023/QH15",
+              "title": "Luật Nhà ở",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "61_2020_qh14",
+              "docCode": "61/2020/QH14",
+              "title": "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1166,6 +1184,33 @@
               "id": "63_2019_nd_cp",
               "docCode": "63/2019/NĐ-CP",
               "title": "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực quản lý, sử dụng tài sản công; thực hành tiết kiệm, chống lãng phí; dự trữ quốc gia; kho bạc nhà nước",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "35_2023_nd_cp",
+              "docCode": "35/2023/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của các Nghị định thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "58_2017_nd_cp",
+              "docCode": "58/2017/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều của Luật hàng hải Việt Nam về quản lý hoạt động hàng hải",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "80_2014_nd_cp",
+              "docCode": "80/2014/NĐ-CP",
+              "title": "Nghị định về thoát nước và xử lý nước thải",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -2984,6 +3029,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6016_2011",
+              "docCode": "TCVN 6016:2011",
+              "title": "Xi măng - Phương pháp thử - Xác định cường độ",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3567,6 +3621,15 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_13194_2020",
+              "docCode": "TCVN 13194:2020",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu công trình đập đất",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4038,6 +4101,24 @@
               "id": "tcvn_2737_1995",
               "docCode": "TCVN 2737:1995",
               "title": "Tải trọng và tác động - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4255",
+              "docCode": "TCVN 4255:2008",
+              "title": "Tài liệu thiết kế - Thuật ngữ và định nghĩa",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6284_4_1997",
+              "docCode": "TCVN 6284-4:1997",
+              "title": "Tài liệu kỹ thuật sản phẩm - Bản vẽ kỹ thuật - Phần 4: Chỉ dẫn chung về cắt và mặt cắt",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

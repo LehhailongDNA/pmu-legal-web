@@ -1979,6 +1979,36 @@
       "hasFullText": true
     },
     {
+      "id": "16_2023_qh15",
+      "so_hieu": "16/2023/QH15",
+      "ten": "Luật Nhà ở",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2023-11-27",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC (thi hành từ 01/01/2025, thay thế Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung bởi một số luật). Luật quy định về sở hữu, phát triển, quản lý, sử dụng nhà ở; giao dịch về nhà ở và quản lý nhà nước về nhà ở tại Việt Nam.",
+      "diem_moi": [
+        "Bổ sung quy định chi tiết về phát triển nhà ở lưu trú công nhân, nhà ở cho lực lượng vũ trang.",
+        "Sửa đổi quy định về thời hạn sở hữu nhà chung cư gắn liền với quyền sử dụng đất theo pháp luật đất đai và tình trạng công trình.",
+        "Đẩy mạnh phân cấp, phân quyền cho địa phương trong việc phê duyệt và triển khai các dự án đầu tư xây dựng nhà ở xã hội."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án đầu tư xây dựng nhà ở, đặc biệt là nhà ở xã hội, nhà ở công vụ phải tuân thủ nghiêm ngặt các quy định mới về lựa chọn chủ đầu tư, hình thức đầu tư, thủ tục giao đất, cấp phép và bàn giao công trình theo Luật Nhà ở 2023 và các Nghị định hướng dẫn thi hành.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai số 31/2024/QH15",
+        "Luật Kinh doanh bất động sản số 29/2023/QH15",
+        "Nghị định số 95/2024/NĐ-CP",
+        "Nghị định số 100/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "29_2023_qh15",
       "so_hieu": "29/2023/QH15",
       "ten": "Luật Kinh doanh bất động sản",
@@ -2114,6 +2144,33 @@
       "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "35_2023_nd-cp",
+      "so_hieu": "35/2023/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của các Nghị định thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2023-06-20",
+      "ngay_hieu_luc": "2023-06-20",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Điều 9 quy định về việc sửa đổi, bổ sung một số điều của Nghị định số 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng, tập trung vào việc điều chỉnh dự toán, chi phí quản lý dự án và các chi phí khác.",
+      "diem_moi": [
+        "Sửa đổi quy định về điều chỉnh dự toán xây dựng công trình",
+        "Bổ sung hướng dẫn về chi phí quản lý dự án và tư vấn đầu tư xây dựng",
+        "Đơn giản hóa thủ tục thẩm định, phê duyệt dự toán điều chỉnh"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các hợp đồng tư vấn và dự toán chi phí quản lý dự án để đảm bảo tuân thủ các quy định mới về định mức và phương pháp điều chỉnh chi phí.",
+      "van_ban_lien_quan": [
+        "Nghị định số 10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -2422,6 +2479,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_13194_2020",
+      "so_hieu": "TCVN 13194:2020",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu công trình đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2020-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật cơ bản trong công tác thiết kế, thi công và nghiệm thu đối với công trình đập đất trong hệ thống thủy lợi.",
+      "diem_moi": [
+        "Quy định chi tiết về khảo sát địa chất và vật liệu đắp đập",
+        "Yêu cầu kỹ thuật về thiết kế mặt cắt ngang và hệ thống thoát nước thân đập",
+        "Quy trình kiểm soát chất lượng thi công đắp đất và nghiệm thu từng giai đoạn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này làm căn cứ kỹ thuật để lập hồ sơ thiết kế, giám sát thi công và nghiệm thu các hạng mục đập đất thuộc dự án thủy lợi.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "136_2020_nd-cp",
       "so_hieu": "136/2020/NĐ-CP",
       "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy và Luật sửa đổi, bổ sung một số điều của Luật Phòng cháy và chữa cháy",
@@ -2528,6 +2610,37 @@
         "Luật Đầu tư số 61/2020/QH14"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=200378",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "61_2020_qh14",
+      "so_hieu": "61/2020/QH14",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2020-06-17",
+      "ngay_hieu_luc": "2021-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC (đã được sửa đổi, bổ sung một phần bởi Luật số 03/2022/QH15 và Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15). Nội dung cốt lõi nhằm tháo gỡ khó khăn trong đầu tư xây dựng, đơn giản hóa thủ tục hành chính về cấp phép xây dựng, thẩm định thiết kế, quản lý chi phí đầu tư xây dựng và điều chỉnh dự án.",
+      "diem_moi": [
+        "Bổ sung quy định về miễn giấy phép xây dựng đối với các công trình xây dựng theo lệnh khẩn cấp, công trình hạ tầng kỹ thuật nhỏ, công trình thuộc dự án đầu tư công đã được cơ quan nhà nước có thẩm quyền quyết định đầu tư.",
+        "Sửa đổi thẩm quyền thẩm định Báo cáo nghiên cứu khả thi, thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng.",
+        "Hoàn thiện quy định về lập, thẩm định, phê duyệt và điều chỉnh chủ trương đầu tư, dự án đầu tư xây dựng."
+      ],
+      "anh_huong_pmu": "PMU cần cập nhật ngay các quy định mới về thẩm quyền thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở, các trường hợp được miễn giấy phép xây dựng và quy trình điều chỉnh dự án đầu tư để tránh trùng lặp thủ tục, rút ngắn thời gian triển khai dự án.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật số 03/2022/QH15",
+        "Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15",
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
@@ -2866,6 +2979,33 @@
       "hasFullText": true
     },
     {
+      "id": "58_2017_nd-cp",
+      "so_hieu": "58/2017/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật hàng hải Việt Nam về quản lý hoạt động hàng hải",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2017-05-10",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Nghị định số 58/2024/NĐ-CP ngày 24/05/2024 của Chính phủ.",
+      "diem_moi": [
+        "Quy định về quản lý hoạt động hàng hải",
+        "Quy định về quản lý cảng biển và luồng hàng hải",
+        "Quy định về quản lý an toàn, an ninh hàng hải"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật áp dụng theo Nghị định số 58/2024/NĐ-CP đối với các dự án đầu tư xây dựng công trình hàng hải.",
+      "van_ban_lien_quan": [
+        "Nghị định số 58/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6415_2",
       "so_hieu": "TCVN 6415-2:2016",
       "ten": "Gạch gốm ốp lát - Phần 2: Phương pháp thử",
@@ -3082,6 +3222,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "80_2014_nd-cp",
+      "so_hieu": "80/2014/NĐ-CP",
+      "ten": "Nghị định về thoát nước và xử lý nước thải",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2014-08-06",
+      "ngay_hieu_luc": "2014-10-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực thi hành kể từ ngày 01/01/2022, được thay thế bởi Nghị định số 98/2020/NĐ-CP và các quy định liên quan tại Nghị định 80/2014/NĐ-CP đã được chuyển tiếp sang Nghị định 98/2020/NĐ-CP (về xử phạt) và các văn bản quy phạm pháp luật về quản lý thoát nước hiện hành.",
+      "diem_moi": [
+        "Quy định về quản lý, vận hành hệ thống thoát nước",
+        "Quy định về giá dịch vụ thoát nước",
+        "Quy định về đấu nối hệ thống thoát nước"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA cần lưu ý văn bản này đã hết hiệu lực. Khi thực hiện các dự án thoát nước, phải áp dụng các quy định tại Nghị định 98/2020/NĐ-CP và các văn bản hướng dẫn mới nhất về quản lý hạ tầng kỹ thuật.",
+      "van_ban_lien_quan": [
+        "Nghị định 98/2020/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -3330,6 +3497,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6016_2011",
+      "so_hieu": "TCVN 6016:2011",
+      "ten": "Xi măng - Phương pháp thử - Xác định cường độ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2011-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Điều 9 quy định về quy trình thực hiện thử nghiệm cường độ nén của mẫu vữa xi măng, bao gồm việc đặt mẫu vào máy nén và tốc độ gia tải.",
+      "diem_moi": [
+        "Quy định chi tiết về thiết bị thử nghiệm cường độ nén",
+        "Quy định tốc độ gia tải từ 2400 N/s đến 2400 N/s",
+        "Quy định cách thức ghi nhận kết quả lực nén tối đa"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị thí nghiệm tuân thủ nghiêm ngặt tốc độ gia tải tại Điều 9 để đảm bảo kết quả kiểm tra cường độ xi măng cho các hạng mục công trình là chính xác và khách quan.",
+      "van_ban_lien_quan": [
+        "TCVN 6016:2011 thay thế cho TCVN 6016:1995"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_01_2011_byt",
       "so_hieu": "QCVN 01:2011/BYT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về chất lượng nước ăn uống",
@@ -3485,6 +3679,34 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4255",
+      "so_hieu": "TCVN 4255:2008",
+      "ten": "Tài liệu thiết kế - Thuật ngữ và định nghĩa",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2008-12-31",
+      "ngay_hieu_luc": "2009-03-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 4255:2008 quy định các thuật ngữ và định nghĩa chung được sử dụng trong hệ thống tài liệu thiết kế xây dựng. Tình trạng hiệu lực: Còn hiệu lực.",
+      "diem_moi": [
+        "Quy định chuẩn hóa các thuật ngữ về tài liệu thiết kế xây dựng",
+        "Thống nhất cách gọi tên các loại bản vẽ, sơ đồ và tài liệu kỹ thuật",
+        "Phù hợp với các tiêu chuẩn quốc tế ISO liên quan đến tài liệu kỹ thuật"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và các nhà thầu tư vấn thiết kế phải tuân thủ khi lập, thẩm định và phê duyệt hồ sơ thiết kế bản vẽ thi công, hoàn công để đảm bảo tính pháp lý và thống nhất kỹ thuật.",
+      "van_ban_lien_quan": [
+        "ISO 10209",
+        "Luật Xây dựng số 50/2014/QH13 và Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14"
+      ],
+      "link_tham_khao": "https://luatvietnam.vn/",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
@@ -3651,6 +3873,33 @@
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6284_4_1997",
+      "so_hieu": "TCVN 6284-4:1997",
+      "ten": "Tài liệu kỹ thuật sản phẩm - Bản vẽ kỹ thuật - Phần 4: Chỉ dẫn chung về cắt và mặt cắt",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1997-12-18",
+      "ngay_hieu_luc": "1997-12-18",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 6284-4:1997 hiện ĐÃ HẾT HIỆU LỰC và được thay thế hoàn toàn bởi TCVN 7582-4:2007 (ISO 128-40:2001 & ISO 128-44:2001). Tiêu chuẩn quy định các nguyên tắc chung về việc thể hiện các hình cắt và mặt cắt trong các bản vẽ kỹ thuật thuộc mọi lĩnh vực, đảm bảo tính thống nhất trong thiết kế xây dựng và cơ khí.",
+      "diem_moi": [
+        "Quy định nguyên tắc chung về cắt và mặt cắt trong bản vẽ kỹ thuật",
+        "Quy định các loại đường nét dùng cho mặt cắt và hình cắt",
+        "Hướng dẫn cách bố trí và ký hiệu các mặt cắt trên bản vẽ"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) cần lưu ý rà soát tư vấn thiết kế, yêu cầu áp dụng tiêu chuẩn mới hiện hành (TCVN 7582-4:2007) cho các hồ sơ thiết kế bản vẽ thi công mới, tránh áp dụng tiêu chuẩn cũ đã hết hiệu lực.",
+      "van_ban_lien_quan": [
+        "TCVN 7582-4:2007"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
       "hasFullText": true
     },
