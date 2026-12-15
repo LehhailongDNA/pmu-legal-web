@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-15 22:11 VN (Gemini V5 Fulltext Auto)",
-  "total": 116,
+  "updated_vn": "2026-12-15 22:46 VN (Gemini V5 Fulltext Auto)",
+  "total": 119,
   "by_linh_vuc": {
     "xay-dung": [
       "N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -43,6 +43,7 @@
       "35/2024/QH15 — Luật Đường bộ năm 2024",
       "39/2024/QH15 — Luật Trật tự, an toàn giao thông đường bộ",
       "69/2024/NĐ-CP — Nghị định quy định về định danh và xác thực điện tử",
+      "48/2024/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
       "10/2024/NĐ-CP — Nghị định quy định về khu công nghệ cao",
       "175/2024/NĐ-CP — Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng (hoặc văn bản giả định theo yêu cầu)",
       "QCVN 07-4:2023/BXD — Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Phần 4: Công trình giao thông đô thị",
@@ -102,7 +103,8 @@
       "32/VBHN-BNNMT — Văn bản hợp nhất Thông tư 10/2024/TT-BTNMT quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất",
       "09/2024/TT-BTNMT — Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai",
       "Nghị định 102/2024/NĐ-CP — Quy định chi tiết thi hành một số điều của Luật Đất đai",
-      "Nghị định 71/2024/NĐ-CP — Quy định về giá đất"
+      "Nghị định 71/2024/NĐ-CP — Quy định về giá đất",
+      "55/2024/NĐ-CP — Nghị định quy định chi tiết về hoạt động lấn biển"
     ],
     "moi-truong": [
       "112/2026/VBHN-NĐ-BNNMT — Văn bản hợp nhất Nghị định quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn (hợp nhất NĐ 06/2022, 119/2025 và 396/2026/NĐ-CP)",
@@ -127,6 +129,7 @@
       "Thông tư 06/2024/TT-BKHĐT — Hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia"
     ],
     "pccc": [
+      "50/2024/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
       "TCVN 13967:2024 — Phòng cháy chữa cháy - Hệ thống chữa cháy bằng bột - Yêu cầu thiết kế, lắp đặt, kiểm tra và bảo dưỡng",
       "2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia (15 TCVN lĩnh vực giống cây lâm nghiệp và công trình phòng cháy, chữa cháy rừng)"
     ],
@@ -1896,6 +1899,87 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "55/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết về hoạt động lấn biển",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-16",
+      "ngay_hieu_luc": "2024-05-16",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Quy định trình tự, thủ tục giao đất, cho thuê đất, khu vực biển để thực hiện dự án đầu tư có hoạt động lấn biển; nghiệm thu hoàn thành lấn biển.",
+      "diem_moi": [
+        "Xác định rõ tiền sử dụng đất, tiền thuê đất đối với diện tích lấn biển.",
+        "Quy định cụ thể về việc cấp giấy chứng nhận quyền sử dụng đất sau khi nghiệm thu lấn biển.",
+        "Phân định trách nhiệm quản lý nhà nước giữa Bộ TN&MT và UBND cấp tỉnh."
+      ],
+      "anh_huong_pmu": "Đối với các PMU có dự án hạ tầng ven biển, cần cập nhật quy trình lập phương án lấn biển ngay từ bước lập dự án đầu tư.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai 2024",
+        "11/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210215",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "50/2024/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-10",
+      "ngay_hieu_luc": "2024-05-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "pccc",
+      "tom_tat": "Sửa đổi quy định về thẩm duyệt thiết kế, nghiệm thu về PCCC, phân cấp quản lý cho các cơ sở và đơn vị tư vấn. Nới lỏng một số điều kiện về hạ tầng PCCC đối với các công trình cải tạo.",
+      "diem_moi": [
+        "Phân cấp mạnh mẽ thẩm quyền thẩm duyệt cho Công an cấp tỉnh.",
+        "Cắt giảm danh mục dự án phải thẩm duyệt thiết kế PCCC.",
+        "Bổ sung quy định về nghiệm thu từng phần công trình."
+      ],
+      "anh_huong_pmu": "Giảm thời gian chờ đợi thẩm duyệt thiết kế cho các dự án nhóm B, C; cần cập nhật lại danh mục hồ sơ nghiệm thu PCCC cho các gói thầu xây lắp.",
+      "van_ban_lien_quan": [
+        "136/2020/NĐ-CP",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210188",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "48/2024/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-09",
+      "ngay_hieu_luc": "2024-05-09",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Điều chỉnh quy định về thẩm định thiết kế triển khai sau thiết kế cơ sở, quản lý năng lực hoạt động xây dựng và điều kiện cấp phép xây dựng.",
+      "diem_moi": [
+        "Đơn giản hóa thủ tục thẩm định đối với các dự án sử dụng vốn đầu tư công.",
+        "Làm rõ quy định về điều chỉnh dự án và điều chỉnh thiết kế.",
+        "Bổ sung quy định về chứng chỉ hành nghề đối với một số lĩnh vực đặc thù."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại quy trình trình thẩm định thiết kế tại cơ quan chuyên môn về xây dựng để rút ngắn tiến độ chuẩn bị dự án.",
+      "van_ban_lien_quan": [
+        "15/2021/NĐ-CP",
+        "Luật Xây dựng 2014"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210175",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-15",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "so_hieu": "Thông tư 06/2024/TT-BKHĐT",
