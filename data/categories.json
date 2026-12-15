@@ -353,6 +353,24 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "24_2023_qh15",
+              "docCode": "24/2023/QH15",
+              "title": "Luật Viễn thông",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "16_2017_qh14",
+              "docCode": "16/2017/QH14",
+              "title": "Luật Quy hoạch",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -972,6 +990,42 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "170_2026_nd_cp",
+              "docCode": "170/2026/NĐ-CP",
+              "title": "Nghị định quy định về quản lý dự án đầu tư xây dựng và lựa chọn nhà thầu (giả định theo yêu cầu tra cứu)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "161_2024_nd_cp",
+              "docCode": "161/2024/NĐ-CP",
+              "title": "Nghị định quy định về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "10_2024_nd_cp",
+              "docCode": "10/2024/NĐ-CP",
+              "title": "Nghị định quy định về khu công nghệ cao",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "136_2020_nd_cp",
+              "docCode": "136/2020/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy và Luật sửa đổi, bổ sung một số điều của Luật Phòng cháy và chữa cháy",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1382,6 +1436,15 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "tt_09_2025_tt_bxd",
+              "docCode": "09/2025/TT-BXD",
+              "title": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1626,6 +1689,15 @@
               "id": "qcvn_07_2_2023_bxd",
               "docCode": "QCVN 07-2:2023/BXD",
               "title": "Quy chuẩn kỹ thuật quốc gia về Công trình hạ tầng kỹ thuật - Công trình cấp nước",
+              "categoryId": "cap-nhat-moi",
+              "categoryName": "Cập nhật mới",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_2009_btnmt",
+              "docCode": "QCVN 07:2009/BTNMT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại",
               "categoryId": "cap-nhat-moi",
               "categoryName": "Cập nhật mới",
               "isDocx": false,
@@ -3180,6 +3252,15 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": true,
               "articleCount": 2
+            },
+            {
+              "id": "tcvn_12251",
+              "docCode": "TCVN 12251:2020",
+              "title": "Tiêu chuẩn quốc gia TCVN 12251:2020 về Nhà và công trình - Chống thấm cho công trình xây dựng - Thiết kế, thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },

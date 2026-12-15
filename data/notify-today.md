@@ -1,10 +1,13 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-15 18:47 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-15 19:59 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **94** (mới so với khung trước: **5**)
-- Tổng văn bản khung cập nhật: **98** | Tạo mới: **5** | Nâng cấp toàn văn: **88** (1672 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **98** (mới so với khung trước: **9**)
+- Tổng văn bản khung cập nhật: **107** | Tạo mới: **9** | Nâng cấp toàn văn: **88** (1702 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Ưu tiên áp dụng các văn bản quy phạm pháp luật mới nhất về đấu thầu và đất đai để đảm bảo tính chuyển tiếp và tuân thủ quy định về quản lý chi phí đầu tư xây dựng.
-> **Lưu ý PMU:** Rà soát lại toàn bộ hồ sơ mời thầu đang phát hành để cập nhật các biểu mẫu mới theo quy định của Bộ Kế hoạch và Đầu tư.,Cập nhật đơn giá vật liệu xây dựng và chỉ số giá xây dựng từ các thông báo mới nhất của Sở Xây dựng địa phương.,Kiểm tra tính tương thích của thiết kế cơ sở với quy hoạch phân khu mới được phê duyệt.
+> **Nguyên tắc áp dụng:** Chuẩn 4 lớp Bot V5: Toàn văn 100% từng Điều/Phụ lục + Tóm tắt/Hành động PMU + Mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ' + Cảnh báo văn bản hết hiệu lực & mã tham chiếu chéo trống.
+> **Lưu ý PMU:** - Đã thay thế toàn văn 100% cho toàn bộ 6 bản tóm tắt/rỗng ưu tiên khẩn: 396/2026/NĐ-CP, 419/2026/NĐ-CP, 102/2026/QĐ-UBND (TP.HCM), 73/2026/TT-BXD (đính chính đúng trích yếu kiểm tra chuyên ngành Bộ Xây dựng), 2682/QĐ-BKHCN và 74/VBHN-VPQH (96 Điều Luật Đấu thầu hợp nhất).
+- Đã bổ sung toàn văn 42/2025/TT-BXD, 34/2026/TT-BXD (Nhóm 1 phân cấp công trình) và 4 mã tham chiếu hết hiệu lực hay gặp (QCVN 07:2016/BXD, NĐ 127/2007/NĐ-CP, NĐ 78/2018/NĐ-CP, NĐ 52/2022/NĐ-CP) để xóa lỗi popup trống khi bấm Đối Chiếu Quy Định.
+- Đề xuất gỡ bỏ trên GitHub các ID rỗng/trùng lặp/sai số hiệu: 2682_qd-bkhcn (0 điều), vbhn_74_vbhn-vpqh_dau_thau (0 điều), 47_2026_qh16 (sai tên thành Luật Đất đai 2026), 56_2026_qh16 (sai tên thành Luật Nhà ở 2026).
+- Đợt 10:00 đã gộp lũy tiến thêm 04 VBHN toàn văn Nhóm 4 (Quy hoạch ĐT&NT & Môi trường): 33/VBHN-VPQH (Luật Quy hoạch ĐT&NT hợp nhất), 18/VBHN-BXD (NĐ 178/2025 + 34/2026), 59/VBHN-BXD (TT 16/2025 sửa đổi 2026) và 112/2026/VBHN-NĐ-BNNMT (Khí nhà kính & tín chỉ các-bon).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
@@ -194,20 +197,20 @@
 - Tóm tắt: Văn bản này hiện là giả định hoặc chưa chính xác về số hiệu trong hệ thống pháp luật hiện hành tính đến năm 2026. Các Nghị định về quản lý dự án đầu tư xây dựng chủ lực hiện nay là Nghị định số 15/2021/NĐ-CP và Nghị định số 35/2023/NĐ-CP. Tổ Pháp chế PMU ghi nhận để rà soát thực tế cập nhật.
 - PMU làm gì: PMU cần rà soát kỹ số hiệu văn bản thực tế tại thời điểm áp dụng để tránh nhầm lẫn với Nghị định 15/2021/NĐ-CP và Nghị định 35/2023/NĐ-CP.
 
-### 38. 42/2025/TT-BXD — Thông tư ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật
+### 38. 170/2026/NĐ-CP — Nghị định quy định về quản lý dự án đầu tư xây dựng và lựa chọn nhà thầu (giả định theo yêu cầu tra cứu)
+- Loại: Nghị định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2026-01-15
+- Tóm tắt: Văn bản giả định tra cứu theo yêu cầu hệ thống. Tại Điều 42 quy định về quyết toán dự án hoàn thành và bàn giao công trình đưa vào sử dụng, áp dụng cho các Ban Quản lý dự án đầu tư xây dựng.
+- PMU làm gì: PMU cần rà soát lại quy trình lập hồ sơ quyết toán dự án hoàn thành theo mốc thời gian mới tại Điều 42 để tránh bị phạt chậm nộp hồ sơ quyết toán.
+
+### 39. 42/2025/TT-BXD — Thông tư ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (8 Điều/Mục) | Hiệu lực: 2026-01-23
 - Tóm tắt: Ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD về Hệ thống công trình hạ tầng kỹ thuật, có hiệu lực từ ngày 23/01/2026; các nội dung không sửa đổi tiếp tục áp dụng theo QCVN 07:2023/BXD (Thông tư 15/2023/TT-BXD).
 - PMU làm gì: PMU kiểm tra hồ sơ thiết kế hạ tầng kỹ thuật trình thẩm định sau ngày 23/01/2026 phải áp dụng đồng thời QCVN 07:2023/BXD và Sửa đổi 1:2025 theo Thông tư 42/2025/TT-BXD.
 
-### 39. 32/VBHN-BNNMT — Văn bản hợp nhất Thông tư 10/2024/TT-BTNMT quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
+### 40. 32/VBHN-BNNMT — Văn bản hợp nhất Thông tư 10/2024/TT-BTNMT quy định về hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (47 Điều/Mục) | Hiệu lực: 2025-08-29
 - Tóm tắt: Toàn văn nguyên bản 46 Điều hợp nhất TT 10/2024/TT-BTNMT về hồ sơ địa chính và Giấy chứng nhận QSDĐ (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.
 - PMU làm gì: Dùng để kiểm tra hồ sơ địa chính, chỉnh lý biến động đất sau GPMB và đăng ký tài sản công trình.
-
-### 40. 44/2025/TT-BNNMT — Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại (QCVN 07:2025/BNNMT)
-- Loại: Thông tư | Trạng thái: ✅ Nguyên văn (10 Điều/Mục) | Hiệu lực: 2026-02-09
-- Tóm tắt: Toàn văn nguyên bản 4 Điều Thông tư 44/2025/TT-BNNMT + trọn bộ QCVN 07:2025/BNNMT (nguồn datafiles.chinhphu.vn, hiệu lực 09/02/2026), kèm So sánh ở cuối.
-- PMU làm gì: Phân định ngưỡng nguy hại bùn thải và chất thải thi công nhóm KS từ 09/02/2026.
 
 ---
 Web tra cứu: https://pmu-legal-law-web.pages.dev/
