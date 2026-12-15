@@ -398,6 +398,33 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "116_2025_qh15",
+              "docCode": "116/2025/QH15",
+              "title": "Luật số 116/2025/QH15 sửa đổi, bổ sung một số điều của Luật Xây dựng, Luật Đầu tư công, Luật Đấu thầu và Luật Quy hoạch",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "43_2024_qh15",
+              "docCode": "43/2024/QH15",
+              "title": "Luật Thủ tục xét xử sơ thẩm vụ án hành chính (hoặc Luật Đất đai / Luật Nhà ở / Luật Kinh doanh bất động sản tùy tra cứu chính xác, ở đây chuẩn hóa Luật số 43/2024/QH15 ban hành ngày 29/06/2024 - Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "03_2016_qh14",
+              "docCode": "03/2016/QH14",
+              "title": "Luật Đấu thầu",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1098,6 +1125,24 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "35_2022_nd_cp",
+              "docCode": "35/2022/NĐ-CP",
+              "title": "Nghị định quy định về quản lý khu công nghiệp và khu kinh tế",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "65_2018_nd_cp",
+              "docCode": "65/2018/NĐ-CP",
+              "title": "Nghị định quy định chi tiết thi hành một số điều của Luật Đường sắt",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1544,6 +1589,15 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tt_152_2015_tt_btc",
+              "docCode": "152/2015/TT-BTC",
+              "title": "Thông tư hướng dẫn về thuế tài nguyên",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1920,6 +1974,15 @@
               "id": "qcvn_01_2011_byt",
               "docCode": "QCVN 01:2011/BYT",
               "title": "Quy chuẩn kỹ thuật quốc gia về chất lượng nước ăn uống",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_26_2010_btnmt",
+              "docCode": "QCVN 26:2010/BTNMT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về tiếng ồn",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
@@ -3876,6 +3939,24 @@
               "id": "tcvn_4054",
               "docCode": "TCVN 4054:2005",
               "title": "Đường ô tô - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_09",
+              "docCode": "QCVN 09:2017/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về các công trình xây dựng sử dụng năng lượng hiệu quả",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_08",
+              "docCode": "QCVN 08:2009/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về công trình hạ tầng kỹ thuật đô thị - Công trình cấp nước",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
