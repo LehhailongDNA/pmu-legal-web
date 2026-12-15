@@ -1,4 +1,4 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-15 06:31 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-15 08:45 VN
 
 - Tổng văn bản trong đợt gộp Gemini: **32** (mới so với khung trước: **0**)
 - Tổng văn bản khung cập nhật: **37** | Tạo mới: **0** | Nâng cấp toàn văn: **32** (1078 Điều/Mục)
@@ -163,13 +163,13 @@
 
 ### 31. 2682/QĐ-BKHCN — Quyết định về việc công bố tiêu chuẩn quốc gia
 - Loại: Quyết định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2020-10-15
-- Tóm tắt: Quyết định công bố các Tiêu chuẩn quốc gia (TCVN) phục vụ công tác quản lý chất lượng và kỹ thuật ngành xây dựng. Tình trạng hiệu lực: Đang được áp dụng, một số nội dung có thể được dẫn chiếu trong các quy chuẩn kỹ thuật quốc gia hiện hành.
-- PMU làm gì: Ban QLDA cần rà soát các tiêu chuẩn được công bố trong quyết định để áp dụng đúng vào hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu vật liệu đầu vào.
+- Tóm tắt: Quyết định của Bộ Khoa học và Công nghệ về việc công bố các Tiêu chuẩn quốc gia (TCVN). Tình trạng hiệu lực cụ thể phụ thuộc vào danh mục TCVN đi kèm nhưng nhìn chung phục vụ công tác tiêu chuẩn hóa kỹ thuật.
+- PMU làm gì: PMU cần rà soát các TCVN được công bố trong quyết định này để áp dụng đúng vào hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu công trình.
 
 ### 32. 74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu
-- Loại: VBHN | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2020-07-08
-- Tóm tắt: Văn bản hợp nhất Luật Đấu thầu số 43/2013/QH13 và các Luật sửa đổi, bổ sung liên quan đến đầu tư công, đầu tư theo phương thức đối tác công tư. Lưu ý: Văn bản này đã hết hiệu lực và được thay thế toàn bộ bởi Luật Đấu thầu số 22/2023/QH15 có hiệu lực thi hành từ ngày 01/01/2024.
-- PMU làm gì: Văn bản này đã hết hiệu lực thi hành. Các Ban QLDA (PMU) tuyệt đối không áp dụng các quy định của VBHN 74/VBHN-VPQH cho các gói thầu mới từ ngày 01/01/2024, mà phải áp dụng Luật Đấu thầu số 22/2023/QH15 và các Nghị định hướng dẫn thi hành mới nhất (Nghị định số 24/2024/NĐ-CP).
+- Loại: VBHN | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: 2020-07-02
+- Tóm tắt: Văn bản hợp nhất Luật Đấu thầu số 43/2013/QH13 và các Luật sửa đổi, bổ sung liên quan đến đầu tư công, đầu tư hợp tác công tư. (Lưu ý: Luật Đấu thầu 43/2013/QH13 và các văn bản hợp nhất trước đó đã hết hiệu lực và được thay thế toàn bộ bởi Luật Đấu thầu số 22/2023/QH15 có hiệu lực từ ngày 01/01/2024).
+- PMU làm gì: Văn bản này đã hết hiệu lực thi hành từ ngày 01/01/2024. Các Ban QLDA (PMU) tuyệt đối không áp dụng VBHN này cho các dự án mới khởi công từ 2024 trở đi. Phải áp dụng Luật Đấu thầu mới số 22/2023/QH15 và các Nghị định hướng dẫn thi hành (Nghị định số 24/2024/NĐ-CP).
 
 ---
 Web tra cứu: https://pmu-legal-law-web.pages.dev/
