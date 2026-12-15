@@ -1,13 +1,13 @@
 {
   "date": "2026-12-15",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Tuân thủ nghiêm ngặt các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật mới ban hành, áp dụng chuyển tiếp theo quy định tại từng văn bản cụ thể đối với các gói thầu và dự án đang triển khai.",
+    "nguyen_tac_ap_dung": "Áp dụng văn bản mới nhất theo thứ tự ưu tiên Luật, Nghị định, Thông tư và các tiêu chuẩn kỹ thuật chuyên ngành.",
     "luu_y_pmu": [
-      "Rà soát toàn bộ các gói thầu đang lập HSMT/Hồ sơ yêu cầu để cập nhật ngay các quy chuẩn, tiêu chuẩn mới.",
-      "Kiểm tra danh mục văn bản pháp lý áp dụng trong hợp đồng thi công xây dựng để đôn đốc nhà thầu tuân thủ.",
-      "Báo cáo Lãnh đạo Ban QLDA các điểm mới ảnh hưởng trực tiếp đến tiến độ, chi phí và chất lượng dự án."
+      "- Rà soát các gói thầu đang chuẩn bị HSMT để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.",
+      "- Cập nhật danh mục TCVN/QCVN vào hồ sơ thiết kế và nghiệm thu công trình đang triển khai.",
+      "- Kiểm tra tính tương thích của các hợp đồng xây dựng hiện hữu với các quy định mới về quản lý chi phí và vật liệu."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-lite-latest"
+  "note": "gemini:gemini-3.1-flash-lite-preview"
 }
