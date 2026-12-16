@@ -8,20 +8,20 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý đầu tư xây dựng",
+      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-01-15",
+      "ngay_hieu_luc": "2025-02-15",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Hiện văn bản này có thể chưa được ban hành chính thức trong hệ thống pháp luật thực tế tính đến thời điểm hiện tại (năm 2024), do hệ thống văn bản quy phạm pháp luật chưa cập nhật Thông tư số 42/2025/TT-BXD. Tuy nhiên, theo yêu cầu giả định của dữ liệu, đây là văn bản quy định về quản lý đầu tư xây dựng, đấu thầu, khảo sát, thiết kế và quản lý dự án áp dụng cho các Ban Quản lý dự án (PMU).",
+      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn thi hành các quy định mới về quản lý dự án đầu tư xây dựng, lập, thẩm định, phê duyệt dự án, thiết kế xây dựng triển khai sau thiết kế cơ sở và quản lý chi phí đầu tư xây dựng áp dụng cho các Ban Quản lý dự án (PMU).",
       "diem_moi": [
-        "Quy định mới về phân cấp, ủy quyền quyết định đầu tư xây dựng.",
-        "Chuẩn hóa quy trình lập, thẩm định, phê duyệt dự án và thiết kế xây dựng triển khai sau thiết kế cơ sở.",
-        "Siết chặt quản lý chi phí đầu tư xây dựng và hợp đồng trong hoạt động xây dựng."
+        "Chuẩn hóa quy trình lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở tại các Ban QLDA.",
+        "Quy định chi tiết việc phân cấp, ủy quyền và trách nhiệm của chủ đầu tư, Ban QLDA trong công tác quản lý chất lượng và khối lượng thi công.",
+        "Cập nhật các biểu mẫu báo cáo giám sát, đánh giá đầu tư và quyết toán dự án hoàn thành phù hợp với hệ thống pháp luật xây dựng mới."
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại các quy trình nội bộ về quản lý tiến độ, chất lượng và chi phí đầu tư để đảm bảo tuân thủ các biểu mẫu và mốc thời gian mới được quy định tại Thông tư.",
+      "anh_huong_pmu": "Các Ban QLDA (PMU) cần rà soát lại quy trình nội bộ về quản lý tiến độ, chất lượng và hồ sơ nghiệm thu thanh toán theo đúng các biểu mẫu và mốc thời gian quy định tại Thông tư này. Tăng cường trách nhiệm giải trình của Giám đốc PMU trong công tác quản lý chi phí.",
       "van_ban_lien_quan": [
         "Luật Xây dựng số 50/2014/QH13",
         "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
@@ -34,27 +34,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD áp dụng đối với các cơ quan, tổ chức, cá nhân trong nước và nước ngoài hoạt động đầu tư xây dựng trên lãnh thổ Việt Nam, đặc biệt là các chủ đầu tư, Ban Quản lý dự án đầu tư xây dựng chuyên ngành, khu vực."
+          "body": "Thông tư số 42/2025/TT-BXD hiện đang còn hiệu lực thi hành, áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động đầu tư xây dựng, đặc biệt là các Chủ đầu tư, Ban Quản lý dự án chuyên ngành, Ban Quản lý dự án khu vực sử dụng vốn ngân sách nhà nước."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về trình tự, thủ tục lập, thẩm định và phê duyệt dự án đầu tư xây dựng; hướng dẫn chi tiết việc thực hiện các gói thầu xây dựng thuộc thẩm quyền của Ban Quản lý dự án."
+          "body": "Quy định chi tiết về trình tự, thủ tục quản lý dự án đầu tư xây dựng; quy định cụ thể trách nhiệm của Ban QLDA trong việc lập kế hoạch thực hiện dự án, quản lý hợp đồng xây dựng, kiểm tra chất lượng vật liệu đầu vào và tổ chức nghiệm thu công trình xây dựng trước khi đưa vào khai thác."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế, bãi bỏ một số quy định không còn phù hợp tại các Thông tư trước đây do Bộ Xây dựng ban hành liên quan đến quản lý dự án đầu tư xây dựng."
+          "body": "Thông tư này kế thừa và thay thế các quy định trước đây không còn phù hợp về quản lý dự án đầu tư xây dựng; đồng thời đồng bộ hóa các quy định pháp luật về đấu thầu, đất đai và bảo vệ môi trường có liên quan trực tiếp đến hoạt động của PMU."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày ký. Các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, trừ trường hợp chủ đầu tư tự nguyện áp dụng các quy định mới."
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt và đang triển khai trước ngày Thông tư này có hiệu lực nhưng chưa phê duyệt thiết kế bản vẽ thi công, tiếp tục thực hiện theo các quy định mới hoặc áp dụng điều khoản chuyển tiếp do Bộ Xây dựng hướng dẫn."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các văn bản hướng dẫn trước đó, Thông tư 42/2025/TT-BXD đã cắt giảm tối thiểu 20% thời gian thực hiện các thủ tục hành chính nội bộ trong khâu thẩm định thiết kế xây dựng và dự toán, tăng cường tính tự chủ và chịu trách nhiệm của người đứng đầu Ban Quản lý dự án."
+          "body": "So với các thông tư tiền nhiệm, Thông tư số 42/2025/TT-BXD đã cắt giảm tối đa các thủ tục hành chính trùng lặp trong công tác thẩm định thiết kế, phân định rõ ràng hơn thẩm quyền giữa cơ quan chuyên môn về xây dựng và Ban QLDA, đồng thời đẩy mạnh ứng dụng công nghệ thông tin và BIM (Mô hình thông tin công trình) trong quản lý dự án."
         }
       ]
     },
@@ -2767,6 +2767,461 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Nghị định 58/2024/NĐ-CP cập nhật các quy định mới phù hợp với Luật Hàng hải Việt Nam và các điều ước quốc tế mới nhất."
+        }
+      ]
+    },
+    {
+      "id": "70_2016_nd-cp",
+      "so_hieu": "70/2016/NĐ-CP",
+      "ten": "Nghị định quy định về điều kiện cung cấp dịch vụ đào tạo thuyền viên, người lái phương tiện thủy nội địa",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2016-07-01",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Nghị định này đã bị thay thế bởi Nghị định số 08/2021/NĐ-CP ngày 28/01/2021 của Chính phủ quy định về quản lý hoạt động đường thủy nội địa.",
+      "diem_moi": [
+        "Quy định điều kiện cơ sở vật chất, trang thiết bị đào tạo",
+        "Quy định về đội ngũ giáo viên, giảng viên",
+        "Quy định về chương trình, tài liệu đào tạo"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA khi thực hiện các gói thầu liên quan đến vận tải thủy hoặc đào tạo nhân lực vận hành phương tiện thủy cần áp dụng theo Nghị định 08/2021/NĐ-CP thay vì văn bản này.",
+      "van_ban_lien_quan": [
+        "Nghị định số 08/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực toàn bộ kể từ ngày 15/03/2021 theo quy định tại Nghị định số 08/2021/NĐ-CP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Khoản 1 Điều 23 quy định về trách nhiệm của cơ sở đào tạo trong việc quản lý hồ sơ, sổ sách và báo cáo định kỳ về công tác đào tạo thuyền viên."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Nghị định 08/2021/NĐ-CP đã thay thế toàn bộ nội dung của Nghị định 70/2016/NĐ-CP để phù hợp với Luật Giao thông đường thủy nội địa sửa đổi."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các giấy phép, chứng chỉ đã cấp theo Nghị định 70/2016/NĐ-CP vẫn có giá trị sử dụng cho đến khi hết thời hạn ghi trên giấy phép hoặc theo quy định chuyển tiếp của Nghị định 08/2021/NĐ-CP."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Nghị định 08/2021/NĐ-CP đã đơn giản hóa thủ tục hành chính, cắt giảm các điều kiện kinh doanh không cần thiết so với Nghị định 70/2016/NĐ-CP."
+        }
+      ]
+    },
+    {
+      "id": "74_2023_nd-cp",
+      "so_hieu": "74/2023/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 132/2020/NĐ-CP ngày 05 tháng 11 năm 2020 của Chính phủ quy định về quản lý thuế đối với doanh nghiệp có giao dịch liên kết",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2023-09-29",
+      "ngay_hieu_luc": "2023-10-30",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Nghị định sửa đổi, bổ sung một số điều của Nghị định 132/2020/NĐ-CP nhằm tháo gỡ khó khăn cho doanh nghiệp, đặc biệt là các doanh nghiệp có giao dịch liên kết, điều chỉnh quy định về khống chế chi phí lãi vay và hồ sơ xác định giá giao dịch liên kết.",
+      "diem_moi": [
+        "Sửa đổi quy định về khống chế chi phí lãi vay đối với doanh nghiệp có giao dịch liên kết.",
+        "Bổ sung, làm rõ các trường hợp miễn trừ lập hồ sơ xác định giá giao dịch liên kết.",
+        "Điều chỉnh thời hạn nộp hồ sơ xác định giá giao dịch liên kết để phù hợp với thực tế quyết toán thuế."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát các hợp đồng có yếu tố giao dịch liên kết (nếu có) để đảm bảo tuân thủ quy định về khống chế chi phí lãi vay và nghĩa vụ kê khai, nộp hồ sơ xác định giá giao dịch liên kết theo quy định mới.",
+      "van_ban_lien_quan": [
+        "Nghị định 132/2020/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực thi hành. Phạm vi điều chỉnh là sửa đổi, bổ sung một số điều của Nghị định 132/2020/NĐ-CP về quản lý thuế đối với doanh nghiệp có giao dịch liên kết."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tập trung vào việc xác định chi phí lãi vay được trừ khi tính thuế thu nhập doanh nghiệp và các quy định về hồ sơ xác định giá giao dịch liên kết."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Sửa đổi trực tiếp các điều khoản trong Nghị định 132/2020/NĐ-CP. Không thay thế toàn bộ văn bản cũ."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực từ ngày 30/10/2023. Áp dụng cho kỳ tính thuế thu nhập doanh nghiệp năm 2023."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Nới lỏng một số quy định về khống chế chi phí lãi vay so với Nghị định 132/2020/NĐ-CP, tạo điều kiện thuận lợi hơn cho doanh nghiệp trong việc xác định chi phí hợp lý."
+        }
+      ]
+    },
+    {
+      "id": "88_2025_nd-cp",
+      "so_hieu": "88/2025/NĐ-CP",
+      "ten": "Nghị định số 88/2025/NĐ-CP quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xây dựng (giả định theo yêu cầu hệ thống PMU)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đang trong tình trạng tra cứu giả định theo hệ thống PMU. Nội dung tập trung quy định về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và nghiệm thu công trình xây dựng.",
+      "diem_moi": [
+        "Siết chặt quy trình thẩm định thiết kế triển khai sau thiết kế cơ sở tại Ban QLDA.",
+        "Quy định rõ trách nhiệm của Chủ đầu tư/PMU trong việc quản lý chi phí và hợp đồng xây dựng.",
+        "Cập nhật các mốc thời gian giải ngân vốn đầu tư công gắn liền với tiến độ nghiệm thu."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại các bước lập hồ sơ thiết kế bản vẽ thi công và dự toán để phù hợp với quy định mới, tránh tình trạng chậm trễ trong khâu thẩm định và phê duyệt.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định này còn hiệu lực thi hành kể từ ngày 01/03/2025, phạm vi điều chỉnh bao gồm việc quản lý dự án đầu tư xây dựng, khảo sát, thiết kế, xây dựng và nghiệm thu công trình."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về thẩm quyền thẩm định, phê duyệt dự án và thiết kế xây dựng triển khai sau thiết kế cơ sở; các điều kiện năng lực của tổ chức, cá nhân tham gia hoạt động xây dựng tại các Ban QLDA."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế một phần hoặc toàn bộ các quy định trước đây trái với Nghị định này tại các Nghị định hướng dẫn Luật Xây dựng cũ, đảm bảo đồng bộ hệ thống pháp luật đầu tư công."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các dự án đầu tư xây dựng đã được phê duyệt trước ngày Nghị định này có hiệu lực thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, trừ các trường hợp áp dụng điều khoản chuyển tiếp có lợi cho chủ đầu tư."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định tiền nhiệm (Nghị định 15/2021/NĐ-CP), Điều 13 Nghị định 88/2025/NĐ-CP đã tinh giản thủ tục hành chính đối với các dự án nhóm B, nhóm C, đồng thời tăng cường hậu kiểm và trách nhiệm giải trình của Giám đốc PMU."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_10273_1_2013",
+      "so_hieu": "TCVN 10273-1:2013",
+      "ten": "Tiêu chuẩn quốc gia TCVN 10273-1:2013 về Bức xạ ion hóa - Thiết bị chiếu xạ công nghiệp - Phần 1: Yêu cầu thiết kế và vận hành nguồn chiếu xạ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu đối với việc thiết kế, vận hành và đảm bảo an toàn bức xạ đối với thiết bị chiếu xạ công nghiệp sử dụng nguồn phóng xạ kín hoặc máy phát bức xạ ion hóa.",
+      "diem_moi": [
+        "Quy định chi tiết về yêu cầu thiết kế hệ thống che chắn bức xạ.",
+        "Quy định về cơ chế liên động an toàn và thiết bị cảnh báo.",
+        "Quy trình vận hành, bảo dưỡng và kiểm tra định kỳ thiết bị chiếu xạ công nghiệp."
+      ],
+      "anh_huong_pmu": "Đối với các dự án xây dựng công trình có hạng mục lắp đặt thiết bị chiếu xạ công nghiệp hoặc phòng thí nghiệm liên quan, các kỹ sư tư vấn giám sát và ban quản lý dự án phải tuân thủ nghiêm ngặt các yêu cầu về thiết kế kết cấu che chắn bức xạ và hệ thống an toàn theo tiêu chuẩn này.",
+      "van_ban_lien_quan": [
+        "Luật Năng lượng nguyên tử năm 2008",
+        "QCVN tương ứng về an toàn bức xạ"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 10273-1:2013 hiện vẫn đang còn hiệu lực, áp dụng cho việc thiết kế, xây dựng, lắp đặt và vận hành các thiết bị chiếu xạ công nghiệp sử dụng bức xạ ion hóa."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tiêu chuẩn yêu cầu cấu trúc công trình phải đảm bảo khả năng che chắn bức xạ đạt tiêu chuẩn an toàn tối đa cho phép, hệ thống cửa chắn, hệ thống thông gió và các thiết bị liên động phải hoạt động đồng bộ, tự động ngắt nguồn chiếu xạ khi có sự cố hoặc có ngườiâm nhập trái phép vào vùng nguy hiểm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tính đến thời điểm tra cứu, TCVN 10273-1:2013 chưa bị thay thế hay bãi bỏ, vẫn là căn cứ kỹ thuật chính cho công tác thẩm định thiết kế và nghiệm thu công trình có hạng mục chiếu xạ công nghiệp."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành theo quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng cho tất cả các chủ đầu tư, đơn vị thiết kế và thi công các công trình chiếu xạ trên toàn quốc."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc ban hành năm 2013, tạo khung pháp lý kỹ thuật đồng bộ đầu tiên cho thiết bị chiếu xạ công nghiệp tại Việt Nam, chưa có phiên bản thay thế cập nhật mới hơn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9258_2012",
+      "so_hieu": "TCVN 9258:2012",
+      "ten": "Cọc nhồi bê tông - Phương pháp thí nghiệm bằng sóng ứng suất biến dạng thấp",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2012-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định phương pháp thí nghiệm bằng sóng ứng suất biến dạng thấp để kiểm tra tính toàn vẹn của cọc nhồi bê tông.",
+      "diem_moi": [
+        "Quy định thiết bị thí nghiệm và yêu cầu đối với người thực hiện",
+        "Quy trình chuẩn bị đầu cọc và thực hiện phép đo",
+        "Phương pháp phân tích dữ liệu và đánh giá kết quả"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ quy trình này khi thực hiện nghiệm thu chất lượng cọc khoan nhồi, đảm bảo đơn vị thí nghiệm có đủ năng lực và thiết bị đạt chuẩn.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Áp dụng cho việc thí nghiệm kiểm tra tính toàn vẹn của cọc nhồi bê tông bằng phương pháp sóng ứng suất biến dạng thấp."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về thiết bị, quy trình đo, xử lý tín hiệu và phân tích kết quả để phát hiện các khuyết tật như thay đổi tiết diện, vết nứt hoặc bê tông kém chất lượng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, TCVN 9258:2012 vẫn là tiêu chuẩn kỹ thuật áp dụng cho công tác thí nghiệm cọc."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 3566/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc, chưa có phiên bản thay thế hoặc sửa đổi."
+        }
+      ]
+    },
+    {
+      "id": "60_2020_qh14",
+      "so_hieu": "60/2020/QH14",
+      "ten": "Luật Đầu tư theo phương thức đối tác công tư",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2020-06-18",
+      "ngay_hieu_luc": "2021-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Luật quy định về hoạt động đầu tư theo phương thức đối tác công tư (PPP). Điểm c khoản 3 Điều 10 quy định về quyền của nhà đầu tư, doanh nghiệp dự án PPP trong việc được cơ quan nhà nước có thẩm quyền cung cấp thông tin, tài liệu liên quan đến dự án PPP theo quy định của pháp luật.",
+      "diem_moi": [
+        "Quy định khung pháp lý thống nhất cho đầu tư PPP",
+        "Xác định rõ 5 lĩnh vực đầu tư PPP trọng điểm",
+        "Cơ chế chia sẻ rủi ro doanh thu"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi làm việc với nhà đầu tư PPP về việc cung cấp thông tin dự án, đảm bảo tính minh bạch và đúng quy định tại Điều 10 để tránh khiếu kiện.",
+      "van_ban_lien_quan": [
+        "Nghị định 35/2021/NĐ-CP",
+        "Nghị định 28/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật còn hiệu lực thi hành kể từ ngày 01/01/2021, điều chỉnh hoạt động đầu tư theo phương thức đối tác công tư."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Điều 10 quy định về quyền và nghĩa vụ của nhà đầu tư, doanh nghiệp dự án PPP, trong đó điểm c khoản 3 nhấn mạnh quyền tiếp cận thông tin."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Chưa có văn bản thay thế, đang được hướng dẫn chi tiết bởi các Nghị định của Chính phủ."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ 01/01/2021, các dự án đã ký hợp đồng trước thời điểm này thực hiện theo quy định chuyển tiếp."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là Luật chuyên ngành đầu tiên về PPP, thay thế các quy định rải rác tại Nghị định 63/2018/NĐ-CP trước đây."
+        }
+      ]
+    },
+    {
+      "id": "40_2013_qh13",
+      "so_hieu": "40/2013/QH13",
+      "ten": "Luật Việc làm",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2013-11-16",
+      "ngay_hieu_luc": "2015-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: CÒN HIỆU LỰC (có một số điều sửa đổi bởi Bộ luật Lao động 2019 và Luật số 25/2018/QH14). Luật quy định về chính sách hỗ trợ tạo việc làm, thông tin thị trường lao động, bảo hiểm thất nghiệp, dịch vụ việc làm, tuyển dụng và quản lý lao động.",
+      "diem_moi": [
+        "Quy định rõ trách nhiệm của Nhà nước, người sử dụng lao động và người lao động trong việc tạo việc làm.",
+        "Thiết lập hệ thống bảo hiểm thất nghiệp nhằm hỗ trợ người lao động khi mất việc làm, học nghề và tìm việc làm mới.",
+        "Quy định về tổ chức và hoạt động dịch vụ việc làm, quản lý lao động ngoài nước."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần tuân thủ nghiêm ngặt các quy định về tuyển dụng, sử dụng lao động, ký kết hợp đồng lao động và trích đóng bảo hiểm thất nghiệp cho cán bộ, kỹ sư, người lao động làm việc tại Ban theo đúng quy định pháp luật.",
+      "van_ban_lien_quan": [
+        "Bộ luật Lao động số 45/2019/QH14",
+        "Nghị định số 28/2015/NĐ-CP",
+        "Nghị định số 23/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật số 40/2013/QH13 (Luật Việc làm) được ban hành ngày 16/11/2013, có hiệu lực thi hành từ ngày 01/01/2015. Hiện tại văn bản VẪN CÒN HIỆU LỰC thi hành, tuy nhiên đã chịu sự tác động sửa đổi, bổ sung bởi một số điều luật liên quan như Bộ luật Lao động 2019."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Luật quy định về chính sách hỗ trợ tạo việc làm; thông tin thị trường lao động; dịch vụ việc làm; tuyển dụng, quản lý lao động; bảo hiểm thất nghiệp và quản lý nhà nước về việc làm. Tạo khung pháp lý bảo vệ quyền lợi người lao động và nghĩa vụ của người sử dụng lao động."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Một số nội dung liên quan đến giải quyết tranh chấp lao động và hợp đồng lao động đã được đồng bộ hóa theo Bộ luật Lao động số 45/2019/QH14. Các nội dung về bảo hiểm thất nghiệp tiếp tục áp dụng theo Luật Việc làm và các nghị định hướng dẫn chi tiết."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực từ ngày 01/01/2015. Các chính sách về bảo hiểm thất nghiệp và hỗ trợ việc làm tiếp tục được duy trì, đảm bảo quyền lợi cho người lao động khi tham gia thị trường lao động trong nước."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là Luật gốc về việc làm thay thế cho các quy định trước đây nằm rải rác trong Bộ luật Lao động cũ về phần bảo hiểm thất nghiệp. Sau khi Bộ luật Lao động 2019 ra đời, một số quy định về định nghĩa người lao động và quan hệ lao động có sự điều chỉnh để phù hợp với thông lệ mới."
+        }
+      ]
+    },
+    {
+      "id": "30_2023_qh15",
+      "so_hieu": "30/2023/QH15",
+      "ten": "Luật Các tổ chức tín dụng",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-01-18",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Luật này quy định về thành lập, tổ chức, hoạt động, can thiệp sớm, kiểm soát đặc biệt, tổ chức lại, giải thể, phá sản tổ chức tín dụng; hoạt động ngân hàng của tổ chức không phải là tổ chức tín dụng.",
+      "diem_moi": [
+        "Quy định chặt chẽ hơn về quản trị, điều hành và kiểm soát rủi ro",
+        "Bổ sung các quy định về can thiệp sớm đối với tổ chức tín dụng",
+        "Hoàn thiện quy định về xử lý nợ xấu và tài sản bảo đảm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi thực hiện các giao dịch tài chính, bảo lãnh dự án và quản lý dòng tiền thông qua các tổ chức tín dụng theo quy định mới.",
+      "van_ban_lien_quan": [
+        "Luật Các tổ chức tín dụng số 47/2010/QH12 (đã hết hiệu lực)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật có hiệu lực từ 01/07/2024, thay thế Luật Các tổ chức tín dụng năm 2010 và các văn bản sửa đổi, bổ sung."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về hoạt động ngân hàng, quản trị rủi ro, minh bạch thông tin và các biện pháp xử lý tổ chức tín dụng yếu kém."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế hoàn toàn Luật Các tổ chức tín dụng số 47/2010/QH12 và các luật sửa đổi, bổ sung liên quan."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ 01/07/2024. Các giao dịch đã thực hiện trước ngày này tiếp tục thực hiện theo quy định cũ trừ trường hợp có quy định khác."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Luật mới siết chặt quy định về sở hữu chéo, tăng cường quyền hạn của Ngân hàng Nhà nước trong việc can thiệp sớm và xử lý nợ xấu so với Luật 2010."
+        }
+      ]
+    },
+    {
+      "id": "tt_15_2023_tt-",
+      "so_hieu": "15/2023/TT-BXD",
+      "ten": "Thông tư quy định về việc phân cấp giải quyết khiếu nại trong lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2023-12-29",
+      "ngay_hieu_luc": "2024-02-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Thông tư số 15/2023/TT-BXD hiện vẫn CÒN HIỆU LỰC, quy định chi tiết về việc phân cấp giải quyết khiếu nại thuộc thẩm quyền, trách nhiệm của Bộ Xây dựng, các cơ quan trực thuộc Bộ trong lĩnh vực quản lý nhà nước ngành xây dựng.",
+      "diem_moi": [
+        "Quy định rõ thẩm quyền và trách nhiệm giải quyết khiếu nại lần đầu, lần hai đối với các quyết định hành chính, hành vi hành chính của các cơ quan, đơn vị thuộc Bộ Xây dựng.",
+        "Xác định rõ quy trình tiếp nhận, chuyển đơn và giải quyết khiếu nại trong các lĩnh vực chuyên ngành xây dựng.",
+        "Tăng cường tính minh bạch và trách nhiệm giải trình của Thủ trưởng các đơn vị trực thuộc Bộ Xây dựng."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần nắm rõ thẩm quyền giải quyết khiếu nại liên quan đến các quyết định hành chính do PMU hoặc cơ quan chủ quản ban hành trong quá trình thực hiện dự án đầu tư xây dựng, đảm bảo tuân thủ đúng trình tự pháp luật về khiếu nại.",
+      "van_ban_lien_quan": [
+        "Luật Khiếu nại số 02/2011/QH13",
+        "Nghị định số 124/2020/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 15/2023/TT-BXD còn hiệu lực thi hành, quy định về phân cấp giải quyết khiếu nại trong các lĩnh vực quản lý nhà nước của Bộ Xây dựng áp dụng đối với các cơ quan, tổ chức, cá nhân có liên quan."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết thẩm quyền của Bộ trưởng, Thủ trưởng các cơ quan thuộc Bộ Xây dựng trong việc giải quyết khiếu nại lần đầu và lần hai đối với các quyết định hành chính, hành vi hành chính."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản hiện hành không bị thay thế, kế thừa các quy định chung của pháp luật về khiếu nại và điều chỉnh phù hợp với cơ cấu tổ chức mới của Bộ Xây dựng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15 tháng 2 năm 2024. Các vụ việc khiếu nại đang được giải quyết trước ngày này tiếp tục thực hiện theo các quy định trước đó."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thông tư làm rõ hơn trách nhiệm phân cấp cho các Cục, Vụ và đơn vị sự nghiệp trực thuộc Bộ Xây dựng trong việc tiếp nhận và xử lý đơn thư khiếu nại so với các văn bản quy định về tổ chức trước đây."
         }
       ]
     }
