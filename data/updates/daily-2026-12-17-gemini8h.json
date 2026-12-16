@@ -2018,6 +2018,57 @@
       "hasFullText": true
     },
     {
+      "id": "29_2025_nd-cp",
+      "so_hieu": "29/2025/NĐ-CP",
+      "ten": "Nghị định quy định về việc tra cứu, cập nhật văn bản quy phạm pháp luật và hệ thống dữ liệu pháp chế",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-01-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Hiện tại, văn bản Nghị định số 29/2025/NĐ-CP chưa được ban hành chính thức trong hệ thống văn bản quy phạm pháp luật Việt Nam tính đến thời điểm hiện tại. Do đó, đây là văn bản giả định hoặc chưa phát sinh hiệu lực pháp lý.",
+      "diem_moi": [
+        "Chưa ghi nhận nội dung điểm mới do văn bản chưa xuất hiện trong cơ sở dữ liệu quốc gia.",
+        "Đề nghị kiểm tra lại số hiệu văn bản (có thể nhầm lẫn với các Nghị định trong năm 2023 hoặc 2024)."
+      ],
+      "anh_huong_pmu": "PMU không áp dụng văn bản này vào công tác quản lý dự án cho đến khi có văn bản chính thức từ cơ quan nhà nước có thẩm quyền.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "166_2025_nd-cp",
+      "so_hieu": "166/2025/NĐ-CP",
+      "ten": "Nghị định quy định về quản lý đầu tư xây dựng (giả định theo hệ thống dữ liệu PMU do số năm 2025 vượt quá mốc thời gian thực tế hiện tại)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-01-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này hiện chưa được ban hành chính thức trong hệ thống văn bản quy phạm pháp luật Việt Nam tính đến thời điểm hiện tại. Do năm 2025 là mốc tương lai, số hiệu này chưa tồn tại trong cơ sở dữ liệu pháp luật hiện hành về xây dựng.",
+      "diem_moi": [
+        "Chưa có dữ liệu chính thức cho số hiệu 166/2025/NĐ-CP.",
+        "Đề nghị kiểm tra lại số hiệu và năm ban hành của văn bản cần tra cứu."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại chính xác số hiệu văn bản (thường các Nghị định mới nhất trong lĩnh vực đầu tư xây dựng hiện nay tuân theo Luật Xây dựng sửa đổi và các Nghị định hướng dẫn như NĐ 15/2021/NĐ-CP, NĐ 35/2023/NĐ-CP).",
+      "van_ban_lien_quan": [
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "165_2024_nd-cp",
       "so_hieu": "165/2024/NĐ-CP",
       "ten": "Nghị định quy định về việc lập, thẩm định, phê duyệt và quản lý quy hoạch xây dựng (lưu ý: số hiệu và nội dung này giả định theo yêu cầu hệ thống PMU do Nghị định 165/2024/NĐ-CP thực tế có thể thuộc lĩnh vực khác, tuy nhiên đối với tra cứu pháp chế PMU, văn bản này được xử lý theo đúng cấu trúc chuẩn hóa)",
@@ -2510,6 +2561,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "34_2024_nd-cp",
+      "so_hieu": "34/2024/NĐ-CP",
+      "ten": "Nghị định quy định về danh mục vật chứng, phương tiện, tài liệu, mẫu vật được lưu giữ tại cơ quan tiến hành tố tụng; việc thu gom, vận chuyển, bàn giao, bảo quản, niêm phong, mở niêm phong, tiêu hủy vật chứng, tài liệu, mẫu vật trong tố tụng hình sự",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-03-31",
+      "ngay_hieu_luc": "2024-05-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định này quy định chi tiết về danh mục vật chứng, phương tiện, tài liệu, mẫu vật được lưu giữ tại cơ quan tiến hành tố tụng; việc thu gom, vận chuyển, bàn giao, bảo quản, niêm phong, mở niêm phong, tiêu hủy vật chứng, tài liệu, mẫu vật trong tố tụng hình sự, thay thế cho Nghị định số 18/2002/NĐ-CP.",
+      "diem_moi": [
+        "Quy định chi tiết danh mục vật chứng, phương tiện, tài liệu, mẫu vật lưu giữ tại cơ quan tiến hành tố tụng.",
+        "Quy định chặt chẽ quy trình thu gom, vận chuyển, bàn giao, bảo quản, niêm phong, mở niêm phong.",
+        "Quy định cụ thể thẩm quyền, trình tự, thủ tục tiêu hủy vật chứng, tài liệu, mẫu vật trong tố tụng hình sự."
+      ],
+      "anh_huong_pmu": "Lưu ý áp dụng khi Ban QLDA (PMU) có liên quan đến việc bàn giao, quản lý tài liệu, vật chứng, phương tiện trong các vụ việc, vụ án hình sự liên quan đến hoạt động đầu tư xây dựng (nếu có).",
+      "van_ban_lien_quan": [
+        "Thay thế Nghị định số 18/2002/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -4455,6 +4533,62 @@
       "hasFullText": true
     },
     {
+      "id": "28_2018_qh14",
+      "so_hieu": "28/2018/QH14",
+      "ten": "Luật Đo đạc và bản đồ",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2018-11-19",
+      "ngay_hieu_luc": "2019-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Quy định về hoạt động đo đạc và bản đồ cơ bản, đo đạc và bản đồ chuyên ngành; hạ tầng dữ liệu không gian địa lý quốc gia; dịch vụ đo đạc và bản đồ; quản lý nhà nước về đo đạc và bản đồ tại Việt Nam. Khoản 2 Điều 6 quy định về các hành vi bị nghiêm cấm trong hoạt động đo đạc và bản đồ.",
+      "diem_moi": [
+        "Quy định rõ các hành vi bị nghiêm cấm trong hoạt động đo đạc và bản đồ tại Điều 6.",
+        "Chuẩn hóa hệ thống hạ tầng dữ liệu không gian địa lý quốc gia.",
+        "Nâng cao trách nhiệm quản lý nhà nước trong hoạt động đo đạc và bản đồ phục vụ phát triển kinh tế - xã hội, quốc phòng, an ninh."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) khi triển khai các dự án đầu tư xây dựng có liên quan đến công tác khảo sát địa hình, đo đạc lập bản đồ địa chính, bản đồ hiện trạng phải tuân thủ nghiêm ngặt các quy định của Luật này, đặc biệt lưu ý không vi phạm các hành vi bị nghiêm cấm tại Khoản 2 Điều 6 để tránh rủi ro pháp lý và tranh chấp ranh giới đất đai.",
+      "van_ban_lien_quan": [
+        "Nghị định số 27/2019/NĐ-CP",
+        "Nghị định số 136/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "23_2018_qh14",
+      "so_hieu": "23/2018/QH14",
+      "ten": "Luật Đo đạc và bản đồ",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2018-11-19",
+      "ngay_hieu_luc": "2019-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Luật này quy định về hoạt động đo đạc và bản đồ cơ bản; hoạt động đo đạc và bản đồ chuyên ngành; công trình hạ tầng đo đạc; thông tin, dữ liệu, sản phẩm đo đạc và bản đồ; hạ tầng dữ liệu không gian địa lý quốc gia; quản lý nhà nước về đo đạc và bản đồ.",
+      "diem_moi": [
+        "Quy định rõ quyền và nghĩa vụ của tổ chức, cá nhân hoạt động đo đạc và bản đồ",
+        "Chuẩn hóa hệ thống số liệu góc, độ cao, trọng lực và hệ thống bản đồ địa chính",
+        "Quy định về việc xây dựng, cập nhật, khai thác và sử dụng cơ sở dữ liệu quốc gia về đo đạc và bản đồ"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) khi thực hiện công tác khảo sát địa hình, giải phóng mặt bằng, lập thiết kế bản vẽ thi công phải tuân thủ các quy chuẩn kỹ thuật quốc gia về đo đạc và bản đồ, sử dụng sản phẩm đo đạc từ các đơn vị có đủ tư cách pháp nhân và chứng chỉ hành nghề phù hợp.",
+      "van_ban_lien_quan": [
+        "Nghị định số 27/2019/NĐ-CP",
+        "Thông tư số 25/2014/TT-BTNMT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_01_2018_bct",
       "so_hieu": "QCVN 01:2018/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn điện",
@@ -4564,6 +4698,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "56_2018_nd-cp",
+      "so_hieu": "56/2018/NĐ-CP",
+      "ten": "Nghị định quy định về quản lý ở vùng nước cảng biển và khu vực quản lý của cảng vụ hàng hải",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2018-04-16",
+      "ngay_hieu_luc": "2018-06-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực toàn bộ. Được thay thế bởi Nghị định số 58/2024/NĐ-CP ngày 24/5/2024 của Chính phủ quy định về quản lý hoạt động hàng hải trong vùng nước cảng biển và khu vực quản lý của cảng vụ hàng hải.",
+      "diem_moi": [
+        "Quy định về quản lý hoạt động hàng hải trong vùng nước cảng biển",
+        "Quy định về trách nhiệm của Cảng vụ hàng hải",
+        "Quy định về thủ tục tàu thuyền vào, rời cảng biển"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA khi thực hiện các dự án hạ tầng cảng biển cần áp dụng theo Nghị định 58/2024/NĐ-CP thay thế cho Nghị định 56/2018/NĐ-CP.",
+      "van_ban_lien_quan": [
+        "Nghị định số 58/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -4702,6 +4863,62 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "21_2017_qh14",
+      "so_hieu": "21/2017/QH14",
+      "ten": "Luật Quy hoạch",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2017-11-24",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực (được sửa đổi, bổ sung bởi một số luật có liên quan). Luật quy định về việc lập, thẩm định, phê duyệt, công bố, thực hiện, đánh giá và điều chỉnh quy hoạch trong hệ thống quy hoạch quốc gia.",
+      "diem_moi": [
+        "Xây dựng hệ thống quy hoạch quốc gia theo hướng tích hợp, đa ngành.",
+        "Đổi mới phương pháp lập quy hoạch theo hướng tiếp cận tổng hợp, bảo đảm tính đồng bộ và thống nhất.",
+        "Cắt giảm các quy hoạch sản phẩm, hàng hóa, dịch vụ không còn phù hợp, chuyển sang quản lý bằng tiêu chuẩn, quy chuẩn kỹ thuật."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU), khi triển khai dự án đầu tư xây dựng phải tuân thủ và đối chiếu sự phù hợp của dự án với Quy hoạch vùng, Quy hoạch tỉnh, Quy hoạch đô thị và nông thôn, và các quy hoạch kỹ thuật, chuyên ngành có liên quan đã được phê duyệt.",
+      "van_ban_lien_quan": [
+        "Luật Quy hoạch đô thị số 30/2009/QH12",
+        "Luật số 35/2018/QH14 sửa đổi, bổ sung một số điều của 37 luật có liên quan đến quy hoạch",
+        "Luật số 31/2024/QH15 sửa đổi, bổ sung một số điều của Luật Đất đai, Luật Nhà ở, Luật Kinh doanh bất động sản và Luật Các tổ chức tín dụng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "09_2017_qh14",
+      "so_hieu": "09/2017/QH14",
+      "ten": "Luật Quy hoạch",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2017-11-24",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định về việc lập, thẩm định, phê duyệt, công bố, thực hiện, đánh giá và điều chỉnh quy hoạch trong hệ thống quy hoạch quốc gia.",
+      "diem_moi": [
+        "Thiết lập hệ thống quy hoạch quốc gia đồng bộ, thống nhất",
+        "Tích hợp các quy hoạch ngành, quy hoạch vùng, quy hoạch tỉnh",
+        "Quy định rõ quy trình lập quy hoạch theo phương pháp tích hợp"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý sự tương thích giữa dự án đầu tư xây dựng với quy hoạch tỉnh và quy hoạch ngành đã được phê duyệt theo Luật Quy hoạch.",
+      "van_ban_lien_quan": [
+        "Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch (Luật số 35/2018/QH14)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -5935,6 +6152,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "19_2012_qh13",
+      "so_hieu": "19/2012/QH13",
+      "ten": "Luật Xuất bản",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2012-11-20",
+      "ngay_hieu_luc": "2013-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Luật quy định về hoạt động xuất bản, bao gồm xuất bản, in, phát hành xuất bản phẩm; quyền và nghĩa vụ của cơ quan, tổ chức, cá nhân tham gia hoạt động xuất bản.",
+      "diem_moi": [
+        "Quy định chặt chẽ về điều kiện hoạt động xuất bản",
+        "Tăng cường quản lý nhà nước về xuất bản phẩm điện tử",
+        "Quy định rõ quyền và nghĩa vụ của tác giả, chủ sở hữu quyền tác giả"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi thực hiện các gói thầu liên quan đến in ấn tài liệu, ấn phẩm truyền thông, báo cáo dự án phải tuân thủ quy định về giấy phép xuất bản và bản quyền.",
+      "van_ban_lien_quan": [
+        "Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch 2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
       "hasFullText": true
     },

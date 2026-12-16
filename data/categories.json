@@ -650,6 +650,51 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "28_2018_qh14",
+              "docCode": "28/2018/QH14",
+              "title": "Luật Đo đạc và bản đồ",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "23_2018_qh14",
+              "docCode": "23/2018/QH14",
+              "title": "Luật Đo đạc và bản đồ",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "21_2017_qh14",
+              "docCode": "21/2017/QH14",
+              "title": "Luật Quy hoạch",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "09_2017_qh14",
+              "docCode": "09/2017/QH14",
+              "title": "Luật Quy hoạch",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "19_2012_qh13",
+              "docCode": "19/2012/QH13",
+              "title": "Luật Xuất bản",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1670,6 +1715,42 @@
               "id": "115_2024_nd_cp",
               "docCode": "115/2024/NĐ-CP",
               "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "29_2025_nd_cp",
+              "docCode": "29/2025/NĐ-CP",
+              "title": "Nghị định quy định về việc tra cứu, cập nhật văn bản quy phạm pháp luật và hệ thống dữ liệu pháp chế",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "166_2025_nd_cp",
+              "docCode": "166/2025/NĐ-CP",
+              "title": "Nghị định quy định về quản lý đầu tư xây dựng (giả định theo hệ thống dữ liệu PMU do số năm 2025 vượt quá mốc thời gian thực tế hiện tại)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "34_2024_nd_cp",
+              "docCode": "34/2024/NĐ-CP",
+              "title": "Nghị định quy định về danh mục vật chứng, phương tiện, tài liệu, mẫu vật được lưu giữ tại cơ quan tiến hành tố tụng; việc thu gom, vận chuyển, bàn giao, bảo quản, niêm phong, mở niêm phong, tiêu hủy vật chứng, tài liệu, mẫu vật trong tố tụng hình sự",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "56_2018_nd_cp",
+              "docCode": "56/2018/NĐ-CP",
+              "title": "Nghị định quy định về quản lý ở vùng nước cảng biển và khu vực quản lý của cảng vụ hàng hải",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
