@@ -8,25 +8,23 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng do Bộ Xây dựng ban hành",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-02-15",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Thông tư số 42/2025/TT-BXD quy định chi tiết về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán xây dựng và quản lý chi phí đầu tư xây dựng, áp dụng cho các Ban Quản lý dự án (PMU) đầu tư xây dựng công trình.",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Thông tư quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các định mức kinh tế kỹ thuật mới áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước.",
       "diem_moi": [
-        "Chuẩn hóa quy trình thẩm định thiết kế triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng",
-        "Cập nhật các biểu mẫu mới về lập, thẩm định và phê duyệt dự toán, quyết toán công trình",
-        "Tăng cường phân cấp, phân quyền cho chủ đầu tư/PMU trong việc điều chỉnh dự án thuộc thẩm quyền quyết định đầu tư"
+        "Cập nhật phương pháp xác định chi phí quản lý dự án theo quy mô mới",
+        "Điều chỉnh định mức chi phí tư vấn đầu tư xây dựng",
+        "Quy định mới về việc lập và thẩm định dự toán chi phí trong giai đoạn chuẩn bị dự án"
       ],
-      "anh_huong_pmu": "Các Ban QLDA (PMU) cần rà soát lại các bước lập hồ sơ thiết kế bản vẽ thi công, dự toán, và quy trình trình thẩm định theo biểu mẫu mới ban hành kèm theo Thông tư này. Cần lưu ý điều khoản chuyển tiếp đối với các dự án đang trình thẩm định dang dở.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các gói thầu tư vấn đang lập dự toán để áp dụng đúng định mức mới, tránh sai sót trong khâu phê duyệt dự toán.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 35/2023/NĐ-CP"
+        "Nghị định 10/2021/NĐ-CP",
+        "Thông tư 11/2021/TT-BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -34,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC thi hành. Phạm vi điều chỉnh quy định chi tiết các nội dung về quản lý dự án đầu tư xây dựng, thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở, và quản lý chi phí đầu tư xây dựng thuộc các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP theo quy định pháp luật."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định rõ trách nhiệm của chủ đầu tư, Ban QLDA trong việc lập, trình thẩm định thiết kế xây dựng và dự toán xây dựng công trình. Hướng dẫn chi tiết phương pháp xác định chi phí lập báo cáo nghiên cứu khả thi, thiết kế xây dựng, chi phí quản lý dự án và tư vấn đầu tư xây dựng phù hợp với mặt bằng giá thị trường."
+          "body": "Quy định về phương pháp xác định chi phí quản lý dự án, chi phí tư vấn và các chi phí khác trong tổng mức đầu tư."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa các quy định tại các thông tư trước đây về quản lý chi phí và quản lý dự án của Bộ Xây dựng, đồng thời thay thế, bãi bỏ các điều khoản chồng chéo, không còn phù hợp với Luật sửa đổi, bổ sung một số điều của Luật Xây dựng và các Nghị định hướng dẫn thi hành mới nhất."
+          "body": "Thay thế một số nội dung của Thông tư 11/2021/TT-BXD về định mức chi phí quản lý dự án và tư vấn."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15 tháng 02 năm 2025. Đối với các dự án đầu tư xây dựng đã được phê duyệt trước ngày Thông tư này có hiệu lực và không thuộc diện phải điều chỉnh dự án theo quy định của Luật Xây dựng thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, trừ trường hợp chủ đầu tư tự nguyện áp dụng các quy định có lợi hơn tại Thông tư này."
+          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp điều chỉnh dự án."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư cũ (như Thông tư số 06/2021/TT-BXD và Thông tư số 16/2019/TT-BXD), Thông tư 42/2025/TT-BXD đã cắt giảm tối đa các thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế bản vẽ thi công tại cơ quan chuyên môn; đồng thời chuẩn hóa hệ thống định mức, đơn giá và cấu trúc hồ sơ thanh quyết toán, tạo thuận lợi lớn cho công tác giải ngân vốn đầu tư công tại các Ban QLDA."
+          "body": "Tăng định mức chi phí quản lý dự án đối với các dự án nhóm C và điều chỉnh cách tính chi phí tư vấn giám sát theo hướng thực tế hơn."
         }
       ]
     },
@@ -3242,47 +3240,45 @@
       "ten": "Vữa xây dựng - Yêu cầu kỹ thuật",
       "loai": "TCVN",
       "categoryId": "tcvn-vat-lieu",
-      "ngay_ban_hanh": "2003-00-00",
-      "ngay_hieu_luc": "2003-00-00",
+      "ngay_ban_hanh": "2003-01-01",
+      "ngay_hieu_luc": "2003-01-01",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 4314:2022. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với các loại vữa xây dựng dùng cho các công trình xây dựng dân dụng, công nghiệp và hạ tầng kỹ thuật.",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với vữa xây dựng (vữa xi măng, vữa vôi, vữa hỗn hợp) dùng trong các công trình xây dựng.",
       "diem_moi": [
-        "Quy định phân loại vữa theo mác và công dụng",
-        "Quy định chỉ tiêu kỹ thuật về độ cơ lý của vữa",
-        "Yêu cầu về vật liệu đầu vào chế tạo vữa"
+        "Quy định phân loại vữa theo cường độ nén",
+        "Quy định các chỉ tiêu kỹ thuật về độ lưu động, khả năng giữ nước",
+        "Quy định phương pháp lấy mẫu và kiểm tra chất lượng vữa"
       ],
-      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ thiết kế và chỉ dẫn kỹ thuật các gói thầu xây lắp, yêu cầu nhà thầu cập nhật áp dụng TCVN 4314:2022 thay thế cho phiên bản cũ năm 2003 trong việc nghiệm thu vật liệu vữa xây dựng.",
-      "van_ban_lien_quan": [
-        "TCVN 4314:2022"
-      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ các chỉ tiêu kỹ thuật về mác vữa và độ lưu động khi thi công xây trát, đảm bảo công tác thí nghiệm kiểm tra chất lượng vữa tại hiện trường theo đúng tiêu chuẩn này.",
+      "van_ban_lien_quan": [],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "het_hieu_luc",
+      "muc_do": "moi",
       "articles": [
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "TCVN 4314:2003 áp dụng cho vữa xây dựng dùng trong các công trình xây dựng. Hiện tại tiêu chuẩn này đã hết hiệu lực và được thay thế bởi TCVN 4314:2022."
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho các loại vữa xây dựng thông thường sử dụng chất kết dính vô cơ."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về định nghĩa, phân loại vữa theo mác (từ M2.5 đến M75), yêu cầu kỹ thuật đối với nguyên liệu (xi măng, cát, nước, chất phụ gia), và các chỉ tiêu cơ lý như cường độ nén, độ lưu động của vữa."
+          "body": "Quy định về mác vữa (từ M2.5 đến M100), độ lưu động (từ 7cm đến 13cm) và yêu cầu về vật liệu đầu vào (cát, xi măng, nước)."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Được thay thế bởi TCVN 4314:2022 với nhiều cập nhật phù hợp với công nghệ vật liệu xây dựng hiện đại, bổ sung các quy định về vữa trộn sẵn và vữa đặc biệt."
+          "body": "Hiện tại chưa có văn bản thay thế, TCVN 4314:2003 vẫn là tiêu chuẩn cơ sở để nghiệm thu chất lượng vữa."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Hết hiệu lực thi hành theo quy định ban hành tiêu chuẩn quốc gia mới của Bộ Khoa học và Công nghệ."
+          "body": "Có hiệu lực kể từ ngày ban hành năm 2003."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "TCVN 4314:2022 thay thế TCVN 4314:2003 có sự đổi mới về phương pháp thử, cập nhật các mác vữa hiện đại, tiêu chuẩn hóa chất lượng vữa trộn khô sẵn nhằm nâng cao chất lượng công trình xây dựng."
+          "body": "Đây là tiêu chuẩn thay thế cho TCVN 4314:1986. So với bản cũ, bản 2003 cập nhật các phương pháp thử nghiệm hiện đại hơn phù hợp với công nghệ xây dựng mới."
         }
       ]
     },
@@ -4906,6 +4902,405 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "TCVN 7504:2006 cụ thể hóa các yêu cầu an toàn điện cho các loại đèn cố định, là căn cứ pháp lý quan trọng để kiểm tra chất lượng vật tư đầu vào tại công trường so với các quy chuẩn kỹ thuật quốc gia về an toàn điện."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7572_10",
+      "so_hieu": "TCVN 7572-10:2006",
+      "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 10: Xác định hàm lượng sét, bùn, bụi trong cốt liệu và hàm lượng đất sét cục trong cốt liệu nhỏ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2006-12-18",
+      "ngay_hieu_luc": "2007-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Tiêu chuẩn này quy định phương pháp xác định hàm lượng sét, bùn, bụi (các hạt có kích thước nhỏ hơn 0,05 mm) có trong cốt liệu lớn và cốt liệu nhỏ, cũng như hàm lượng đất sét cục trong cốt liệu nhỏ dùng cho bê tông và vữa.",
+      "diem_moi": [
+        "Quy định rõ thiết bị, dụng cụ và cách lấy mẫu thí nghiệm xác định hàm lượng sét, bùn, bụi.",
+        "Quy định quy trình tiến hành thử nghiệm xác định hàm lượng đất sét cục bằng phương pháp ngâm và sàng.",
+        "Cung cấp công thức tính toán và cách biểu thị kết quả thí nghiệm chính xác theo % khối lượng."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và đơn vị tư vấn giám sát cần yêu cầu nhà thầu thi công, phòng thí nghiệm hiện trường tuân thủ nghiêm ngặt quy trình này để kiểm tra chất lượng cát, đá trước khi đưa vào trộn bê tông và vữa cho các hạng mục công trình giao thông, dân dụng.",
+      "van_ban_lien_quan": [
+        "TCVN 7572-1:2006 đến TCVN 7572-20:2006"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn TCVN 7572-10:2006 hiện vẫn đang còn hiệu lực áp dụng trong việc thử nghiệm cốt liệu cho bê tông và vữa. Tiêu chuẩn quy định phương pháp xác định hàm lượng sét, bùn, bụi trong cốt liệu lớn và cốt liệu nhỏ, và hàm lượng đất sét cục trong cốt liệu nhỏ."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Xác định hàm lượng sét, bùn, bụi bằng phương pháp rửa (lắng gạn) qua rây 0,05 mm. Xác định hàm lượng đất sét cục bằng cách ngâm mẫu trong nước, bóp vỡ các cục sét và sàng qua bộ rây tiêu chuẩn, sau đó sấy khô và cân xác định phần trăm khối lượng bị mất mát."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này thuộc bộ TCVN 7572:2006, thay thế cho các tiêu chuẩn ngành cũ trước đây về phương pháp thử cốt liệu bê tông. Hiện chưa có văn bản mới thay thế TCVN 7572-10:2006."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực theo Quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng bắt buộc hoặc khuyến cáo áp dụng trong các hợp đồng xây dựng có dẫn chiếu tiêu chuẩn thí nghiệm vật liệu."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các tiêu chuẩn cũ (TCVN quy định trước 2006), bộ TCVN 7572-10:2006 đã chuẩn hóa các kích thước rây thử nghiệm, thời gian khuấy và phương pháp tính toán theo tiêu chuẩn quốc tế ISO/ASTM tương đương, giúp nâng cao độ chính xác trong kiểm định chất lượng vật liệu đầu vào cho các dự án xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8860_12",
+      "so_hieu": "TCVN 8860-12:2011",
+      "ten": "Bê tông nhựa - Phương pháp thử - Phần 12: Xác định độ ổn định và độ dẻo Marshall",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC. Quy định phương pháp xác định độ ổn định Marshall và độ dẻo Marshall của bê tông nhựa nóng sử dụng nhựa đường đặc, áp dụng trong công tác thi công và nghiệm thu các công trình giao thông (đường bộ, sân bay).",
+      "diem_moi": [
+        "Quy định rõ thiết bị, dụng cụ thử nghiệm (máy ép Marshall, đầu thử, khuôn đúc mẫu, búa đầm...).",
+        "Trình tự chuẩn bị mẫu thử, gia nhiệt mẫu và ngâm mẫu trong nước ở nhiệt độ quy định (60°C).",
+        "Công thức tính toán độ ổn định Marshall và độ dẻo Marshall."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát, nhà thầu thi công phải tuân thủ nghiêm ngặt khi lấy mẫu thí nghiệm kiểm tra chất lượng bê tông nhựa tại hiện trường và phòng thí nghiệm LAS-XD. Kết quả thí nghiệm là cơ sở quan trọng để nghiệm thu lớp móng/mặt đường bê tông nhựa.",
+      "van_ban_lien_quan": [
+        "TCVN 8819:2011",
+        "TCVN 8860-1 đến TCVN 8860-15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 8860-12:2011 hiện vẫn còn hiệu lực thi hành. Tiêu chuẩn này quy định phương pháp thử để xác định độ ổn định Marshall và độ dẻo Marshall của bê tông nhựa nóng làm từ nhựa đường đặc."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về thiết bị thử nghiệm Marshall, cách chế tạo mẫu thử trong phòng thí nghiệm hoặc lấy mẫu từ hiện trường, điều kiện ngâm mẫu trong nước (60°C trong 30-40 phút), và thao tác đo đạc lực nén phá hủy mẫu (độ ổn định) cùng biến dạng tương ứng (độ dẻo)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này thuộc bộ TCVN 8860:2011 do Viện Khoa học và Công nghệ Giao thông Vận tải biên soạn, Bộ Khoa học và Công nghệ công bố, thay thế cho các tiêu chuẩn thí nghiệm cũ trước đó và hiện chưa bị thay thế."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn được áp dụng bắt buộc trong các hợp đồng xây dựng kết cấu hạ tầng giao thông có sử dụng lớp bê tông nhựa theo yêu cầu của hồ sơ thiết kế kỹ thuật và chỉ dẫn kỹ thuật dự án."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 8860-12:2011 kế thừa và chuẩn hóa các quy định thử nghiệm Marshall phù hợp với tiêu chuẩn quốc tế (ASTM), đảm bảo tính chính xác và đồng bộ trong kiểm định chất lượng vật liệu xây dựng đường bộ tại Việt Nam so với các quy trình cũ trước năm 2011."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_141_2008",
+      "so_hieu": "TCVN 141:2008",
+      "ten": "Tiêu chuẩn quốc gia về bê tông - Phương pháp lấy mẫu, chế tạo và bảo dưỡng mẫu thử nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2008-03-12",
+      "ngay_hieu_luc": "2008-03-12",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. TCVN 141:2008 đã bị thay thế bởi TCVN 3105:2022. Tiêu chuẩn này quy định phương pháp lấy mẫu, chế tạo và bảo dưỡng mẫu thử nén bê tông nặng.",
+      "diem_moi": [
+        "Quy định kích thước mẫu thử tiêu chuẩn",
+        "Quy trình đầm nén mẫu thử",
+        "Điều kiện bảo dưỡng mẫu trong phòng thí nghiệm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu các nhà thầu và đơn vị tư vấn giám sát cập nhật áp dụng TCVN 3105:2022 thay thế cho TCVN 141:2008 trong công tác thí nghiệm kiểm tra chất lượng bê tông tại hiện trường.",
+      "van_ban_lien_quan": [
+        "TCVN 3105:2022"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 141:2008 đã hết hiệu lực, được thay thế bởi TCVN 3105:2022. Phạm vi cũ áp dụng cho bê tông nặng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về lấy mẫu tại hiện trường, chế tạo mẫu thử hình lập phương và hình trụ, quy trình bảo dưỡng mẫu trong môi trường tiêu chuẩn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế hoàn toàn bởi TCVN 3105:2022 về Hỗn hợp bê tông và bê tông - Phương pháp lấy mẫu, chế tạo và bảo dưỡng mẫu thử."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản đã hết hiệu lực từ thời điểm TCVN 3105:2022 có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 3105:2022 cập nhật các yêu cầu kỹ thuật phù hợp với công nghệ bê tông hiện đại và các tiêu chuẩn quốc tế mới hơn so với TCVN 141:2008."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_2682_2009",
+      "so_hieu": "TCVN 2682:2009",
+      "ten": "Xi măng poóc lăng - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2009-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với xi măng poóc lăng thông dụng, bao gồm các mác PC30, PC40 và PC50.",
+      "diem_moi": [
+        "Quy định phân loại xi măng theo mác PC30, PC40, PC50",
+        "Quy định các chỉ tiêu cơ lý: độ mịn, thời gian đông kết, độ ổn định thể tích, cường độ nén",
+        "Quy định các chỉ tiêu hóa học: hàm lượng SO3, MgO, mất khi nung và cặn không tan"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng vật liệu đầu vào tại công trường phải đáp ứng các chỉ tiêu kỹ thuật theo TCVN 2682:2009 để đảm bảo chất lượng kết cấu bê tông.",
+      "van_ban_lien_quan": [
+        "TCVN 6260:2020 (Xi măng hỗn hợp)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho xi măng poóc lăng sản xuất tại Việt Nam hoặc nhập khẩu."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về yêu cầu kỹ thuật, phương pháp thử, bao gói, ghi nhãn, vận chuyển và bảo quản xi măng poóc lăng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, vẫn đang áp dụng song song với các tiêu chuẩn về xi măng hỗn hợp (TCVN 6260)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ban hành năm 2009."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế cho TCVN 2682:1999, cập nhật các chỉ tiêu kỹ thuật phù hợp với công nghệ sản xuất hiện đại tại thời điểm 2009."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_197",
+      "so_hieu": "TCVN 197:1985",
+      "ten": "Kim loại - Phương pháp thử kéo",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định phương pháp thử kéo kim loại để xác định các đặc tính cơ học. Hiện nay đã được thay thế bởi TCVN 197-1:2014 (ISO 6892-1:2009).",
+      "diem_moi": [
+        "Quy định phương pháp thử kéo kim loại",
+        "Xác định các đặc tính cơ học ở nhiệt độ phòng",
+        "Tiêu chuẩn cũ dựa trên các quy chuẩn kỹ thuật từ năm 1985"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu sử dụng TCVN 197-1:2014 (ISO 6892-1:2009) trong công tác thí nghiệm vật liệu thép, không áp dụng tiêu chuẩn cũ này.",
+      "van_ban_lien_quan": [
+        "TCVN 197-1:2014"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 197:1985 đã hết hiệu lực thi hành, được thay thế bởi TCVN 197-1:2014. Phạm vi áp dụng cho việc thử kéo kim loại."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về mẫu thử, thiết bị thử, phương pháp tiến hành thử kéo và cách xác định các thông số cơ học của kim loại."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế bởi TCVN 197-1:2014 (ISO 6892-1:2009) về vật liệu kim loại - Thử kéo - Phần 1: Phương pháp thử ở nhiệt độ phòng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản đã bị hủy bỏ và thay thế hoàn toàn bởi tiêu chuẩn mới để phù hợp với tiêu chuẩn quốc tế ISO."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 197-1:2014 cập nhật các yêu cầu kỹ thuật khắt khe hơn, bổ sung các phương pháp đo lường hiện đại và đồng bộ hóa với tiêu chuẩn quốc tế ISO 6892-1:2009."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_3105_1993",
+      "so_hieu": "TCVN 3105:1993",
+      "ten": "Hỗn hợp bê tông nặng. Phương pháp lấy mẫu, chế tạo và bảo dưỡng mẫu thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi TCVN 3105:2022. Tiêu chuẩn quy định phương pháp lấy mẫu, chế tạo và bảo dưỡng mẫu thử hỗn hợp bê tông nặng trong phòng thí nghiệm và tại hiện trường.",
+      "diem_moi": [
+        "Quy định quy trình lấy mẫu hỗn hợp bê tông",
+        "Hướng dẫn chế tạo mẫu thử (hình lập phương, hình trụ)",
+        "Quy định điều kiện bảo dưỡng mẫu thử tiêu chuẩn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu và đơn vị tư vấn giám sát áp dụng TCVN 3105:2022 thay cho tiêu chuẩn cũ này trong công tác kiểm tra chất lượng bê tông tại công trường.",
+      "van_ban_lien_quan": [
+        "TCVN 3105:2022"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 3105:1993 đã hết hiệu lực, được thay thế bởi TCVN 3105:2022. Phạm vi áp dụng cho việc lấy mẫu, chế tạo và bảo dưỡng mẫu thử bê tông nặng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các bước lấy mẫu tại hiện trường, phương pháp đầm nén, kích thước khuôn mẫu và chế độ bảo dưỡng mẫu trong môi trường ẩm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế hiện hành là TCVN 3105:2022 (Hỗn hợp bê tông nặng - Phương pháp lấy mẫu, chế tạo và bảo dưỡng mẫu thử)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "TCVN 3105:1993 không còn giá trị áp dụng trong các hợp đồng xây dựng mới kể từ khi TCVN 3105:2022 có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 3105:2022 cập nhật các yêu cầu kỹ thuật phù hợp với công nghệ bê tông hiện đại, độ chính xác của thiết bị đo và các tiêu chuẩn quốc tế tương đương so với phiên bản 1993."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_1771",
+      "so_hieu": "TCVN 1771:1986",
+      "ten": "Đá dăm, sỏi và sỏi dăm dùng trong xây dựng - Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1986-01-01",
+      "ngay_hieu_luc": "1986-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các phương pháp thử đối với đá dăm, sỏi và sỏi dăm dùng trong xây dựng. Hiện nay đã được thay thế bởi bộ tiêu chuẩn TCVN 7572:2006.",
+      "diem_moi": [
+        "Quy định phương pháp lấy mẫu",
+        "Quy định phương pháp xác định thành phần hạt",
+        "Quy định phương pháp xác định khối lượng thể tích và độ hút nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này trong công tác nghiệm thu vật liệu đầu vào. Phải sử dụng TCVN 7572:2006 (các phần tương ứng) để đảm bảo tính pháp lý và kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 7572:2006"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành. Phạm vi cũ bao gồm các phương pháp thử nghiệm cơ lý cho đá dăm, sỏi dùng trong bê tông và xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các chỉ tiêu kỹ thuật về thành phần hạt, độ nén dập, hàm lượng tạp chất và phương pháp xác định trong phòng thí nghiệm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi bộ tiêu chuẩn TCVN 7572:2006 (gồm nhiều phần từ 1 đến 20) quy định chi tiết hơn về phương pháp thử cho cốt liệu bê tông và vữa."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản không còn hiệu lực áp dụng trong các dự án đầu tư xây dựng hiện nay."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 7572:2006 cập nhật các phương pháp thử hiện đại, phù hợp với tiêu chuẩn quốc tế và yêu cầu kỹ thuật của các loại bê tông cường độ cao hiện nay so với TCVN 1771:1986."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6739",
+      "so_hieu": "TCVN 6739:2015",
+      "ten": "Xi măng - Phương pháp xác định hàm lượng sunfat",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2015-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định phương pháp xác định hàm lượng sunfat trong xi măng bằng phương pháp khối lượng và phương pháp chuẩn độ.",
+      "diem_moi": [
+        "Quy định chi tiết quy trình lấy mẫu và chuẩn bị mẫu thử",
+        "Quy định các thiết bị, hóa chất cần thiết cho thí nghiệm",
+        "Hướng dẫn tính toán kết quả hàm lượng SO3 trong xi măng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn giám sát và nhà thầu thực hiện kiểm tra chất lượng vật liệu xi măng đầu vào theo đúng phương pháp quy định tại tiêu chuẩn này.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc xác định hàm lượng sunfat (tính theo SO3) trong các loại xi măng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định hai phương pháp: Phương pháp khối lượng (phương pháp trọng tài) và phương pháp chuẩn độ (phương pháp thay thế)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế cho TCVN 6739:2000. Hiện tại chưa có văn bản thay thế mới hơn."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 3986/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 6739:2015 cập nhật các yêu cầu kỹ thuật về thiết bị và độ chính xác của phép đo so với phiên bản năm 2000."
         }
       ]
     }

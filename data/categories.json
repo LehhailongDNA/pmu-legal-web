@@ -3614,6 +3614,69 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6739",
+              "docCode": "TCVN 6739:2015",
+              "title": "Xi măng - Phương pháp xác định hàm lượng sunfat",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8860_12",
+              "docCode": "TCVN 8860-12:2011",
+              "title": "Bê tông nhựa - Phương pháp thử - Phần 12: Xác định độ ổn định và độ dẻo Marshall",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2682_2009",
+              "docCode": "TCVN 2682:2009",
+              "title": "Xi măng poóc lăng - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_141_2008",
+              "docCode": "TCVN 141:2008",
+              "title": "Tiêu chuẩn quốc gia về bê tông - Phương pháp lấy mẫu, chế tạo và bảo dưỡng mẫu thử nén",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7572_10",
+              "docCode": "TCVN 7572-10:2006",
+              "title": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 10: Xác định hàm lượng sét, bùn, bụi trong cốt liệu và hàm lượng đất sét cục trong cốt liệu nhỏ",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1771",
+              "docCode": "TCVN 1771:1986",
+              "title": "Đá dăm, sỏi và sỏi dăm dùng trong xây dựng - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_197",
+              "docCode": "TCVN 197:1985",
+              "title": "Kim loại - Phương pháp thử kéo",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4238,6 +4301,15 @@
               "id": "tcvn_5592",
               "docCode": "TCVN 5592:1991",
               "title": "Bê tông nặng - Yêu cầu bảo dưỡng ẩm tự nhiên",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3105_1993",
+              "docCode": "TCVN 3105:1993",
+              "title": "Hỗn hợp bê tông nặng. Phương pháp lấy mẫu, chế tạo và bảo dưỡng mẫu thử",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
