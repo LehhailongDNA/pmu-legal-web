@@ -4199,6 +4199,42 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_8735",
+              "docCode": "TCVN 8735:2012",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt tiêu chuẩn trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1651_2_2008",
+              "docCode": "TCVN 1651-2:2008",
+              "title": "Thép cốt bê tông - Phần 2: Thép thanh vằn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3118_1993",
+              "docCode": "TCVN 3118:1993",
+              "title": "Bê tông nặng - Phương pháp xác định cường độ nén",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3121",
+              "docCode": "TCVN 3121:1979",
+              "title": "Vữa xây dựng - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4908,6 +4944,24 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_8728",
+              "docCode": "TCVN 8728:2012",
+              "title": "Đất xây dựng công trình - Phương pháp xác định độ chặt bằng phương pháp rót cát",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4091_1985",
+              "docCode": "TCVN 4091:1985",
+              "title": "Tiêu chuẩn quốc gia TCVN 4091:1985 về Nghiệm thu các công trình thi công",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5577,6 +5631,33 @@
               "id": "tcvn_8266_2009",
               "docCode": "TCVN 8266:2009",
               "title": "Tiêu chuẩn quốc gia về Công trình thể thao - Sân thể thao - Phần 1: Sân bóng đá - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13592",
+              "docCode": "TCVN 13592:2022",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5575_2012",
+              "docCode": "TCVN 5575:2012",
+              "title": "Kết cấu thép - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_205_1998",
+              "docCode": "TCXD 205:1998",
+              "title": "Móng cọc - Tiêu chuẩn thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
