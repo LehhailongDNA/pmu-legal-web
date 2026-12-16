@@ -1,0 +1,52 @@
+name: PMU Daily Legal Update (AUTO 100% — chay moi gio + Google Search)
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+    - cron: '35 * * * *'
+  workflow_dispatch:
+    inputs:
+      date_override:
+        description: 'Ngay can quet (YYYY-MM-DD, de trong = hom nay)'
+        required: false
+        default: ''
+
+concurrency:
+  group: pmu-data-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  daily-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Quet van ban moi (Gemini Google Search, bao ve toan van)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DATE_OVERRIDE: ${{ inputs.date_override }}
+        run: node scripts/daily-update.mjs
+
+      - name: Commit & Push neu co thay doi
+        run: |
+          git config user.name "pmu-legal-bot"
+          git config user.email "pmu-legal-bot@users.noreply.github.com"
+          git add data/updates/ data/daily-index.json data/pmu-framework.json data/last-auto-update.json data/categories.json data/search-index.json data/docs/ 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "Khong co van ban moi — khong commit."
+          else
+            DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d)
+            HOUR_VN=$(TZ=Asia/Ho_Chi_Minh date +%H:%M)
+            git commit -m "auto: quet phap luat ngay $DATE_VN ($HOUR_VN VN)"
+            git pull --rebase origin main || true
+            git push || true
+          fi

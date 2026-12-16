@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-08",
+  "khung_co_so": {
+    "nguyen_tac_ap_dung": "Áp dụng theo đúng ngày có hiệu lực trên văn bản gốc (Nghị định 396/2026/NĐ-CP hiệu lực 08/12/2026; Luật Đất đai 47/2026/QH16 và Luật Nhà ở 56/2026/QH16 thông qua 21/11/2026, tra cứu bản cập nhật 07/12/2026).",
+    "luu_y_pmu": "- Dự án có phát thải KNK / dùng môi chất lạnh: rà ngay nghĩa vụ kiểm kê, báo cáo và lộ trình loại trừ chất làm suy giảm ô-dôn theo NĐ 396/2026 (sửa NĐ 06/2022).\n- Dự án đất đai, GPMB, tái định cư: đối chiếu Luật Đất đai 47/2026/QH16 (13 chương, 112 điều) về thu hồi, bồi thường, giao đất.\n- Dự án nhà ở, NOXH, cải tạo chung cư: đối chiếu Luật Nhà ở 56/2026/QH16 về phát triển, quản lý, sở hữu nhà ở."
+  },
+  "items": [
+    {
+      "so_hieu": "396/2026/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP về giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-11-15",
+      "ngay_hieu_luc": "2026-12-08",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "moi-truong",
+      "tom_tat": "Sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP về kiểm kê, báo cáo, thẩm định giảm nhẹ phát thải khí nhà kính và quản lý chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính trong dự án đầu tư.",
+      "diem_moi": [
+        "Siết nghĩa vụ kiểm kê khí nhà kính định kỳ cho cơ sở phát thải lớn, bổ sung trách nhiệm thẩm định kế hoạch giảm nhẹ của chủ dự án.",
+        "Lộ trình loại trừ dần chất làm suy giảm tầng ô-dôn (HCFC/HFC) trong thiết bị lạnh, điều hòa công trình.",
+        "Hiệu lực từ 08/12/2026 — dự án đang triển khai phải rà soát tuân thủ ngay."
+      ],
+      "anh_huong_pmu": "PMU rà tất cả dự án có trạm lạnh, điều hòa trung tâm, thi công phát thải lớn: bổ sung yêu cầu kiểm kê KNK, báo cáo môi trường và điều khoản HSMT về môi chất lạnh thân thiện.",
+      "van_ban_lien_quan": ["06/2022/NĐ-CP", "72/2020/QH14"],
+      "link_tham_khao": "https://thuvienphapluat.vn",
+      "muc_do": "sua_doi"
+    },
+    {
+      "so_hieu": "47/2026/QH16",
+      "ten": "Luật Đất đai 2026 (13 chương, 112 điều, thông qua 21/11/2026)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2026-11-21",
+      "ngay_hieu_luc": "2026-11-21",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Luật Đất đai 2026 thay thế toàn diện khung quản lý đất đai: thu hồi, bồi thường, hỗ trợ, tái định cư, giao đất, cho thuê đất, giá đất và quyền của người sử dụng đất (13 chương, 112 điều).",
+      "diem_moi": [
+        "Chuẩn hóa trình tự thu hồi đất, bồi thường, hỗ trợ, tái định cư cho dự án đầu tư công.",
+        "Cơ chế xác định giá đất, đấu giá, đấu thầu dự án có sử dụng đất minh bạch hơn.",
+        "Quy định chuyển tiếp cho dự án đã có quyết định thu hồi/giao đất trước ngày luật có hiệu lực."
+      ],
+      "anh_huong_pmu": "PMU rà toàn bộ phương án GPMB, TMĐT phần bồi thường, tiến độ bàn giao mặt bằng theo Luật 47/2026; cập nhật căn cứ pháp lý trong Báo cáo NCKT và HSMT.",
+      "van_ban_lien_quan": ["31/2024/QH15"],
+      "link_tham_khao": "https://thuvienphapluat.vn",
+      "muc_do": "moi"
+    },
+    {
+      "so_hieu": "56/2026/QH16",
+      "ten": "Luật Nhà ở 2026",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2026-11-21",
+      "ngay_hieu_luc": "2026-11-21",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Luật Nhà ở 2026 quy định phát triển, quản lý, sở hữu, kinh doanh nhà ở, nhà ở xã hội và cải tạo chung cư cũ.",
+      "diem_moi": [
+        "Chính sách NOXH, nhà lưu trú công nhân, cải tạo chung cư cũ được đơn giản thủ tục.",
+        "Rõ điều kiện sở hữu, kinh doanh, quản lý vận hành nhà chung cư.",
+        "Kết nối với Luật Đất đai 47/2026 về quỹ đất phát triển nhà ở."
+      ],
+      "anh_huong_pmu": "Dự án có hạng mục nhà ở, tái định cư, NOXH: đối chiếu điều kiện phát triển, nghiệm thu, bàn giao và quản lý vận hành theo Luật 56/2026.",
+      "van_ban_lien_quan": ["27/2023/QH15"],
+      "link_tham_khao": "https://thuvienphapluat.vn",
+      "muc_do": "moi"
+    }
+  ]
+}

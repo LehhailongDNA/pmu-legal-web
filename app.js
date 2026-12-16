@@ -1133,6 +1133,23 @@ document.addEventListener("DOMContentLoaded", () => {
         if (lowerTitle.includes(kw)) docMatchScore += 20;
       });
 
+      // Exact-number boost: "356" must rank ND 356/2026 above TCVN 13567 (which contains "356" as substring)
+      try {
+        const qNums = (clean.match(/\d+[./-]*\d*/g) || []).map(s => s.replace(/[^0-9]/g, ""));
+        const codeNums = ((item.docCode || "").match(/\d+/g) || []);
+        for (const qn of qNums) {
+          if (!qn) continue;
+          const exactHit = codeNums.some(cn => cn === qn);
+          if (exactHit) docMatchScore += 5000;
+          else if (lowerCode.includes(qn)) {
+            // only substring inside longer digits (e.g. 356 in 13567) -> penalize
+            const m = lowerCode.match(/\d+/g) || [];
+            const onlyInsideLonger = m.some(d => d.includes(qn) && d !== qn);
+            if (onlyInsideLonger && !codeNums.includes(qn)) docMatchScore -= 2000;
+          }
+        }
+      } catch (_) {}
+
       // Check articles
       let bestArticle = null;
       let maxArtScore = 0;
@@ -1399,8 +1416,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // AI Configuration Management
   let initialProvider = localStorage.getItem("pmu_ai_provider") || "pmu";
-  let initialModel = localStorage.getItem("pmu_ai_model") || "gemini-2.0-flash";
-  if (initialModel === "gemini-2.5-flash") initialModel = "gemini-2.0-flash";
+  let initialModel = localStorage.getItem("pmu_ai_model") || "gemini-flash-latest";
+  if (initialModel === "gemini-2.0-flash" || initialModel === "gemini-2.5-flash") initialModel = "gemini-flash-latest";
   let aiConfig = {
     provider: initialProvider,
     apiKey: localStorage.getItem("pmu_ai_apikey") || "",
@@ -1426,7 +1443,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (aiConfig.provider === "pmu") {
         activeModelLabel.innerHTML = `<span class="badge bg-primary" title="Thư Viện Pháp Lý PMU (Chuẩn hóa 100%)"><i class="bi bi-shield-check me-1"></i>Thư Viện PMU</span>`;
       } else if (aiConfig.apiKey || aiConfig.provider === "ollama") {
-        const displayModel = aiConfig.model || (aiConfig.provider === "gemini" ? "gemini-2.0-flash" : aiConfig.provider.toUpperCase());
+        const displayModel = aiConfig.model || (aiConfig.provider === "gemini" ? "gemini-flash-latest" : aiConfig.provider.toUpperCase());
         activeModelLabel.innerHTML = `<span class="badge bg-success" title="Đã kết nối AI"><i class="bi bi-stars me-1"></i>${displayModel}</span>`;
       } else {
         activeModelLabel.innerHTML = `<span class="badge bg-warning text-dark"><i class="bi bi-key me-1"></i>Nhập API Key</span>`;
@@ -1466,7 +1483,7 @@ document.addEventListener("DOMContentLoaded", () => {
       localStorage.removeItem("pmu_ai_provider");
       localStorage.removeItem("pmu_ai_apikey");
       localStorage.removeItem("pmu_ai_model");
-      aiConfig = { provider: "gemini", apiKey: "", model: "gemini-2.0-flash" };
+      aiConfig = { provider: "gemini", apiKey: "", model: "gemini-flash-latest" };
       updateAiSettingsUI();
     });
   }
@@ -4005,10 +4022,11 @@ Số liệu từ QCVN 02:2022/BXD đóng vai trò là "dữ liệu gốc đầu 
     const recentHistory = (history || []).slice(-4);
 
     if (provider === "gemini") {
-      let targetModel = (model || "").trim() || "gemini-2.0-flash";
-      if (targetModel === "gemini-2.5-flash") targetModel = "gemini-2.0-flash";
+      let reqModel = (model || "").trim() || "gemini-flash-latest";
+      if (reqModel === "gemini-2.0-flash" || reqModel === "gemini-2.5-flash") reqModel = "gemini-flash-latest";
       const cleanKey = (apiKey || "").trim();
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${targetModel}:generateContent?key=${cleanKey}`;
+      if (!cleanKey) throw new Error("Thi\u1ebfu API Key Gemini (C\u00e0i \u0111\u1eb7t AI \u2192 d\u00e1n key t\u1ea1i aistudio.google.com/app/apikey).");
+      const candidates = [...new Set([reqModel, "gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash"])];
       
       const contents = [];
       for (const turn of recentHistory) {
@@ -4041,13 +4059,24 @@ Số liệu từ QCVN 02:2022/BXD đóng vai trò là "dữ liệu gốc đầu 
         }
       };
 
-      const res = await fetch(url, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload)
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error?.message || `Google Gemini API Lỗi HTTP ${res.status}`);
+      let data = null;
+      let lastErr = "";
+      for (const tm of candidates) {
+        try {
+          const url = `https://generativelanguage.googleapis.com/v1beta/models/${tm}:generateContent?key=${cleanKey}`;
+          const res = await fetch(url, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+          const j = await res.json();
+          if (res.ok && j?.candidates?.length) { data = j; if (tm !== reqModel) { try { aiConfig.model = tm; localStorage.setItem("pmu_ai_model", tm); } catch (_) {} } break; }
+          lastErr = j?.error?.message || `Google Gemini API L\u1ed7i HTTP ${res.status} (model ${tm})`;
+          // ch\u1ec9 fallback khi 404/400 model ch\u1ebft, 429/5xx qu\u00e1 t\u1ea3i; l\u1ed7i key sai th\u00ec d\u1eebng ngay
+          if (/API key|API_KEY_INVALID|key/i.test(lastErr) && /invalid|expired|revoked/i.test(lastErr)) break;
+        } catch (e) { lastErr = e.message; }
+      }
+      if (!data) throw new Error(lastErr ? (`Gemini: ${lastErr}. \u0110\u00e3 th\u1eed t\u1ef1 \u0111\u1ed9ng: gemini-flash-latest \u2192 2.5-flash \u2192 2.0-flash. N\u1ebfu key m\u1edbi v\u1eabn l\u1ed7i, h\u00e3y t\u1ea1o key m\u1edbi t\u1ea1i aistudio.google.com/app/apikey, ki\u1ec3m Restrict API = Generative Language API.`) : "Gemini không trả về kết quả.");
 
       const candidate = data.candidates?.[0];
       if (!candidate) {
@@ -4211,7 +4240,7 @@ Số liệu từ QCVN 02:2022/BXD đóng vai trò là "dữ liệu gốc đầu 
             }
             finalAnswer = llmReply.trim();
             isLlmUsed = true;
-            usedModel = (aiConfig.model === "gemini-2.5-flash" ? "gemini-2.0-flash" : aiConfig.model) || aiConfig.provider.toUpperCase();
+            usedModel = aiConfig.model || aiConfig.provider.toUpperCase();
           } else {
             console.warn("Jev Noul Check: Output does not meet PMU legal standard, escalating to authoritative dynamic report.");
             finalAnswer = synthesizeDynamicAnswer(message, activePersona, matches);

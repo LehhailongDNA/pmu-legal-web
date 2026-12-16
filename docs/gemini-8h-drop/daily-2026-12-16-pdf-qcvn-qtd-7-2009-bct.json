@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-16",
+  "khung_co_so": {
+    "nguyen_tac_ap_dung": "QCVN QTĐ-7: 2009/BCT có hiệu lực sau 06 tháng kể từ ngày đăng Công báo, thay thế Quy phạm thi công công trình điện ký hiệu TCN-1-84, Quy phạm vận hành nhà máy điện và lưới điện ký hiệu QPNL-01-90 và Tiêu chuẩn ngành về Khối lượng và tiêu chuẩn thử nghiệm, nghiệm thu, bàn giao các công trình điện ký hiệu TCN-26-87.",
+    "luu_y_pmu": "PMU phải áp dụng bắt buộc các quy định về thi công, lắp đặt trang thiết bị điện, đường dây tải điện và trạm biến áp đến 500 kV trong quá trình quản lý dự án."
+  },
+  "items": [
+    {
+      "so_hieu": "QCVN QTĐ-7: 2009/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về kỹ thuật điện - Tập 7: Thi công các công trình điện",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2008-12-30",
+      "ngay_hieu_luc": "2009-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Quy định các yêu cầu kỹ thuật bắt buộc áp dụng trong công tác thi công, xây lắp các công trình điện (thiết bị điện, hệ thống phân phối, trạm biến áp, chiếu sáng, nối đất, đặt dây dẫn, cáp ngầm, đường dây tải điện trên không đến 500 kV).",
+      "diem_moi": [
+        "Thay thế TCN-1-84, QPNL-01-90 và TCN-26-87.",
+        "Đẩy mạnh công nghiệp hóa công tác xây lắp, sử dụng tối đa cấu kiện lắp sẵn.",
+        "Quy định chi tiết điều kiện lắp đặt cho các thiết bị hiện đại như GIS, cáp ngầm điện áp cao, trạm biến áp đến 220 kV và ĐDK đến 500 kV."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công, tư vấn thiết kế phải tuân thủ nghiêm ngặt các quy định về chuẩn bị thi công, nghiệm thu cấu kiện, biện pháp thi công cơ giới hóa và an toàn điện.",
+      "van_ban_lien_quan": [
+        "QCVN QTĐ-5: 2008/BCT",
+        "QCVN QTĐ-6: 2008/BCT"
+      ],
+      "link_tham_khao": "",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Mục đích",
+          "body": "Quy chuẩn kỹ thuật này quy định các điều kiện cần thiết và các thủ tục về xây dựng và lắp đặt của các công trình điện."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Phạm vi áp dụng",
+          "body": "Quy định trong Quy chuẩn kỹ thuật này sẽ được áp dụng cho công tác kỹ thuật như xây dựng và sửa chữa các thiết bị điện của lưới điện. Quy định này được áp dụng để xây dựng và lắp đặt cho các thiết bị điện có điện áp tới 500 kV."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Phạm vi áp dụng (Chương II)",
+          "body": "Quy định này được áp dụng để xây dựng và lắp đặt các công trình điện có điện áp tới 500 kV."
+        },
+        {
+          "number": "5",
+          "title": "Điều 5. Quy định chung",
+          "body": "Các quy định này là văn bản pháp quy bắt buộc áp dụng. Các cơ quan thiết kế điện, các cơ quan thi công và nghiệm thu các công trình xây lắp điện, cũng như các cơ quan cung cấp thiết bị, các nhà chế tạo thiết bị phải nghiêm chỉnh chấp hành."
+        }
+      ]
+    }
+  ]
+}

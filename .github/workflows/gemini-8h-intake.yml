@@ -1,0 +1,63 @@
+name: PMU Gemini Intake (AUTO 100% — chay moi gio + tu dong khi co file Gemini)
+
+on:
+  schedule:
+    - cron: '10 * * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'docs/gemini-8h-drop/**'
+      - 'docs/gemini-sync-sources.json'
+      - 'scripts/merge-gemini-8h.mjs'
+
+concurrency:
+  group: pmu-data-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Merge toan bo drop Gemini (full-text) + quet API tu dong
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/merge-gemini-8h.mjs
+
+      - name: Rebuild ban tin web
+        if: always()
+        run: |
+          DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d)
+          HOUR_VN=$(TZ=Asia/Ho_Chi_Minh date +%H:%M)
+          mkdir -p docs
+          if [ -f data/notify-today.md ]; then
+            {
+              echo '<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PMU cap nhat tu dong</title></head><body style="font-family:system-ui;max-width:860px;margin:24px auto;padding:0 16px">'
+              echo "<h1>📚 PMU cap nhat phap luat XD ngay $DATE_VN — $HOUR_VN VN</h1>"
+              echo "<p>Quy trinh tu dong 100%: GitHub Actions quet moi gio (Gemini Google Search) + gop toan van ngay lap tuc moi khi co file moi trong docs/gemini-8h-drop/.</p><hr><pre style=\"white-space:pre-wrap\">"
+              sed 's/</\&lt;/g; s/>/\&gt;/g' data/notify-today.md
+              echo "</pre><hr><p>File goc: data/notify-today.md | data/pmu-framework.json | Web: <a href=\"https://pmu-legal-law-web.pages.dev/\">pmu-legal-law-web.pages.dev</a></p></body></html>"
+            } > thong-bao-7h.html
+            cp thong-bao-7h.html docs/thong-bao-7h.html || true
+            cp data/notify-today.md docs/notify-today.md || true
+          fi
+          exit 0
+
+      - name: Commit & Push
+        if: always()
+        run: |
+          git config user.name "pmu-legal-bot"
+          git config user.email "pmu-legal-bot@users.noreply.github.com"
+          git add data/ docs/thong-bao-7h.html docs/notify-today.md thong-bao-7h.html 2>/dev/null || true
+          git diff --staged --quiet && echo "Khong doi" || (DATE_VN=$(TZ=Asia/Ho_Chi_Minh date +%Y-%m-%d); HOUR_VN=$(TZ=Asia/Ho_Chi_Minh date +%H:%M); git commit -m "auto: dong bo toan van Gemini ngay $DATE_VN ($HOUR_VN VN)"; git pull --rebase origin main || true; git push || true)
+          exit 0
