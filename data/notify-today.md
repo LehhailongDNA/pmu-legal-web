@@ -1,10 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-16 09:38 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-16 09:41 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **171** (mới so với khung trước: **7**)
-- Tổng văn bản khung cập nhật: **180** | Tạo mới: **8** | Nâng cấp toàn văn: **162** (2372 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **167** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **180** | Tạo mới: **0** | Nâng cấp toàn văn: **166** (2360 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực tại thời điểm ký kết hợp đồng và thực hiện dự án đầu tư công.
-> **Lưu ý PMU:** Rà soát lại toàn bộ hồ sơ thiết kế PCCC theo phân cấp mới tại Nghị định 50/2024/NĐ-CP.,Cập nhật quy trình lựa chọn nhà thầu theo danh mục dự án mới tại Nghị định 55/2024/NĐ-CP.,Kiểm tra lại phương án quản lý vận hành nhà chung cư đối với các dự án sắp bàn giao theo Thông tư 02/2024/TT-BXD.
+> **Nguyên tắc áp dụng:** Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).
+> **Lưu ý PMU:** - Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.
+- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

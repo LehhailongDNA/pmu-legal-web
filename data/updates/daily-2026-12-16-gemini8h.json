@@ -1,12 +1,8 @@
 {
   "date": "2026-12-16",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực tại thời điểm ký kết hợp đồng và thực hiện dự án đầu tư công.",
-    "luu_y_pmu": [
-      "Rà soát lại toàn bộ hồ sơ thiết kế PCCC theo phân cấp mới tại Nghị định 50/2024/NĐ-CP.",
-      "Cập nhật quy trình lựa chọn nhà thầu theo danh mục dự án mới tại Nghị định 55/2024/NĐ-CP.",
-      "Kiểm tra lại phương án quản lý vận hành nhà chung cư đối với các dự án sắp bàn giao theo Thông tư 02/2024/TT-BXD."
-    ]
+    "nguyen_tac_ap_dung": "Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).",
+    "luu_y_pmu": "- Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.\n- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn."
   },
   "items": [
     {
@@ -1986,108 +1982,6 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
       "articleCount": 5,
       "hasFullText": true
-    },
-    {
-      "so_hieu": "02/2024/TT-BXD",
-      "ten": "Thông tư sửa đổi, bổ sung một số điều của Quy chế quản lý, sử dụng nhà chung cư ban hành kèm theo Thông tư số 02/2016/TT-BXD",
-      "loai": "Thông tư",
-      "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2024-05-24",
-      "ngay_hieu_luc": "2024-07-15",
-      "co_quan": "Bộ Xây dựng",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Bổ sung các quy định về quản lý kinh phí bảo trì, quy trình bàn giao hồ sơ nhà chung cư và trách nhiệm của Ban quản trị.",
-      "diem_moi": [
-        "Siết chặt quy trình bàn giao kinh phí bảo trì 2%.",
-        "Quy định rõ hơn về quyền biểu quyết trong hội nghị nhà chung cư."
-      ],
-      "anh_huong_pmu": "Đối với các dự án nhà ở xã hội hoặc nhà chung cư tái định cư, PMU phải chuẩn bị hồ sơ hoàn công và kinh phí bảo trì theo đúng trình tự mới để bàn giao cho Ban quản trị.",
-      "van_ban_lien_quan": [
-        "02/2016/TT-BXD"
-      ],
-      "link_tham_khao": "https://moc.gov.vn/vn/tin-tuc/1173/79542/thong-tu-02-2024-tt-bxd.aspx",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-16",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "55/2024/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu trong một số lĩnh vực đặc thù",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2024-05-16",
-      "ngay_hieu_luc": "2024-05-16",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "dau-thau",
-      "tom_tat": "Quy định chi tiết việc lựa chọn nhà thầu đối với các gói thầu thuộc dự án đầu tư phát triển và dự toán mua sắm thường xuyên trong các lĩnh vực đặc thù, bao gồm cả các dự án sử dụng vốn đầu tư công.",
-      "diem_moi": [
-        "Làm rõ quy trình đấu thầu qua mạng cho các gói thầu đặc thù.",
-        "Quy định cụ thể về ưu đãi trong lựa chọn nhà thầu đối với hàng hóa trong nước."
-      ],
-      "anh_huong_pmu": "Cần cập nhật lại kế hoạch lựa chọn nhà thầu (KHLCNT) cho các gói thầu đang chuẩn bị phát hành hồ sơ mời thầu để đảm bảo tuân thủ các quy định mới về ưu đãi và kỹ thuật.",
-      "van_ban_lien_quan": [
-        "22/2023/QH15"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210201",
-      "muc_do": "huong_dan",
-      "ngay_cap_nhat": "2026-12-16",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "54/2024/NĐ-CP",
-      "ten": "Nghị định quy định việc hành nghề khoan nước dưới đất, kê khai, đăng ký, cấp phép, dịch vụ tài nguyên nước",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2024-05-16",
-      "ngay_hieu_luc": "2024-07-01",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "moi-truong",
-      "tom_tat": "Quy định về việc cấp phép khai thác, sử dụng nước dưới đất trong hoạt động xây dựng, bao gồm cả việc hạ mực nước ngầm để thi công hố móng.",
-      "diem_moi": [
-        "Quy định rõ trường hợp thi công công trình phải kê khai khai thác nước dưới đất.",
-        "Đơn giản hóa mẫu đơn đề nghị cấp phép tài nguyên nước."
-      ],
-      "anh_huong_pmu": "Các dự án có hạng mục thi công tầng hầm sâu cần rà soát thủ tục xin phép hạ mực nước ngầm theo quy định mới để tránh bị xử phạt vi phạm môi trường.",
-      "van_ban_lien_quan": [
-        "Luật Tài nguyên nước 2023"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210198",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-16",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "50/2024/NĐ-CP",
-      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2024-05-10",
-      "ngay_hieu_luc": "2024-05-15",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "pccc",
-      "tom_tat": "Nghị định tập trung vào việc phân cấp mạnh mẽ thẩm quyền thẩm duyệt thiết kế và nghiệm thu PCCC cho Công an cấp tỉnh và cấp huyện. Đồng thời đơn giản hóa các thủ tục hành chính và điều chỉnh danh mục các dự án thuộc diện phải thẩm duyệt.",
-      "diem_moi": [
-        "Phân cấp thẩm quyền thẩm duyệt thiết kế PCCC cho địa phương.",
-        "Cắt giảm nhiều loại giấy tờ trong hồ sơ nghiệm thu PCCC.",
-        "Bổ sung quy định về cải tạo, thay đổi tính chất sử dụng công trình."
-      ],
-      "anh_huong_pmu": "PMU cần chủ động liên hệ với cơ quan Công an địa phương để thực hiện thẩm duyệt thay vì gửi Cục Cảnh sát PCCC như trước đối với một số loại công trình nhóm B, C.",
-      "van_ban_lien_quan": [
-        "136/2020/NĐ-CP",
-        "83/2017/NĐ-CP"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210156",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-16",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
     },
     {
       "id": "10_2024_nd-cp",
