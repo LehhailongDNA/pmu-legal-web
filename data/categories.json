@@ -587,6 +587,33 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "78_2025_qh15",
+              "docCode": "78/2025/QH15",
+              "title": "Luật sửa đổi, bổ sung một số điều của Luật Đầu tư công, Luật Đầu tư theo phương thức đối tác công tư, Luật Đầu tư, Luật Nhà ở, Luật Kinh doanh bất động sản và Luật Xây dựng (Luật số 78/2025/QH15)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "18_2023_qh15",
+              "docCode": "18/2023/QH15",
+              "title": "Luật Giá (sửa đổi)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "79_2006_qh11",
+              "docCode": "35/2018/QH14",
+              "title": "Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1494,6 +1521,33 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "18_2020_nd_cp",
+              "docCode": "18/2020/NĐ-CP",
+              "title": "Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực đo đạc và bản đồ",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "23_2018_nd_cp",
+              "docCode": "23/2018/NĐ-CP",
+              "title": "Nghị định quy định về bảo hiểm cháy, nổ bắt buộc",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "119_2015_nd_cp",
+              "docCode": "119/2015/NĐ-CP",
+              "title": "Nghị định quy định hệ thống bảo hiểm bắt buộc trong hoạt động đầu tư xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2008,6 +2062,15 @@
               "id": "tt_41_2024_tt_btc",
               "docCode": "41/2024/TT-BTC",
               "title": "Thông tư quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định dự án đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_03_2020_tt_bxd",
+              "docCode": "03/2020/TT-BXD",
+              "title": "Thông tư quy định về hồ sơ thiết kế mẫu công trình nhà ở nông thôn",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
@@ -5037,6 +5100,15 @@
               "id": "tcvn_13926",
               "docCode": "TCVN 13926:2024",
               "title": "Công trình thủy lợi - Yêu cầu thiết kế hệ thống quan trắc công trình",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_10380",
+              "docCode": "TCVN 10380:2014",
+              "title": "Đường sắt đô thị - Yêu cầu chung về thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
