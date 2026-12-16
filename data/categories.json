@@ -1422,6 +1422,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "254_2025_nd_cp",
+              "docCode": "254/2025/NĐ-CP",
+              "title": "Nghị định quy định về việc tra cứu, cập nhật hệ thống văn bản quy phạm pháp luật và tình trạng hiệu lực",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3488,6 +3497,60 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6415_8",
+              "docCode": "TCVN 6415-8:2016",
+              "title": "Gạch gốm ốp lát - Phần 8: Xác định độ chống mài mòn sâu cho gạch không men",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6415_9",
+              "docCode": "TCVN 6415-9:2016",
+              "title": "Gạch gốm ốp lát - Phần 9: Xác định độ chống mài mòn sâu",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6415_12",
+              "docCode": "TCVN 6415-12:2016",
+              "title": "Gạch gốm ốp lát - Phần 12: Xác định độ bền hóa học",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6415_5",
+              "docCode": "TCVN 6415-5:2005",
+              "title": "Gạch gốm ốp lát - Phần 5: Phương pháp thử độ bền rạn men",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6415_7",
+              "docCode": "TCVN 6415-7:2005",
+              "title": "Gạch gốm ốp lát - Phần 7: Phương pháp xác định độ bền chống va đập",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6415_10",
+              "docCode": "TCVN 6415-10:2005",
+              "title": "Gạch gốm ốp lát - Phương pháp thử - Phần 10: Xác định độ bền mài mòn sâu cho gạch không phủ men",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4686,6 +4749,15 @@
               "id": "qcvn_01_2011_bct",
               "docCode": "QCVN 01:2011/BCT",
               "title": "Quy chuẩn kỹ thuật quốc gia về yêu cầu thiết kế cửa hàng bán lẻ xăng dầu",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5729",
+              "docCode": "TCVN 5729:2012",
+              "title": "Đường ô tô cao tốc - Yêu cầu thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
