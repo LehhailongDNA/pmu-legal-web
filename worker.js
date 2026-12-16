@@ -1,4 +1,4 @@
-// Cloudflare Worker v4.1 — PMU Gemini Gateway + Auto-Research Missing Doc -> Auto-Push GitHub (Chống 404/429)
+// Cloudflare Worker v4.2 — PMU Gemini Gateway + Auto-Research + PDF Extractor + Commit Drop JSON to GitHub
 // Bien moi truong (Settings -> Variables & Secrets tren Cloudflare Worker):
 //   GEMINI_API_KEY : API key tu aistudio.google.com (an 100%)
 //   GITHUB_TOKEN   : Fine-grained PAT quyen Contents: Read & Write + Actions: Write cho repo pmu-legal-web
@@ -30,28 +30,34 @@ async function listAliveModels(apiKey) {
   } catch { return FALLBACK_MODELS; }
 }
 
-async function callGemini(env, prompt, maxTokens = 6000) {
+async function callGemini(env, prompt, maxTokens = 6000, pdfBase64 = null) {
   const models = await listAliveModels(env.GEMINI_API_KEY);
+  const parts = pdfBase64
+    ? [{ inline_data: { mime_type: 'application/pdf', data: pdfBase64 } }, { text: prompt }]
+    : [{ text: prompt }];
   let lastErr = '';
-  // 1) Thử có Google Search Grounding trước
-  for (const m of models.slice(0, 3)) {
-    const url = 'https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(m) + ':generateContent?key=' + encodeURIComponent(env.GEMINI_API_KEY);
-    const r = await fetch(url, {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], tools: [{ google_search: {} }], generationConfig: { temperature: 0.15, maxOutputTokens: maxTokens } })
-    });
-    if (r.ok) {
-      const j = await r.json();
-      const txt = (((j.candidates || [])[0] || {}).content || {}).parts?.map(p => p.text || '').join('') || '';
-      if (txt) return { text: txt, model: m + '+search' };
-    } else { lastErr = 'HTTP ' + r.status + ' @' + m + '(search)'; }
+  if (!pdfBase64) {
+    for (const m of models.slice(0, 3)) {
+      const url = 'https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(m) + ':generateContent?key=' + encodeURIComponent(env.GEMINI_API_KEY);
+      const r = await fetch(url, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ contents: [{ parts }], tools: [{ google_search: {} }], generationConfig: { temperature: 0.15, maxOutputTokens: maxTokens } })
+      });
+      if (r.ok) {
+        const j = await r.json();
+        const txt = (((j.candidates || [])[0] || {}).content || {}).parts?.map(p => p.text || '').join('') || '';
+        if (txt) return { text: txt, model: m + '+search' };
+      } else { lastErr = 'HTTP ' + r.status + ' @' + m + '(search)'; }
+    }
   }
-  // 2) Tự fallback sang generateContent chuẩn (hết lỗi 429 Search Grounding)
   for (const m of models) {
     const url = 'https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(m) + ':generateContent?key=' + encodeURIComponent(env.GEMINI_API_KEY);
+    const genCfg = pdfBase64
+      ? { temperature: 0.1, maxOutputTokens: 8192, responseMimeType: 'application/json' }
+      : { temperature: 0.2, maxOutputTokens: maxTokens };
     const r = await fetch(url, {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.2, maxOutputTokens: maxTokens } })
+      body: JSON.stringify({ contents: [{ parts }], generationConfig: genCfg })
     });
     if (r.ok) {
       const j = await r.json();
@@ -68,15 +74,30 @@ async function triggerGithubFetchWorkflow(env, query) {
   const url = `https://api.github.com/repos/${repo}/actions/workflows/on-demand-legal-fetch.yml/dispatches`;
   const r = await fetch(url, {
     method: 'POST',
-    headers: {
-      Authorization: 'Bearer ' + env.GITHUB_TOKEN,
-      Accept: 'application/vnd.github+json',
-      'User-Agent': 'pmu-legal-worker',
-      'Content-Type': 'application/json'
-    },
+    headers: { Authorization: 'Bearer ' + env.GITHUB_TOKEN, Accept: 'application/vnd.github+json', 'User-Agent': 'pmu-legal-worker', 'Content-Type': 'application/json' },
     body: JSON.stringify({ ref: 'main', inputs: { query: String(query || '').slice(0, 200) } })
   });
   return r.status === 204 || r.ok;
+}
+
+async function commitDropJson(env, fileName, jsonObj) {
+  if (!env.GITHUB_TOKEN) return { pushedToGithub: false };
+  const repo = env.GITHUB_REPO || 'huynhvithuanphat-droid/pmu-legal-web';
+  const safeName = String(fileName || 'daily-upload.json').replace(/[^a-zA-Z0-9._-]/g, '-');
+  const apiUrl = `https://api.github.com/repos/${repo}/contents/docs/gemini-8h-drop/${encodeURIComponent(safeName)}`;
+  const headers = { Authorization: 'Bearer ' + env.GITHUB_TOKEN, Accept: 'application/vnd.github+json', 'User-Agent': 'pmu-legal-worker', 'Content-Type': 'application/json' };
+  let sha;
+  const check = await fetch(apiUrl, { headers });
+  if (check.ok) { sha = (await check.json()).sha; }
+  const bytes = new TextEncoder().encode(JSON.stringify(jsonObj, null, 2));
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  const payload = { message: `upload(worker): nap van ban tu web PMU (${safeName})`, content: btoa(bin), branch: 'main' };
+  if (sha) payload.sha = sha;
+  const put = await fetch(apiUrl, { method: 'PUT', headers, body: JSON.stringify(payload) });
+  if (!put.ok) throw new Error('GitHub commit loi HTTP ' + put.status);
+  const out = await put.json();
+  return { pushedToGithub: true, url: out?.content?.html_url || '' };
 }
 
 export default {
@@ -93,6 +114,14 @@ export default {
       }
       if (!env.GEMINI_API_KEY) return new Response(JSON.stringify({ error: 'Thieu GEMINI_API_KEY tren Worker.' }), { status: 500, headers: { ...cors, 'Content-Type': 'application/json' } });
 
+      if (body.action === 'commit_drop_json' && body.data) {
+        const res = await commitDropJson(env, body.fileName, body.data);
+        return new Response(JSON.stringify(res), { headers: { ...cors, 'Content-Type': 'application/json' } });
+      }
+      if (body.action === 'extract_pdf' && body.pdfBase64) {
+        const out = await callGemini(env, String(body.prompt || ''), 8192, body.pdfBase64);
+        return new Response(JSON.stringify(out), { headers: { ...cors, 'Content-Type': 'application/json' } });
+      }
       if (body.action === 'auto_fetch_and_push' && body.query) {
         const q = String(body.query).trim();
         const [out, triggered] = await Promise.all([
@@ -101,7 +130,6 @@ export default {
         ]);
         return new Response(JSON.stringify({ ...out, pushedToGithub: triggered }), { headers: { ...cors, 'Content-Type': 'application/json' } });
       }
-
       const out = await callGemini(env, String(body.prompt || ''));
       return new Response(JSON.stringify(out), { headers: { ...cors, 'Content-Type': 'application/json' } });
     } catch (e) {
