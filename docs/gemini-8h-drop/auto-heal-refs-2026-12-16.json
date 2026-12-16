@@ -11,21 +11,22 @@
       "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng do Bộ Xây dựng ban hành",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-15",
-      "ngay_hieu_luc": "2025-03-01",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-02-15",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Thông tư 42/2025/TT-BXD quy định chi tiết về lập, thẩm định, phê duyệt dự án đầu tư xây dựng, thiết kế xây dựng triển khai sau thiết kế cơ sở, dự toán xây dựng và quản lý chi phí đầu tư xây dựng, phù hợp với các Luật Xây dựng sửa đổi và nghị định mới nhất.",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Thông tư số 42/2025/TT-BXD quy định chi tiết về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán xây dựng và quản lý chi phí đầu tư xây dựng, áp dụng cho các Ban Quản lý dự án (PMU) đầu tư xây dựng công trình.",
       "diem_moi": [
-        "Chuẩn hóa quy trình thẩm định thiết kế triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng.",
-        "Cập nhật phương pháp lập và quản lý chi phí đầu tư xây dựng theo định mức và giá ca máy mới.",
-        "Quy định chi tiết về chuyển đổi số, nộp hồ sơ thủ tục hành chính điện tử trong lĩnh vực đầu tư xây dựng."
+        "Chuẩn hóa quy trình thẩm định thiết kế triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng",
+        "Cập nhật các biểu mẫu mới về lập, thẩm định và phê duyệt dự toán, quyết toán công trình",
+        "Tăng cường phân cấp, phân quyền cho chủ đầu tư/PMU trong việc điều chỉnh dự án thuộc thẩm quyền quyết định đầu tư"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại các bước lập, trình thẩm định thiết kế bản vẽ thi công và dự toán để tuân thủ tuyệt đối các biểu mẫu và mốc thời gian quy định tại Thông tư mới này, tránh việc trả lại hồ sơ do áp dụng văn bản cũ.",
+      "anh_huong_pmu": "Các Ban QLDA (PMU) cần rà soát lại các bước lập hồ sơ thiết kế bản vẽ thi công, dự toán, và quy trình trình thẩm định theo biểu mẫu mới ban hành kèm theo Thông tư này. Cần lưu ý điều khoản chuyển tiếp đối với các dự án đang trình thẩm định dang dở.",
       "van_ban_lien_quan": [
         "Luật Xây dựng số 50/2014/QH13",
         "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định quy định chi tiết thi hành một số điều của Luật Xây dựng"
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -33,27 +34,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư này còn hiệu lực thi hành, áp dụng đối với cơ quan, tổ chức, cá nhân trong nước và nước ngoài tham gia hoạt động đầu tư xây dựng trên lãnh thổ Việt Nam, đặc biệt là các Ban Quản lý dự án đầu tư xây dựng sử dụng vốn nhà nước."
+          "body": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC thi hành. Phạm vi điều chỉnh quy định chi tiết các nội dung về quản lý dự án đầu tư xây dựng, thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở, và quản lý chi phí đầu tư xây dựng thuộc các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP theo quy định pháp luật."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về thành phần hồ sơ trình thẩm định báo cáo nghiên cứu khả thi, thiết kế xây dựng triển khai sau thiết kế cơ sở; hướng dẫn phương pháp lập định mức dự toán mới, xác định chi phí khảo sát, thiết kế và quản lý dự án."
+          "body": "Quy định rõ trách nhiệm của chủ đầu tư, Ban QLDA trong việc lập, trình thẩm định thiết kế xây dựng và dự toán xây dựng công trình. Hướng dẫn chi tiết phương pháp xác định chi phí lập báo cáo nghiên cứu khả thi, thiết kế xây dựng, chi phí quản lý dự án và tư vấn đầu tư xây dựng phù hợp với mặt bằng giá thị trường."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế các thông tư hướng dẫn trước đây về quản lý chi phí và lập hồ sơ thiết kế xây dựng không còn phù hợp với Luật sửa đổi và các Nghị định hướng dẫn hiện hành."
+          "body": "Thông tư này kế thừa các quy định tại các thông tư trước đây về quản lý chi phí và quản lý dự án của Bộ Xây dựng, đồng thời thay thế, bãi bỏ các điều khoản chồng chéo, không còn phù hợp với Luật sửa đổi, bổ sung một số điều của Luật Xây dựng và các Nghị định hướng dẫn thi hành mới nhất."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực và không thuộc diện điều chỉnh bắt buộc phải phê duyệt lại thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt."
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15 tháng 02 năm 2025. Đối với các dự án đầu tư xây dựng đã được phê duyệt trước ngày Thông tư này có hiệu lực và không thuộc diện phải điều chỉnh dự án theo quy định của Luật Xây dựng thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, trừ trường hợp chủ đầu tư tự nguyện áp dụng các quy định có lợi hơn tại Thông tư này."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư tiền nhiệm, Thông tư 42/2025/TT-BXD đã cắt giảm tối thiểu 20% các thành phần hồ sơ trùng lặp trong bước trình thẩm định thiết kế kỹ thuật, đồng thời bổ sung các điều khoản về ứng dụng Mô hình thông tin công trình (BIM) đối với các dự án nhóm A bắt buộc áp dụng."
+          "body": "So với các thông tư cũ (như Thông tư số 06/2021/TT-BXD và Thông tư số 16/2019/TT-BXD), Thông tư 42/2025/TT-BXD đã cắt giảm tối đa các thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế bản vẽ thi công tại cơ quan chuyên môn; đồng thời chuẩn hóa hệ thống định mức, đơn giá và cấu trúc hồ sơ thanh quyết toán, tạo thuận lợi lớn cho công tác giải ngân vốn đầu tư công tại các Ban QLDA."
         }
       ]
     },
@@ -3241,17 +3242,17 @@
       "ten": "Vữa xây dựng - Yêu cầu kỹ thuật",
       "loai": "TCVN",
       "categoryId": "tcvn-vat-lieu",
-      "ngay_ban_hanh": "2003-11-28",
-      "ngay_hieu_luc": "2003-12-15",
+      "ngay_ban_hanh": "2003-00-00",
+      "ngay_hieu_luc": "2003-00-00",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC toàn bộ và bị thay thế bởi TCVN 4314:2022. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với vữa dùng trong xây dựng công trình, bao gồm vữa xi măng, vữa vôi, vữa tam hợp.",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 4314:2022. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với các loại vữa xây dựng dùng cho các công trình xây dựng dân dụng, công nghiệp và hạ tầng kỹ thuật.",
       "diem_moi": [
-        "Quy định phân loại vữa theo mác và độ cơ lý",
-        "Quy định các chỉ tiêu kỹ thuật về độ lưu động, khả năng giữ nước",
-        "Quy định phương pháp thử và quy tắc nghiệm thu chất lượng vữa"
+        "Quy định phân loại vữa theo mác và công dụng",
+        "Quy định chỉ tiêu kỹ thuật về độ cơ lý của vữa",
+        "Yêu cầu về vật liệu đầu vào chế tạo vữa"
       ],
-      "anh_huong_pmu": "Ban QLDA cần lưu ý các nhà thầu thi công không được áp dụng TCVN 4314:2003 cho các dự án hiện tại. Phải cập nhật và tuân thủ TCVN 4314:2022 trong công tác quản lý chất lượng vật liệu vữa xây dựng tại công trường.",
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ thiết kế và chỉ dẫn kỹ thuật các gói thầu xây lắp, yêu cầu nhà thầu cập nhật áp dụng TCVN 4314:2022 thay thế cho phiên bản cũ năm 2003 trong việc nghiệm thu vật liệu vữa xây dựng.",
       "van_ban_lien_quan": [
         "TCVN 4314:2022"
       ],
@@ -3261,27 +3262,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "TCVN 4314:2003 đã chính thức hết hiệu lực và được thay thế hoàn toàn bởi TCVN 4314:2022. Tiêu chuẩn cũ áp dụng cho vữa xây dựng thông thường dùng trong các công trình xây dựng dân dụng và công nghiệp."
+          "body": "TCVN 4314:2003 áp dụng cho vữa xây dựng dùng trong các công trình xây dựng. Hiện tại tiêu chuẩn này đã hết hiệu lực và được thay thế bởi TCVN 4314:2022."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về nguyên liệu sản xuất vữa (xi măng, cát, vôi, nước, phụ gia), phân loại mác vữa từ M2.5 đến M100, các chỉ tiêu kỹ thuật cơ bản như độ lưu động (cm), độ giữ nước (%) và cường độ nén ở tuổi 28 ngày."
+          "body": "Quy định về định nghĩa, phân loại vữa theo mác (từ M2.5 đến M75), yêu cầu kỹ thuật đối với nguyên liệu (xi măng, cát, nước, chất phụ gia), và các chỉ tiêu cơ lý như cường độ nén, độ lưu động của vữa."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Được thay thế bởi TCVN 4314:2022. Phiên bản mới cập nhật các chỉ tiêu kỹ thuật phù hợp hơn với công nghệ vật liệu xây dựng hiện đại, bổ sung quy định về vữa trộn sẵn và vữa khô."
+          "body": "Được thay thế bởi TCVN 4314:2022 với nhiều cập nhật phù hợp với công nghệ vật liệu xây dựng hiện đại, bổ sung các quy định về vữa trộn sẵn và vữa đặc biệt."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Văn bản này đã hết hiệu lực thi hành. Các hồ sơ thiết kế, chỉ dẫn kỹ thuật và nghiệm thu vật liệu tại các dự án đầu tư công phải cập nhật theo tiêu chuẩn ban hành mới nhất."
+          "body": "Hết hiệu lực thi hành theo quy định ban hành tiêu chuẩn quốc gia mới của Bộ Khoa học và Công nghệ."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với TCVN 4314:2003, TCVN 4314:2022 đã chuẩn hóa lại các mác vữa, nâng cao yêu cầu về độ bền, bổ sung rõ ràng các yêu cầu kỹ thuật đối với sản phẩm vữa khô trộn sẵn - loại vật liệu đang được sử dụng phổ biến tại các công trình do PMU quản lý."
+          "body": "TCVN 4314:2022 thay thế TCVN 4314:2003 có sự đổi mới về phương pháp thử, cập nhật các mác vữa hiện đại, tiêu chuẩn hóa chất lượng vữa trộn khô sẵn nhằm nâng cao chất lượng công trình xây dựng."
         }
       ]
     },
@@ -4500,6 +4501,411 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Cập nhật các yêu cầu kỹ thuật và phương pháp thử tiên tiến hơn so với phiên bản năm 2005, tiệm cận các tiêu chuẩn quốc tế ISO tương đương."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6415_14",
+      "so_hieu": "TCVN 6415-14:2005",
+      "ten": "Gạch gốm ốp lát - Phương pháp thử - Phần 14: Xác định độ chống mài mòn sâu cho gạch không phủ men",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2005-12-28",
+      "ngay_hieu_luc": "2006-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 6415-14:2005 hiện VẪN CÒN HIỆU LỰC. Tiêu chuẩn này quy định phương pháp xác định độ chống mài mòn sâu cho gạch gốm ốp lát không phủ men, áp dụng trong công tác kiểm tra chất lượng vật liệu xây dựng tại các dự án do PMU quản lý.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thử nghiệm độ chống mài mòn sâu.",
+        "Xác định cách chuẩn bị mẫu thử theo đúng kích thước tiêu chuẩn.",
+        "Công thức tính toán và cách biểu thị kết quả độ mài mòn sâu (mm3)."
+      ],
+      "anh_huong_pmu": "PMU và đơn vị tư vấn giám sát cần yêu cầu nhà thầu cung cấp chứng chỉ chất lượng, kết quả thử nghiệm vật liệu gạch không phủ men đầu vào theo đúng tiêu chuẩn này tại các phòng thí nghiệm đạt chuẩn LAS-XD.",
+      "van_ban_lien_quan": [
+        "TCVN 6415-1:2005 đến TCVN 6415-16:2005 (Bộ tiêu chuẩn về phương pháp thử gạch gốm ốp lát)"
+      ],
+      "link_tham_khao": "https://vbn.gov.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn TCVN 6415-14:2005 còn hiệu lực, quy định phương pháp thử để xác định độ chống mài mòn sâu của các loại gạch gốm ốp lát không phủ men."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính bao gồm quy định về thiết bị mài mòn, vật liệu mài chuẩn (corindon), cách thức tiến hành thử nghiệm chịu mài mòn dưới tác động của đĩa mài quay với tốc độ quy định, và công thức tính thể tích phần bị mài mòn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này được chuyển đổi từ TCVN 6415:1998 theo quy định của Luật Tiêu chuẩn và Quy chuẩn kỹ thuật. Hiện chưa có văn bản mới thay thế phần 14 này."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Áp dụng bắt buộc hoặc khuyến khích áp dụng tùy theo các hợp đồng xây dựng và chỉ dẫn kỹ thuật của từng dự án đầu tư công trình xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 6415:1998 cũ, phiên bản TCVN 6415-14:2005 đã được biên soạn lại phù hợp hơn với tiêu chuẩn quốc tế ISO tương ứng, chuẩn hóa sai số đo đạc và quy trình chuẩn bị mẫu."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6415_16",
+      "so_hieu": "TCVN 6415-16:2005",
+      "ten": "Gạch gốm ốp lát - Phần 16: Xác định độ bền hóa học",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2005-12-28",
+      "ngay_hieu_luc": "2006-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 6415-16:2005 hiện VẪN CÒN HIỆU LỰC. Tiêu chuẩn này quy định phương pháp xác định độ bền hóa học của gạch gốm ốp lát đối với các dung dịch gia dụng, hóa chất bơi lội và axit, kiềm nồng độ thấp, cao.",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ thử nghiệm độ bền hóa học cho gạch gốm ốp lát.",
+        "Xác định khả năng chống chịu của bề mặt gạch đối với axit và kiềm nồng độ thấp (axit clohydric, axit citric, kali hydroxyt).",
+        "Xác định khả năng chống chịu đối với axit và kiềm nồng độ cao (axit hydrochloric, axit lactic, kali hydroxyt) và dung dịch bơi lội (natri hypochlorite)."
+      ],
+      "anh_huong_pmu": "PMU và tư vấn giám sát cần sử dụng tiêu chuẩn này làm căn cứ kiểm tra chất lượng vật liệu gạch ốp lát đưa vào công trình thông qua kết quả thí nghiệm của phòng thí nghiệm LAS-XD được công nhận.",
+      "van_ban_lien_quan": [
+        "TCVN 6415-1:2005 đến TCVN 6415-15:2005",
+        "TCVN 6415-17:2005 đến TCVN 6415-18:2005"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6415-16:2005 hiện đang còn hiệu lực thi hành, áp dụng để xác định độ bền hóa học của các loại gạch gốm ốp lát sản xuất trong nước hoặc nhập khẩu dùng cho các công trình xây dựng do PMU quản lý."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tiêu chuẩn quy định rõ nguyên tắc thử nghiệm bằng cách ngâm mẫu thử trong các dung dịch thử ở nhiệt độ quy định (thường là 20°C hoặc theo yêu cầu), sau đó quan sát sự thay đổi bề mặt mẫu dưới điều kiện ánh sáng chuẩn để đánh giá phân loại từ lớp A (tốt nhất) đến lớp C hoặc D tùy theo loại dung dịch."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tính đến thời điểm hiện tại, TCVN 6415-16:2005 chưa có văn bản thay thế hay bãi bỏ, vẫn là tiêu chuẩn kỹ thuật quốc gia chính thức được áp dụng trong lĩnh vực vật liệu xây dựng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực áp dụng theo quyết định công bố của Bộ Khoa học và Công nghệ, được áp dụng bắt buộc hoặc khuyến khích áp dụng theo hồ sơ thiết kế kỹ thuật và chỉ dẫn kỹ thuật của từng dự án cụ thể."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Không có sự thay thế hoặc sửa đổi mới đối với phần 16 trong bộ tiêu chuẩn TCVN 6415, tiêu chuẩn này vẫn giữ nguyên giá trị pháp lý và kỹ thuật kể từ khi ban hành."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6067",
+      "so_hieu": "TCVN 6067:2018",
+      "ten": "Xi măng poóc lăng hỗn hợp - Phương pháp xác định độ bền nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2018-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định phương pháp xác định độ bền nén của xi măng poóc lăng hỗn hợp bằng cách nén các mẫu vữa xi măng chuẩn.",
+      "diem_moi": [
+        "Quy định chi tiết về thiết bị, dụng cụ thử nghiệm",
+        "Quy trình chuẩn bị mẫu thử vữa xi măng",
+        "Phương pháp tính toán và biểu thị kết quả độ bền nén"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ đúng phương pháp thử nghiệm này khi kiểm tra chất lượng vật liệu xi măng đầu vào tại phòng thí nghiệm.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ bền nén của xi măng poóc lăng hỗn hợp."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thành phần vữa, tỷ lệ nước/xi măng, phương pháp đầm chặt và điều kiện bảo dưỡng mẫu trước khi nén."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế cho TCVN 6067:2004."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Cập nhật các yêu cầu kỹ thuật về thiết bị thử nghiệm phù hợp với tiêu chuẩn quốc tế hiện hành so với phiên bản 2004."
+        }
+      ]
+    },
+    {
+      "id": "36_2005_qh11",
+      "so_hieu": "36/2005/QH11",
+      "ten": "Luật Thương mại",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2005-06-14",
+      "ngay_hieu_luc": "2006-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Luật quy định về hoạt động thương mại, bao gồm mua bán hàng hóa, cung ứng dịch vụ, xúc tiến thương mại và các hoạt động trung gian thương mại.",
+      "diem_moi": [
+        "Quy định khung pháp lý cho hoạt động mua bán hàng hóa và cung ứng dịch vụ.",
+        "Quy định về các hình thức xúc tiến thương mại và trung gian thương mại.",
+        "Xác định quyền và nghĩa vụ của các bên trong hợp đồng thương mại."
+      ],
+      "anh_huong_pmu": "Áp dụng trong công tác đấu thầu, mua sắm hàng hóa, dịch vụ tư vấn và ký kết các hợp đồng thương mại của Ban QLDA.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu 2023",
+        "Luật Dân sự 2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật này quy định về hoạt động thương mại. Hiện tại vẫn đang có hiệu lực thi hành."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Điều chỉnh các hành vi mua bán hàng hóa, cung ứng dịch vụ, đại diện cho thương nhân, môi giới thương mại, ủy thác mua bán hàng hóa và đại lý thương mại."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật Thương mại 2005 chưa bị thay thế, tuy nhiên một số nội dung liên quan đến đấu thầu đã được điều chỉnh bởi Luật Đấu thầu mới nhất."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 01/01/2006, thay thế Luật Thương mại năm 1997."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Luật Thương mại 1997, Luật 2005 mở rộng phạm vi điều chỉnh sang cả dịch vụ và các hoạt động trung gian thương mại hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "26_2023_qh15",
+      "so_hieu": "26/2023/QH15",
+      "ten": "Luật Căn cước",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2023-11-27",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Luật Căn cước 2023 quy định về cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu căn cước, thẻ căn cước, căn cước điện tử, giấy chứng nhận căn cước; quyền, nghĩa vụ, trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan.",
+      "diem_moi": [
+        "Đổi tên Thẻ căn cước công dân thành Thẻ căn cước.",
+        "Bỏ thông tin quê quán và vân tay trên bề mặt thẻ căn cước.",
+        "Quy định cấp thẻ căn cước cho người dưới 14 tuổi theo nhu cầu.",
+        "Bổ sung quy định về Căn cước điện tử và Giấy chứng nhận căn cước cho người gốc Việt Nam chưa xác định được quốc tịch."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý khi thu thập thông tin nhân thân của nhân sự tham gia dự án, chuyên gia, nhà thầu (sử dụng Thẻ căn cước mẫu mới, định danh điện tử VNeID) và việc xác thực danh tính trong các giao dịch dân sự, hợp đồng kinh tế.",
+      "van_ban_lien_quan": [
+        "Luật Căn cước công dân số 59/2014/QH13 (đã hết hiệu lực từ 01/07/2024)",
+        "Nghị định hướng dẫn thi hành Luật Căn cước"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật Căn cước số 26/2023/QH15 chính thức có hiệu lực thi hành từ ngày 01/07/2024, thay thế hoàn toàn Luật Căn cước công dân số 59/2014/QH13. Luật quy định về Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước; thẻ căn cước, căn cước điện tử; giấy chứng nhận căn cước; quyền, nghĩa vụ, trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Luật mở rộng đối tượng áp dụng bao gồm cả công dân Việt Nam dưới 14 tuổi (cấp theo nhu cầu) và người gốc Việt Nam chưa xác định được quốc tịch đang sinh sống tại Việt Nam. Thay thế thông tin trên thẻ từ 'Căn cước công dân' thành 'Căn cước', lược bỏ vân tay và quê quán trên bề mặt thẻ để đảm bảo tính bảo mật và thuận tiện khi tích hợp thông tin."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế Luật Căn cước công dân 2014. Các thẻ CCCD đã được cấp trước ngày 01/07/2024 vẫn có giá trị sử dụng đến hết thời hạn được ghi trong thẻ, không bắt buộc phải đổi sang thẻ căn cước mới trừ khi có nhu cầu hoặc thẻ đến hạn đổi theo quy định."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01 tháng 7 năm 2024. Các quy định về căn cước điện tử, tài khoản định danh điện tử có hiệu lực đồng thời. Các bộ, ngành, địa phương có trách nhiệm rà soát các văn bản quy phạm pháp luật để sửa đổi, bổ sung cho phù hợp với quy định mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Luật CCCD 2014, Luật Căn cước 2023 có các điểm cải tiến lớn: (1) Đổi tên thẻ và tên Luật; (2) Mở rộng đối tượng cấp thẻ cho người dưới 14 tuổi; (3) Tích hợp thêm nhiều thông tin vào thẻ căn cước thông qua mã QR và chip bán dẫn; (4) Đưa khái niệm Căn cước điện tử (tài khoản VNeID) vào luật hóa chính thức; (5) Bổ sung Giấy chứng nhận căn cước cho người gốc Việt Nam chưa rõ quốc tịch."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_02_2019_byt",
+      "so_hieu": "QCVN 02:2019/BYT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về bụi - Giá trị giới hạn tiếp xúc cho phép bụi tại nơi làm việc",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2020-07-01",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Quy chuẩn quy định về giá trị giới hạn tiếp xúc cho phép của các loại bụi (bụi tổng số, bụi hô hấp, bụi silic, bụi amiăng, v.v.) tại nơi làm việc nhằm bảo vệ sức khỏe người lao động, phòng chống bệnh nghề nghiệp.",
+      "diem_moi": [
+        "Quy định mức giới hạn tiếp xúc cho phép đối với bụi tổng số và bụi hô hấp tại nơi làm việc.",
+        "Cập nhật danh mục các loại bụi khoáng, bụi có chứa silic tự do, bụi amiăng và bụi kim loại.",
+        "Làm căn cứ để quan trắc môi trường lao động và đánh giá điều kiện lao động tại công trường."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và các nhà thầu thi công phải tuân thủ nghiêm ngặt trong công tác quan trắc môi trường lao động định kỳ tại công trường, đảm bảo nồng độ bụi không vượt quá giới hạn cho phép để bảo vệ sức khỏe công nhân và tuân thủ luật lao động, an toàn vệ sinh lao động.",
+      "van_ban_lien_quan": [
+        "Bộ luật Lao động năm 2019",
+        "Luật An toàn, vệ sinh lao động năm 2015",
+        "QCVN 03:2019/BYT (Giá trị giới hạn tiếp xúc cho phép của 50 yếu tố hóa học tại nơi làm việc)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản hiện đang còn hiệu lực thi hành kể từ ngày 01/07/2020. Quy chuẩn này quy định giá trị giới hạn tiếp xúc cho phép của các loại bụi tại nơi làm việc áp dụng đối với các cơ quan quản lý nhà nước, các tổ chức, cá nhân sử dụng lao động và người lao động."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định cụ thể mức giới hạn tiếp xúc cho phép theo thời gian (TWA) và giới hạn tiếp xúc ngắn hạn (STEL) đối với bụi tổng số, bụi hô hấp, bụi chứa silic tự do, bụi amiăng, và các loại bụi độc hại khác phát sinh trong quá trình thi công xây dựng, sản xuất vật liệu."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế Tiêu chuẩn vệ sinh lao động theo Quyết định số 3733/2002/QĐ-BYT đối với phần giới hạn tiếp xúc cho phép của bụi tại nơi làm việc. Hiện chưa có văn bản thay thế QCVN 02:2019/BYT."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ ngày 01 tháng 7 năm 2020. Các tổ chức, cá nhân khi lập hồ sơ thiết kế tổ chức thi công, biện pháp an toàn vệ sinh lao động phải áp dụng các quy chuẩn kỹ thuật này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các tiêu chuẩn cũ năm 2002, QCVN 02:2019/BYT cập nhật các mức giới hạn tiếp xúc khắt khe hơn, phân tách rõ ràng giữa bụi tổng số và bụi hô hấp, phù hợp với các khuyến nghị quốc tế và tiêu chuẩn của Tổ chức Y tế Thế giới (WHO) nhằm kiểm soát tốt hơn bệnh bụi phổi cho công nhân xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_1916_1995",
+      "so_hieu": "TCVN 1916:1995",
+      "ten": "Bu lông - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1995-01-01",
+      "ngay_hieu_luc": "1995-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật đối với bu lông. Hiện nay đã được thay thế bởi các tiêu chuẩn mới hơn như TCVN 1916:2011 (ISO 898-1:2009).",
+      "diem_moi": [
+        "Quy định về kích thước hình học của bu lông",
+        "Yêu cầu về cơ tính và vật liệu chế tạo",
+        "Phương pháp kiểm tra và nghiệm thu sản phẩm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này cho các dự án mới. Phải sử dụng TCVN 1916:2011 hoặc các tiêu chuẩn ISO tương đương để đảm bảo chất lượng vật liệu đầu vào.",
+      "van_ban_lien_quan": [
+        "TCVN 1916:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn đã hết hiệu lực. Phạm vi cũ áp dụng cho các loại bu lông có ren hệ mét."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về sai lệch kích thước, độ bền kéo, độ cứng và các chỉ tiêu cơ lý của bu lông."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi TCVN 1916:2011 (ISO 898-1:2009) về tính chất cơ học của các phần tử liên kết làm bằng thép carbon và thép hợp kim."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản không còn hiệu lực thi hành từ thời điểm TCVN 1916:2011 được công bố."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 1916:2011 cập nhật theo tiêu chuẩn quốc tế ISO 898-1:2009, bổ sung các yêu cầu khắt khe hơn về cấp bền và phương pháp thử nghiệm so với TCVN 1916:1995."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7504",
+      "so_hieu": "TCVN 7504:2006",
+      "ten": "Đèn điện - Cố định và sử dụng chung - Yêu cầu an toàn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2006-05-15",
+      "ngay_hieu_luc": "2006-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực (hoặc đang được áp dụng rộng rãi trong các dự án đầu tư xây dựng hạ tầng, chiếu sáng đô thị và công trình dân dụng/công nghiệp). Quy định các yêu cầu kỹ thuật về an toàn đối với đèn điện cố định dùng cho chiếu sáng chung, hoạt động với điện áp cung cấp đến 1000V.",
+      "diem_moi": [
+        "Quy định rõ các yêu cầu về kết cấu, điện trở cách điện và dòng điện rò đối với đèn điện cố định.",
+        "Quy định về khả năng chịu nhiệt, chống cháy và chống ẩm của thiết bị chiếu sáng.",
+        "Yêu cầu về đấu nối dây dẫn và bảo vệ chống điện giật khi lắp đặt."
+      ],
+      "anh_huong_pmu": "Ban QLDA và tư vấn thiết kế, nhà thầu thi công phải tuân thủ khi lựa chọn vật tư thiết bị chiếu sáng cho các gói thầu xây lắp công trình (đường giao thông, tòa nhà, trạm biến áp, chiếu sáng công cộng), đảm bảo hồ sơ nghiệm thu vật liệu đầu vào đạt tiêu chuẩn.",
+      "van_ban_lien_quan": [
+        "IEC 60598-1",
+        "TCVN 7722-1:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7504:2006 áp dụng cho đèn điện cố định sử dụng nguồn điện đến 1000V, dùng cho chiếu sáng chung trong nhà và ngoài trời. Tình trạng: Đang có hiệu lực áp dụng trong hệ thống tiêu chuẩn kỹ thuật quốc gia về thiết bị điện chiếu sáng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Yêu cầu kỹ thuật bao gồm: Bảo vệ chống điện giật, kết cấu cơ khí, độ bền chịu nhiệt, khả năng chống xâm nhập của bụi và nước (IP), điện trở cách điện, độ bền điện và dòng điện rò trong điều kiện làm việc bình thường."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này tương thích với các nguyên tắc an toàn chung của tiêu chuẩn quốc tế IEC liên quan đến thiết bị chiếu sáng, được rà soát áp dụng đồng bộ cùng TCVN 7722 trong các dự án hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Áp dụng bắt buộc hoặc khuyến cáo áp dụng trong các thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu thiết bị chiếu sáng tại các dự án đầu tư xây dựng công trình theo quy định quản lý chất lượng công trình xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 7504:2006 cụ thể hóa các yêu cầu an toàn điện cho các loại đèn cố định, là căn cứ pháp lý quan trọng để kiểm tra chất lượng vật tư đầu vào tại công trường so với các quy chuẩn kỹ thuật quốc gia về an toàn điện."
         }
       ]
     }
