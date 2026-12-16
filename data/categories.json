@@ -623,6 +623,24 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "72_2025_qh15",
+              "docCode": "72/2025/QH15",
+              "title": "Luật Tổ chức chính quyền địa phương",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "11_2022_qh15",
+              "docCode": "11/2022/QH15",
+              "title": "Luật Phòng, chống bạo lực gia đình",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1553,6 +1571,15 @@
               "id": "119_2015_nd_cp",
               "docCode": "119/2015/NĐ-CP",
               "title": "Nghị định quy định hệ thống bảo hiểm bắt buộc trong hoạt động đầu tư xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "100_2024_nd_cp",
+              "docCode": "100/2024/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -3902,6 +3929,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_4030_2003",
+              "docCode": "TCVN 4030:2003",
+              "title": "Xi măng - Phương pháp xác định độ mịn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6284_5_1997",
+              "docCode": "TCVN 6284-5:1997",
+              "title": "Thép cốt bê tông dự ứng lực - Phần 5: Dây thép kéo nguội",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6016",
+              "docCode": "TCVN 6016:1995",
+              "title": "ISO 679:1989 Xi măng. Phương pháp thử. Xác định độ bền",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4553,6 +4607,24 @@
               "id": "tcvn_9255",
               "docCode": "TCVN 9255:2012",
               "title": "Bê tông nặng - Phương pháp xác định cường độ nén bằng phương pháp súng bật nảy",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13580_2023",
+              "docCode": "TCVN 13580:2023",
+              "title": "Tiêu chuẩn quốc gia TCVN 13580:2023 về cấu trúc và trình bày tài liệu kỹ thuật",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8590_1_2010",
+              "docCode": "TCVN 8590-1:2010",
+              "title": "Tiêu chuẩn quốc gia TCVN 8590-1:2010 (ISO 9906 : 1999) về Máy bơm động học - Thử nghiệm hiệu suất thủy lực - Cấp 1 và Cấp 2",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,

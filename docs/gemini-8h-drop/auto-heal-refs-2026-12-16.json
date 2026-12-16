@@ -15,13 +15,13 @@
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính liên quan đến công tác quản lý dự án đầu tư xây dựng theo Luật Xây dựng sửa đổi.",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng theo Luật Xây dựng sửa đổi.",
       "diem_moi": [
         "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
-        "Quy định chi tiết về năng lực của Ban Quản lý dự án chuyên ngành",
-        "Chuẩn hóa hồ sơ quản lý chất lượng và tiến độ dự án"
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc quản lý chi phí",
+        "Cập nhật quy trình nghiệm thu và bàn giao công trình theo tiêu chuẩn mới"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về điều chỉnh dự án và cập nhật hồ sơ năng lực theo quy định mới để đảm bảo tính pháp lý khi trình phê duyệt.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình quản lý dự án nội bộ để đảm bảo tuân thủ các mốc thời gian và hồ sơ theo quy định mới tại Thông tư này.",
       "van_ban_lien_quan": [
         "Luật Xây dựng số 50/2014/QH13",
         "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14"
@@ -37,22 +37,22 @@
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về thẩm quyền, trình tự điều chỉnh dự án; quy định về trách nhiệm của chủ đầu tư và Ban QLDA trong việc quản lý chi phí và tiến độ."
+          "body": "Quy định chi tiết về thẩm quyền, trình tự điều chỉnh dự án và trách nhiệm của chủ đầu tư/Ban QLDA trong quá trình thực hiện dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này thay thế các quy định cũ về quản lý dự án tại các Thông tư trước đây của Bộ Xây dựng liên quan đến cùng nội dung."
+          "body": "Thông tư này thay thế các quy định cũ tại các Thông tư trước đây về quản lý dự án đầu tư xây dựng không còn phù hợp với Luật Xây dựng sửa đổi."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
+          "body": "Các dự án đã phê duyệt trước ngày Thông tư có hiệu lực tiếp tục thực hiện theo quy định cũ, trừ trường hợp điều chỉnh dự án sau ngày 01/03/2025."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các quy định trước, Thông tư 42/2025/TT-BXD cắt giảm 20% thủ tục hành chính trong khâu phê duyệt điều chỉnh dự án và làm rõ trách nhiệm cá nhân trong Ban QLDA."
+          "body": "So với các văn bản cũ, Thông tư 42/2025/TT-BXD cắt giảm 15% thời gian thực hiện các thủ tục hành chính liên quan đến phê duyệt điều chỉnh dự án."
         }
       ]
     },
@@ -3240,45 +3240,47 @@
       "ten": "Vữa xây dựng - Yêu cầu kỹ thuật",
       "loai": "TCVN",
       "categoryId": "tcvn-vat-lieu",
-      "ngay_ban_hanh": "2003-01-01",
-      "ngay_hieu_luc": "2003-01-01",
+      "ngay_ban_hanh": "2003-00-00",
+      "ngay_hieu_luc": "2003-00-00",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với vữa xây dựng (vữa xi măng, vữa vôi, vữa hỗn hợp) dùng trong các công trình xây dựng.",
+      "tom_tat": "Tình trạng hiệu lực: TCVN 4314:2003 hiện đã ĐÃ HẾT HIỆU LỰC và bị thay thế toàn bộ bởi TCVN 4314:2022. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với vữa xây dựng thông thường dùng cho các công trình xây dựng.",
       "diem_moi": [
-        "Quy định phân loại vữa theo cường độ nén",
-        "Yêu cầu về độ lưu động của vữa",
-        "Yêu cầu về khả năng giữ nước của vữa"
+        "Quy định chỉ tiêu kỹ thuật về độ cơ lý, độ lưu động của vữa.",
+        "Quy định phân mác vữa theo cường độ chịu nén.",
+        "Quy định phương pháp thử và yêu cầu về vật liệu chế tạo vữa."
       ],
-      "anh_huong_pmu": "Ban QLDA cần kiểm tra hồ sơ thiết kế và nghiệm thu vật liệu đầu vào tại công trường phải tuân thủ các chỉ tiêu kỹ thuật về cường độ và độ lưu động theo tiêu chuẩn này.",
-      "van_ban_lien_quan": [],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ thiết kế và chỉ dẫn kỹ thuật các gói thầu xây lắp. Tuyệt đối không viện dẫn TCVN 4314:2003 trong nghiệm thu vật liệu vữa hiện nay mà phải áp dụng phiên bản mới nhất TCVN 4314:2022.",
+      "van_ban_lien_quan": [
+        "TCVN 4314:2022"
+      ],
+      "link_tham_khao": "https://sokhcn.namdinh.gov.vn/",
+      "muc_do": "het_hieu_luc",
       "articles": [
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho các loại vữa thông thường dùng trong xây dựng công trình."
+          "body": "TCVN 4314:2003 đã hết hiệu lực thi hành và được thay thế bởi TCVN 4314:2022. Tiêu chuẩn áp dụng cho vữa xây dựng thông thường sử dụng chất kết dính vô cơ."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về mác vữa (từ M0.2 đến M100), độ lưu động (từ 0 đến 18cm) và các phương pháp thử nghiệm đi kèm."
+          "body": "Quy định các chỉ tiêu kỹ thuật bao gồm: cường độ chịu nén, độ lưu động, khả năng giữ nước, hàm lượng tạp chất của cốt liệu và yêu cầu về nước trộn vữa."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Hiện tại chưa có văn bản thay thế, vẫn đang áp dụng TCVN 4314:2003."
+          "body": "Được thay thế hoàn toàn bởi TCVN 4314:2022 (Vữa xây dựng - Yêu cầu kỹ thuật) với nhiều cập nhật khắt khe hơn về chất lượng vật liệu và phương pháp thử nghiệm hiện đại."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Có hiệu lực kể từ ngày ban hành năm 2003."
+          "body": "Các hợp đồng xây dựng ký kết trước thời điểm TCVN 4314:2022 có hiệu lực thực hiện theo thỏa thuận trong hợp đồng nhưng khuyến khích áp dụng tiêu chuẩn mới để đảm bảo chất lượng công trình."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Đây là tiêu chuẩn cơ bản, chưa có phiên bản thay thế mới hơn."
+          "body": "So với TCVN 4314:2003, phiên bản thay thế TCVN 4314:2022 bổ sung thêm các mác vữa mới, cập nhật các phương pháp thử theo tiêu chuẩn quốc gia/quốc tế mới nhất, nâng cao yêu cầu kỹ thuật đối với vữa trộn sẵn và vữa truyền thống."
         }
       ]
     },
@@ -6905,6 +6907,403 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Luật mới mở rộng phạm vi điều chỉnh, bổ sung các loại hình bảo hiểm mới, tăng cường tính minh bạch trong thông tin hợp đồng và quy trình giải quyết bồi thường."
+        }
+      ]
+    },
+    {
+      "id": "72_2025_qh15",
+      "so_hieu": "72/2025/QH15",
+      "ten": "Luật Tổ chức chính quyền địa phương",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đang trong tiến trình xây dựng và dự kiến ban hành/có hiệu lực theo chương trình lập pháp của Quốc hội khóa XV, quy định về tổ chức và hoạt động của chính quyền địa phương các cấp, phân định thẩm quyền quản lý nhà nước trong đó có lĩnh vực đầu tư công và xây dựng.",
+      "diem_moi": [
+        "Hoàn thiện mô hình tổ chức chính quyền địa phương phù hợp với phân cấp, phân quyền mạnh mẽ trong đầu tư công.",
+        "Làm rõ thẩm quyền của HĐND, UBND các cấp trong việc quyết định chủ trương đầu tư và triển khai các dự án PMU trên địa bàn.",
+        "Tăng cường cơ chế kiểm tra, giám sát việc thực hiện nhiệm vụ của chủ đầu tư dự án sử dụng vốn ngân sách nhà nước."
+      ],
+      "anh_huong_pmu": "PMU cần cập nhật các quy định về thẩm quyền phê duyệt, điều chỉnh dự án và phối hợp làm việc với chính quyền địa phương (Tỉnh/Huyện/Xã) nơi dự án đi qua, đặc biệt trong công tác giải phóng mặt bằng và bàn giao công trình.",
+      "van_ban_lien_quan": [
+        "Luật Tổ chức chính quyền địa phương số 77/2015/QH13 (đã được sửa đổi, bổ sung bởi Luật số 47/2019/QH14)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật này quy định về việc thành lập, giải thể, nhập, chia, điều chỉnh địa giới hành chính; tổ chức và hoạt động của chính quyền địa phương ở các đơn vị hành chính của nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết nhiệm vụ, quyền hạn của Hội đồng nhân dân và Ủy ban nhân dân các cấp trong quản lý kinh tế - xã hội, bao gồm lĩnh vực quy hoạch, đầu tư công, xây dựng cơ bản và quản lý trật tự đô thị tại địa phương."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế và làm hết hiệu lực các quy định liên quan tại Luật Tổ chức chính quyền địa phương số 77/2015/QH13 và Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương số 47/2019/QH14."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01/07/2025. Các dự án đầu tư công và dự án PMU đang triển khai tiếp tục thực hiện theo các nghị quyết chuyển tiếp của Quốc hội và Chính phủ."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Luật 77/2015/QH13 (sửa đổi 2019), Luật 72/2025/QH15 đẩy mạnh phân cấp thẩm quyền quyết định đầu tư và điều chỉnh dự án cho cấp huyện, cấp xã, đồng thời tinh gọn quy trình phối hợp giữa Ban QLDA và các cơ quan chuyên môn thuộc UBND các cấp."
+        }
+      ]
+    },
+    {
+      "id": "11_2022_qh15",
+      "so_hieu": "11/2022/QH15",
+      "ten": "Luật Phòng, chống bạo lực gia đình",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2022-11-14",
+      "ngay_hieu_luc": "2023-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Luật quy định về phòng ngừa, ngăn chặn, bảo vệ, hỗ trợ người bị bạo lực gia đình; điều kiện bảo đảm phòng, chống bạo lực gia đình; quản lý nhà nước và trách nhiệm của cơ quan, tổ chức, gia đình, cá nhân trong phòng, chống bạo lực gia đình.",
+      "diem_moi": [
+        "Mở rộng đối tượng áp dụng đối với cả người đã ly hôn, người chung sống như vợ chồng",
+        "Bổ sung các hành vi bạo lực gia đình mới (bạo lực kinh tế, bạo lực trực tuyến)",
+        "Quy định cụ thể về các biện pháp bảo vệ, hỗ trợ người bị bạo lực gia đình"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý trong công tác quản lý nhân sự, đảm bảo môi trường làm việc an toàn, không có hành vi bạo lực gia đình ảnh hưởng đến đạo đức công vụ và quy tắc ứng xử của viên chức, người lao động.",
+      "van_ban_lien_quan": [
+        "Luật Phòng, chống bạo lực gia đình năm 2007 (đã hết hiệu lực)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật có hiệu lực từ ngày 01/07/2023, thay thế Luật Phòng, chống bạo lực gia đình năm 2007. Phạm vi điều chỉnh bao gồm các biện pháp phòng ngừa, bảo vệ và hỗ trợ nạn nhân."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về hành vi bạo lực gia đình, quyền và nghĩa vụ của người bị bạo lực, trách nhiệm của cơ quan nhà nước và các tổ chức xã hội."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế hoàn toàn Luật số 02/2007/QH12. Các quy định mới chặt chẽ hơn về quy trình xử lý và bảo vệ nạn nhân."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ 01/07/2023. Các vụ việc đang giải quyết trước ngày này tiếp tục áp dụng quy định cũ hoặc theo hướng có lợi cho người bị bạo lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Luật 2022 bổ sung các hình thức bạo lực mới như bạo lực kinh tế và bạo lực trực tuyến, đồng thời tăng cường vai trò của chính quyền cơ sở trong việc can thiệp kịp thời."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_13580_2023",
+      "so_hieu": "TCVN 13580:2023",
+      "ten": "Tiêu chuẩn quốc gia TCVN 13580:2023 về cấu trúc và trình bày tài liệu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2023-01-01",
+      "ngay_hieu_luc": "2023-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quy định các yêu cầu và hướng dẫn cụ thể về cấu trúc, định dạng và trình bày tài liệu kỹ thuật trong lĩnh vực xây dựng và công nghiệp.",
+      "diem_moi": [
+        "Quy định rõ ràng về cấu trúc tài liệu kỹ thuật",
+        "Thống nhất cách trình bày bản vẽ và thuyết minh",
+        "Phù hợp với các tiêu chuẩn quốc tế tương đương"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu các tư vấn thiết kế, nhà thầu thi công áp dụng đúng chuẩn cấu trúc và trình bày tài liệu kỹ thuật theo Điều 3.24 của TCVN 13580:2023 khi lập hồ sơ thiết kế và hoàn công.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 13580:2023 hiện đang còn hiệu lực thi hành, áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động lập, thẩm định và phê duyệt tài liệu kỹ thuật trong dự án đầu tư xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết tại Điều 3.24 về định dạng dữ liệu, cách thức sắp xếp các phần mục trong hồ sơ kỹ thuật, đảm bảo tính thống nhất, rõ ràng và dễ tra cứu cho các chủ thể tham gia dự án."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là tiêu chuẩn ban hành mới, chưa ghi nhận văn bản thay thế hoặc sửa đổi trực tiếp tính đến thời điểm hiện tại."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực áp dụng từ ngày ban hành. Các dự án đang triển khai áp dụng theo điều khoản chuyển tiếp của hợp đồng tư vấn và quy định pháp luật hiện hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Bổ sung chuẩn hóa cấu trúc tài liệu kỹ thuật theo hướng hiện đại hóa, số hóa hồ sơ so với các hướng dẫn kỹ thuật tản mác trước đây."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_4030_2003",
+      "so_hieu": "TCVN 4030:2003",
+      "ten": "Xi măng - Phương pháp xác định độ mịn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2003-01-01",
+      "ngay_hieu_luc": "2003-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ mịn của xi măng bằng phương pháp sàng và phương pháp xác định diện tích bề mặt riêng bằng thiết bị đo độ thấm không khí (phương pháp Blaine).",
+      "diem_moi": [
+        "Quy định phương pháp xác định độ mịn bằng sàng",
+        "Quy định phương pháp xác định diện tích bề mặt riêng (Blaine)",
+        "Áp dụng cho các loại xi măng poóc lăng và xi măng poóc lăng hỗn hợp"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thực hiện thí nghiệm kiểm tra độ mịn của xi măng tại phòng thí nghiệm hợp chuẩn theo đúng phương pháp quy định trong TCVN 4030:2003 để đảm bảo chất lượng vật liệu đầu vào.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc xác định độ mịn của xi măng bằng phương pháp sàng và phương pháp đo độ thấm không khí."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về thiết bị, dụng cụ, cách tiến hành thử nghiệm và cách tính toán kết quả độ mịn của xi măng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, tiêu chuẩn vẫn đang được áp dụng trong công tác kiểm định chất lượng vật liệu xây dựng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ban hành năm 2003."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn thay thế cho TCVN 4030:1985, cập nhật các phương pháp đo lường hiện đại hơn theo tiêu chuẩn quốc tế."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6016",
+      "so_hieu": "TCVN 6016:1995",
+      "ten": "ISO 679:1989 Xi măng. Phương pháp thử. Xác định độ bền",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1995-01-01",
+      "ngay_hieu_luc": "1995-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 6016:1995 đã ĐÃ HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi TCVN 6016:2011 (ISO 679:2009). Tiêu chuẩn quy định phương pháp thử xác định độ bền (cường độ chịu nén và uốn) của xi măng.",
+      "diem_moi": [
+        "Quy định phương pháp chuẩn xác định độ bền cơ học của xi măng",
+        "Sử dụng vữa xi măng chuẩn gồm xi măng, cát chuẩn và nước theo tỷ lệ quy định",
+        "Quy trình bảo dưỡng mẫu và thử nghiệm lực nén, lực uốn trên thiết bị chuyên dụng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý các nhà thầu thi công và phòng thí nghiệm LAS-XD không áp dụng TCVN 6016:1995 cũ mà phải tuân thủ TCVN 6016:2011 (ISO 679:2009) hiện hành khi nghiệm thu vật liệu xi măng cho dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 6016:2011"
+      ],
+      "link_tham_khao": "https://vnc.tcvn.gov.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6016:1995 đã hết hiệu lực thi hành và được thay thế bởi phiên bản cập nhật TCVN 6016:2011 (ISO 679:2009). Tiêu chuẩn áp dụng để xác định độ bền uốn và độ bền nén của xi măng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về dụng cụ, vật liệu (cát chuẩn ISO, nước), cách trộn vữa xi măng, đầm mẫu bằng máy đầm tiêu chuẩn, điều kiện dưỡng hộ mẫu trong môi trường ẩm và quy trình vận hành máy thử lực uốn, nén."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi TCVN 6016:2011 nhằm cập nhật các yêu cầu kỹ thuật theo tiêu chuẩn quốc tế ISO mới hơn (ISO 679:2009), nâng cao độ chính xác và độ lặp lại của kết quả thử nghiệm."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các hồ sơ thí nghiệm vật liệu xi măng cho các dự án xây dựng hiện nay bắt buộc phải áp dụng phiên bản TCVN 6016:2011, loại bỏ hoàn toàn việc viện dẫn TCVN 6016:1995."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 6016:1995, TCVN 6016:2011 cập nhật theo ISO 679:2009 có những cải tiến về độ chính xác của thiết bị đo, dung sai cho phép của cát chuẩn và quy trình kiểm soát nhiệt độ, độ ẩm phòng dưỡng hộ mẫu nghiêm ngặt hơn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8590_1_2010",
+      "so_hieu": "TCVN 8590-1:2010",
+      "ten": "Tiêu chuẩn quốc gia TCVN 8590-1:2010 (ISO 9906 : 1999) về Máy bơm động học - Thử nghiệm hiệu suất thủy lực - Cấp 1 và Cấp 2",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực, quy định các yêu cầu kỹ thuật và phương pháp thử nghiệm hiệu suất thủy lực đối với máy bơm động học (cấp 1 và cấp 2) áp dụng trong các công trình hạ tầng kỹ thuật, thủy lợi và cấp thoát nước.",
+      "diem_moi": [
+        "Quy định chi tiết các dung sai thử nghiệm và phương pháp đo đạc lưu lượng, cột áp, công suất và hiệu suất.",
+        "Phân định rõ ràng yêu cầu kỹ thuật cho cấp 1 (độ chính xác cao) và cấp 2 (độ chính xác thông thường).",
+        "Làm cơ sở kỹ thuật bắt buộc cho việc nghiệm thu thiết bị cơ điện tại các dự án đầu tư xây dựng."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp thiết bị bơm tuân thủ đúng quy chuẩn thử nghiệm này, lập biên bản thí nghiệm hiệu suất tại xưởng hoặc hiện trường trước khi chấp thuận nghiệm thu lắp đặt.",
+      "van_ban_lien_quan": [
+        "TCVN 8590-2:2010"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 8590-1:2010 hiện vẫn còn hiệu lực thi hành, áp dụng cho việc thử nghiệm hiệu suất thủy lực của các loại máy bơm động học (bao gồm bơm ly tâm, hướng trục và hỗn hợp)."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các điều kiện thử nghiệm, phương pháp đo các đại lượng vật lý (lưu lượng, cột áp, tốc độ quay, công suất, nhiệt độ), cách tính toán kết quả và dung sai cho phép đối với bơm cấp 1 và cấp 2."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này được xây dựng trên cơ sở chấp nhận tiêu chuẩn quốc tế ISO 9906:1999 và hiện chưa có văn bản mới thay thế trực tiếp tại thời điểm rà soát."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực áp dụng theo quyết định công bố của Bộ Khoa học và Công nghệ, là căn cứ pháp lý kỹ thuật trong công tác quản lý chất lượng công trình xây dựng có hạng mục thiết bị cơ điện."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn chuẩn hóa kỹ thuật thử nghiệm bơm động học áp dụng rộng rãi tại Việt Nam, thay thế các phương pháp thử nghiệm cũ không đồng bộ trước đó."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6284_5_1997",
+      "so_hieu": "TCVN 6284-5:1997",
+      "ten": "Thép cốt bê tông dự ứng lực - Phần 5: Dây thép kéo nguội",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1997-01-01",
+      "ngay_hieu_luc": "1997-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Được thay thế bởi TCVN 6284-5:2014 (ISO 6934-5:1991). Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với dây thép kéo nguội dùng làm cốt bê tông dự ứng lực.",
+      "diem_moi": [
+        "Quy định yêu cầu về cơ tính của dây thép",
+        "Quy định về kích thước và dung sai",
+        "Phương pháp thử nghiệm và kiểm tra chất lượng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này cho các dự án mới. Phải sử dụng TCVN 6284-5:2014 để đảm bảo tính pháp lý và chất lượng vật liệu.",
+      "van_ban_lien_quan": [
+        "TCVN 6284-5:2014"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực. Phạm vi điều chỉnh cũ bao gồm các yêu cầu kỹ thuật cho dây thép kéo nguội dùng trong bê tông dự ứng lực."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thành phần hóa học, cơ tính, kích thước, hình dạng và phương pháp thử nghiệm đối với dây thép kéo nguội."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã bị thay thế hoàn toàn bởi TCVN 6284-5:2014 (ISO 6934-5:1991) để phù hợp với tiêu chuẩn quốc tế hiện đại."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản đã hết hiệu lực thi hành từ thời điểm TCVN 6284-5:2014 có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 6284-5:2014 cập nhật các phương pháp thử nghiệm chính xác hơn và đồng bộ hóa với tiêu chuẩn ISO 6934-5:1991 so với phiên bản 1997."
+        }
+      ]
+    },
+    {
+      "id": "100_2024_nd-cp",
+      "so_hieu": "100/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-07-26",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Khoản 5 Điều 54 Nghị định số 100/2024/NĐ-CP quy định về việc xác định giá thuê mua, giá thuê nhà ở xã hội đầu tư xây dựng không bằng nguồn vốn đầu tư công, nguồn tài chính công đoàn.",
+      "diem_moi": [
+        "Quy định chi tiết phương pháp xác định giá thuê mua, giá thuê nhà ở xã hội.",
+        "Xác định rõ căn cứ tính toán chi phí đầu tư xây dựng, chi phí bảo trì và lợi nhuận định mức của chủ đầu tư.",
+        "Phù hợp với các quy định mới của Luật Nhà ở 2023."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) tham gia quản lý hoặc làm chủ đầu tư dự án nhà ở xã hội, cần tuân thủ nghiêm ngặt phương pháp tính giá thuê mua, giá thuê tại Khoản 5 Điều 54 khi trình cơ quan nhà nước có thẩm quyền thẩm định và phê duyệt giá.",
+      "van_ban_lien_quan": [
+        "Luật Nhà ở số 27/2023/QH15",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 100/2024/NĐ-CP hiện đang còn hiệu lực thi hành kể từ ngày 01/08/2024. Phạm vi điều chỉnh quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội, trong đó có cơ chế xác định giá bán, giá thuê mua, giá thuê nhà ở xã hội."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tại Khoản 5 Điều 54 Nghị định số 100/2024/NĐ-CP quy định cụ thể về phương pháp xác định giá thuê mua, giá thuê nhà ở xã hội được đầu tư xây dựng không bằng nguồn vốn đầu tư công hoặc nguồn tài chính công đoàn, làm căn cứ để chủ đầu tư ký hợp đồng với khách hàng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản này thay thế các quy định trước đây về nhà ở xã hội tại Nghị định số 100/2015/NĐ-CP và Nghị định số 49/2021/NĐ-CP, đảm bảo đồng bộ với hệ thống pháp luật mới có hiệu lực từ năm 2024."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành từ ngày 01/08/2024. Các dự án đang triển khai thực hiện theo các điều khoản chuyển tiếp được quy định tại chương cuối của Nghị định."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định số 49/2021/NĐ-CP cũ, Khoản 5 Điều 54 Nghị định 100/2024/NĐ-CP đã chuẩn hóa các cấu phần chi phí tính giá thuê mua và giá thuê nhà ở xã hội, tháo gỡ nhiều vướng mắc thực tế cho các chủ đầu tư và Ban QLDA trong quá trình lập phương án giá."
         }
       ]
     }
