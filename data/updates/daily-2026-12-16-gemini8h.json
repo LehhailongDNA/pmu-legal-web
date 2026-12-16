@@ -1,12 +1,8 @@
 {
   "date": "2026-12-16",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Ưu tiên áp dụng văn bản quy phạm pháp luật có hiệu lực tại thời điểm thực hiện hành vi và các quy định chuyển tiếp tại Luật Đấu thầu 2023, Luật Đất đai 2024.",
-    "luu_y_pmu": [
-      "Rà soát toàn bộ hồ sơ thiết kế và thẩm duyệt PCCC theo danh mục phân cấp mới tại Nghị định 50/2024/NĐ-CP để tránh sai sót thẩm quyền.",
-      "Cập nhật ngay các mẫu hồ sơ mời thầu qua mạng (E-HSMT) theo hệ thống biểu mẫu mới nhất của Bộ Kế hoạch và Đầu tư.",
-      "Kiểm tra các quy định về bồi thường, hỗ trợ tái định cư theo các Nghị định hướng dẫn Luật Đất đai mới nhất để lập phương án giải phóng mặt bằng."
-    ]
+    "nguyen_tac_ap_dung": "Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).",
+    "luu_y_pmu": "- Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.\n- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn."
   },
   "items": [
     {
@@ -2041,85 +2037,6 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
       "articleCount": 5,
       "hasFullText": true
-    },
-    {
-      "so_hieu": "50/2024/NĐ-CP",
-      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
-      "loai": "Nghị định",
-      "categoryId": "tcvn-pccc",
-      "ngay_ban_hanh": "2024-05-10",
-      "ngay_hieu_luc": "2024-05-15",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "pccc",
-      "tom_tat": "Nghị định thực hiện phân cấp mạnh mẽ thẩm quyền thẩm duyệt thiết kế PCCC cho Công an cấp tỉnh và huyện, đồng thời cắt giảm nhiều thủ tục hành chính cho doanh nghiệp.",
-      "diem_moi": [
-        "Thay đổi danh mục dự án, công trình thuộc diện phải thẩm duyệt thiết kế về PCCC.",
-        "Bãi bỏ quy định về văn bằng, chứng chỉ bồi dưỡng kiến thức về PCCC đối với một số đối tượng.",
-        "Quy định rõ các trường hợp cải tạo công trình đến mức nào thì phải thẩm duyệt lại thiết kế PCCC."
-      ],
-      "anh_huong_pmu": "PMU cần rà soát lại danh mục dự án đang quản lý để xác định lại cơ quan có thẩm quyền thẩm duyệt thiết kế PCCC, tránh gửi hồ sơ sai cấp gây chậm trễ.",
-      "van_ban_lien_quan": [
-        "136/2020/NĐ-CP",
-        "Luật Phòng cháy và chữa cháy"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210185",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-16",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "06/2024/TT-BKHĐT",
-      "ten": "Thông tư hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
-      "loai": "Thông tư",
-      "categoryId": "phap-ly",
-      "ngay_ban_hanh": "2024-04-26",
-      "ngay_hieu_luc": "2024-04-26",
-      "co_quan": "Bộ Kế hoạch và Đầu tư",
-      "linh_vuc": "dau-thau",
-      "tom_tat": "Hướng dẫn chi tiết việc lập hồ sơ mời thầu qua mạng (E-HSMT) cho các gói thầu xây lắp, mua sắm hàng hóa, dịch vụ tư vấn theo quy định của Luật Đấu thầu 2023.",
-      "diem_moi": [
-        "Cập nhật toàn bộ hệ thống biểu mẫu E-HSMT phù hợp với Luật Đấu thầu số 22/2023/QH15.",
-        "Quy định rõ cách thức đánh giá uy tín nhà thầu thông qua lịch sử thực hiện hợp đồng trên hệ thống.",
-        "Bổ sung các tiêu chí về ưu đãi đối với hàng hóa nội địa và các tiêu chí môi trường."
-      ],
-      "anh_huong_pmu": "Bắt buộc áp dụng mẫu E-HSMT mới cho tất cả các gói thầu đăng tải từ ngày Thông tư có hiệu lực. Cán bộ đấu thầu cần cập nhật tính năng mới trên Hệ thống mạng đấu thầu quốc gia.",
-      "van_ban_lien_quan": [
-        "22/2023/QH15",
-        "24/2024/NĐ-CP"
-      ],
-      "link_tham_khao": "https://muasamcong.mpi.gov.vn/",
-      "muc_do": "huong_dan",
-      "ngay_cap_nhat": "2026-12-16",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "TCVN 13967:2024",
-      "ten": "Tiêu chuẩn quốc gia về Cốt liệu cho bê tông và vữa - Phương pháp thử",
-      "loai": "TCVN",
-      "categoryId": "tcvn-vat-lieu",
-      "ngay_ban_hanh": "2024-03-25",
-      "ngay_hieu_luc": "2024-03-25",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "vat-lieu",
-      "tom_tat": "Quy định các phương pháp thử nghiệm xác định tính chất cơ lý của cốt liệu dùng cho bê tông và vữa xây dựng.",
-      "diem_moi": [
-        "Cập nhật các phương pháp thử mới phù hợp với tiêu chuẩn quốc tế ISO.",
-        "Quy định chi tiết hơn về cách lấy mẫu và xử lý mẫu thử tại hiện trường và phòng thí nghiệm."
-      ],
-      "anh_huong_pmu": "PMU cần yêu cầu các đơn vị tư vấn giám sát và nhà thầu cập nhật phương pháp thử này trong kế hoạch thí nghiệm kiểm định chất lượng vật liệu đầu vào.",
-      "van_ban_lien_quan": [
-        "TCVN 7572:2006"
-      ],
-      "link_tham_khao": "https://moc.gov.vn/",
-      "muc_do": "thay_the",
-      "ngay_cap_nhat": "2026-12-16",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
     },
     {
       "id": "24_2024_nd-cp",
