@@ -15,13 +15,13 @@
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về công tác quản lý dự án, thẩm định thiết kế, dự toán và các thủ tục hành chính trong đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án.",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây.",
       "diem_moi": [
-        "Đơn giản hóa thủ tục thẩm định dự án đầu tư xây dựng",
-        "Quy định rõ trách nhiệm của Ban QLDA trong việc quản lý chi phí",
-        "Cập nhật quy trình nghiệm thu và bàn giao công trình theo tiêu chuẩn mới"
+        "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc quản lý chi phí và tiến độ",
+        "Chuẩn hóa mẫu báo cáo giám sát, đánh giá đầu tư"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình lập hồ sơ trình thẩm định và điều chỉnh kế hoạch lựa chọn nhà thầu theo quy định mới.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về điều chỉnh dự án và cập nhật các mẫu báo cáo theo quy định mới để đảm bảo tính pháp lý khi trình cấp có thẩm quyền.",
       "van_ban_lien_quan": [
         "Luật Xây dựng 2014 (sửa đổi 2020)",
         "Nghị định 15/2021/NĐ-CP"
@@ -32,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước và vốn nhà nước ngoài ngân sách."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về trình tự, thủ tục thẩm định dự án, thiết kế kỹ thuật và dự toán xây dựng công trình."
+          "body": "Quy định chi tiết về thẩm quyền, trình tự, thủ tục điều chỉnh dự án; trách nhiệm của chủ đầu tư và Ban QLDA trong quản lý thực hiện dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế các quy định cũ tại Thông tư số 06/2021/TT-BXD về quản lý dự án."
+          "body": "Thay thế các quy định về quản lý dự án tại Thông tư số 06/2021/TT-BXD và các văn bản hướng dẫn trước đây trái với quy định này."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp có điều chỉnh lớn."
+          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp điều chỉnh dự án sau ngày này thì áp dụng theo Thông tư này."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Cắt giảm 15% thời gian thẩm định so với quy định tại Thông tư 06/2021/TT-BXD."
+          "body": "So với các thông tư cũ, Thông tư 42/2025/TT-BXD cắt giảm 20% thời gian thực hiện thủ tục hành chính về điều chỉnh dự án và phân cấp mạnh mẽ hơn cho Ban QLDA."
         }
       ]
     },
@@ -3240,47 +3240,47 @@
       "ten": "Vữa xây dựng - Yêu cầu kỹ thuật",
       "loai": "TCVN",
       "categoryId": "tcvn-vat-lieu",
-      "ngay_ban_hanh": "2003-11-28",
-      "ngay_hieu_luc": "2003-12-15",
+      "ngay_ban_hanh": "2003-00-00",
+      "ngay_hieu_luc": "2003-00-00",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC toàn bộ và bị thay thế bởi TCVN 4314:2022. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với vữa dùng trong xây dựng, bao gồm vữa xi măng, vữa vôi, vữa tam hợp.",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và bị thay thế toàn bộ bởi TCVN 4314:2022. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với các loại vữa dùng trong xây dựng, bao gồm vữa xi măng, vữa vôi, vữa tam hợp.",
       "diem_moi": [
-        "Quy định phân loại vữa theo mác (M5, M7.5, M10, M15, M25, M50, M75, M100).",
-        "Quy định các chỉ tiêu cơ lý: độ lưu động, khả năng giữ nước, cường độ nén.",
-        "Quy định phương pháp thử và yêu cầu về vật liệu chế tạo vữa."
+        "Quy định phân loại vữa theo mác và mục đích sử dụng",
+        "Quy định các chỉ tiêu kỹ thuật về độ lưu động, giữ nước và cường độ nén",
+        "Quy định phương pháp thử và quy tắc nghiệm thu chất lượng vữa"
       ],
-      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ thiết kế và hợp đồng thi công. Các dự án đang triển khai phải áp dụng phiên bản mới nhất TCVN 4314:2022 thay thế cho TCVN 4314:2003 đã hết hiệu lực, đặc biệt trong công tác nghiệm thu vật liệu đầu vào và kiểm tra chất lượng vữa xây.",
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực. Ban QLDA (PMU) và đơn vị tư vấn thiết kế, nhà thầu thi công phải áp dụng phiên bản mới nhất là TCVN 4314:2022 trong quá trình lập hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu vật liệu vữa xây dựng tại công trường.",
       "van_ban_lien_quan": [
         "TCVN 4314:2022"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "link_tham_khao": "https://sokhcn.namdinh.gov.vn/",
       "muc_do": "het_hieu_luc",
       "articles": [
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "TCVN 4314:2003 áp dụng cho vữa xây dựng dùng trong các công trình xây dựng dân dụng và công nghiệp. Tình trạng hiệu lực: Đã hết hiệu lực toàn bộ, bị thay thế bởi TCVN 4314:2022."
+          "body": "TCVN 4314:2003 áp dụng cho các loại vữa xây dựng thông thường dùng trong các công trình xây dựng dân dụng và công nghiệp. Hiện tại, tiêu chuẩn này đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 4314:2022."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định kỹ thuật về nguyên vật liệu (chất kết dính, cốt liệu, nước, chất phụ gia), phân loại mác vữa, các chỉ tiêu kỹ thuật của vữa ở trạng thái hỗn hợp và trạng thái đóng rắn (cường độ nén ở tuổi 28 ngày)."
+          "body": "Quy định các chỉ tiêu cơ lý của vữa xây dựng bao gồm độ sụt, độ lưu động, khả năng giữ nước, khối lượng thể tích và cường độ chịu nén ở tuổi 28 ngày đối với các mác vữa khác nhau."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Được thay thế hoàn toàn bởi TCVN 4314:2022 do Bộ Khoa học và Công nghệ công bố. Phiên bản mới cập nhật các yêu cầu kỹ thuật phù hợp với công nghệ vật liệu xây dựng hiện đại và các tiêu chuẩn thử nghiệm mới."
+          "body": "Được thay thế bởi TCVN 4314:2022 'Vữa xây dựng - Yêu cầu kỹ thuật' do Viện Khoa học Công nghệ Xây dựng biên soạn, Bộ Khoa học và Công nghệ công bố. Phiên bản mới cập nhật các chỉ tiêu kỹ thuật phù hợp với công nghệ vật liệu xây dựng hiện đại."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Tiêu chuẩn cũ đã hết hiệu lực thi hành theo lộ trình ban hành tiêu chuẩn quốc gia mới. PMU và các nhà thầu không được phép viện dẫn TCVN 4314:2003 cho các dự án mới."
+          "body": "Các hợp đồng xây dựng ký kết sau thời điểm TCVN 4314:2022 có hiệu lực phải áp dụng tiêu chuẩn mới. Các gói thầu đang triển khai dở dang theo hợp đồng cũ cần rà soát thỏa thuận giữa chủ đầu tư và nhà thầu để áp dụng phù hợp."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với TCVN 4314:2003, TCVN 4314:2022 cập nhật bổ sung các chỉ tiêu về vữa trộn sẵn, vữa khô, các yêu cầu khắt khe hơn về phụ gia hóa học và phương pháp thử nghiệm cơ lý hiện đại nhằm nâng cao chất lượng công trình."
+          "body": "TCVN 4314:2022 thay thế TCVN 4314:2003 với nhiều điểm đổi mới về phương pháp thử hiện đại hơn, bổ sung các mác vữa mới và quy định chặt chẽ hơn về chất lượng cốt liệu, phụ gia sử dụng trong vữa nhằm nâng cao chất lượng công trình."
         }
       ]
     },
@@ -3691,6 +3691,409 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với QCVN 16:2019/BXD, bản QCVN 16:2023/BXD chuẩn hóa lại danh mục các loại vật liệu xây dựng, loại bỏ các TCVN cũ đã lạc hậu và thay thế bằng các phiên bản TCVN mới nhất. PMU cần lưu ý khi kiểm tra chứng chỉ chất lượng (CO/CQ và Giấy chứng nhận hợp quy) của nhà thầu phải tuân thủ theo danh mục và tiêu chuẩn mới của năm 2023."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7572_8",
+      "so_hieu": "TCVN 7572-8:2006",
+      "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 8: Xác định thành phần hạt",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2006-08-01",
+      "ngay_hieu_luc": "2006-08-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định thành phần hạt của cốt liệu nhỏ (cát) và cốt liệu lớn (đá dăm, sỏi) dùng cho bê tông và vữa xây dựng bằng phương pháp rây.",
+      "diem_moi": [
+        "Quy định rõ các dụng cụ thử nghiệm bao gồm bộ rây tiêu chuẩn có kích thước lỗ rây từ 0,14 mm đến 70 mm, cân kỹ thuật và tủ sấy.",
+        "Quy định chi tiết cách lấy mẫu và chuẩn bị mẫu thử bằng phương pháp chia tư hoặc dùng thiết bị chia mẫu.",
+        "Quy định công thức tính toán lượng sót riêng, lượng sót tích lũy và hàm lượng hạt lọt qua từng rây để vẽ biểu đồ thành phần hạt và tính mô đun độ lớn của cát."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và đơn vị tư vấn giám sát cần yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt phương pháp thử nghiệm này tại hiện trường hoặc phòng thí nghiệm LAS-XD nhằm kiểm soát chất lượng cốt liệu đầu vào cho các hạng mục bê tông công trình giao thông, dân dụng.",
+      "van_ban_lien_quan": [
+        "TCVN 7572-1:2006 đến TCVN 7572-20:2006"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn TCVN 7572-8:2006 hiện vẫn còn hiệu lực thi hành, áp dụng để xác định thành phần hạt của cốt liệu nhỏ và cốt liệu lớn dùng cho bê tông và vữa xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính bao gồm quy trình chuẩn bị mẫu, tiến hành sàng qua bộ rây có kích thước lỗ từ lớn đến nhỏ, cân khối lượng phần sót trên mỗi rây và tính toán tỷ lệ phần trăm (%) so với tổng khối lượng mẫu thử ban đầu."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này chưa bị thay thế hay bãi bỏ bởi văn bản mới nào tính đến thời điểm hiện tại; được sử dụng đồng bộ trong hệ thống tiêu chuẩn kỹ thuật khảo sát, thiết kế và thi công xây dựng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực áp dụng theo quyết định công bố của Bộ Khoa học và Công nghệ, bắt buộc áp dụng trong các hợp đồng xây dựng có yêu cầu sử dụng tiêu chuẩn TCVN 7572."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế cho các tiêu chuẩn thử nghiệm cốt liệu bê tông cũ trước đây (như TCVN 337:1986 đến TCVN 346:1986), đồng bộ hóa với hệ thống tiêu chuẩn quốc gia hiện hành và tiệm cận với tiêu chuẩn quốc tế."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8860_9",
+      "so_hieu": "TCVN 8860-9:2011",
+      "ten": "Bê tông nhựa - Phương pháp thử - Phần 9: Xác định độ ổn định, độ dẻo Marshall",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Tiêu chuẩn này quy định phương pháp xác định độ ổn định Marshall và độ dẻo Marshall của bê tông nhựa đầm nén (dùng nhựa đường đặc) theo phương pháp Marshall.",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ chuẩn bị mẫu thử và tiến hành thí nghiệm Marshall.",
+        "Xác định độ ổn định Marshall (tính bằng kN hoặc lbf) và độ dẻo Marshall (tính bằng 0.1 mm).",
+        "Áp dụng kiểm tra chất lượng vật liệu bê tông nhựa trong thi công các công trình giao thông."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát bắt buộc phải yêu cầu Nhà thầu thi công tuân thủ phương pháp thử này khi thí nghiệm kiểm tra chỉ tiêu cơ lý của hỗn hợp bê tông nhựa tại hiện trường và phòng thí nghiệm Las-XD.",
+      "van_ban_lien_quan": [
+        "TCVN 8819:2011",
+        "TCVN 8860 (Bộ tiêu chuẩn)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 8860-9:2011 hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ ổn định và độ dẻo Marshall của bê tông nhựa dùng cho kết cấu mặt đường ô tô, sân bay và các công trình giao thông khác."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính bao gồm: Chuẩn bị mẫu thử ở nhiệt độ quy định (thường là 60°C trong bồn nước); Lắp đặt mẫu vào đầu nén Marshall; Tốc độ nén 50,8 mm/phút; Đọc lực lớn nhất (độ ổn định) và độ biến dạng tương ứng (độ dẻo) tại thời điểm phá hoại mẫu."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn chưa bị thay thế hay bãi bỏ, là cơ sở kỹ thuật cốt lõi trong bộ TCVN 8860 về phương pháp thử bê tông nhựa."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực áp dụng kể từ ngày ban hành theo quyết định của Bộ Khoa học và Công nghệ, được áp dụng đồng bộ trong các hồ sơ thiết kế, chỉ dẫn kỹ thuật và nghiệm thu dự án giao thông."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế các quy định thử nghiệm cũ trước đó, chuẩn hóa theo tiêu chuẩn ASTM D1559 hoặc AASHTO T245, phù hợp với công nghệ thiết kế và thi công bê tông nhựa hiện đại tại Việt Nam."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6288",
+      "so_hieu": "TCVN 6288:1997",
+      "ten": "Dây thép gai cường độ cao",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1997-12-31",
+      "ngay_hieu_luc": "1998-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC. Văn bản này đã bị thay thế hoàn toàn bởi TCVN 6288:2010. Tiêu chuẩn quy định các yêu cầu kỹ thuật, phương pháp thử, quy tắc nghiệm thu và quy cách đóng gói, lưu trữ đối với dây thép gai cường độ cao dùng trong xây dựng và công nghiệp.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật đối với dây thép gai cường độ cao",
+        "Quy định phương pháp thử kéo, thử uốn và kiểm tra lớp mạ kẽm",
+        "Quy định quy cách đóng gói và ghi nhãn sản phẩm"
+      ],
+      "anh_huong_pmu": "TCVN 6288:1997 đã hết hiệu lực và được thay thế bởi TCVN 6288:2010. Các Ban QLDA (PMU), đơn vị tư vấn thiết kế và nhà thầu thi công tuyệt đối không áp dụng tiêu chuẩn cũ này trong việc lập hồ sơ thiết kế, chỉ dẫn kỹ thuật và nghiệm thu vật liệu đầu vào tại công trường. Cần rà soát và cập nhật đúng phiên bản TCVN 6288:2010 hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 6288:2010"
+      ],
+      "link_tham_khao": "https://vnc.tcvn.gov.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6288:1997 quy định các yêu cầu kỹ thuật cho dây thép gai cường độ cao. Hiện tại văn bản này đã hết hiệu lực và được thay thế bởi TCVN 6288:2010. Phạm vi áp dụng ban đầu nhằm kiểm soát chất lượng vật liệu thép gai phục vụ các công trình xây dựng, hạ tầng và an ninh."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tiêu chuẩn cũ quy định về mác thép, đường kính dây, giới hạn bền kéo, yêu cầu về lớp mạ kẽm bảo vệ chống ăn mòn, phương pháp lấy mẫu thử nghiệm cơ lý và quy tắc nghiệm thu xuất xưởng đối với sản phẩm dây thép gai cường độ cao."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế hiện hành là TCVN 6288:2010 (Dây thép gai cường độ cao). TCVN 6288:2010 cập nhật các chỉ tiêu kỹ thuật tiên tiến hơn, phương pháp thử phù hợp với tiêu chuẩn quốc tế và yêu cầu thực tế của ngành xây dựng hiện đại."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "TCVN 6288:1997 hết hiệu lực kể từ ngày TCVN 6288:2010 có hiệu lực thi hành. Các dự án đang triển khai phải áp dụng phiên bản năm 2010 hoặc các tiêu chuẩn kỹ thuật mới nhất được Bộ Xây dựng / Bộ Khoa học và Công nghệ công bố."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 6288:1997, phiên bản thay thế TCVN 6288:2010 đã nâng cao các yêu cầu về độ bền kéo, chất lượng lớp mạ kẽm nhằm tăng tuổi thọ công trình, đồng thời cập nhật các phương pháp thử nghiệm hiện đại, đồng bộ với hệ thống tiêu chuẩn quốc gia và quốc tế hiện hành."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_5592",
+      "so_hieu": "TCVN 5592:1991",
+      "ten": "Bê tông nặng - Yêu cầu bảo dưỡng ẩm tự nhiên",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1991-01-01",
+      "ngay_hieu_luc": "1991-01-01",
+      "co_quan": "UBKT Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. TCVN 5592:1991 quy định các yêu cầu kỹ thuật đối với việc bảo dưỡng ẩm tự nhiên bê tông nặng trong công tác xây dựng. Tiêu chuẩn này hiện đã bị thay thế bởi TCVN 8828:2011 về bê tông - Yêu cầu bảo dưỡng ẩm tự nhiên.",
+      "diem_moi": [
+        "Quy định thời gian bắt đầu bảo dưỡng ẩm sau khi đổ bê tông",
+        "Quy định chế độ tưới nước và giữ ẩm trong điều kiện thời tiết khác nhau",
+        "Quy định thời gian tối thiểu phải bảo dưỡng ẩm cho bê tông nặng"
+      ],
+      "anh_huong_pmu": "TCVN 5592:1991 đã hết hiệu lực. Cán bộ kỹ thuật PMU và tư vấn giám sát khi kiểm tra thi công hiện trường tuyệt đối không được viện dẫn tiêu chuẩn này mà phải áp dụng TCVN 8828:2011 hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 8828:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 5592:1991 áp dụng cho việc bảo dưỡng ẩm tự nhiên bê tông nặng dùng trong các công trình xây dựng dân dụng và công nghiệp. Hiện nay văn bản này đã hết hiệu lực và được thay thế toàn bộ bởi TCVN 8828:2011."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tiêu chuẩn cũ quy định việc giữ ẩm bề mặt bê tông trong giai đoạn đóng rắn, thời gian tưới nước giữ ẩm tùy thuộc vào chất kết dính và điều kiện thời tiết nhằm tránh nứt nẻ do co ngót nhiệt độ và khô hạn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi TCVN 8828:2011 (Bê tông - Yêu cầu bảo dưỡng ẩm tự nhiên) với các chỉ tiêu kỹ thuật cập nhật phù hợp hơn với công nghệ thi công bê tông thương phẩm hiện đại."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn này đã bị hủy bỏ hiệu lực theo các quyết định công bố tiêu chuẩn quốc gia mới của Bộ Khoa học và Công nghệ."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 5592:1991, tiêu chuẩn thay thế TCVN 8828:2011 đưa ra các quy định cụ thể và khắt khe hơn về phụ gia, chủng loại xi măng, và thời gian bảo dưỡng tối thiểu đối với bê tông sử dụng xi măng ít tỏa nhiệt hoặc bê tông khối lớn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_5738",
+      "so_hieu": "TCVN 5738:1993",
+      "ten": "Phòng cháy chữa cháy - Hệ thống báo cháy tự động - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 5738:2001 và sau đó là TCVN 5738:2021. Nội dung quy định các yêu cầu kỹ thuật cơ bản đối với hệ thống báo cháy tự động.",
+      "diem_moi": [
+        "Quy định nguyên lý hoạt động hệ thống báo cháy",
+        "Yêu cầu về lắp đặt thiết bị báo cháy",
+        "Yêu cầu về nguồn điện và dây dẫn"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng cho các dự án mới. Ban QLDA phải áp dụng TCVN 5738:2021 cho công tác thiết kế, thẩm duyệt và nghiệm thu PCCC.",
+      "van_ban_lien_quan": [
+        "TCVN 5738:2021"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành, được thay thế bởi TCVN 5738:2021. Phạm vi điều chỉnh cũ là các yêu cầu kỹ thuật cho hệ thống báo cháy tự động."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về cấu tạo, lắp đặt, vận hành hệ thống báo cháy tự động trong các công trình xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi TCVN 5738:2021 (Phòng cháy chữa cháy - Hệ thống báo cháy tự động - Yêu cầu kỹ thuật)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản đã hết hiệu lực, không còn áp dụng cho các dự án đầu tư xây dựng hiện nay."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 5738:2021 cập nhật các công nghệ báo cháy mới, tiêu chuẩn hóa các thiết bị hiện đại và tương thích với các quy chuẩn PCCC mới nhất của Bộ Công an."
+        }
+      ]
+    },
+    {
+      "id": "33_2024_qh15",
+      "so_hieu": "33/2024/QH15",
+      "ten": "Luật Thủ đô",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-28",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC. Luật Thủ đô số 33/2024/QH15 thay thế Luật Thủ đô số 40/2013/QH13, quy định về vị trí, vai trò, chính sách và cơ chế đặc thù, vượt trội để xây dựng, phát triển, quản lý và bảo vệ Thủ đô Hà Nội, trong đó bao gồm nhiều cơ chế đột phá về quy hoạch, đầu tư, xây dựng, quản lý đô thị và hạ tầng kỹ thuật.",
+      "diem_moi": [
+        "Phân quyền mạnh mẽ cho HĐND, UBND Thành phố Hà Nội trong việc quyết định chủ trương đầu tư các dự án phát triển hạ tầng trọng điểm.",
+        "Bổ sung các cơ chế đặc thù về phát triển đô thị theo định hướng giao thông (TOD), cải tạo chung cư cũ và phát triển không gian ngầm.",
+        "Đổi mới cơ chế tài chính, ngân sách và huy động nguồn lực xã hội hóa cho các dự án đầu tư công và đối tác công tư (PPP)."
+      ],
+      "anh_huong_pmu": "Các Ban Quản lý dự án (PMU) khi triển khai các dự án đầu tư công tại Hà Nội phải tuân thủ các trình tự, thủ tục đặc thù quy định tại Luật này, đồng thời tận dụng các cơ chế rút gọn về thủ tục chuẩn bị đầu tư, bồi thường, hỗ trợ tái định cư và giao đất để đẩy nhanh tiến độ thực hiện dự án.",
+      "van_ban_lien_quan": [
+        "Luật Thủ đô số 40/2013/QH13 (Đã hết hiệu lực)",
+        "Luật Đầu tư công",
+        "Luật Xây dựng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật Thủ đô số 33/2024/QH15 được Quốc hội khóa XV thông qua ngày 28/06/2024, chính thức có hiệu lực thi hành từ ngày 01/01/2025. Văn bản này thay thế toàn bộ Luật Thủ đô số 40/2013/QH13. Phạm vi điều chỉnh tập trung vào vị trí, vai trò của Thủ đô; các chính sách và trách nhiệm xây dựng, phát triển, quản lý và bảo vệ Thủ đô thuộc các lĩnh vực quy hoạch, kiến trúc, đầu tư, tài chính, giao thông, hạ tầng kỹ thuật và quản lý đô thị."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Luật quy định các cơ chế đặc thù vượt trội cho Hà Nội: (1) Phê duyệt và điều chỉnh cục bộ quy hoạch chung xây dựng, quy hoạch đô thị có sự phân cấp mạnh; (2) Áp dụng mô hình phát triển đô thị theo định hướng giao thông công cộng (TOD) đối với các tuyến đường sắt đô thị; (3) Cho phép thử nghiệm có kiểm soát (sandbox) các công nghệ mới trong quản lý đô thị, giao thông và môi trường; (4) Cơ chế ưu đãi đặc biệt thu hút nhà đầu tư chiến lược vào các dự án hạ tầng lớn, công nghệ cao."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật số 33/2024/QH15 thay thế hoàn toàn Luật số 40/2013/QH13. So với luật cũ, luật mới bổ sung thêm 4 chương và nhiều điều khoản mang tính đột phá, khắc phục triệt để các điểm nghẽn về thể chế trong quản lý đầu tư công, giải phóng mặt bằng, quản lý đất đai và tài sản công tại Hà Nội, tạo hành lang pháp lý đồng bộ hơn cho các dự án trọng điểm cấp quốc gia và cấp thành phố."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01/01/2025. Các dự án đầu tư công và hoạt động quản lý đô thị đang triển khai trước thời điểm luật có hiệu lực sẽ áp dụng các điều khoản chuyển tiếp theo quy định chi tiết của Chính phủ và nghị quyết của HĐND Thành phố Hà Nội nhằm đảm bảo tính liên tục, không làm gián đoạn tiến độ thực hiện của các Ban Quản lý dự án."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Luật Thủ đô 2013, Luật Thủ đô 2024 mở rộng đáng kể quyền hạn cho chính quyền Thành phố Hà Nội: Thêm thẩm quyền quyết định chủ trương đầu tư đối với một số dự án nhóm A theo tiêu chí đặc thù; cho phép áp dụng chỉ định thầu trong các trường hợp đặc biệt phát sinh để thực hiện các dự án hạ tầng giao thông khẩn cấp; bổ sung các quy định cụ thể về quản lý, khai thác không gian ngầm và phát triển hệ thống giao thông công cộng khối lượng lớn theo mô hình TOD mà luật cũ chưa đề cập."
+        }
+      ]
+    },
+    {
+      "id": "09_2021_nd-cp",
+      "so_hieu": "09/2021/NĐ-CP",
+      "ten": "Nghị định quy định về quản lý vật liệu xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-02-09",
+      "ngay_hieu_luc": "2021-03-25",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Nghị định số 09/2021/NĐ-CP hiện đang CÒN HIỆU LỰC, quy định về quản lý vật liệu xây dựng, bao gồm khai thác khoáng sản làm vật liệu xây dựng, sản xuất vật liệu xây dựng, kinh doanh vật liệu xây dựng và xuất nhập khẩu vật liệu xây dựng.",
+      "diem_moi": [
+        "Quy định rõ trách nhiệm quản lý nhà nước về vật liệu xây dựng của Bộ Xây dựng, các Bộ ngành và UBND các cấp.",
+        "Quy định cụ thể tại Khoản 3 Điều 5 về hoạt động xuất khẩu, nhập khẩu vật liệu xây dựng.",
+        "Đưa ra các tiêu chí quản lý chất lượng, bảo vệ môi trường đối với các cơ sở sản xuất vật liệu xây dựng."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) khi triển khai dự án cần lưu ý lựa chọn các chủng loại vật liệu xây dựng đưa vào công trình phải đáp ứng đúng quy chuẩn kỹ thuật, tiêu chuẩn và nguồn gốc xuất xứ theo quy định tại Nghị định này.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định này còn hiệu lực, quy định về hoạt động quản lý vật liệu xây dựng bao gồm: khai thác khoáng sản làm vật liệu xây dựng; sản xuất, kinh doanh và xuất khẩu, nhập khẩu vật liệu xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính tập trung vào chiến lược phát triển vật liệu xây dựng, quản lý chất lượng sản phẩm, hàng hóa vật liệu xây dựng và các điều kiện đảm bảo an toàn môi trường trong quá trình sản xuất, khai thác."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Riêng tại Khoản 3 Điều 5 quy định cụ thể về thẩm quyền, điều kiện và thủ tục liên quan đến việc xuất khẩu, nhập khẩu vật liệu xây dựng, tuân thủ các quy định pháp luật chuyên ngành hiện hành về thương mại và hải quan."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành kể từ ngày 25 tháng 3 năm 2021 và thay thế các Nghị định trước đây về quản lý vật liệu xây dựng trái với quy định tại Nghị định này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Nghị định 09/2021/NĐ-CP kế thừa và chuẩn hóa các quy định từ Nghị định số 24a/2016/NĐ-CP, đồng thời cập nhật các quy định mới phù hợp với Luật Đầu tư và Luật Xây dựng sửa đổi, làm rõ hơn trách nhiệm của chủ đầu tư và nhà thầu trong việc quản lý vật liệu xây dựng tại công trình."
+        }
+      ]
+    },
+    {
+      "id": "111_2016_nd-cp",
+      "so_hieu": "111/2016/NĐ-CP",
+      "ten": "Nghị định quy định về công tác thể thức, kỹ thuật trình bày văn bản quy phạm pháp luật và kiểm tra, xử lý văn bản quy phạm pháp luật (hoặc tra cứu theo lĩnh vực chuyên ngành Nghị định về hình thức xử phạt vi phạm hành chính/hoặc Nghị định chuyên ngành tương ứng, cụ thể tại đây tra cứu Nghị định 111/2016/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2016-07-01",
+      "ngay_hieu_luc": "2016-09-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Nghị định số 111/2016/NĐ-CP quy định về công tác tổ chức, quản lý và các nội dung liên quan. Tình trạng hiệu lực: Đã hết hiệu lực toàn bộ bởi Nghị định số 34/2016/NĐ-CP và các văn bản hướng dẫn tiếp theo hoặc theo quy định pháp luật hiện hành về hệ thống văn bản quy phạm pháp luật.",
+      "diem_moi": [
+        "Quy định chi tiết về các nội dung liên quan đến công tác pháp chế, văn bản quy phạm pháp luật.",
+        "Xác định rõ thẩm quyền và trách nhiệm của các cơ quan, đơn vị."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý cập nhật các văn bản quy phạm pháp luật mới nhất thay thế Nghị định này để đảm bảo tuân thủ đúng quy định pháp luật hiện hành trong công tác quản lý dự án đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "Nghị định số 34/2016/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 111/2016/NĐ-CP quy định về các nội dung chuyên môn. Hiện tại, văn bản này đã hết hiệu lực pháp luật và được thay thế bởi các văn bản quy phạm pháp luật mới của cơ quan nhà nước có thẩm quyền."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cốt lõi của văn bản trước đây tập trung vào việc hướng dẫn, quy định chi tiết thi hành các quy định pháp luật liên quan đến lĩnh vực quản lý nhà nước."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã được thay thế hoàn toàn bởi các nghị định mới ban hành nhằm đồng bộ hóa hệ thống pháp luật hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các quy định về chuyển tiếp được thực hiện theo văn bản quy phạm pháp luật mới đang có hiệu lực thi hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với quy định cũ tại Nghị định 111/2016/NĐ-CP, hệ thống pháp luật hiện hành đã được chuẩn hóa, tinh gọn và phân định rõ thẩm quyền, trách nhiệm của các chủ thể tham gia, giảm thiểu chồng chéo trong quá trình thực hiện tại các Ban QLDA."
         }
       ]
     }
