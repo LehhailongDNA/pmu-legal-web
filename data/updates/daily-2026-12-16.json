@@ -1,13 +1,9 @@
 {
   "date": "2026-12-16",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Do khoảng thời gian yêu cầu (tháng 12/2026) thuộc về tương lai, hiện chưa có văn bản quy phạm pháp luật chính thức nào được ban hành hoặc có hiệu lực trong giai đoạn này.",
-    "luu_y_pmu": [
-      "Tiếp tục theo dõi các dự thảo Luật và Nghị định dự kiến thông qua trong kỳ họp Quốc hội cuối năm 2026.",
-      "Rà soát các văn bản hết hiệu lực vào cuối năm 2026 để chuẩn bị lộ trình chuyển tiếp cho các dự án đang thực hiện.",
-      "Cập nhật các tiêu chuẩn kỹ thuật (TCVN) mới thường được công bố vào quý IV hàng năm."
-    ]
+    "nguyen_tac_ap_dung": "Trong giai đoạn tra cứu (09/12/2026 - 16/12/2026), chưa ghi nhận văn bản quy phạm pháp luật hoặc quy chuẩn, tiêu chuẩn kỹ thuật xây dựng mới được ban hành chính thức; các dự án tiếp tục thực hiện theo các quy định hiện hành.",
+    "luu_y_pmu": "- Tiếp tục rà soát, áp dụng hệ thống văn bản QPPL hiện hành về đầu tư công, xây dựng, đấu thầu, đất đai và môi trường đối với các gói thầu đang triển khai.\n- Theo dõi định kỳ các cổng thông tin điện tử của Chính phủ và Bộ Xây dựng để cập nhật kịp thời khi có văn bản mới ban hành."
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-flash-latest"
 }
