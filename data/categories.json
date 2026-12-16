@@ -2363,6 +2363,24 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tt_15_2023_tt_bxd",
+              "docCode": "15/2023/TT-BXD",
+              "title": "Thông tư quy định về việc phân cấp tổ chức lập, thẩm định, phê duyệt và điều chỉnh quy hoạch đô thị, quy hoạch xây dựng khu chức năng, quy hoạch nông thôn",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_01_2016_tt_bxd",
+              "docCode": "01/2016/TT-BXD",
+              "title": "Thông tư quy định chi tiết về cấp chứng chỉ hành nghề hoạt động xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2634,6 +2652,15 @@
               "id": "qcvn_61",
               "docCode": "QCVN 61:2016/BGTVT",
               "title": "Quy chuẩn kỹ thuật quốc gia về Trạm thu phí đường bộ",
+              "categoryId": "cap-nhat-moi",
+              "categoryName": "Cập nhật mới",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_4_2023",
+              "docCode": "QCVN 07-4:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật - Phần 4: Công trình giao thông",
               "categoryId": "cap-nhat-moi",
               "categoryName": "Cập nhật mới",
               "isDocx": false,
@@ -5824,6 +5851,51 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_6_2023",
+              "docCode": "QCVN 07-6:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình giao thông",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_3_2023",
+              "docCode": "QCVN 07-3:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật - Công trình chiếu sáng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_1_2023",
+              "docCode": "QCVN 07-1:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật - Phần 1: Công trình cấp nước",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_2_2023",
+              "docCode": "QCVN 07-2:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật - Công trình cấp nước",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_5_2023",
+              "docCode": "QCVN 07-5:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật - Phần 5: Công trình giao thông",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6016,6 +6088,15 @@
               "id": "tcvn_6104_1",
               "docCode": "TCVN 6104-1:2015",
               "title": "Hệ thống chữa cháy bằng khí - Phần 1: Các thông số thiết kế và quy tắc lắp đặt",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_06_2023_bxd",
+              "docCode": "QCVN 06:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
