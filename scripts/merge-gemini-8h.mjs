@@ -529,10 +529,67 @@ try {
     });
   }
 
+  // QUÉT TOÀN BỘ data/docs/*.json ĐỂ ĐẢM BẢO 100% KHÔNG BỊ SÓT CHỈ MỤC (như 89_2025_qh15.json)
+  // Khử trùng thông minh theo normCode (VD: 135_2025_qh vs 135_2025_qh15) để không tạo bản trùng lặp!
+  const normDocCode = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/^(luat|nghi dinh|thong tu|quyet dinh|vbhn|so)\s*/gi, '').replace(/[^a-z0-9]/g, '');
+  const indexedCodes = new Set();
+  for (const x of siMap.values()) {
+    const nc = normDocCode(x.docCode);
+    if (nc.length >= 6) indexedCodes.add(nc);
+  }
+  let autoIndexed = 0;
+  for (const fname of fs.readdirSync(docsDir).sort()) {
+    if (!fname.endsWith('.json')) continue;
+    const fid = fname.replace(/\.json$/i, '').toLowerCase();
+    if (siMap.has(fid)) continue;
+    try {
+      const d0 = JSON.parse(fs.readFileSync(path.join(docsDir, fname), 'utf8'));
+      const realId = String(d0.id || fid).trim();
+      if (siMap.has(realId.toLowerCase())) continue;
+      const nc = normDocCode(d0.docCode || d0.title);
+      // Bỏ qua file alias cũ trùng hệt số hiệu với bản chính đã có trong search-index
+      if (nc.length >= 6 && indexedCodes.has(nc)) continue;
+      const resolvedCatId = resolveCategory({ categoryId: d0.categoryId, so_hieu: d0.docCode, ten: d0.title }, catById);
+      const finalInfo = catById.get(resolvedCatId) || catById.get('cap-nhat-moi');
+      if (finalInfo) {
+        if (!finalInfo.cat.documents) finalInfo.cat.documents = [];
+        const existsCat = finalInfo.cat.documents.some(dd => String(dd.id || '').toLowerCase() === realId.toLowerCase());
+        if (!existsCat) {
+          finalInfo.cat.documents.push({
+            id: realId,
+            docCode: d0.docCode || realId,
+            title: d0.title || d0.docCode || realId,
+            categoryId: resolvedCatId,
+            categoryName: d0.categoryName || finalInfo.cat.name,
+            isDocx: Boolean(d0.isDocx),
+            articleCount: (d0.articles || []).length
+          });
+        }
+      }
+      siMap.set(realId.toLowerCase(), {
+        id: realId,
+        docCode: d0.docCode || realId,
+        title: d0.title || d0.docCode || realId,
+        categoryId: resolvedCatId,
+        categoryName: d0.categoryName || (finalInfo ? finalInfo.cat.name : resolvedCatId),
+        scope: finalInfo ? finalInfo.sec.id : 'phap-ly',
+        isDocx: Boolean(d0.isDocx),
+        articles: (d0.articles || []).slice(0, 120).map(a => ({
+          number: a.number,
+          title: a.title,
+          snippet: (a.content || a.rawContent || '').slice(0, 220)
+        }))
+      });
+      if (nc.length >= 6) indexedCodes.add(nc);
+      autoIndexed++;
+    } catch {}
+  }
+  if (autoIndexed > 0) console.log(`🔍 Auto-Index chống sót: đã tự động đưa thêm ${autoIndexed} file tồn kho vào categories.json & search-index.json.`);
+
   fs.writeFileSync(catPath, JSON.stringify(cats, null, 2), 'utf8');
   const sortedSi = [...siMap.values()].sort((a, b) => String(a.docCode || '').localeCompare(String(b.docCode || '')));
   fs.writeFileSync(siPath, JSON.stringify(sortedSi), 'utf8');
-  console.log(`✅ Docs: ${created} tao moi, ${upgraded} nang cap toan van (${totalArticlesWritten} Dieu/Muc) | search-index: ${sortedSi.length} entries.`);
+  console.log(`✅ Docs: ${created} tao moi, ${upgraded} nang cap toan van (${totalArticlesWritten} Dieu/Muc) | autoIndexed: ${autoIndexed} | search-index: ${sortedSi.length} entries.`);
 } catch (e) {
   console.log('❌ Va docs/index loi:', e.message);
   process.exitCode = 1;
