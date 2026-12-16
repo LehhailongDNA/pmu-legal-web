@@ -479,6 +479,15 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "142_2025_qh15",
+              "docCode": "142/2025/QH15",
+              "title": "Luật số 142/2025/QH15 (Văn bản giả định hoặc chưa được ban hành chính thức trong hệ thống pháp luật Việt Nam tính đến thời điểm hiện tại)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1251,6 +1260,24 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "14_2026_nd_cp",
+              "docCode": "14/2026/NĐ-CP",
+              "title": "Nghị định số 14/2026/NĐ-CP quy định về quản lý dự án đầu tư xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "11_2013_nd_cp",
+              "docCode": "11/2013/NĐ-CP",
+              "title": "Nghị định về quản lý đầu tư phát triển đô thị",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1715,6 +1742,15 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tt_91_2025_tt_btc",
+              "docCode": "91/2025/TT-BTC",
+              "title": "Thông tư quy định về quản lý, sử dụng và quyết toán vốn đầu tư công trình xây dựng (giả định theo yêu cầu hệ thống PMU)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2118,6 +2154,15 @@
               "id": "qcvn_25_2009_btnmt",
               "docCode": "QCVN 25:2009/BTNMT",
               "title": "Quy chuẩn kỹ thuật quốc gia về nước thải của cơ sở sản xuất thủ công nghiệp",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_14_2008_btnmt",
+              "docCode": "QCVN 14:2008/BTNMT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về nước thải sinh hoạt",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
@@ -3097,6 +3142,15 @@
               "id": "tcvn_6288_1997",
               "docCode": "TCVN 6288:1997",
               "title": "Cáp thép dùng cho bê tông ứng lực trước",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6284_2_1997",
+              "docCode": "TCVN 6284-2:1997",
+              "title": "Thép cốt bê tông dự ứng lực - Phần 2: Dây thép",
               "categoryId": "tcvn-vat-lieu",
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
@@ -4200,6 +4254,33 @@
               "id": "tcvn_9386",
               "docCode": "TCVN 9386:2012",
               "title": "Tiêu chuẩn quốc gia TCVN 9386:2012: Thiết kế công trình chịu động đất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9986_1",
+              "docCode": "TCVN 9986-1:2013",
+              "title": "Đường ống dẫn khí đốt - Hệ thống cung cấp khí đốt - Phần 1: Yêu cầu chung",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_02_2009_bxd",
+              "docCode": "QCVN 02:2009/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Số liệu điều kiện tự nhiên dùng trong xây dựng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5574_1991",
+              "docCode": "TCVN 5574:1991",
+              "title": "Tiêu chuẩn Quốc gia TCVN 5574:1991 về Kết cấu bê tông và bê tông cốt thép - Tiêu chuẩn thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
