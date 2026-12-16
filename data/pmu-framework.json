@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-17 03:00 VN",
-  "total": 311,
+  "updated_vn": "2026-12-17 03:47 VN (Gemini V5 Fulltext Auto)",
+  "total": 313,
   "by_linh_vuc": {
     "xay-dung": [
       "N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -275,7 +275,8 @@
     ],
     "chi-phi": [
       "139/2026/VBHN-BXD — Văn bản hợp nhất Thông tư 45/2025/TT-BXD hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa",
-      "89/2026/VBHN-TT-BXD — Văn bản hợp nhất Thông tư 36/2026/TT-BXD hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (hướng dẫn NĐ 206/2026/NĐ-CP & Luật XD 135/2025/QH15)"
+      "89/2026/VBHN-TT-BXD — Văn bản hợp nhất Thông tư 36/2026/TT-BXD hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (hướng dẫn NĐ 206/2026/NĐ-CP & Luật XD 135/2025/QH15)",
+      "01/2024/TT-BXD — Thông tư sửa đổi, bổ sung một số điều của Thông tư số 11/2021/TT-BXD về quản lý chi phí đầu tư xây dựng"
     ],
     "vat-lieu": [
       "419/2026/NĐ-CP — Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản",
@@ -319,6 +320,7 @@
       "74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu (hợp nhất Luật Đấu thầu số 22/2023/QH15 và các luật sửa đổi, bổ sung đến năm 2026)",
       "Nghị định 115/2024/NĐ-CP — Quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu thực hiện dự án đầu tư có sử dụng đất",
       "55/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu trong một số lĩnh vực đặc thù",
+      "05/2024/TT-BKHĐT — Thông tư quy định danh mục các gói thầu thực hiện đấu thầu qua mạng và lộ trình áp dụng",
       "Thông tư 06/2024/TT-BKHĐT — Hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
       "06/2024/TT-BKHĐT — Thông tư hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia"
     ],
@@ -3076,28 +3078,79 @@
       "hasFullText": false
     },
     {
+      "so_hieu": "01/2024/TT-BXD",
+      "ten": "Thông tư sửa đổi, bổ sung một số điều của Thông tư số 11/2021/TT-BXD về quản lý chi phí đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-05-16",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Cập nhật phương pháp xác định chỉ số giá xây dựng và quản lý định mức dự toán.",
+      "diem_moi": [
+        "Bổ sung hướng dẫn xác định giá vật liệu xây dựng tại mỏ đặc thù.",
+        "Điều chỉnh phương pháp tính chi phí quản lý dự án cho các dự án quy mô lớn."
+      ],
+      "anh_huong_pmu": "Ảnh hưởng trực tiếp đến việc lập và thẩm định tổng mức đầu tư, dự toán gói thầu.",
+      "van_ban_lien_quan": [
+        "11/2021/TT-BXD",
+        "10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://moc.gov.vn/vn/pages/VanBan.aspx",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "05/2024/TT-BKHĐT",
+      "ten": "Thông tư quy định danh mục các gói thầu thực hiện đấu thầu qua mạng và lộ trình áp dụng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-05-14",
+      "ngay_hieu_luc": "2024-05-14",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "dau-thau",
+      "tom_tat": "Hướng dẫn chi tiết về việc lựa chọn nhà thầu qua Hệ thống mạng đấu thầu quốc gia theo Luật Đấu thầu 2023.",
+      "diem_moi": [
+        "Bắt buộc đấu thầu qua mạng đối với hầu hết các gói thầu sử dụng vốn đầu tư công.",
+        "Cập nhật hệ thống biểu mẫu E-HSMT mới nhất."
+      ],
+      "anh_huong_pmu": "Phải cập nhật ngay các mẫu hồ sơ mời thầu điện tử cho các dự án chuẩn bị phát hành hồ sơ.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu 2023",
+        "24/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://muasamcong.mpi.gov.vn/",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
       "so_hieu": "50/2024/NĐ-CP",
       "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
       "loai": "Nghị định",
-      "categoryId": "tcvn-pccc",
+      "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-05-10",
       "ngay_hieu_luc": "2024-05-15",
       "co_quan": "Chính phủ",
       "linh_vuc": "pccc",
-      "tom_tat": "Nghị định thực hiện phân cấp mạnh mẽ thẩm quyền thẩm duyệt thiết kế PCCC cho Công an cấp tỉnh và huyện, đồng thời cắt giảm nhiều thủ tục hành chính cho doanh nghiệp.",
+      "tom_tat": "Sửa đổi quy định về thẩm duyệt thiết kế, nghiệm thu về PCCC, phân cấp quản lý cơ sở về PCCC và điều kiện kinh doanh dịch vụ PCCC.",
       "diem_moi": [
-        "Thay đổi danh mục dự án, công trình thuộc diện phải thẩm duyệt thiết kế về PCCC.",
-        "Bãi bỏ quy định về văn bằng, chứng chỉ bồi dưỡng kiến thức về PCCC đối với một số đối tượng.",
-        "Quy định rõ các trường hợp cải tạo công trình đến mức nào thì phải thẩm duyệt lại thiết kế PCCC."
+        "Cắt giảm nhiều thủ tục hành chính trong thẩm duyệt thiết kế PCCC.",
+        "Phân cấp mạnh mẽ cho Công an cấp huyện trong việc quản lý và kiểm tra PCCC."
       ],
-      "anh_huong_pmu": "PMU cần rà soát lại danh mục dự án đang quản lý để xác định lại cơ quan có thẩm quyền thẩm duyệt thiết kế PCCC, tránh gửi hồ sơ sai cấp gây chậm trễ.",
+      "anh_huong_pmu": "Rút ngắn thời gian thẩm định hồ sơ thiết kế kỹ thuật cho các dự án đầu tư công.",
       "van_ban_lien_quan": [
         "136/2020/NĐ-CP",
-        "Luật Phòng cháy và chữa cháy"
+        "83/2017/NĐ-CP"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210185",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210188",
       "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-16",
+      "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-api-auto",
       "articleCount": 0,
       "hasFullText": false

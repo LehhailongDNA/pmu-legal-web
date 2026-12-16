@@ -1,11 +1,10 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-17 02:59 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-17 03:47 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **297** (mới so với khung trước: **9**)
-- Tổng văn bản khung cập nhật: **311** | Tạo mới: **9** | Nâng cấp toàn văn: **287** (3009 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **300** (mới so với khung trước: **2**)
+- Tổng văn bản khung cập nhật: **313** | Tạo mới: **2** | Nâng cấp toàn văn: **297** (3018 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).
-> **Lưu ý PMU:** - Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.
-- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn.
+> **Nguyên tắc áp dụng:** Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực pháp lý cao nhất và tuân thủ quy định chuyển tiếp tại thời điểm thực hiện dự án.
+> **Lưu ý PMU:** Rà soát lại toàn bộ hồ sơ thiết kế PCCC và thẩm duyệt theo quy định mới tại Nghị định 50/2024/NĐ-CP.,Cập nhật mẫu hồ sơ mời thầu và quy trình đấu thầu qua mạng theo Thông tư 05/2024/TT-BKHĐT.,Điều chỉnh dự toán và chỉ số giá xây dựng cho các gói thầu đang triển khai theo Thông tư 01/2024/TT-BXD.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

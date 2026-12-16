@@ -1,8 +1,12 @@
 {
   "date": "2026-12-17",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).",
-    "luu_y_pmu": "- Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.\n- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn."
+    "nguyen_tac_ap_dung": "Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực pháp lý cao nhất và tuân thủ quy định chuyển tiếp tại thời điểm thực hiện dự án.",
+    "luu_y_pmu": [
+      "Rà soát lại toàn bộ hồ sơ thiết kế PCCC và thẩm duyệt theo quy định mới tại Nghị định 50/2024/NĐ-CP.",
+      "Cập nhật mẫu hồ sơ mời thầu và quy trình đấu thầu qua mạng theo Thông tư 05/2024/TT-BKHĐT.",
+      "Điều chỉnh dự toán và chỉ số giá xây dựng cho các gói thầu đang triển khai theo Thông tư 01/2024/TT-BXD."
+    ]
   },
   "items": [
     {
@@ -2512,6 +2516,84 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "01/2024/TT-BXD",
+      "ten": "Thông tư sửa đổi, bổ sung một số điều của Thông tư số 11/2021/TT-BXD về quản lý chi phí đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-05-16",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Cập nhật phương pháp xác định chỉ số giá xây dựng và quản lý định mức dự toán.",
+      "diem_moi": [
+        "Bổ sung hướng dẫn xác định giá vật liệu xây dựng tại mỏ đặc thù.",
+        "Điều chỉnh phương pháp tính chi phí quản lý dự án cho các dự án quy mô lớn."
+      ],
+      "anh_huong_pmu": "Ảnh hưởng trực tiếp đến việc lập và thẩm định tổng mức đầu tư, dự toán gói thầu.",
+      "van_ban_lien_quan": [
+        "11/2021/TT-BXD",
+        "10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://moc.gov.vn/vn/pages/VanBan.aspx",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "05/2024/TT-BKHĐT",
+      "ten": "Thông tư quy định danh mục các gói thầu thực hiện đấu thầu qua mạng và lộ trình áp dụng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-05-14",
+      "ngay_hieu_luc": "2024-05-14",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "dau-thau",
+      "tom_tat": "Hướng dẫn chi tiết về việc lựa chọn nhà thầu qua Hệ thống mạng đấu thầu quốc gia theo Luật Đấu thầu 2023.",
+      "diem_moi": [
+        "Bắt buộc đấu thầu qua mạng đối với hầu hết các gói thầu sử dụng vốn đầu tư công.",
+        "Cập nhật hệ thống biểu mẫu E-HSMT mới nhất."
+      ],
+      "anh_huong_pmu": "Phải cập nhật ngay các mẫu hồ sơ mời thầu điện tử cho các dự án chuẩn bị phát hành hồ sơ.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu 2023",
+        "24/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://muasamcong.mpi.gov.vn/",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "50/2024/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-10",
+      "ngay_hieu_luc": "2024-05-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "pccc",
+      "tom_tat": "Sửa đổi quy định về thẩm duyệt thiết kế, nghiệm thu về PCCC, phân cấp quản lý cơ sở về PCCC và điều kiện kinh doanh dịch vụ PCCC.",
+      "diem_moi": [
+        "Cắt giảm nhiều thủ tục hành chính trong thẩm duyệt thiết kế PCCC.",
+        "Phân cấp mạnh mẽ cho Công an cấp huyện trong việc quản lý và kiểm tra PCCC."
+      ],
+      "anh_huong_pmu": "Rút ngắn thời gian thẩm định hồ sơ thiết kế kỹ thuật cho các dự án đầu tư công.",
+      "van_ban_lien_quan": [
+        "136/2020/NĐ-CP",
+        "83/2017/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210188",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "tcvn_13926",
