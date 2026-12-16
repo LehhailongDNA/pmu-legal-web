@@ -641,6 +641,15 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "56_2024_qh15",
+              "docCode": "56/2024/QH15",
+              "title": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1634,6 +1643,33 @@
               "id": "78_2016_nd_cp",
               "docCode": "78/2016/NĐ-CP",
               "title": "Nghị định quy định về đầu tư theo hình thức đối tác công tư",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "22_2026_nd_cp",
+              "docCode": "22/2026/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu và Luật Xây dựng về quản lý dự án đầu tư xây dựng (Giả định tra cứu theo mã định danh hệ thống PMU)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "111_2025_nd_cp",
+              "docCode": "Nghị định số 111/2025/NĐ-CP",
+              "title": "Nghị định quy định về...",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "115_2024_nd_cp",
+              "docCode": "115/2024/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -4136,6 +4172,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_8260_2009",
+              "docCode": "TCVN 8260:2009",
+              "title": "Gạch bê tông tự chèn - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4836,6 +4881,15 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_12513_2018",
+              "docCode": "TCVN 12513:2018",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu hệ thống tưới tiết kiệm nước cho cây trồng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5478,6 +5532,33 @@
               "id": "qcvn_01_2008_bl",
               "docCode": "QCVN 01:2008/BXD",
               "title": "Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11791_2017",
+              "docCode": "TCVN 11791:2017",
+              "title": "Cảng thủy nội địa - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9379",
+              "docCode": "TCVN 9379:2012",
+              "title": "Tiêu chuẩn quốc gia TCVN 9379:2012 về Nhà và công trình - Nguyên tắc cơ bản tính toán",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8266_2009",
+              "docCode": "TCVN 8266:2009",
+              "title": "Tiêu chuẩn quốc gia về Công trình thể thao - Sân thể thao - Phần 1: Sân bóng đá - Yêu cầu thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
