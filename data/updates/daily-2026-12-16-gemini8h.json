@@ -3156,6 +3156,36 @@
       "hasFullText": true
     },
     {
+      "id": "15_2021_nd-cp",
+      "so_hieu": "15/2021/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-03-03",
+      "ngay_hieu_luc": "2021-03-03",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đang còn hiệu lực (một số nội dung được sửa đổi, bổ sung bởi Nghị định số 35/2023/NĐ-CP). Nghị định quy định chi tiết về lập, thẩm định, phê duyệt dự án, thiết kế xây dựng, quản lý hợp đồng, cấp giấy phép xây dựng và quản lý năng lực hoạt động xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết về phân định chức năng, nhiệm vụ của cơ quan chuyên môn về xây dựng.",
+        "Quy định cụ thể các nội dung tại Phụ lục X về phân cấp, thẩm quyền thẩm định, phê duyệt thiết kế triển khai sau thiết kế cơ sở.",
+        "Chuẩn hóa các điều kiện năng lực của tổ chức, cá nhân tham gia hoạt động xây dựng."
+      ],
+      "anh_huong_pmu": "PMU phải tuân thủ chặt chẽ các quy định tại Phụ lục X khi trình thẩm định Báo cáo nghiên cứu khả thi, thiết kế xây dựng triển khai sau thiết kế cơ sở. Cần cập nhật các điểm sửa đổi tại Nghị định số 35/2023/NĐ-CP để áp dụng đúng thẩm quyền.",
+      "van_ban_lien_quan": [
+        "Nghị định số 35/2023/NĐ-CP",
+        "Nghị định số 06/2021/NĐ-CP",
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật số 62/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "10_2021_nd-cp",
       "so_hieu": "10/2021/NĐ-CP",
       "ten": "Nghị định về quản lý chi phí đầu tư xây dựng",
@@ -3310,6 +3340,35 @@
       ],
       "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này làm căn cứ kỹ thuật để lập hồ sơ thiết kế, giám sát thi công và nghiệm thu các hạng mục đập đất thuộc dự án thủy lợi.",
       "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_2020_bct",
+      "so_hieu": "QCVN 07:2020/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn điện",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2020-12-30",
+      "ngay_hieu_luc": "2021-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC. Quy chuẩn kỹ thuật quốc gia về an toàn điện quy định các yêu cầu kỹ thuật nhằm đảm bảo an toàn điện đối với việc thiết kế, thi công, vận hành, kiểm tra và bảo dưỡng các trang thiết bị điện, công trình điện áp thấp, trung áp và cao áp thuộc thẩm quyền quản lý của Bộ Công Thương.",
+      "diem_moi": [
+        "Quy định cụ thể các yêu cầu về khoảng cách an toàn phóng điện theo cấp điện áp",
+        "Chuẩn hóa các yêu cầu kỹ thuật đối với hệ thống nối đất, chống sét của công trình điện",
+        "Tăng cường trách nhiệm của chủ đầu tư và đơn vị quản lý vận hành trong việc kiểm tra định kỳ an toàn điện"
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý yêu cầu các nhà thầu thi công xây lắp điện, trạm biến áp tuân thủ nghiêm ngặt khoảng cách an toàn, quy trình thử nghiệm và kiểm định trang thiết bị trước khi đóng điện bàn giao.",
+      "van_ban_lien_quan": [
+        "Luật Điện lực năm 2004 và các Luật sửa đổi, bổ sung",
+        "Nghị định số 14/2014/NĐ-CP",
+        "Nghị định số 51/2020/NĐ-CP"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-16",
@@ -3597,6 +3656,59 @@
       "hasFullText": true
     },
     {
+      "id": "qcvn_01_2019_bct",
+      "so_hieu": "QCVN 01:2019/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn đường ống dẫn khí đốt cố định bằng kim loại",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2020-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn CÒN HIỆU LỰC. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn trong thiết kế, chế tạo, lắp đặt, vận hành, bảo dưỡng, sửa chữa và kiểm định đường ống dẫn khí đốt cố định bằng kim loại trên đất liền.",
+      "diem_moi": [
+        "Quy định chi tiết về vật liệu chế tạo đường ống dẫn khí.",
+        "Yêu cầu nghiêm ngặt về kiểm tra mối hàn và thử nghiệm áp lực.",
+        "Quy định về khoảng cách an toàn và bảo vệ chống ăn mòn."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra hồ sơ thiết kế và nghiệm thu các hạng mục đường ống dẫn khí phải tuân thủ nghiêm ngặt các tiêu chuẩn về áp lực và kiểm định an toàn theo quy chuẩn này.",
+      "van_ban_lien_quan": [
+        "Luật Chất lượng sản phẩm, hàng hóa",
+        "Luật Tiêu chuẩn và Quy chuẩn kỹ thuật"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_03_2019_bct",
+      "so_hieu": "QCVN 03:2019/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác than hầm lò",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2020-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn CÒN HIỆU LỰC. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với hoạt động khai thác than hầm lò, bao gồm thông gió, thoát nước, vận tải, điện, phòng chống cháy nổ và khí độc.",
+      "diem_moi": [
+        "Quy định chi tiết về hệ thống thông gió và kiểm soát khí mỏ.",
+        "Yêu cầu nghiêm ngặt về thiết bị điện phòng nổ trong môi trường hầm lò.",
+        "Quy định về công tác phòng chống cháy, nổ và ứng phó sự cố khẩn cấp."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra sự tuân thủ của các nhà thầu thi công hầm lò, đảm bảo thiết bị và quy trình vận hành đáp ứng các tiêu chuẩn an toàn của Bộ Công Thương.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "82_2019_nd-cp",
       "so_hieu": "82/2019/NĐ-CP",
       "ten": "Nghị định quy định về quản lý khu công nghiệp và khu kinh tế",
@@ -3704,6 +3816,34 @@
       "hasFullText": true
     },
     {
+      "id": "qcvn_34_2018_bl",
+      "so_hieu": "QCVN 34:2018/BLĐTBXH",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thang máy điện",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2018-12-26",
+      "ngay_hieu_luc": "2019-07-01",
+      "co_quan": "Bộ Lao động - Thương binh và Xã hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật về an toàn lao động trong thiết kế, chế tạo, lắp đặt, sử dụng, bảo trì và kiểm định thang máy điện nhằm đảm bảo an toàn cho người sử dụng và người vận hành tại các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định cụ thể các yêu cầu an toàn đối với hố thang, phòng máy, cabin và giếng thang máy điện.",
+        "Yêu cầu bắt buộc về thiết bị an toàn (phanh hãm hiểm tốc, bộ giới hạn tốc độ, giảm chấn).",
+        "Quy định rõ trách nhiệm của đơn vị lắp đặt, sử dụng và tổ chức kiểm định kỹ thuật an toàn."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) khi thực hiện các gói thầu xây lắp có hạng mục lắp đặt thang máy phải yêu cầu nhà thầu tuân thủ nghiêm ngặt QCVN 34:2018/BLĐTBXH, đảm bảo hồ sơ nghiệm thu, kiểm định kỹ thuật an toàn trước khi bàn giao đưa công trình vào sử dụng.",
+      "van_ban_lien_quan": [
+        "Luật An toàn, vệ sinh lao động năm 2015",
+        "Thông tư số 36/2019/TT-BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_01_1_2018_byt",
       "so_hieu": "QCVN 01-1:2018/BYT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về chất lượng nước sạch sử dụng cho mục đích sinh hoạt",
@@ -3755,6 +3895,34 @@
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_01_2018_bct",
+      "so_hieu": "QCVN 01:2018/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn điện",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2018-08-30",
+      "ngay_hieu_luc": "2019-03-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện VẪN CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật về an toàn điện nhằm bảo đảm an toàn cho người, thiết bị và công trình trong quá trình thiết kế, lắp đặt, vận hành, bảo dưỡng, sửa chữa và thử nghiệm hệ thống điện.",
+      "diem_moi": [
+        "Quy định chung về khoảng cách an toàn phóng điện theo cấp điện áp.",
+        "Yêu cầu kỹ thuật an toàn đối với trang thiết bị điện, trạm điện, đường dây dẫn điện.",
+        "Quy định về nối đất, nối không bảo vệ và trang bị phòng hộ, an toàn điện."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu các nhà thầu thi công xây lắp (đặc biệt là hạng mục trạm biến áp, hệ thống điện tạm thi công, hệ thống điện công trình) tuân thủ tuyệt đối khoảng cách an toàn điện, quy chuẩn nối đất và trang thiết bị an toàn lao động.",
+      "van_ban_lien_quan": [
+        "Luật Điện lực số 28/2004/QH11 và Luật sửa đổi, bổ sung một số điều của Luật Điện lực",
+        "Nghị định số 14/2014/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -4523,6 +4691,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_23_2014_bl",
+      "so_hieu": "QCVN 23:2014/BLĐTBXH",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với máy mài cầm tay",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2014-12-29",
+      "ngay_hieu_luc": "2015-07-01",
+      "co_quan": "Bộ Lao động - Thương binh và Xã hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với máy mài cầm tay sử dụng đá mài, bao gồm yêu cầu về thiết kế, chế tạo, lắp đặt, sử dụng và bảo trì để đảm bảo an toàn cho người lao động tại công trường.",
+      "diem_moi": [
+        "Quy định nghiêm ngặt về tốc độ vòng quay của trục máy và đá mài",
+        "Yêu cầu bắt buộc về tấm chắn bảo vệ (vành che) để ngăn mảnh vỡ",
+        "Quy định về kiểm tra định kỳ và thử nghiệm an toàn trước khi đưa vào sử dụng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ kiểm định và tình trạng kỹ thuật của máy mài cầm tay tại các nhà thầu thi công, đảm bảo máy có đầy đủ vành che và nhãn mác theo quy chuẩn.",
+      "van_ban_lien_quan": [
+        "Luật An toàn, vệ sinh lao động 2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -5391,6 +5586,33 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_04_2009_bkhcn",
+      "so_hieu": "QCVN 04:2009/BKHCN",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn bức xạ - Thiết bị chiếu xạ dùng trong công nghiệp",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2010-07-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Quy chuẩn kỹ thuật quốc gia về an toàn bức xạ đối với thiết bị chiếu xạ dùng trong công nghiệp. Tình trạng hiệu lực: Đã hết hiệu lực toàn bộ và được thay thế bằng QCVN 04:2015/BKHCN.",
+      "diem_moi": [
+        "Quy định mức giới hạn liều bức xạ đối với nhân viên bức xạ và công chúng",
+        "Yêu cầu kỹ thuật đối với thiết kế, chế tạo thiết bị chiếu xạ công nghiệp",
+        "Yêu cầu về hệ thống cảnh báo, an toàn và can thiệp khẩn cấp"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA khi triển khai các dự án có sử dụng thiết bị chiếu xạ công nghiệp hoặc liên quan đến nguồn phóng xạ phải cập nhật áp dụng QCVN mới nhất là QCVN 04:2015/BKHCN, không áp dụng phiên bản 2009 này.",
+      "van_ban_lien_quan": [
+        "QCVN 04:2015/BKHCN"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,

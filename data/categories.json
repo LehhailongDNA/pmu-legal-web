@@ -1485,6 +1485,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "15_2021_nd_cp",
+              "docCode": "15/2021/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2496,6 +2505,69 @@
               "id": "qcvn_02_2019_byt",
               "docCode": "QCVN 02:2019/BYT",
               "title": "Quy chuẩn kỹ thuật quốc gia về bụi - Giá trị giới hạn tiếp xúc cho phép bụi tại nơi làm việc",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_2020_bct",
+              "docCode": "QCVN 07:2020/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn điện",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_01_2019_bct",
+              "docCode": "QCVN 01:2019/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn đường ống dẫn khí đốt cố định bằng kim loại",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_03_2019_bct",
+              "docCode": "QCVN 03:2019/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác than hầm lò",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_34_2018_bl",
+              "docCode": "QCVN 34:2018/BLĐTBXH",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thang máy điện",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_01_2018_bct",
+              "docCode": "QCVN 01:2018/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn điện",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_23_2014_bl",
+              "docCode": "QCVN 23:2014/BLĐTBXH",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với máy mài cầm tay",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_04_2009_bkhcn",
+              "docCode": "QCVN 04:2009/BKHCN",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn bức xạ - Thiết bị chiếu xạ dùng trong công nghiệp",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
