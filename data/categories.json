@@ -452,6 +452,33 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "133_2025_qh15",
+              "docCode": "133/2025/QH15",
+              "title": "Luật số 133/2025/QH15",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "20_2023_qh15",
+              "docCode": "20/2023/QH15",
+              "title": "Luật Giá (sửa đổi)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "09_2022_qh15",
+              "docCode": "09/2022/QH15",
+              "title": "Luật Thi đua, khen thưởng",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1215,6 +1242,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "173_2013_nd_cp",
+              "docCode": "173/2013/NĐ-CP",
+              "title": "Nghị định quy định về xử phạt vi phạm hành chính trong lĩnh vực khí tượng thủy văn, đo đạc và bản đồ",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1666,6 +1702,15 @@
               "id": "tt_152_2015_tt_btc",
               "docCode": "152/2015/TT-BTC",
               "title": "Thông tư hướng dẫn về thuế tài nguyên",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_14_2018_tt_byt",
+              "docCode": "14/2018/TT-BYT",
+              "title": "Thông tư quy định về quản lý an toàn thực phẩm thuộc trách nhiệm của Bộ Y tế",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
@@ -3038,6 +3083,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6415_13",
+              "docCode": "TCVN 6415-13:2016",
+              "title": "Gạch gốm ốp lát - Phương pháp thử - Phần 13: Xác định độ bền hóa học",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6288_1997",
+              "docCode": "TCVN 6288:1997",
+              "title": "Cáp thép dùng cho bê tông ứng lực trước",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3630,6 +3693,15 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_12884_2",
+              "docCode": "TCVN 12884-2:2020",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu hệ thống tưới tiết kiệm nước cho cây trồng - Phần 2: Hệ thống tưới nhỏ giọt",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4119,6 +4191,15 @@
               "id": "tcvn_6284_4_1997",
               "docCode": "TCVN 6284-4:1997",
               "title": "Tài liệu kỹ thuật sản phẩm - Bản vẽ kỹ thuật - Phần 4: Chỉ dẫn chung về cắt và mặt cắt",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9386",
+              "docCode": "TCVN 9386:2012",
+              "title": "Tiêu chuẩn quốc gia TCVN 9386:2012: Thiết kế công trình chịu động đất",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
