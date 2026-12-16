@@ -488,6 +488,24 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "81_2026_vbhn_vpqh_ppp",
+              "docCode": "81/VBHN-VPQH",
+              "title": "Văn bản hợp nhất Luật Đầu tư theo phương thức đối tác công tư (PPP) cập nhật năm 2026",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 103
+            },
+            {
+              "id": "89_2025_qh15_vbhn",
+              "docCode": "89/2025/QH15 (89/VBHN-VPQH)",
+              "title": "Luật Ngân sách nhà nước số 89/2025/QH15 (Văn bản hợp nhất 89/VBHN-VPQH cập nhật Luật 145/2025/QH15)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 79
             }
           ]
         },
@@ -1156,7 +1174,7 @@
             {
               "id": "55_2024_nd_cp",
               "docCode": "55/2024/NĐ-CP",
-              "title": "Nghị định quy định chi tiết về hoạt động lấn biển",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu trong một số lĩnh vực đặc thù",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -1278,6 +1296,24 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "83_2025_vbhn_bnnmt",
+              "docCode": "83/VBHN-BNNMT",
+              "title": "Văn bản hợp nhất Nghị định 101/2024/NĐ-CP quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin đất đai",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 69
+            },
+            {
+              "id": "54_2024_nd_cp",
+              "docCode": "54/2024/NĐ-CP",
+              "title": "Nghị định quy định việc hành nghề khoan nước dưới đất, kê khai, đăng ký, cấp phép, dịch vụ tài nguyên nước",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         },
@@ -1751,6 +1787,33 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "71_2026_vbhn_tt_bxd",
+              "docCode": "71/2026/VBHN-TT-BXD",
+              "title": "Văn bản hợp nhất Thông tư quy định phân cấp thẩm quyền của Bộ trưởng Bộ Xây dựng trong lĩnh vực quản lý, sử dụng tài sản công; đầu tư xây dựng, sửa chữa, cải tạo, nâng cấp tài sản sử dụng kinh phí chi thường xuyên NSNN",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 13
+            },
+            {
+              "id": "34_2025_vbhn_bnnmt",
+              "docCode": "34/VBHN-BNNMT",
+              "title": "Văn bản hợp nhất Thông tư 26/2024/TT-BTNMT quy định kỹ thuật về đo đạc lập bản đồ địa chính",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 30
+            },
+            {
+              "id": "02_2024_tt_bxd",
+              "docCode": "02/2024/TT-BXD",
+              "title": "Thông tư sửa đổi, bổ sung một số điều của Quy chế quản lý, sử dụng nhà chung cư ban hành kèm theo Thông tư số 02/2016/TT-BXD",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         },
@@ -4285,6 +4348,15 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_01_2026_bxd",
+              "docCode": "QCVN 01:2026/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Quy hoạch đô thị và nông thôn (ban hành kèm Thông tư 46/2026/TT-BXD, thay thế QCVN 01:2021/BXD)",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 49
             }
           ]
         },
