@@ -1,9 +1,13 @@
 {
   "date": "2026-12-16",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Trong khoảng thời gian từ ngày 09/12/2026 đến 16/12/2026 không có văn bản quy phạm pháp luật, quy chuẩn hoặc tiêu chuẩn xây dựng mới nào được ban hành hoặc công bố chính thức; các dự án tiếp tục áp dụng quy định pháp luật và tiêu chuẩn hiện hành.",
-    "luu_y_pmu": "- Tiếp tục thực hiện các thủ tục quản lý dự án, lập HSMT, nghiệm thu và thanh quyết toán theo đúng hệ thống văn bản QPPL hiện hành.\n- Định kỳ theo dõi cổng thông tin điện tử Chính phủ và Bộ Xây dựng để cập nhật kịp thời các văn bản mới ban hành."
+    "nguyen_tac_ap_dung": "Áp dụng văn bản theo nguyên tắc hiệu lực thời gian, văn bản mới nhất thay thế hoặc sửa đổi các quy định cũ trái với nội dung mới.",
+    "luu_y_pmu": [
+      "Rà soát danh mục hồ sơ mời thầu đang phát hành để cập nhật các quy định mới về đấu thầu và chi phí.",
+      "Kiểm tra các dự án đang trong giai đoạn thiết kế để áp dụng kịp thời các tiêu chuẩn kỹ thuật mới ban hành.",
+      "Cập nhật quy trình nghiệm thu và an toàn lao động theo các TCVN mới được công bố."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-3.1-flash-lite-preview"
 }
