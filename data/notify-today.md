@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-16 17:55 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-16 18:17 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **224** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **238** | Tạo mới: **0** | Nâng cấp toàn văn: **223** (2644 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **232** (mới so với khung trước: **8**)
+- Tổng văn bản khung cập nhật: **246** | Tạo mới: **8** | Nâng cấp toàn văn: **223** (2684 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).
 > **Lưu ý PMU:** - Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.

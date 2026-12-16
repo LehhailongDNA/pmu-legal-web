@@ -569,6 +569,24 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "84_2025_qh15",
+              "docCode": "84/2025/QH15",
+              "title": "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng, Luật Đầu tư công, Luật Đấu thầu và Luật Đầu tư theo phương thức đối tác công tư",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "45_2024_qh15",
+              "docCode": "15/2024/QH15",
+              "title": "Luật Di sản văn hóa",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1449,6 +1467,24 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "111_2024_nd_cp",
+              "docCode": "111/2024/NĐ-CP",
+              "title": "Nghị định quy định về một số cơ chế, chính sách đặc thù phát triển tỉnh Nghệ An",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "117_2007_nd_cp",
+              "docCode": "117/2007/NĐ-CP",
+              "title": "Nghị định về sản xuất, cung cấp và tiêu thụ nước sạch",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1958,6 +1994,15 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "tt_41_2024_tt_btc",
+              "docCode": "41/2024/TT-BTC",
+              "title": "Thông tư quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định dự án đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3677,6 +3722,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_8729",
+              "docCode": "TCVN 8729:2012",
+              "title": "Sơn tường dạng nhũ tương - Phương pháp xác định độ bền rửa trôi",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4906,6 +4960,15 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_13926",
+              "docCode": "TCVN 13926:2024",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế hệ thống quan trắc công trình",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5080,6 +5143,15 @@
               "id": "tcvn_5738",
               "docCode": "TCVN 5738:1993",
               "title": "Phòng cháy chữa cháy - Hệ thống báo cháy tự động - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3890",
+              "docCode": "TCVN 3890:2023",
+              "title": "Phòng cháy chữa cháy - Phương tiện phòng cháy, chữa cháy cho nhà và công trình - Trang bị, bố trí, kiểm tra, bảo dưỡng",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
