@@ -2752,6 +2752,33 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_24_2016_byt",
+              "docCode": "QCVN 24:2016/BYT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về tiếng ồn - Mức tiếp xúc cho phép tiếng ồn tại nơi làm việc",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_7_2012_bl",
+              "docCode": "QCVN 07:2012/BLĐTBXH",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thiết bị nâng",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_06_2009_btnmt",
+              "docCode": "QCVN 06:2009/BTNMT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về một số chất độc hại trong không khí xung quanh",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4091,6 +4118,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_16_2013_bl",
+              "docCode": "QCVN 16:2013/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3121_2003",
+              "docCode": "TCVN 3121:2003",
+              "title": "Vữa xây dựng - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4773,6 +4818,24 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_01_2012_bqp",
+              "docCode": "QCVN 01:2012/BQP",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn trong thi công, nghiệm thu các công trình quốc phòng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4452",
+              "docCode": "TCVN 4452:1987",
+              "title": "Kết cấu bê tông và bê tông cốt thép lắp ghép - Quy phạm thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5397,6 +5460,24 @@
               "id": "tcvn_7495",
               "docCode": "TCVN 7495:2005",
               "title": "Đường ống dẫn chính khí đốt và dầu mỏ - Hệ thống đường ống vận chuyển",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6780_3_2009",
+              "docCode": "TCVN 6780-3:2009",
+              "title": "Máy biến đổi điện bán dẫn - An toàn - Phần 3: Máy biến áp và bộ nguồn kết hợp với máy biến đổi điện",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_01_2008_bl",
+              "docCode": "QCVN 01:2008/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
