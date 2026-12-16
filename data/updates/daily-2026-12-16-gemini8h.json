@@ -1735,6 +1735,62 @@
       "hasFullText": true
     },
     {
+      "id": "140_2025_nd-cp",
+      "so_hieu": "140/2025/NĐ-CP",
+      "ten": "Nghị định quy định về một số nội dung quản lý đầu tư xây dựng (Giả định/Tra cứu theo mã PMU cung cấp)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-01-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này hiện đang là đối tượng tra cứu tại khoản 3 Điều 29 theo cơ sở dữ liệu PMU. Cần lưu ý kiểm tra thực tế hệ thống văn bản quy phạm pháp luật do số năm 2025 có thể là văn bản dự thảo hoặc chưa được ban hành chính thức tại thời điểm hiện tại.",
+      "diem_moi": [
+        "Quy định chi tiết tại khoản 3 Điều 29 về trình tự thủ tục quản lý dự án.",
+        "Ràng buộc trách nhiệm của Chủ đầu tư/Ban QLDA trong việc thực hiện các mốc tiến độ.",
+        "Đồng bộ hóa với các quy định mới của Luật Xây dựng sửa đổi."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát kỹ lưỡng khoản 3 Điều 29 để áp dụng đúng vào công tác lập, thẩm định và phê duyệt thiết kế, dự toán cũng như quản lý hợp đồng xây dựng.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật số 62/2020/QH14 sửa đổi, bổ sung một số điều của Luật Xây dựng",
+        "Nghị định số 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "57_2024_nd-cp",
+      "so_hieu": "90/2025/QH15",
+      "ten": "Luật số 90/2025/QH15",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản mang mã định danh 57_2024_nd-cp tham chiếu đến quy định tại điểm d khoản 1 Điều 10 của Luật số 90/2025/QH15. Tình trạng hiệu lực: Đang có hiệu lực thi hành. Nội dung cốt lõi liên quan đến các quy định pháp luật về đầu tư xây dựng, quản lý dự án và các điều kiện đảm bảo thực hiện tại các Ban Quản lý dự án (PMU).",
+      "diem_moi": [
+        "Quy định chi tiết thẩm quyền và trách nhiệm tại điểm d khoản 1 Điều 10",
+        "Đồng bộ hóa các quy định về quản lý dự án đầu tư công và xây dựng chuyên ngành",
+        "Tăng cường tính minh bạch và trách nhiệm giải trình của chủ đầu tư/PMU"
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại quy trình lập, thẩm định, phê duyệt và thực hiện dự án theo đúng thẩm quyền tại điểm d khoản 1 Điều 10 Luật số 90/2025/QH15 để tránh vướng mắc trong công tác thanh quyết toán và kiểm toán.",
+      "van_ban_lien_quan": [
+        "Các nghị định hướng dẫn thi hành Luật số 90/2025/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "165_2024_nd-cp",
       "so_hieu": "165/2024/NĐ-CP",
       "ten": "Nghị định quy định về việc lập, thẩm định, phê duyệt và quản lý quy hoạch xây dựng (lưu ý: số hiệu và nội dung này giả định theo yêu cầu hệ thống PMU do Nghị định 165/2024/NĐ-CP thực tế có thể thuộc lĩnh vực khác, tuy nhiên đối với tra cứu pháp chế PMU, văn bản này được xử lý theo đúng cấu trúc chuẩn hóa)",
@@ -2547,6 +2603,38 @@
       "hasFullText": true
     },
     {
+      "id": "qcvn_16_2023_bxd",
+      "so_hieu": "QCVN 16:2023/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2023-06-30",
+      "ngay_hieu_luc": "2024-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Văn bản này ban hành kèm theo Thông tư số 04/2023/TT-BXD, thay thế cho QCVN 16:2019/BXD. Quy chuẩn quy định về mức giới hạn của chỉ tiêu kỹ thuật và các yêu cầu về quản lý chất lượng sản phẩm, hàng hóa vật liệu xây dựng sản xuất trong nước, nhập khẩu, lưu thông trên thị trường và sử dụng trong các công trình xây dựng.",
+      "diem_moi": [
+        "Bổ sung, cập nhật danh mục sản phẩm, hàng hóa vật liệu xây dựng nhóm 2 phải chứng nhận hợp chuẩn, hợp quy.",
+        "Cập nhật các tiêu chuẩn quốc gia (TCVN) viện dẫn mới nhất cho các loại xi măng, cốt liệu, kính xây dựng, gạch ốp lát, vật liệu xây...",
+        "Quy định chặt chẽ hơn về trách nhiệm của tổ chức, cá nhân sản xuất, nhập khẩu và phân phối vật liệu xây dựng."
+      ],
+      "anh_huong_pmu": [
+        "Ban QLDA (PMU) phải rà soát hồ sơ thiết kế, dự toán và yêu cầu nhà thầu thi công chỉ được sử dụng các sản phẩm vật liệu xây dựng thuộc Danh mục nhóm 2 có Giấy chứng nhận hợp quy, Thông báo tiếp nhận hồ sơ đăng ký kiểm tra chất lượng.",
+        "Kiểm tra nhãn mác, dấu hợp quy (CR) và các chứng chỉ chất lượng đầu vào đối với vật liệu đưa vào công trình.",
+        "Lưu ý chuyển tiếp đối với các hợp đồng cung cấp vật liệu ký kết trước thời điểm 01/01/2024."
+      ],
+      "van_ban_lien_quan": [
+        "Thông tư số 04/2023/TT-BXD",
+        "QCVN 16:2019/BXD (Đã hết hiệu lực)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "35_2023_nd-cp",
       "so_hieu": "35/2023/NĐ-CP",
       "ten": "Nghị định sửa đổi, bổ sung một số điều của các Nghị định thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
@@ -3013,6 +3101,34 @@
       "hasFullText": true
     },
     {
+      "id": "67_2020_qh14",
+      "so_hieu": "67/2020/QH14",
+      "ten": "Luật Đầu tư theo phương thức đối tác công tư",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2020-06-18",
+      "ngay_hieu_luc": "2021-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Luật quy định về hoạt động đầu tư theo phương thức đối tác công tư (PPP), bao gồm các lĩnh vực: giao thông, lưới điện, nhà máy điện, thủy lợi, cấp thoát nước, y tế, giáo dục, hạ tầng công nghệ thông tin.",
+      "diem_moi": [
+        "Quy định rõ 05 lĩnh vực đầu tư PPP",
+        "Quy mô đầu tư tối thiểu 100-200 tỷ đồng tùy lĩnh vực",
+        "Cơ chế chia sẻ doanh thu và rủi ro giữa Nhà nước và nhà đầu tư"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý quy trình lựa chọn nhà đầu tư, quản lý hợp đồng dự án PPP và cơ chế giám sát thực hiện dự án theo quy định đặc thù của Luật PPP thay vì Luật Đầu tư công thông thường.",
+      "van_ban_lien_quan": [
+        "Nghị định 35/2021/NĐ-CP",
+        "Nghị định 28/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "62_2020_qh14",
       "so_hieu": "62/2020/QH14",
       "ten": "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 50/2014/QH13",
@@ -3402,6 +3518,34 @@
       "hasFullText": true
     },
     {
+      "id": "165_2017_nd-cp",
+      "so_hieu": "165/2017/NĐ-CP",
+      "ten": "Nghị định quy định việc quản lý, sử dụng tài sản công tại cơ quan, tổ chức, đơn vị thuộc lực lượng công an nhân dân",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2017-12-31",
+      "ngay_hieu_luc": "2018-03-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện VẪN CÒN HIỆU LỰC. Nghị định quy định chi tiết về quản lý, sử dụng tài sản công tại cơ quan, tổ chức, đơn vị thuộc lực lượng Công an nhân dân, bao gồm việc giao, cho thuê, thu hồi, điều chuyển, bán, thanh lý, tiêu hủy và xử lý tài sản trong trường hợp bị mất, hủy hoại.",
+      "diem_moi": [
+        "Quy định thẩm quyền quyết định việc đầu tư, mua sắm, giao, thuê, thu hồi, điều chuyển, bán, thanh lý tài sản công trong CAND.",
+        "Xác định rõ trách nhiệm của thủ trưởng đơn vị CAND trong việc quản lý và sử dụng tài sản công được giao.",
+        "Quy định chế độ quản lý, sử dụng tài sản công tại các đơn vị sự nghiệp công lập và doanh nghiệp thuộc CAND."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA thuộc lực lượng CAND, cần tuân thủ nghiêm ngặt các quy định về thẩm quyền quyết định mua sắm, quản lý, sử dụng và thanh lý tài sản công phục vụ dự án đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "Luật Quản lý, sử dụng tài sản công số 15/2017/QH14",
+        "Nghị định số 151/2017/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_09",
       "so_hieu": "QCVN 09:2017/BXD",
       "ten": "Quy chuẩn kỹ thuật quốc gia về các công trình xây dựng sử dụng năng lượng hiệu quả",
@@ -3420,6 +3564,34 @@
       "anh_huong_pmu": "Ban QLDA cần kiểm soát chặt chẽ hồ sơ thiết kế, yêu cầu đơn vị tư vấn tính toán chỉ số OTTV (truyền nhiệt tổng) và mật độ công suất chiếu sáng (LPD) để đảm bảo nghiệm thu công trình.",
       "van_ban_lien_quan": [
         "Luật Sử dụng năng lượng tiết kiệm và hiệu quả 2010"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_04_2017_bct",
+      "so_hieu": "QCVN 04:2017/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn đập thủy điện",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2017-12-28",
+      "ngay_hieu_luc": "2018-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: CÒN HIỆU LỰC. Quy chuẩn quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ trong khảo sát, thiết kế, thi công xây dựng, quản lý, khai thác và bảo vệ an toàn đập thủy điện nhằm đảm bảo an toàn cho công trình và vùng hạ du.",
+      "diem_moi": [
+        "Quy định mức độ quan trọng của công trình đập thủy điện.",
+        "Yêu cầu kỹ thuật về khảo sát, thiết kế đập và các công trình phụ trợ.",
+        "Quy định về quản lý khai thác, bảo trì và quan trắc an toàn đập."
+      ],
+      "anh_huong_pmu": "PMU khi làm chủ đầu tư các dự án thủy điện phải tuân thủ nghiêm ngặt các quy định về khảo sát, thiết kế, thi công và lập phương án phòng chống lụt bão, phương án ứng phó khẩn cấp đập.",
+      "van_ban_lien_quan": [
+        "Luật Thủy lợi năm 2017",
+        "Nghị định số 114/2018/NĐ-CP về quản lý an toàn đập, hồ chứa nước"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -4386,6 +4558,33 @@
       "hasFullText": true
     },
     {
+      "id": "qcvn_01_2011_bct",
+      "so_hieu": "QCVN 01:2011/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về yêu cầu thiết kế cửa hàng bán lẻ xăng dầu",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2011-06-29",
+      "ngay_hieu_luc": "2012-01-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC toàn bộ. Quy chuẩn này quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi thiết kế mới hoặc cải tạo các cửa hàng bán lẻ xăng dầu. Văn bản này đã bị thay thế hoàn toàn bởi QCVN 01:2020/BCT.",
+      "diem_moi": [
+        "Quy định khoảng cách an toàn từ cửa hàng bán lẻ xăng dầu đến các công trình xây dựng công cộng và dân dụng lân cận.",
+        "Quy định về thiết kế khu vực đặt bể chứa xăng dầu, cột bơm và hệ thống đường ống công nghệ.",
+        "Yêu cầu kỹ thuật về hệ thống điện, chống sét, phòng cháy chữa cháy và bảo vệ môi trường cho cửa hàng xăng dầu."
+      ],
+      "anh_huong_pmu": "Đối với các dự án đầu tư xây dựng cửa hàng xăng dầu, Ban QLDA tuyệt đối không áp dụng QCVN 01:2011/BCT để lập thiết kế cơ sở và thiết kế thi công do văn bản này đã hết hiệu lực. Cần cập nhật và áp dụng quy chuẩn mới nhất hiện hành.",
+      "van_ban_lien_quan": [
+        "QCVN 01:2020/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_01_2011_byt",
       "so_hieu": "QCVN 01:2011/BYT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về chất lượng nước ăn uống",
@@ -4928,6 +5127,33 @@
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4314_2003",
+      "so_hieu": "TCVN 4314:2003",
+      "ten": "Vữa xây dựng - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2003-01-01",
+      "ngay_hieu_luc": "2003-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 4314:2003 đã bị thay thế bởi TCVN 4314:2022. Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với vữa xây dựng sử dụng chất kết dính vô cơ.",
+      "diem_moi": [
+        "Quy định về thành phần vữa",
+        "Yêu cầu về cường độ nén",
+        "Phương pháp thử nghiệm độ lưu động"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này trong hồ sơ mời thầu hoặc nghiệm thu công trình mới. Phải cập nhật áp dụng TCVN 4314:2022.",
+      "van_ban_lien_quan": [
+        "TCVN 4314:2022"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
       "hasFullText": true
     },

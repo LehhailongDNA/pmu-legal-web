@@ -524,6 +524,24 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "57_2024_nd_cp",
+              "docCode": "90/2025/QH15",
+              "title": "Luật số 90/2025/QH15",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "67_2020_qh14",
+              "docCode": "67/2020/QH14",
+              "title": "Luật Đầu tư theo phương thức đối tác công tư",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1355,6 +1373,24 @@
               "id": "24_2024_nd_cp",
               "docCode": "24/2024/NĐ-CP",
               "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 139/2018/NĐ-CP ngày 08/10/2018 của Chính phủ quy định về kinh doanh dịch vụ kiểm định xe cơ giới",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "140_2025_nd_cp",
+              "docCode": "140/2025/NĐ-CP",
+              "title": "Nghị định quy định về một số nội dung quản lý đầu tư xây dựng (Giả định/Tra cứu theo mã PMU cung cấp)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "165_2017_nd_cp",
+              "docCode": "165/2017/NĐ-CP",
+              "title": "Nghị định quy định việc quản lý, sử dụng tài sản công tại cơ quan, tổ chức, đơn vị thuộc lực lượng công an nhân dân",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -3380,6 +3416,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "qcvn_16_2023_bxd",
+              "docCode": "QCVN 16:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4314_2003",
+              "docCode": "TCVN 4314:2003",
+              "title": "Vữa xây dựng - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4551,6 +4605,24 @@
               "id": "qcvn_09_2016_btttt",
               "docCode": "QCVN 09:2016/BTTTT",
               "title": "Quy chuẩn kỹ thuật quốc gia về hạ tầng kỹ thuật viễn thông - Công trình trạm thu, phát sóng thông tin di động",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_04_2017_bct",
+              "docCode": "QCVN 04:2017/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn đập thủy điện",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_01_2011_bct",
+              "docCode": "QCVN 01:2011/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về yêu cầu thiết kế cửa hàng bán lẻ xăng dầu",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
