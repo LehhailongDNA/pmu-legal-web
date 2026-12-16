@@ -515,6 +515,15 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "15_2017_qh14",
+              "docCode": "15/2017/QH14",
+              "title": "Luật Quản lý, sử dụng tài sản công năm 2017",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1323,6 +1332,33 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "17_2025_nd_cp",
+              "docCode": "17/2025/NĐ-CP",
+              "title": "Nghị định quy định về quản lý dự án đầu tư xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "02_2025_nd_cp",
+              "docCode": "02/2025/NĐ-CP",
+              "title": "Nghị định quy định về quản lý dự án đầu tư xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "24_2024_nd_cp",
+              "docCode": "24/2024/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 139/2018/NĐ-CP ngày 08/10/2018 của Chính phủ quy định về kinh doanh dịch vụ kiểm định xe cơ giới",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2235,6 +2271,42 @@
               "id": "qcvn_14_2008_btnmt",
               "docCode": "QCVN 14:2008/BTNMT",
               "title": "Quy chuẩn kỹ thuật quốc gia về nước thải sinh hoạt",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_05_2023_btnmt",
+              "docCode": "QCVN 05:2023/BTNMT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về chất lượng không khí",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_01_1_2018_byt",
+              "docCode": "QCVN 01-1:2018/BYT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về chất lượng nước sạch sử dụng cho mục đích sinh hoạt",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_40_2011_btnmt",
+              "docCode": "QCVN 40:2011/BTNMT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về nước thải công nghiệp",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_29_2010_btnmt",
+              "docCode": "QCVN 29:2010/BTNMT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về nước thải của kho chứa và trạm cấp phát xăng dầu",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
@@ -3824,6 +3896,15 @@
               "id": "tcvn_12884_2",
               "docCode": "TCVN 12884-2:2020",
               "title": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu hệ thống tưới tiết kiệm nước cho cây trồng - Phần 2: Hệ thống tưới nhỏ giọt",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_08_2010_btttt",
+              "docCode": "QCVN 08:2010/BTTTT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về chất lượng dịch vụ truy nhập Internet băng rộng cố định trên mạng viễn thông di động mặt đất",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
