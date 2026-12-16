@@ -1859,6 +1859,15 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "06_2024_tt_bkhdt",
+              "docCode": "06/2024/TT-BKHĐT",
+              "title": "Thông tư hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         },
@@ -3362,6 +3371,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_13967_2024",
+              "docCode": "TCVN 13967:2024",
+              "title": "Tiêu chuẩn quốc gia về Cốt liệu cho bê tông và vữa - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         },
@@ -3972,6 +3990,15 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_qtd_7_2009_bct",
+              "docCode": "QCVN QTĐ-7: 2009/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về kỹ thuật điện - Tập 7: Thi công các công trình điện",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 4
             }
           ]
         },
@@ -4688,6 +4715,15 @@
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "50_2024_nd_cp",
+              "docCode": "50/2024/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-16 11:14 VN",
-  "total": 197,
+  "updated_vn": "2026-12-16 11:39 VN (Gemini V5 Fulltext Auto)",
+  "total": 199,
   "by_linh_vuc": {
     "xay-dung": [
       "N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -145,6 +145,7 @@
       "QCVN 07:2009/BTNMT — Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại",
       "QCVN 25:2009/BTNMT — Quy chuẩn kỹ thuật quốc gia về nước thải của cơ sở sản xuất thủ công nghiệp",
       "TCVN 4255:2008 — Tài liệu thiết kế - Thuật ngữ và định nghĩa",
+      "QCVN QTĐ-7: 2009/BCT — Quy chuẩn kỹ thuật quốc gia về kỹ thuật điện - Tập 7: Thi công các công trình điện",
       "QCVN 14:2008/BTNMT — Quy chuẩn kỹ thuật quốc gia về nước thải sinh hoạt",
       "TCVN 1651-1:2008 — Thép cốt bê tông - Phần 1: Thép thanh tròn trơn",
       "18/2008/QH12 — Luật Năng lượng nguyên tử",
@@ -165,7 +166,8 @@
       "89/2026/VBHN-TT-BXD — Văn bản hợp nhất Thông tư 36/2026/TT-BXD hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (hướng dẫn NĐ 206/2026/NĐ-CP & Luật XD 135/2025/QH15)"
     ],
     "vat-lieu": [
-      "419/2026/NĐ-CP — Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản"
+      "419/2026/NĐ-CP — Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản",
+      "TCVN 13967:2024 — Tiêu chuẩn quốc gia về Cốt liệu cho bê tông và vữa - Phương pháp thử"
     ],
     "dat-dai": [
       "47/2026/QH16 — Luật Đất đai 2026 (13 chương, 112 điều, thông qua 21/11/2026)",
@@ -205,11 +207,11 @@
       "74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu (hợp nhất Luật Đấu thầu số 22/2023/QH15 và các luật sửa đổi, bổ sung đến năm 2026)",
       "Nghị định 115/2024/NĐ-CP — Quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu thực hiện dự án đầu tư có sử dụng đất",
       "55/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu trong một số lĩnh vực đặc thù",
-      "Thông tư 06/2024/TT-BKHĐT — Hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia"
+      "Thông tư 06/2024/TT-BKHĐT — Hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
+      "06/2024/TT-BKHĐT — Thông tư hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia"
     ],
     "pccc": [
       "50/2024/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
-      "TCVN 13967:2024 — Phòng cháy chữa cháy - Hệ thống chữa cháy bằng bột - Yêu cầu thiết kế, lắp đặt, kiểm tra và bảo dưỡng",
       "2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia (15 TCVN lĩnh vực giống cây lâm nghiệp và công trình phòng cháy, chữa cháy rừng)"
     ],
     "tai-nguyen-moi-truong": [
@@ -2490,23 +2492,23 @@
       "so_hieu": "50/2024/NĐ-CP",
       "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
       "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
+      "categoryId": "tcvn-pccc",
       "ngay_ban_hanh": "2024-05-10",
       "ngay_hieu_luc": "2024-05-15",
       "co_quan": "Chính phủ",
       "linh_vuc": "pccc",
-      "tom_tat": "Nghị định tập trung vào việc phân cấp mạnh mẽ thẩm quyền thẩm duyệt thiết kế và nghiệm thu PCCC cho Công an cấp tỉnh và cấp huyện. Đồng thời đơn giản hóa các thủ tục hành chính và điều chỉnh danh mục các dự án thuộc diện phải thẩm duyệt.",
+      "tom_tat": "Nghị định thực hiện phân cấp mạnh mẽ thẩm quyền thẩm duyệt thiết kế PCCC cho Công an cấp tỉnh và huyện, đồng thời cắt giảm nhiều thủ tục hành chính cho doanh nghiệp.",
       "diem_moi": [
-        "Phân cấp thẩm quyền thẩm duyệt thiết kế PCCC cho địa phương.",
-        "Cắt giảm nhiều loại giấy tờ trong hồ sơ nghiệm thu PCCC.",
-        "Bổ sung quy định về cải tạo, thay đổi tính chất sử dụng công trình."
+        "Thay đổi danh mục dự án, công trình thuộc diện phải thẩm duyệt thiết kế về PCCC.",
+        "Bãi bỏ quy định về văn bằng, chứng chỉ bồi dưỡng kiến thức về PCCC đối với một số đối tượng.",
+        "Quy định rõ các trường hợp cải tạo công trình đến mức nào thì phải thẩm duyệt lại thiết kế PCCC."
       ],
-      "anh_huong_pmu": "PMU cần chủ động liên hệ với cơ quan Công an địa phương để thực hiện thẩm duyệt thay vì gửi Cục Cảnh sát PCCC như trước đối với một số loại công trình nhóm B, C.",
+      "anh_huong_pmu": "PMU cần rà soát lại danh mục dự án đang quản lý để xác định lại cơ quan có thẩm quyền thẩm duyệt thiết kế PCCC, tránh gửi hồ sơ sai cấp gây chậm trễ.",
       "van_ban_lien_quan": [
         "136/2020/NĐ-CP",
-        "83/2017/NĐ-CP"
+        "Luật Phòng cháy và chữa cháy"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210156",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210185",
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-api-auto",
@@ -2566,6 +2568,58 @@
       "hasFullText": false
     },
     {
+      "so_hieu": "06/2024/TT-BKHĐT",
+      "ten": "Thông tư hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
+      "loai": "Thông tư",
+      "categoryId": "phap-ly",
+      "ngay_ban_hanh": "2024-04-26",
+      "ngay_hieu_luc": "2024-04-26",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "dau-thau",
+      "tom_tat": "Hướng dẫn chi tiết việc lập hồ sơ mời thầu qua mạng (E-HSMT) cho các gói thầu xây lắp, mua sắm hàng hóa, dịch vụ tư vấn theo quy định của Luật Đấu thầu 2023.",
+      "diem_moi": [
+        "Cập nhật toàn bộ hệ thống biểu mẫu E-HSMT phù hợp với Luật Đấu thầu số 22/2023/QH15.",
+        "Quy định rõ cách thức đánh giá uy tín nhà thầu thông qua lịch sử thực hiện hợp đồng trên hệ thống.",
+        "Bổ sung các tiêu chí về ưu đãi đối với hàng hóa nội địa và các tiêu chí môi trường."
+      ],
+      "anh_huong_pmu": "Bắt buộc áp dụng mẫu E-HSMT mới cho tất cả các gói thầu đăng tải từ ngày Thông tư có hiệu lực. Cán bộ đấu thầu cần cập nhật tính năng mới trên Hệ thống mạng đấu thầu quốc gia.",
+      "van_ban_lien_quan": [
+        "22/2023/QH15",
+        "24/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://muasamcong.mpi.gov.vn/",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "TCVN 13967:2024",
+      "ten": "Tiêu chuẩn quốc gia về Cốt liệu cho bê tông và vữa - Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2024-03-25",
+      "ngay_hieu_luc": "2024-03-25",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "vat-lieu",
+      "tom_tat": "Quy định các phương pháp thử nghiệm xác định tính chất cơ lý của cốt liệu dùng cho bê tông và vữa xây dựng.",
+      "diem_moi": [
+        "Cập nhật các phương pháp thử mới phù hợp với tiêu chuẩn quốc tế ISO.",
+        "Quy định chi tiết hơn về cách lấy mẫu và xử lý mẫu thử tại hiện trường và phòng thí nghiệm."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu các đơn vị tư vấn giám sát và nhà thầu cập nhật phương pháp thử này trong kế hoạch thí nghiệm kiểm định chất lượng vật liệu đầu vào.",
+      "van_ban_lien_quan": [
+        "TCVN 7572:2006"
+      ],
+      "link_tham_khao": "https://moc.gov.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
       "id": "24_2024_nd-cp",
       "so_hieu": "24/2024/NĐ-CP",
       "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 139/2018/NĐ-CP ngày 08/10/2018 của Chính phủ quy định về kinh doanh dịch vụ kiểm định xe cơ giới",
@@ -2620,31 +2674,6 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
       "articleCount": 5,
       "hasFullText": true
-    },
-    {
-      "so_hieu": "TCVN 13967:2024",
-      "ten": "Phòng cháy chữa cháy - Hệ thống chữa cháy bằng bột - Yêu cầu thiết kế, lắp đặt, kiểm tra và bảo dưỡng",
-      "loai": "TCVN",
-      "categoryId": "tcvn-pccc",
-      "ngay_ban_hanh": "2024-01-15",
-      "ngay_hieu_luc": "2024-01-15",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "pccc",
-      "tom_tat": "Tiêu chuẩn quốc gia quy định các yêu cầu kỹ thuật đối với hệ thống chữa cháy bằng bột khô cố định.",
-      "diem_moi": [
-        "Cập nhật các yêu cầu về nồng độ bột chữa cháy tối thiểu.",
-        "Quy định chi tiết về quy trình thử nghiệm nghiệm thu hệ thống."
-      ],
-      "anh_huong_pmu": "Cần yêu cầu đơn vị tư vấn thiết kế cập nhật tiêu chuẩn này vào hồ sơ thiết kế bản vẽ thi công các hạng mục PCCC.",
-      "van_ban_lien_quan": [
-        "QCVN 06:2022/BXD"
-      ],
-      "link_tham_khao": "https://tieuchuan.vsqi.gov.vn",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-15",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
     },
     {
       "id": "175_2024_nd-cp",
@@ -5234,6 +5263,33 @@
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "so_hieu": "QCVN QTĐ-7: 2009/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về kỹ thuật điện - Tập 7: Thi công các công trình điện",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2008-12-30",
+      "ngay_hieu_luc": "2009-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Quy định các yêu cầu kỹ thuật bắt buộc áp dụng trong công tác thi công, xây lắp các công trình điện (thiết bị điện, hệ thống phân phối, trạm biến áp, chiếu sáng, nối đất, đặt dây dẫn, cáp ngầm, đường dây tải điện trên không đến 500 kV).",
+      "diem_moi": [
+        "Thay thế TCN-1-84, QPNL-01-90 và TCN-26-87.",
+        "Đẩy mạnh công nghiệp hóa công tác xây lắp, sử dụng tối đa cấu kiện lắp sẵn.",
+        "Quy định chi tiết điều kiện lắp đặt cho các thiết bị hiện đại như GIS, cáp ngầm điện áp cao, trạm biến áp đến 220 kV và ĐDK đến 500 kV."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công, tư vấn thiết kế phải tuân thủ nghiêm ngặt các quy định về chuẩn bị thi công, nghiệm thu cấu kiện, biện pháp thi công cơ giới hóa và an toàn điện.",
+      "van_ban_lien_quan": [
+        "QCVN QTĐ-5: 2008/BCT",
+        "QCVN QTĐ-6: 2008/BCT"
+      ],
+      "link_tham_khao": "",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:daily-2026-12-16-pdf-qcvn-qtd-7-2009-bct.json",
+      "articleCount": 4,
       "hasFullText": true
     },
     {
