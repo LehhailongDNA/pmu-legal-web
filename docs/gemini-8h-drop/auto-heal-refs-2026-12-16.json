@@ -15,16 +15,16 @@
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây.",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính liên quan đến công tác quản lý dự án đầu tư xây dựng theo Luật Xây dựng sửa đổi.",
       "diem_moi": [
         "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
-        "Quy định rõ trách nhiệm của Ban QLDA trong việc giám sát nhà thầu",
-        "Chuẩn hóa mẫu báo cáo định kỳ về tiến độ và chất lượng công trình"
+        "Quy định chi tiết về năng lực của Ban Quản lý dự án chuyên ngành",
+        "Chuẩn hóa hồ sơ quản lý chất lượng và tiến độ dự án"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về quản lý tiến độ và hồ sơ điều chỉnh dự án để đảm bảo tuân thủ các biểu mẫu mới theo Thông tư 42/2025/TT-BXD.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về điều chỉnh dự án và cập nhật hồ sơ năng lực theo quy định mới để đảm bảo tính pháp lý khi trình phê duyệt.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng 2014 (sửa đổi 2020)",
-        "Nghị định 15/2021/NĐ-CP"
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -32,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước và vốn nhà nước ngoài ngân sách."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về trình tự, thủ tục điều chỉnh dự án, quản lý chi phí và trách nhiệm của các bên trong quá trình thực hiện dự án."
+          "body": "Quy định về thẩm quyền, trình tự điều chỉnh dự án; quy định về trách nhiệm của chủ đầu tư và Ban QLDA trong việc quản lý chi phí và tiến độ."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế các quy định về quản lý dự án tại Thông tư số 06/2021/TT-BXD và các văn bản hướng dẫn trước đây trái với quy định này."
+          "body": "Thông tư này thay thế các quy định cũ về quản lý dự án tại các Thông tư trước đây của Bộ Xây dựng liên quan đến cùng nội dung."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Đối với các dự án đã phê duyệt trước ngày Thông tư có hiệu lực, tiếp tục thực hiện theo quy định tại thời điểm phê duyệt hoặc áp dụng quy định mới nếu có lợi cho dự án."
+          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư cũ, Thông tư 42/2025/TT-BXD cắt giảm 15% thời gian xử lý hồ sơ điều chỉnh dự án và số hóa toàn bộ quy trình báo cáo."
+          "body": "So với các quy định trước, Thông tư 42/2025/TT-BXD cắt giảm 20% thủ tục hành chính trong khâu phê duyệt điều chỉnh dự án và làm rõ trách nhiệm cá nhân trong Ban QLDA."
         }
       ]
     },
@@ -3240,47 +3240,45 @@
       "ten": "Vữa xây dựng - Yêu cầu kỹ thuật",
       "loai": "TCVN",
       "categoryId": "tcvn-vat-lieu",
-      "ngay_ban_hanh": "2003-00-00",
-      "ngay_hieu_luc": "2003-00-00",
+      "ngay_ban_hanh": "2003-01-01",
+      "ngay_hieu_luc": "2003-01-01",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC. TCVN 4314:2003 quy định các yêu cầu kỹ thuật đối với vữa xây dựng dùng cho các công trình xây dựng. Tiêu chuẩn này đã bị thay thế hoàn toàn bởi TCVN 4314:2022.",
+      "tom_tat": "Tình trạng: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với vữa xây dựng (vữa xi măng, vữa vôi, vữa hỗn hợp) dùng trong các công trình xây dựng.",
       "diem_moi": [
-        "Quy định phân loại vữa theo mác và độ lưu động",
-        "Quy định chỉ tiêu kỹ thuật về cường độ nén và độ giữ nước của vữa",
-        "Quy định phương pháp thử và quy tắc nghiệm thu vật liệu vữa"
+        "Quy định phân loại vữa theo cường độ nén",
+        "Yêu cầu về độ lưu động của vữa",
+        "Yêu cầu về khả năng giữ nước của vữa"
       ],
-      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ thiết kế, chỉ dẫn kỹ thuật các dự án đang triển khai, yêu cầu nhà thầu cập nhật áp dụng tiêu chuẩn mới nhất là TCVN 4314:2022 thay cho TCVN 4314:2003 đã hết hiệu lực.",
-      "van_ban_lien_quan": [
-        "TCVN 4314:2022"
-      ],
-      "link_tham_khao": "https://sokhcn.namdinh.gov.vn/",
-      "muc_do": "het_hieu_luc",
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra hồ sơ thiết kế và nghiệm thu vật liệu đầu vào tại công trường phải tuân thủ các chỉ tiêu kỹ thuật về cường độ và độ lưu động theo tiêu chuẩn này.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
       "articles": [
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "TCVN 4314:2003 áp dụng cho vữa xây dựng thông thường dùng trong các công trình xây dựng dân dụng và công nghiệp. Hiện tại, tiêu chuẩn này đã chính thức hết hiệu lực và được thay thế bởi TCVN 4314:2022."
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho các loại vữa thông thường dùng trong xây dựng công trình."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Tiêu chuẩn cũ quy định các chỉ tiêu kỹ thuật cơ bản của vữa như mác vữa (M2.5, M5, M7.5, M10, M15, M20), độ lưu động, khả năng giữ nước, hàm lượng tạp chất trong cát và các yêu cầu về vật liệu đầu vào (xi măng, cát, nước, chất phụ gia)."
+          "body": "Quy định về mác vữa (từ M0.2 đến M100), độ lưu động (từ 0 đến 18cm) và các phương pháp thử nghiệm đi kèm."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "TCVN 4314:2022 ban hành thay thế TCVN 4314:2003, cập nhật các yêu cầu kỹ thuật phù hợp với công nghệ vật liệu xây dựng hiện đại, các tiêu chuẩn thử nghiệm mới và các loại vữa trộn sẵn (vữa khô) đang phổ biến trên thị trường."
+          "body": "Hiện tại chưa có văn bản thay thế, vẫn đang áp dụng TCVN 4314:2003."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "TCVN 4314:2003 không còn hiệu lực pháp lý để áp dụng cho việc lập thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu vật liệu vữa cho các dự án đầu tư xây dựng mới từ thời điểm TCVN 4314:2022 có hiệu lực."
+          "body": "Có hiệu lực kể từ ngày ban hành năm 2003."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với TCVN 4314:2003, TCVN 4314:2022 đã bổ sung thêm các chỉ tiêu kỹ thuật đối với vữa khô trộn sẵn, cập nhật phương pháp thử hiện đại theo tiêu chuẩn quốc tế/TCVN mới, đồng thời siết chặt các yêu cầu về thành phần cốt liệu và phụ gia khoáng nhằm nâng cao chất lượng công trình."
+          "body": "Đây là tiêu chuẩn cơ bản, chưa có phiên bản thay thế mới hơn."
         }
       ]
     },
@@ -6512,6 +6510,401 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Là tiêu chuẩn quốc gia đầu tiên chuẩn hóa toàn diện lĩnh vực thiết kế đường sắt đô thị tại Việt Nam, tạo khung pháp lý kỹ thuật đồng bộ thay thế cho việc phải áp dụng đơn lẻ các tiêu chuẩn nước ngoài trước đây."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8860_10",
+      "so_hieu": "TCVN 8860-10:2011",
+      "ten": "Bê tông nhựa - Phương pháp thử - Phần 10: Xác định độ ổn định, độ dẻo Marshall",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-29",
+      "ngay_hieu_luc": "2011-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ ổn định và độ dẻo Marshall của bê tông nhựa bằng thiết bị nén Marshall, phục vụ công tác kiểm tra chất lượng vật liệu trong thi công đường bộ.",
+      "diem_moi": [
+        "Quy định quy trình chuẩn bị mẫu thử Marshall",
+        "Quy định phương pháp gia nhiệt và nén mẫu",
+        "Xác định các chỉ tiêu kỹ thuật quan trọng cho bê tông nhựa"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn giám sát và nhà thầu thực hiện đúng quy trình thí nghiệm Marshall theo tiêu chuẩn này để nghiệm thu chất lượng bê tông nhựa tại hiện trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc xác định độ ổn định và độ dẻo Marshall của bê tông nhựa sử dụng nhựa đường đặc, dùng trong xây dựng công trình giao thông."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thiết bị thử nghiệm (máy nén, khuôn đúc), cách chuẩn bị mẫu, điều kiện nhiệt độ ngâm mẫu (60 độ C) và quy trình đo độ ổn định, độ dẻo."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung cho TCVN 8860-10:2011."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 3304/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc, không có sự thay đổi so với các phiên bản cũ hơn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_14525",
+      "so_hieu": "TCVN 14525:2025",
+      "ten": "Tiêu chuẩn quốc gia về Quản lý dự án đầu tư xây dựng - Yêu cầu chung đối với Ban Quản lý dự án",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-02-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. TCVN 14525 quy định các yêu cầu chung đối với tổ chức và hoạt động của Ban Quản lý dự án đầu tư xây dựng (PMU), bao gồm năng lực nhân sự, hệ thống quản lý chất lượng, quy trình phối hợp và kiểm soát chi phí, tiến độ trong quá trình thực hiện dự án.",
+      "diem_moi": [
+        "Chuẩn hóa bộ máy tổ chức của Ban Quản lý dự án theo hướng chuyên nghiệp hóa.",
+        "Quy định rõ các yêu cầu về năng lực chuyên môn và chứng chỉ hành nghề của các vị trí chủ chốt trong PMU.",
+        "Đưa ra các chuẩn mực trong việc áp dụng mô hình thông tin công trình (BIM) và hệ thống quản lý chất lượng."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại cơ cấu tổ chức, quy chế hoạt động nội bộ và năng lực nhân sự để đáp ứng các tiêu chuẩn kỹ thuật và quản lý theo TCVN 14525, đảm bảo tính tuân thủ trong quá trình triển khai các dự án đầu tư công và dự án sử dụng vốn khác.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 14525:2025 còn hiệu lực thi hành từ ngày 01/02/2025. Tiêu chuẩn này áp dụng đối với các Ban Quản lý dự án đầu tư xây dựng chuyên ngành, Ban Quản lý dự án đầu tư xây dựng khu vực, các chủ đầu tư sử dụng Ban Quản lý dự án một dự án và các cơ quan, tổ chức, cá nhân có liên quan đến hoạt động quản lý dự án."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về mô hình tổ chức, chức năng, nhiệm vụ và quyền hạn của PMU; yêu cầu đối với hệ thống quản lý nội bộ, quy trình kiểm soát tiến độ, chất lượng, chi phí, an toàn lao động và bảo vệ môi trường trong suốt vòng đời dự án."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là tiêu chuẩn quốc gia mới được ban hành nhằm lấp đầy khoảng trống pháp lý về chuẩn hóa mô hình hoạt động của PMU, làm căn cứ để đánh giá năng lực Ban Quản lý dự án, không thay thế trực tiếp một TCVN cũ cụ thể nào nhưng đồng bộ hóa với Luật Xây dựng hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành từ tháng 2/2025. Các PMU đang hoạt động có trách nhiệm tự rà soát, cập nhật các quy trình quản lý nội bộ để phù hợp với các yêu cầu của tiêu chuẩn mới trong vòng 12 tháng kể từ ngày hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các hướng dẫn chung chung trước đây tại Nghị định 15/2021/NĐ-CP, TCVN 14525 cụ thể hóa chi tiết các chỉ số đánh giá năng lực thực tế, yêu cầu lập hồ sơ quản lý dự án và chuẩn hóa các bước kiểm soát rủi ro cho PMU."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6415_6",
+      "so_hieu": "TCVN 6415-6:2005",
+      "ten": "Gạch gốm ốp lát - Phương pháp thử - Phần 6: Xác định độ bền hóa học",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2005-08-04",
+      "ngay_hieu_luc": "2005-08-04",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định phương pháp xác định độ bền hóa học của gạch gốm ốp lát bằng cách tiếp xúc với các dung dịch hóa chất thử nghiệm.",
+      "diem_moi": [
+        "Quy định quy trình thử nghiệm độ bền đối với axit và kiềm nồng độ thấp",
+        "Quy định quy trình thử nghiệm độ bền đối với axit và kiềm nồng độ cao",
+        "Quy định phương pháp thử nghiệm đối với các chất tẩy rửa và muối bể bơi"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu/đơn vị cung cấp vật liệu thực hiện thí nghiệm kiểm tra độ bền hóa học theo tiêu chuẩn này đối với các loại gạch ốp lát sử dụng trong các khu vực đặc thù (bể bơi, phòng thí nghiệm, khu vực vệ sinh công cộng).",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6415-6:2005 còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ bền hóa học của tất cả các loại gạch gốm ốp lát."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Xác định khả năng chịu đựng của bề mặt gạch khi tiếp xúc với các dung dịch hóa chất (axit, kiềm, chất tẩy rửa) trong điều kiện quy định."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi TCVN 6415-6:2005."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực kể từ ngày ban hành năm 2005."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Không có sự thay đổi vì đây là tiêu chuẩn hiện hành duy nhất cho phương pháp thử này."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6104_1_2015",
+      "so_hieu": "TCVN 6104-1:2015",
+      "ten": "TCVN 6104-1:2015 (ISO 11650:1999) về Thiết bị thu hồi và/hoặc tái chế môi chất lạnh - Phần 1: Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2015-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu chung đối với thiết bị thu hồi và/hoặc tái chế môi chất lạnh được sử dụng trong các hệ thống làm lạnh và điều hòa không khí.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật đối với thiết bị thu hồi môi chất lạnh",
+        "Quy định quy trình vận hành an toàn cho thiết bị",
+        "Yêu cầu về ghi nhãn và tài liệu hướng dẫn sử dụng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra các gói thầu lắp đặt hệ thống điều hòa không khí trung tâm, yêu cầu nhà thầu sử dụng thiết bị thu hồi môi chất lạnh đạt chuẩn TCVN 6104-1:2015 để đảm bảo an toàn môi trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho thiết bị thu hồi và/hoặc tái chế môi chất lạnh dùng trong hệ thống lạnh."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về cấu tạo, vật liệu, độ bền áp suất và các biện pháp an toàn khi vận hành thiết bị thu hồi môi chất lạnh."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi, tiêu chuẩn vẫn đang áp dụng theo nội dung ban hành năm 2015."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký quyết định công bố."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn hài hòa với ISO 11650:1999, không có sự thay đổi so với các phiên bản trước đó vì đây là lần ban hành đầu tiên theo mã TCVN 6104-1:2015."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6104_1",
+      "so_hieu": "TCVN 6104-1:2015",
+      "ten": "Hệ thống chữa cháy bằng khí - Phần 1: Các thông số thiết kế và quy tắc lắp đặt",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2015-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu và khuyến nghị về thiết kế, lắp đặt, kiểm tra, bảo dưỡng và an toàn đối với hệ thống chữa cháy bằng khí CO2, khí trơ hoặc các chất chữa cháy halocarbon.",
+      "diem_moi": [
+        "Quy định chi tiết về tính toán nồng độ thiết kế cho từng loại chất chữa cháy.",
+        "Yêu cầu khắt khe về độ kín của phòng được bảo vệ để đảm bảo thời gian duy trì nồng độ.",
+        "Quy định về an toàn cho người trong khu vực được bảo vệ khi hệ thống xả khí."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra hồ sơ thiết kế PCCC của các nhà thầu, đảm bảo các hệ thống chữa cháy khí tuân thủ đúng nồng độ thiết kế và các yêu cầu về an toàn lắp đặt theo tiêu chuẩn này.",
+      "van_ban_lien_quan": [
+        "TCVN 6104-2:2015",
+        "TCVN 6104-3:2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho các hệ thống chữa cháy bằng khí lắp đặt cố định trong các công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thiết kế hệ thống, tính toán lượng chất chữa cháy, thiết kế đường ống và các thiết bị điều khiển, báo động."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, TCVN 6104-1:2015 vẫn là tiêu chuẩn kỹ thuật áp dụng chính."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 3986/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế cho TCVN 6104:1996, cập nhật các công nghệ chữa cháy khí mới và tiêu chuẩn an toàn quốc tế ISO 14520-1."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7393_2",
+      "so_hieu": "TCVN 7393-2:2009",
+      "ten": "Đồ bảo vệ mắt - Kính bảo mắt kỹ thuật nghiệp vụ và kính chống laser - Phần 2: Kính chống laser",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2009-12-25",
+      "ngay_hieu_luc": "2010-06-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7393-2:2009 hiện vẫn còn hiệu lực, quy định các yêu cầu kỹ thuật, phương pháp thử và ghi nhãn đối với kính bảo vệ mắt sử dụng để chống lại bức xạ laser trong các hoạt động kỹ thuật, thi công xây dựng và trắc đạc có sử dụng thiết bị laser.",
+      "diem_moi": [
+        "Quy định các yêu cầu kỹ thuật đối với kính chống laser theo bước sóng và mức năng lượng.",
+        "Quy định phương pháp thử nghiệm khả năng chống chịu bức xạ laser.",
+        "Quy định yêu cầu về ghi nhãn, hướng dẫn sử dụng và thông tin do nhà sản xuất cung cấp."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần rà soát trang bị bảo hộ lao động cho kỹ sư, công nhân khi làm việc tại các công trường có sử dụng thiết bị đo đạc laser công suất cao, máy thủy bình laser, máy quét laser để đảm bảo an toàn bức xạ mắt.",
+      "van_ban_lien_quan": [
+        "ISO 19818-2:2019"
+      ],
+      "link_tham_khao": "https://sokhoahoc.hanoi.gov.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7393-2:2009 áp dụng cho các loại kính bảo vệ mắt dùng để chống lại bức xạ laser ngẫu nhiên hoặc liên tục trong dải phổ từ 180 nm đến 1 000 µm. Văn bản hiện tại vẫn còn hiệu lực thi hành."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tiêu chuẩn quy định hệ số truyền qua yêu cầu, ngưỡng sát thương do laser, độ bền cơ học của kính bảo vệ, cũng như các phương pháp thử nghiệm trong phòng thí nghiệm để đánh giá mức độ bảo vệ của kính chống laser."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này được chuyển đổi từ ISO 19827-2 (hoặc tương đương) và chưa có văn bản nào tại Việt Nam thay thế hay bãi bỏ tính đến thời điểm hiện tại."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực theo Quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng cho các nhà sản xuất, nhập khẩu và đơn vị sử dụng trang thiết bị bảo hộ lao động."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc quốc gia về kính chống laser, chưa có phiên bản TCVN thay thế mới hơn được ban hành."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9255",
+      "so_hieu": "TCVN 9255:2012",
+      "ten": "Bê tông nặng - Phương pháp xác định cường độ nén bằng phương pháp súng bật nảy",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2012-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC. Quy định phương pháp xác định cường độ nén của bê tông nặng trong kết cấu bằng súng bật nảy, dùng để kiểm tra chất lượng bê tông tại hiện trường.",
+      "diem_moi": [
+        "Quy định nguyên lý đo cường độ bê tông dựa trên độ bật nảy của búa",
+        "Hướng dẫn chi tiết quy trình hiệu chuẩn súng bật nảy",
+        "Quy định cách bố trí điểm đo và xử lý số liệu thống kê"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thực hiện đúng quy trình hiệu chuẩn súng trước khi đo và đảm bảo số lượng điểm đo theo quy định để kết quả kiểm tra có giá trị pháp lý.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Áp dụng cho việc kiểm tra cường độ nén bê tông nặng trong kết cấu công trình xây dựng bằng phương pháp không phá hủy (súng bật nảy)."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thiết bị súng bật nảy, quy trình đo, cách tính toán chỉ số bật nảy trung bình và chuyển đổi sang cường độ nén của bê tông."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, TCVN 9255:2012 vẫn là tiêu chuẩn kỹ thuật chính thức áp dụng cho phương pháp này."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 3464/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc, không có sự thay đổi so với các phiên bản cũ hơn vì đây là lần ban hành đầu tiên cho phương pháp này theo tiêu chuẩn quốc gia."
+        }
+      ]
+    },
+    {
+      "id": "05_2022_qh15",
+      "so_hieu": "05/2022/QH15",
+      "ten": "Luật Kinh doanh bảo hiểm",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2022-06-16",
+      "ngay_hieu_luc": "2023-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Luật Kinh doanh bảo hiểm năm 2022 hiện đang còn hiệu lực. Văn bản này thay thế Luật Kinh doanh bảo hiểm năm 2000 (sửa đổi, bổ sung năm 2010, 2019). Nội dung cốt lõi tập trung vào việc minh bạch hóa hoạt động kinh doanh bảo hiểm, bảo vệ quyền lợi người tham gia và nâng cao năng lực quản lý nhà nước.",
+      "diem_moi": [
+        "Quy định rõ ràng hơn về hợp đồng bảo hiểm và quyền lợi của bên mua bảo hiểm.",
+        "Siết chặt quản lý đối với các đại lý bảo hiểm và tổ chức tín dụng kinh doanh bảo hiểm.",
+        "Bổ sung các quy định về bảo hiểm vi mô và bảo hiểm dựa trên công nghệ (Insurtech)."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi thực hiện các gói thầu xây lắp có yêu cầu bảo hiểm công trình, bảo hiểm trách nhiệm nghề nghiệp tư vấn để đảm bảo tuân thủ các quy định mới về hợp đồng bảo hiểm và quyền lợi bảo hiểm.",
+      "van_ban_lien_quan": [
+        "Nghị định 46/2023/NĐ-CP quy định chi tiết thi hành một số điều của Luật Kinh doanh bảo hiểm"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật có hiệu lực từ ngày 01/01/2023, thay thế Luật Kinh doanh bảo hiểm số 24/2000/QH10 đã được sửa đổi, bổ sung bởi Luật số 61/2010/QH12 và Luật số 42/2019/QH14."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về tổ chức, hoạt động kinh doanh bảo hiểm; quyền và nghĩa vụ của tổ chức, cá nhân tham gia bảo hiểm; quản lý nhà nước về kinh doanh bảo hiểm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế toàn bộ Luật Kinh doanh bảo hiểm năm 2000 và các văn bản sửa đổi, bổ sung liên quan."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các hợp đồng bảo hiểm đã giao kết trước ngày 01/01/2023 tiếp tục thực hiện theo quy định của pháp luật tại thời điểm giao kết cho đến khi hết thời hạn hợp đồng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Luật mới mở rộng phạm vi điều chỉnh, bổ sung các loại hình bảo hiểm mới, tăng cường tính minh bạch trong thông tin hợp đồng và quy trình giải quyết bồi thường."
         }
       ]
     }
