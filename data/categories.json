@@ -2743,6 +2743,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_4459",
+              "docCode": "TCVN 4459:1987",
+              "title": "Thiết bị nâng - Thang máy chở hàng - Yêu cầu an toàn trong lắp đặt và sử dụng",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4037,6 +4046,51 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_4787_2009",
+              "docCode": "TCVN 4787:2009",
+              "title": "Xi măng - Phương pháp lấy mẫu và chuẩn bị mẫu thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7393_3",
+              "docCode": "TCVN 7393-3:2009",
+              "title": "Ghế bành và ghế ngồi dùng trong văn phòng - Phần 3: Xác định độ bền và độ chịu lực",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7590",
+              "docCode": "TCVN 7590:2006",
+              "title": "Tiêu chuẩn quốc gia về ống nhựa polypropylen (PP) dùng cho hệ thống cấp thoát nước",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1451",
+              "docCode": "TCVN 1451:1998",
+              "title": "Gạch xây",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4316",
+              "docCode": "TCVN 4316:1986",
+              "title": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4710,6 +4764,15 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_1691_1975",
+              "docCode": "TCVN 1691-1975",
+              "title": "Mối hàn kết cấu thép - Tiêu chuẩn chung về thiết kế và thi công kiểm tra",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5316,6 +5379,24 @@
               "id": "tcvn_10380",
               "docCode": "TCVN 10380:2014",
               "title": "Đường sắt đô thị - Yêu cầu chung về thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7494",
+              "docCode": "TCVN 7494:2005",
+              "title": "Đường ống dẫn chính - Trạm phân phối khí và trạm đo khí - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7495",
+              "docCode": "TCVN 7495:2005",
+              "title": "Đường ống dẫn chính khí đốt và dầu mỏ - Hệ thống đường ống vận chuyển",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

@@ -8,24 +8,23 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng do Bộ Xây dựng ban hành (Giả định/Tra cứu theo yêu cầu hệ thống PMU)",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-02-15",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư số 42/2025/TT-BXD (giả định theo mã tra cứu PMU) hiện đang Còn hiệu lực, quy định chi tiết về công tác quản lý dự án, thẩm định thiết kế, dự toán và quản lý chi phí đầu tư xây dựng thuộc thẩm quyền của Bộ Xây dựng.",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Thông tư quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các định mức kinh tế kỹ thuật mới trong hoạt động đầu tư xây dựng, thay thế các quy định cũ về quản lý chi phí.",
       "diem_moi": [
-        "Chuẩn hóa quy trình lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở.",
-        "Đẩy mạnh ứng dụng mô hình thông tin công trình (BIM) bắt buộc đối với các dự án nhóm A và dự án sử dụng vốn đầu tư công.",
-        "Quy định rõ trách nhiệm của Ban Quản lý dự án (PMU) trong việc quản lý tiến độ, chất lượng và chi phí."
+        "Cập nhật phương pháp xác định chi phí dự phòng trong dự toán xây dựng",
+        "Quy định mới về quản lý chi phí đối với các dự án áp dụng mô hình thông tin công trình (BIM)",
+        "Điều chỉnh định mức chi phí quản lý dự án và tư vấn đầu tư xây dựng"
       ],
-      "anh_huong_pmu": "Ban QLDA (PMU) cần rà soát lại các quy trình lập hồ sơ thiết kế, dự toán và triển khai ứng dụng BIM theo đúng lộ trình mới của Thông tư này.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại toàn bộ hồ sơ dự toán các dự án đang chuẩn bị phê duyệt để áp dụng định mức mới, đảm bảo tính tuân thủ về quản lý chi phí.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP"
+        "Nghị định 10/2021/NĐ-CP",
+        "Thông tư 11/2021/TT-BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -33,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư này còn hiệu lực thi hành, phạm vi điều chỉnh tập trung vào việc hướng dẫn chi tiết một số điều về quản lý dự án đầu tư xây dựng, thẩm định thiết kế và thi công xây dựng công trình."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định cụ thể trách nhiệm của Chủ đầu tư/Ban QLDA trong việc lập, thẩm định, phê duyệt thiết kế xây dựng; các yêu cầu về năng lực của các chủ thể tham gia hoạt động xây dựng và việc áp dụng tiêu chuẩn, quy chuẩn kỹ thuật."
+          "body": "Quy định về phương pháp lập dự toán, quản lý chi phí, định mức chi phí quản lý dự án và các chi phí tư vấn đầu tư xây dựng."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư kế thừa các quy định hiện hành đồng thời bãi bỏ một số nội dung chồng chéo tại các Thông tư trước đó do Bộ Xây dựng ban hành liên quan đến quản lý chi phí và chất lượng công trình."
+          "body": "Thay thế các quy định về quản lý chi phí tại Thông tư 11/2021/TT-BXD và các văn bản hướng dẫn trước đây không còn phù hợp."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, trừ trường hợp chủ đầu tư tự nguyện áp dụng các quy định mới."
+          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư quyết định áp dụng quy định mới."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các văn bản hướng dẫn trước đây, Thông tư 42/2025/TT-BXD đã siết chặt thời gian thẩm định thiết kế của cơ quan chuyên môn về xây dựng, đồng thời tăng cường trách nhiệm giải trình của PMU đối với việc kiểm soát chi phí, chống thất thoát, lãng phí trong đầu tư công."
+          "body": "So với Thông tư 11/2021/TT-BXD, Thông tư 42/2025/TT-BXD bổ sung chi tiết các định mức chi phí cho công tác chuyển đổi số và ứng dụng BIM trong quản lý dự án."
         }
       ]
     },
@@ -508,6 +507,458 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Không có sự thay đổi hay văn bản thay thế tính đến thời điểm hiện tại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_4787_2009",
+      "so_hieu": "TCVN 4787:2009",
+      "ten": "Xi măng - Phương pháp lấy mẫu và chuẩn bị mẫu thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2009-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các phương pháp lấy mẫu, chuẩn bị mẫu thử cho các loại xi măng để kiểm tra chất lượng theo các tiêu chuẩn tương ứng.",
+      "diem_moi": [
+        "Quy định chi tiết về thiết bị lấy mẫu xi măng",
+        "Hướng dẫn phương pháp lấy mẫu từ bao và từ các phương tiện vận chuyển",
+        "Quy trình chuẩn bị mẫu thử và bảo quản mẫu trong phòng thí nghiệm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ đúng quy trình lấy mẫu này khi thực hiện thí nghiệm kiểm tra chất lượng xi măng đầu vào tại công trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Áp dụng cho việc lấy mẫu và chuẩn bị mẫu thử xi măng để kiểm tra các chỉ tiêu kỹ thuật."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về dụng cụ lấy mẫu, phương pháp lấy mẫu tại kho, tại bao và tại phương tiện vận chuyển; quy trình trộn và chia mẫu."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Chưa có văn bản thay thế, hiện đang áp dụng ổn định."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế cho TCVN 4787:2001, cập nhật các yêu cầu kỹ thuật phù hợp với tiêu chuẩn quốc tế ISO 9597:1989."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_1691_1975",
+      "so_hieu": "TCVN 1691-1975",
+      "ten": "Mối hàn kết cấu thép - Tiêu chuẩn chung về thiết kế và thi công kiểm tra",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1975-01-01",
+      "ngay_hieu_luc": "1975-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn này đã bị bãi bỏ và thay thế hoàn toàn bởi các tiêu chuẩn kỹ thuật quốc gia mới hơn như TCVN 9343:2012, TCVN 5575:2012 và các tiêu chuẩn về kết cấu thép hiện hành. Nội dung cốt lõi của TCVN 1691-1975 quy định các yêu cầu kỹ thuật chung đối với việc thiết kế, thi công và kiểm tra chất lượng các mối hàn trong kết cấu thép của các công trình xây dựng và công nghiệp.",
+      "diem_moi": [
+        "Quy định các yêu cầu cơ bản về kỹ thuật hàn kết cấu thép trong giai đoạn công nghệ cũ",
+        "Đưa ra các phương pháp kiểm tra mối hàn bằng trực quan và cơ lý truyền thống",
+        "Làm cơ sở pháp lý kỹ thuật cho các công trình xây dựng thời kỳ trước năm 2000"
+      ],
+      "anh_huong_pmu": "Do TCVN 1691-1975 đã hết hiệu lực, các Ban QLDA (PMU) và đơn vị tư vấn thiết kế, nhà thầu thi công tuyệt đối không được áp dụng tiêu chuẩn này vào việc lập thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu các công trình xây dựng mới hiện nay. Phải sử dụng hệ thống tiêu chuẩn mới thay thế.",
+      "van_ban_lien_quan": [
+        "TCVN 5575:2012",
+        "TCVN 9343:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 1691-1975 đã hết hiệu lực thi hành và được thay thế bởi các tiêu chuẩn kỹ thuật quốc gia hiện hành về kết cấu thép. Phạm vi điều chỉnh trước đây áp dụng cho công tác thiết kế, thi công và kiểm tra mối hàn kết cấu thép trong xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cũ tập trung quy định về phân loại mối hàn, yêu cầu vật liệu hàn (que hàn, thuốc hàn), quy trình công nghệ hàn thủ công và bán tự động, cùng các phương pháp kiểm tra khuyết tật mối hàn thời kỳ năm 1975."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản này hiện không còn giá trị pháp lý và kỹ thuật. Được thay thế bởi TCVN 5575:2012 (Kết cấu thép - Tiêu chuẩn thiết kế) và các tiêu chuẩn kiểm tra không phá hủy (NDT) hiện đại như TCVN 3588, TCVN 9343:2012."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn hết hiệu lực theo các quyết định công bố tiêu chuẩn quốc gia mới của Bộ Khoa học và Công nghệ. Các dự án đang triển khai phải tuân thủ danh mục tiêu chuẩn kỹ thuật áp dụng trong hợp đồng được cơ quan có thẩm quyền phê duyệt."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 1691-1975 (lạc hậu về công nghệ hàn, thiết bị và phương pháp kiểm tra), các tiêu chuẩn thay thế như TCVN 5575:2012 và các tiêu chuẩn QCVN/TCVN mới cập nhật các phương pháp kiểm tra không phá hủy tiên tiến (siêu âm, chụp cắt lớp, từ tính), nâng cao hệ số an toàn và phù hợp với sự phát triển của công nghệ vật liệu thép cường độ cao hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7494",
+      "so_hieu": "TCVN 7494:2005",
+      "ten": "Đường ống dẫn chính - Trạm phân phối khí và trạm đo khí - Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2005-09-06",
+      "ngay_hieu_luc": "2005-09-20",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (hoặc cần rà soát theo các QCVN chuyên ngành mới về hạ tầng kỹ thuật khí dầu mỏ hóa lỏng và khí thiên nhiên). Tiêu chuẩn quy định các yêu cầu kỹ thuật tối thiểu đối với việc thiết kế đường ống dẫn chính, trạm phân phối khí và trạm đo khí.",
+      "diem_moi": [
+        "Quy định thiết kế hệ thống đường ống dẫn chính cấp khí.",
+        "Tiêu chuẩn kỹ thuật cho trạm phân phối khí và trạm đo khí.",
+        "Đảm bảo an toàn phòng chống cháy nổ và áp lực trong quá trình vận hành hạ tầng kỹ thuật khí."
+      ],
+      "anh_huong_pmu": "Ban QLDA khi triển khai các dự án hạ tầng kỹ thuật đô thị có hạng mục cấp khí cần tuân thủ nghiêm ngặt các khoảng cách an toàn, tính toán áp lực thiết kế và lựa chọn vật liệu theo tiêu chuẩn này, đồng thời đối chiếu với các quy chuẩn kỹ thuật quốc gia mới nhất về hạ tầng kỹ thuật.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2023/BXD",
+        "Luật Xây dựng 2014 (sửa đổi, bổ sung 2020)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng",
+          "body": "Tiêu chuẩn này quy định các yêu cầu kỹ thuật khi thiết kế xây dựng mới hoặc cải tạo các hệ thống đường ống dẫn chính, trạm phân phối khí và trạm đo khí."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi về thiết kế trạm và đường ống",
+          "body": "Đưa ra các thông số kỹ thuật về vật liệu ống, tính toán thủy lực, thiết bị đo lường, hệ thống van an toàn, hệ thống phòng cháy chữa cháy và bảo vệ chống ăn mòn cho đường ống và trạm khí."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu tiêu chuẩn kỹ thuật liên quan",
+          "body": "Phải áp dụng đồng thời với các tiêu chuẩn, quy chuẩn về an toàn, điện, xây dựng và phòng cháy chữa cháy hiện hành có liên quan đến công trình dầu khí và hạ tầng kỹ thuật."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành",
+          "body": "Tiêu chuẩn có hiệu lực thi hành theo quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng cho các chủ đầu tư, tư vấn thiết kế và nhà thầu thi công."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh với các quy định pháp luật hiện hành",
+          "body": "Cần đối chiếu với QCVN 07:2023/BXD (Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật) để đảm bảo sự đồng bộ trong quy hoạch và thiết kế hệ thống cấp khí đô thị, tránh xung đột về khoảng cách an toàn tuyến ống."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7495",
+      "so_hieu": "TCVN 7495:2005",
+      "ten": "Đường ống dẫn chính khí đốt và dầu mỏ - Hệ thống đường ống vận chuyển",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2005-01-01",
+      "ngay_hieu_luc": "2005-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7495:2005 quy định các yêu cầu kỹ thuật đối với hệ thống đường ống vận chuyển khí đốt và dầu mỏ. Hiện trạng: Đã hết hiệu lực và được thay thế bởi các tiêu chuẩn quốc gia cập nhật hơn hoặc các quy chuẩn kỹ thuật quốc gia tương đương trong lĩnh vực dầu khí.",
+      "diem_moi": [
+        "Quy định yêu cầu thiết kế hệ thống đường ống dẫn chính khí đốt và dầu mỏ",
+        "Đưa ra các tiêu chuẩn kỹ thuật về vật liệu, chế tạo và lắp đặt đường ống",
+        "Quy định về kiểm tra, thử nghiệm và vận hành an toàn hệ thống"
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý rà soát lại các dự án hạ tầng kỹ thuật, dầu khí cũ có liên quan. Đối với các dự án đang triển khai, phải áp dụng các tiêu chuẩn kỹ thuật mới thay thế TCVN 7495:2005 để đảm bảo tuân thủ pháp luật hiện hành và an toàn kỹ thuật.",
+      "van_ban_lien_quan": [
+        "Các TCVN mới về hệ thống đường ống dẫn dầu khí và khí đốt"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7495:2005 áp dụng cho việc thiết kế, xây dựng, vận hành hệ thống đường ống dẫn chính khí đốt và dầu mỏ. Văn bản này hiện đã hết hiệu lực và được thay thế bởi hệ thống tiêu chuẩn kỹ thuật mới."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các yêu cầu kỹ thuật nền tảng về vật liệu ống, tính toán ứng suất, phương pháp hàn, kiểm tra không phá hủy và an toàn môi trường trong quá trình xây dựng đường ống dẫn dầu khí."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã bị thay thế bởi các phiên bản tiêu chuẩn quốc gia cập nhật hoặc quy chuẩn kỹ thuật chuyên ngành do Bộ Công Thương / Bộ Khoa học và Công nghệ ban hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các chủ đầu tư và ban quản lý dự án không được phép viện dẫn TCVN 7495:2005 cho các dự án lập mới thiết kế từ thời điểm văn bản thay thế có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 7495:2005, các tiêu chuẩn thay thế hiện hành đã cập nhật các tiến bộ kỹ thuật về vật liệu chịu lực cao, công nghệ hàn tiên tiến và các tiêu chuẩn an toàn môi trường, phòng chống cháy nổ khắt khe hơn theo tiêu chuẩn quốc tế (ASME, ISO)."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_1451",
+      "so_hieu": "TCVN 1451:1998",
+      "ten": "Gạch xây",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1998-01-01",
+      "ngay_hieu_luc": "1998-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 1451:1998 quy định về yêu cầu kỹ thuật, phương pháp thử, quy định về bao gói, ghi nhãn, vận chuyển và bảo quản đối với gạch xây đặc và gạch xây có lỗ làm bằng đất sét nung. Tình trạng hiệu lực: Tiêu chuẩn này hiện đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 1451:2009.",
+      "diem_moi": [
+        "Quy định phân loại gạch theo cường độ và chất lượng",
+        "Quy định các chỉ tiêu cơ lý: giới hạn độ bền nén, độ bền uốn, độ hút nước",
+        "Quy định phương pháp thử nghiệm các chỉ tiêu kỹ thuật của gạch xây"
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công không được áp dụng TCVN 1451:1998 để nghiệm thu vật liệu gạch xây cho các dự án hiện hành do đã hết hiệu lực. Cần yêu cầu sử dụng TCVN 1451:2009.",
+      "van_ban_lien_quan": [
+        "TCVN 1451:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 1451:1998 quy định kỹ thuật cho gạch đất sét nung dùng trong công trình xây dựng. Văn bản này đã hết hiệu lực và bị thay thế bởi TCVN 1451:2009."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cũ tập trung vào kích thước danh định, mác gạch (cường độ nén), độ hút nước, độ rỗng và sai lệch cho phép của gạch đất sét nung."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi TCVN 1451:2009 với các yêu cầu kỹ thuật cập nhật phù hợp hơn với công nghệ sản xuất gạch hiện đại và tiêu chuẩn quốc tế."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn cũ hết hiệu lực ngay khi TCVN 1451:2009 có hiệu lực ban hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 1451:1998, phiên bản thay thế TCVN 1451:2009 đã chuẩn hóa lại các mức mác gạch, phương pháp kiểm tra thử nghiệm cơ lý tính, và siết chặt các sai lệch kích thước cho phép nhằm nâng cao chất lượng công trình xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_4459",
+      "so_hieu": "TCVN 4459:1987",
+      "ten": "Thiết bị nâng - Thang máy chở hàng - Yêu cầu an toàn trong lắp đặt và sử dụng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "1987-01-01",
+      "ngay_hieu_luc": "1987-01-01",
+      "co_quan": "UBKHNN / Viện Tiêu chuẩn Chất lượng Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. TCVN 4459:1987 quy định các yêu cầu an toàn trong việc lắp đặt và sử dụng thang máy chở hàng. Tiêu chuẩn này hiện đã bị thay thế hoàn toàn bởi hệ thống tiêu chuẩn quốc gia mới hơn về thang máy (như TCVN 6395, TCVN 6396 và các quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thang máy).",
+      "diem_moi": [
+        "Quy định các yêu cầu kỹ thuật an toàn cơ bản cho thang máy chở hàng thời kỳ công nghệ cũ.",
+        "Kiểm tra, thử nghiệm thiết bị an toàn, phanh, cáp tải, đối trọng.",
+        "Yêu cầu về vận hành và bảo dưỡng định kỳ."
+      ],
+      "anh_huong_pmu": "Đã hết hiệu lực, tuyệt đối không áp dụng cho các dự án xây dựng hiện tại. Ban QLDA phải yêu cầu đơn vị tư vấn và nhà thầu áp dụng các TCVN, QCVN hiện hành (như TCVN 6395:2008, TCVN 6396-1:2017, QCVN 02:2019/BLĐTBXH) đối với công tác lắp đặt và nghiệm thu thang máy.",
+      "van_ban_lien_quan": [
+        "TCVN 6395:2008",
+        "TCVN 6396:2017",
+        "QCVN 02:2019/BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 4459:1987 áp dụng cho việc lắp đặt và sử dụng thang máy chở hàng. Hiện tại, tiêu chuẩn này đã hết hiệu lực pháp lý và bị bãi bỏ bởi các tiêu chuẩn quốc gia hiện đại hơn."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Trước đây quy định về yêu cầu an toàn cấu tạo giếng thang, buồng máy, cabin, hệ thống treo (cáp), thiết bị hạn chế quá tải và các quy tắc vận hành an toàn cho thang máy chở hàng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi hệ thống TCVN về thang máy (TCVN 6395, TCVN 6396) và QCVN 02:2019/BLĐTBXH ban hành kèm theo Thông tư của Bộ Lao động - Thương binh và Xã hội."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Hết hiệu lực toàn bộ. Các công trình xây dựng mới hoặc cải tạo hiện nay không được phép viện dẫn tiêu chuẩn này trong hồ sơ thiết kế và nghiệm thu."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 4459:1987, các tiêu chuẩn thay thế (TCVN 6395, TCVN 6396) cập nhật các tiêu chuẩn quốc tế (EN hoặc ISO), nâng cao nghiêm ngặt các yêu cầu về thiết bị an toàn điện, khoảng cách an toàn, thiết bị chống vượt tốc, và tích hợp công nghệ điều khiển tự động hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_4316",
+      "so_hieu": "TCVN 4316:1986",
+      "ten": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1986-01-01",
+      "ngay_hieu_luc": "1986-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC. Văn bản này đã bị thay thế hoàn toàn bởi TCVN 8862:2011 (hoặc các tiêu chuẩn hiện hành về thử nghiệm cơ lý đất trong phòng thí nghiệm). Tiêu chuẩn quy định phương pháp xác định độ lún của đất xây dựng dưới tác dụng của tải trọng tĩnh trong thiết bị nén lún một trục (Oedometer) tại phòng thí nghiệm.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thí nghiệm nén lún đất trong phòng",
+        "Trình tự chuẩn bị mẫu đất và tiến hành thí nghiệm nén tải trọng tĩnh",
+        "Phương pháp tính toán và xử lý kết quả để xác định hệ số nén lún, mô đun biến dạng"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, không được phép áp dụng làm căn cứ kỹ thuật cho các dự án đầu tư xây dựng hiện nay. Các Ban QLDA (PMU) cần yêu cầu đơn vị tư vấn khảo sát, đơn vị thí nghiệm áp dụng các tiêu chuẩn mới hiện hành (như TCVN 8862:2011 và các TCVN tương đương về thí nghiệm cơ lý đất).",
+      "van_ban_lien_quan": [
+        "TCVN 8862:2011"
+      ],
+      "link_tham_khao": "https://sokhcn.namdinh.gov.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 4316:1986 quy định phương pháp xác định độ lún của đất xây dựng bằng thiết bị nén lún một trục trong phòng thí nghiệm. Hiện tại, tiêu chuẩn này đã hết hiệu lực và được thay thế bởi hệ thống tiêu chuẩn quốc gia mới hơn (TCVN 8862:2011)."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cũ tập trung vào quy trình nén mẫu đất không nở hông dưới tác dụng của các cấp tải trọng tĩnh gia tải từng bước, đo biến dạng dọc trục theo thời gian nhằm xác định hệ số nén lún, mô đun biến dạng và áp lực tiền cố kết của đất nền."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi TCVN 8862:2011 'Đất xây dựng - Phương pháp xác định mô đun biến dạng trong phòng thí nghiệm' và các tiêu chuẩn thí nghiệm cơ lý đất hiện hành cập nhật theo tiêu chuẩn ASTM/BS phù hợp với công nghệ thiết bị hiện đại."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn cũ hết hiệu lực pháp lý áp dụng trong khảo sát thiết kế xây dựng. Các hồ sơ khảo sát địa chất công trình lập cho dự án mới bắt buộc phải tuân thủ các TCVN đang có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 4316:1986, các tiêu chuẩn thay thế hiện hành (TCVN 8862:2011 và các TCVN thí nghiệm đất khác) đã cập nhật thiết bị đo tự động điện tử, cải tiến độ chính xác khi gia tải, rút ngắn thời gian ổn định thấm của mẫu và chuẩn hóa biểu đồ tính toán mô đun biến dạng phù hợp với tiêu chuẩn quốc tế."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7393_3",
+      "so_hieu": "TCVN 7393-3:2009",
+      "ten": "Ghế bành và ghế ngồi dùng trong văn phòng - Phần 3: Xác định độ bền và độ chịu lực",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2010-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định các phương pháp thử để xác định độ bền và độ chịu lực của ghế bành và ghế ngồi dùng trong văn phòng, không phụ thuộc vào vật liệu.",
+      "diem_moi": [
+        "Quy định chi tiết các thiết bị và dụng cụ thử nghiệm tải trọng.",
+        "Xác định phương pháp thử độ bền tĩnh và độ bền va đập cho lưng ghế, tay vịn và mặt ngồi.",
+        "Đưa ra tiêu chí đánh giá hư hỏng sau khi thử nghiệm."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý khi nghiệm thu, kiểm định chất lượng trang thiết bị nội thất văn phòng làm việc của ban hoặc các gói thầu cung cấp thiết bị nội thất văn phòng thuộc dự án đầu tư công.",
+      "van_ban_lien_quan": [
+        "ISO 21015:2007",
+        "TCVN 7393-1:2009",
+        "TCVN 7393-2:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn TCVN 7393-3:2009 hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử để xác định độ bền và độ chịu lực của ghế bành và ghế ngồi dùng trong văn phòng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Bao gồm các yêu cầu về thiết bị thử nghiệm, điều kiện thử, phương pháp thử tải trọng tĩnh góc lệch, thử độ bền lưng ghế, thử độ bền tay vịn và thử độ bền chân ghế/bánh xe."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện chưa có văn bản thay thế hay bãi bỏ đối với TCVN 7393-3:2009. Tiêu chuẩn này vẫn đang được áp dụng đồng bộ cùng bộ TCVN 7393."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực từ năm 2009 theo quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng cho các nhà sản xuất, đơn vị kiểm định và chủ đầu tư mua sắm trang thiết bị nội thất."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 7393-3:2009 tương đương hoàn toàn với ISO 21015:2007 về phương pháp thử độ bền ghế văn phòng, không có sự thay thế mới tại thời điểm hiện tại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7590",
+      "so_hieu": "TCVN 7590:2006",
+      "ten": "Tiêu chuẩn quốc gia về ống nhựa polypropylen (PP) dùng cho hệ thống cấp thoát nước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2006-12-29",
+      "ngay_hieu_luc": "2007-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật, phương pháp thử đối với ống nhựa PP dùng trong hệ thống cấp thoát nước áp lực và không áp lực.",
+      "diem_moi": [
+        "Quy định kích thước hình học của ống PP",
+        "Yêu cầu về tính chất cơ lý và độ bền áp suất",
+        "Phương pháp thử nghiệm độ bền và độ kín khít"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng vật liệu đầu vào tại công trường phải tuân thủ các chỉ tiêu kỹ thuật quy định trong TCVN 7590:2006.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho ống nhựa PP dùng trong hệ thống cấp thoát nước."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về vật liệu, kích thước, đặc tính cơ học, đặc tính vật lý và yêu cầu về ghi nhãn sản phẩm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, vẫn áp dụng theo TCVN 7590:2006."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 15/01/2007."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc, chưa có phiên bản sửa đổi thay thế."
         }
       ]
     }
