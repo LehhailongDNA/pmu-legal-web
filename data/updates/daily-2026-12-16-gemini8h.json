@@ -2211,33 +2211,6 @@
       "hasFullText": true
     },
     {
-      "id": "qcvn_07_9_2023_bxd",
-      "so_hieu": "QCVN 07-9:2023/BXD",
-      "ten": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình quản lý chất thải rắn và nhà vệ sinh công cộng",
-      "loai": "QCVN",
-      "categoryId": "tcvn-thiet-ke",
-      "ngay_ban_hanh": "2023-12-29",
-      "ngay_hieu_luc": "2024-07-01",
-      "co_quan": "Bộ Xây dựng",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi đầu tư xây dựng mới, cải tạo, nâng cấp các công trình quản lý chất thải rắn và nhà vệ sinh công cộng. Thay thế QCVN 07-9:2016/BXD.",
-      "diem_moi": [
-        "Cập nhật các yêu cầu về khoảng cách an toàn môi trường đối với cơ sở xử lý chất thải rắn.",
-        "Bổ sung quy định kỹ thuật đối với các công nghệ xử lý chất thải rắn hiện đại.",
-        "Quy định chi tiết hơn về tiêu chuẩn thiết kế nhà vệ sinh công cộng tại các khu vực đô thị và công cộng."
-      ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại các dự án đang trong giai đoạn thiết kế hoặc chuẩn bị đầu tư để đảm bảo tuân thủ các chỉ tiêu kỹ thuật mới về khoảng cách an toàn và công nghệ xử lý.",
-      "van_ban_lien_quan": [
-        "QCVN 07-9:2016/BXD (đã hết hiệu lực)"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "thay_the",
-      "ngay_cap_nhat": "2026-12-16",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
       "id": "qcvn_07_10_2023_bxd",
       "so_hieu": "QCVN 07-10:2023/BXD",
       "ten": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình chiếu sáng",
@@ -2515,6 +2488,34 @@
       "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_9_2023",
+      "so_hieu": "QCVN 07-9:2023/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình chiếu sáng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-06-30",
+      "ngay_hieu_luc": "2023-10-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "QCVN 07-9:2023/BXD hiện vẫn CÒN HIỆU LỰC, quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi lập thiết kế đầu tư xây dựng, xây dựng mới, cải tạo, nâng cấp các công trình chiếu sáng đô thị, bao gồm chiếu sáng giao thông, chiếu sáng quảng trường, công viên, không gian công cộng và chiếu sáng trang trí.",
+      "diem_moi": [
+        "Bổ sung và cập nhật các chỉ tiêu kỹ thuật về độ rọi, độ chói phù hợp với xu thế tiết kiệm năng lượng và chiếu sáng xanh.",
+        "Quy định chặt chẽ hơn về an toàn điện, khoảng cách an toàn đối với các công trình hạ tầng kỹ thuật khác.",
+        "Cập nhật các tiêu chuẩn, quy chuẩn viện dẫn mới về thiết bị chiếu sáng, cột đèn và vật liệu chế tạo."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) khi triển khai các dự án hạ tầng giao thông, đô thị có hạng mục chiếu sáng phải rà soát thiết kế bản vẽ thi công và dự toán để đảm bảo tuân thủ nghiêm ngặt các chỉ tiêu kỹ thuật mới về quang thông, độ rọi, công suất tiêu thụ năng lượng và thiết bị chiếu sáng thông minh (nếu có).",
+      "van_ban_lien_quan": [
+        "QCVN 07:2016/BXD",
+        "QCVN 07-1 đến 07-8:2023/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -3567,6 +3568,34 @@
       "hasFullText": true
     },
     {
+      "id": "qcvn_61",
+      "so_hieu": "QCVN 61:2016/BGTVT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Trạm thu phí đường bộ",
+      "loai": "QCVN",
+      "categoryId": "cap-nhat-moi",
+      "ngay_ban_hanh": "2016-12-30",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "QCVN 61:2016/BGTVT quy định các yêu cầu kỹ thuật tối thiểu đối với việc thiết kế, xây dựng và nghiệm thu các công trình trạm thu phí đường bộ trên mạng lưới giao thông đường bộ Việt Nam. Tình trạng hiệu lực: Vẫn còn hiệu lực áp dụng đối với hệ thống trạm thu phí truyền thống và bán tự động, tuy nhiên cần lưu ý cập nhật các tiêu chuẩn về thu phí điện tử không dừng (ETC) theo các văn bản chuyên ngành mới.",
+      "diem_moi": [
+        "Quy định chi tiết về quy mô, hình học và bố trí làn xe qua trạm thu phí.",
+        "Yêu cầu kỹ thuật về kết cấu hạ tầng, nhà điều hành, hệ thống điện, chiếu sáng và an toàn giao thông tại khu vực trạm.",
+        "Tiêu chuẩn kỹ thuật cho thiết bị thu phí và hệ thống quản lý dữ liệu tại trạm."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án thành phần có hạng mục trạm thu phí (BOT, đầu tư công) phải tuân thủ nghiêm ngặt các yêu cầu về mặt bằng, trắc ngang làn xe, đảo phân làn, và kết cấu nhà điều hành. Cần phối hợp chặt chẽ với nhà thầu cung cấp thiết bị công nghệ thu phí không dừng (ETC) để đảm bảo đồng bộ hạ tầng.",
+      "van_ban_lien_quan": [
+        "Quyết định số 19/2020/QĐ-TTg",
+        "Luật Đường bộ số 35/2024/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6415_2",
       "so_hieu": "TCVN 6415-2:2016",
       "ten": "Gạch gốm ốp lát - Phần 2: Phương pháp thử",
@@ -3591,6 +3620,62 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6415_3",
+      "so_hieu": "TCVN 6415-3:2016",
+      "ten": "Gạch gốm ốp lát - Phần 3: Xác định độ hút nước, độ xốp biểu kiến, khối lượng riêng apparent và khối lượng riêng bulk",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ hút nước, độ xốp biểu kiến, khối lượng riêng apparent và khối lượng riêng bulk của gạch gốm ốp lát bằng phương pháp ngâm nước.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị, dụng cụ thử nghiệm bao gồm cân phân tích, thiết bị đun sôi, bình hút ẩm.",
+        "Quy định rõ quy trình chuẩn bị mẫu thử, sấy khô, cân khối lượng khô, khối lượng bão hòa nước trong không khí và trong nước.",
+        "Công thức tính toán chính xác các chỉ tiêu kỹ thuật: độ hút nước (E), độ xốp biểu kiến (P), khối lượng riêng apparent (T) và khối lượng riêng bulk (B)."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công và đơn vị tư vấn giám sát lấy mẫu gạch ốp lát tại công trường để thí nghiệm theo đúng TCVN 6415-3:2016. Kết quả thí nghiệm là cơ sở quan trọng để nghiệm thu vật liệu đầu vào trước khi đưa vào lắp đặt, đảm bảo chất lượng công trình theo đúng thiết kế được duyệt.",
+      "van_ban_lien_quan": [
+        "TCVN 6415-1:2016",
+        "TCVN 6415-2:2016",
+        "TCVN 6415-4:2016"
+      ],
+      "link_tham_khao": "https://vqi.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_09_2016_btttt",
+      "so_hieu": "QCVN 09:2016/BTTTT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về hạ tầng kỹ thuật viễn thông - Công trình trạm thu, phát sóng thông tin di động",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2016-12-26",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Bộ Thông tin và Truyền thông",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC TOÀN BỘ. Văn bản này đã bị thay thế bởi QCVN 09:2020/BTTTT. Quy định các mức giới hạn tối đa cho phép của cường độ bức xạ điện trường và các yêu cầu kỹ thuật đối với trạm thu, phát sóng thông tin di động.",
+      "diem_moi": [
+        "Quy định mức giới hạn phơi nhiễm trường điện từ tần số vô tuyến đối với khu vực công cộng",
+        "Yêu cầu kỹ thuật về xây dựng, lắp đặt cột ăng ten và thiết bị phụ trợ tại trạm thu phát sóng",
+        "Quy định về khoảng cách an toàn bức xạ đối với người dân sinh sống xung quanh"
+      ],
+      "anh_huong_pmu": "Đã hết hiệu lực. PMU khi triển khai các dự án hạ tầng viễn thông, CNTT hoặc phối hợp di dời trạm thu phát sóng phải áp dụng phiên bản mới nhất là QCVN 09:2020/BTTTT.",
+      "van_ban_lien_quan": [
+        "QCVN 09:2020/BTTTT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -3808,6 +3893,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_78_2014_btttt",
+      "so_hieu": "QCVN 78:2014/BTTTT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về thiết bị đầu cuối thông tin di động mặt đất công cộng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2014-12-25",
+      "ngay_hieu_luc": "2015-07-01",
+      "co_quan": "Bộ Thông tin và Truyền thông",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 78:2019/BTTTT theo Thông tư 18/2019/TT-BTTTT.",
+      "diem_moi": [
+        "Quy định các yêu cầu kỹ thuật đối với thiết bị đầu cuối thông tin di động",
+        "Áp dụng cho các thiết bị GSM, WCDMA, LTE",
+        "Đảm bảo tính tương thích điện từ và an toàn cho người sử dụng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra các thiết bị thông tin liên lạc trong dự án phải tuân thủ quy chuẩn hiện hành QCVN 78:2019/BTTTT thay vì văn bản cũ này.",
+      "van_ban_lien_quan": [
+        "QCVN 78:2019/BTTTT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -4114,6 +4226,33 @@
       "hasFullText": true
     },
     {
+      "id": "qcvn_02_2012_btnmt",
+      "so_hieu": "QCVN 02:2012/BTNMT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về lò đốt chất thải rắn sinh hoạt",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2012-04-09",
+      "ngay_hieu_luc": "2012-10-01",
+      "co_quan": "Bộ Tài nguyên và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật đối với lò đốt chất thải rắn sinh hoạt. Hiện nay đã bị thay thế bởi QCVN 61-MT:2016/BTNMT.",
+      "diem_moi": [
+        "Quy định kỹ thuật về cấu tạo lò đốt",
+        "Quy định về nồng độ tối đa cho phép của các chất ô nhiễm trong khí thải",
+        "Quy định về quản lý tro xỉ và chất thải thứ cấp"
+      ],
+      "anh_huong_pmu": "Ban QLDA không áp dụng văn bản này cho các dự án mới. Cần rà soát các dự án cũ có sử dụng lò đốt chất thải rắn sinh hoạt để cập nhật theo quy chuẩn hiện hành.",
+      "van_ban_lien_quan": [
+        "QCVN 61-MT:2016/BTNMT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8817_1",
       "so_hieu": "TCVN 8817-1:2011",
       "ten": "Nhũ tương nhựa đường axit - Phần 1: Yêu cầu kỹ thuật",
@@ -4295,6 +4434,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-16",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_28_2010_btnmt",
+      "so_hieu": "QCVN 28:2010/BTNMT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về nước thải y tế",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2010-12-16",
+      "ngay_hieu_luc": "2011-07-01",
+      "co_quan": "Bộ Tài nguyên và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Được thay thế bởi QCVN 28:2010/BTNMT đã được bãi bỏ và thay thế bằng QCVN 28:2010/BTNMT không còn áp dụng, hiện nay các cơ sở y tế phải tuân thủ theo QCVN 40:2011/BTNMT và các quy định về bảo vệ môi trường trong hoạt động y tế tại Thông tư 20/2021/TT-BYT.",
+      "diem_moi": [
+        "Quy định giá trị tối đa cho phép của các thông số ô nhiễm trong nước thải y tế",
+        "Áp dụng cho các cơ sở khám bệnh, chữa bệnh và các cơ sở y tế khác",
+        "Quy định phương pháp xác định và tổ chức thực hiện"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng QCVN này cho các dự án mới. Phải cập nhật áp dụng QCVN 40:2011/BTNMT (Quy chuẩn kỹ thuật quốc gia về nước thải công nghiệp) hoặc các quy chuẩn địa phương tương ứng cho các công trình xử lý nước thải y tế.",
+      "van_ban_lien_quan": [
+        "QCVN 40:2011/BTNMT",
+        "Thông tư 20/2021/TT-BYT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -4656,6 +4823,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7572_13",
+      "so_hieu": "TCVN 7572-13:2006",
+      "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 13: Xác định hàm lượng mica trong cốt liệu nhỏ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2006-08-01",
+      "ngay_hieu_luc": "2006-08-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định hàm lượng mica (dưới dạng khoáng vật mica nằm trong thành phần hạt) có trong cốt liệu nhỏ (cát tự nhiên) dùng cho bê tông và vữa xây dựng.",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ và chuẩn bị mẫu thử xác định hàm lượng mica bằng phương pháp đãi hoặc đếm hạt",
+        "Hướng dẫn chi tiết quy trình tiến hành thí nghiệm trong phòng thí nghiệm",
+        "Công thức tính toán và quy định cách biểu thị kết quả thử nghiệm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần chỉ đạo nhà thầu thi công, tư vấn giám sát lấy mẫu cát tự nhiên đưa đi thí nghiệm tại phòng thí nghiệm chuyên ngành LAS-XD để kiểm tra hàm lượng mica trước khi đưa vào sử dụng cho bê tông và vữa, đảm bảo không vượt quá giới hạn cho phép theo tiêu chuẩn thiết kế.",
+      "van_ban_lien_quan": [
+        "TCVN 7572-1:2006 đến TCVN 7572-20:2006",
+        "TCVN 7570:2006"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_4054",
       "so_hieu": "TCVN 4054:2005",
       "ten": "Đường ô tô - Yêu cầu thiết kế",
@@ -4864,6 +5059,33 @@
       "van_ban_lien_quan": [
         "TCVN 5574:2012",
         "TCVN 5574:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-16",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_1770",
+      "so_hieu": "TCVN 1770 : 1975",
+      "ten": "Cát xây dựng - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1975-01-01",
+      "ngay_hieu_luc": "1975-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. TCVN 1770:1975 quy định các yêu cầu kỹ thuật đối với cát dùng trong xây dựng. Tiêu chuẩn này đã bị bãi bỏ và thay thế hoàn toàn bởi TCVN 7570:2006 (Cốt liệu cho bê tông và vữa - Yêu cầu kỹ thuật).",
+      "diem_moi": [
+        "Quy định các chỉ tiêu cơ lý của cát xây dựng",
+        "Phân loại cát theo thành phần hạt",
+        "Quy định hàm lượng tạp chất cho phép trong cát"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý tuyệt đối không sử dụng TCVN 1770:1975 làm căn cứ nghiệm thu vật liệu cát tại công trường. Phải áp dụng TCVN 7570:2006 và các tiêu chuẩn thử nghiệm hiện hành (như TCVN 337 đến TCVN 346) cho các gói thầu xây lắp.",
+      "van_ban_lien_quan": [
+        "TCVN 7570:2006"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
