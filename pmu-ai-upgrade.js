@@ -1,9 +1,9 @@
-/* PMU LEGAL AI UPGRADE v5.0 — FULL 2-WAY AUTO-SYNC + REAL PDF/JSON UPLOADER TO GITHUB
- * 1) NÚT "Tải PDF / JSON luật → AI đọc & đẩy thẳng lên GitHub":
- *    - Chọn file .PDF (đọc trực tiếp bằng Gemini multimodal PDF) hoặc file .JSON (từ Gemini LUAT PMU).
- *    - Tự động trích xuất JSON chuẩn 4 lớp (Toàn văn/Điều khoản + Tóm tắt + So sánh cũ/mới + Chi tiết thay đổi).
- *    - Tự động đẩy thẳng lên GitHub (`docs/gemini-8h-drop/`) qua Cloudflare Worker HOẶC GitHub PAT lưu cục bộ trình duyệt (1-click) -> Workflow PMU Gemini Intake tự gộp vào kho web ngay lập tức!
- * 2) VÁ TRIỆT ĐỂ 3 VỊ TRÍ: Hộp đỏ #docContent (tự mở bản khớp _ vs -), Popup Đối Chiếu Quy Định, và Tab 3 Trợ Lý AI (hỗ trợ số dính liền TT02/2022, 89/2025, chống lỗi 404/429).
+/* PMU LEGAL AI UPGRADE v5.1 — TÍCH HỢP SẴN BACKEND /api/pmu (KHÔNG CẦN DÁN TOKEN!) + TỰ TRA MẠNG NẾU PDF MỜ
+ * 1) Tự động kết nối endpoint tích hợp cùng tên miền `/api/pmu` (Cloudflare Pages Function):
+ *    - Người dùng chỉ việc chọn file .PDF (kể cả bản scan bị mờ!) hoặc .JSON -> bấm "Xử lý & Đẩy Lên GitHub Ngay" -> KHÔNG BẮT DÁN TOKEN!
+ *    - Nếu PDF bị mờ/scan kém: backend tự nhận diện Số hiệu + Tên văn bản -> tự tra mạng lấy văn bản chuẩn 4 lớp -> đẩy thẳng lên GitHub `docs/gemini-8h-drop/` -> Bot V5.1 tự gộp lên web!
+ *    - Cũng hỗ trợ Tab 3 AI & Popup Đối chiếu đẩy ngược GitHub hoàn toàn tự động qua `/api/pmu`.
+ * 2) Nếu `/api/pmu` chưa bật biến môi trường trên Cloudflare Pages, vẫn giữ đường dự phòng (Gemini API Key cục bộ + mục Cài đặt nâng cao thu gọn).
  */
 (function () {
   'use strict';
@@ -13,6 +13,21 @@
   const LS_ALLOW = 'pmu_allowed_gmails';
   const LS_GH_PAT = 'pmu_github_pat_v1';
   const GH_REPO = 'huynhvithuanphat-droid/pmu-legal-web';
+  const BUILTIN_API = '/api/pmu';
+
+  let builtinApiStatus = null; // { ok, configured, hasGemini, hasGithub }
+  async function checkBuiltinApi(force = false) {
+    if (builtinApiStatus && !force) return builtinApiStatus;
+    try {
+      const r = await fetch(BUILTIN_API, { method: 'GET', cache: 'no-store' });
+      if (r.ok) {
+        const j = await r.json();
+        if (j && j.ok) { builtinApiStatus = j; return j; }
+      }
+    } catch {}
+    builtinApiStatus = { ok: false, configured: false, hasGemini: false, hasGithub: false };
+    return builtinApiStatus;
+  }
 
   let cachedIndex = null;
   async function loadSearchIndex(force = false) {
@@ -151,14 +166,14 @@
     throw new Error('Không tách được JSON hợp lệ từ phản hồi AI.');
   }
 
-  async function callGeminiDirect(prompt, apiKey, pdfBase64 = null) {
+  async function callGeminiDirect(prompt, apiKey, pdfBase64 = null, preferSearch = true) {
     const models = await listAliveModels(apiKey);
     const errors = [];
     const parts = pdfBase64
       ? [{ inline_data: { mime_type: 'application/pdf', data: pdfBase64 } }, { text: prompt }]
       : [{ text: prompt }];
 
-    if (!pdfBase64) {
+    if (!pdfBase64 && preferSearch) {
       for (const m of models.slice(0, 3)) {
         try {
           const url = 'https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(m) + ':generateContent?key=' + encodeURIComponent(apiKey);
@@ -189,62 +204,48 @@
         if (txt) return { text: txt, model: m, pushedToGithub: false };
       } catch (e) { errors.push(`${m}:${e.message}`); }
     }
-    throw new Error('Gemini API bị từ chối (' + errors.slice(0, 4).join(', ') + '). Hãy kiểm tra Gemini API Key trong nút Bảo mật.');
+    throw new Error('Gemini API bị từ chối (' + errors.slice(0, 4).join(', ') + ').');
   }
 
-  async function callViaWorker(payload, workerUrl) {
-    const body = typeof payload === 'string'
-      ? { prompt: payload, gmail: localStorage.getItem(LS_GMAIL) || '' }
-      : { ...payload, gmail: localStorage.getItem(LS_GMAIL) || '' };
-    const r = await fetch(workerUrl, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-    if (!r.ok) throw new Error('Worker HTTP ' + r.status);
-    const j = await r.json();
-    if (j.error) throw new Error(j.error);
+  async function callBackend(payload, url) {
+    const r = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ...payload, gmail: localStorage.getItem(LS_GMAIL) || '' })
+    });
+    const j = await r.json().catch(() => ({ error: 'HTTP ' + r.status }));
+    if (!r.ok || j.error) throw new Error(j.error || ('HTTP ' + r.status));
     return j;
   }
 
-  // Đẩy file JSON thẳng lên GitHub docs/gemini-8h-drop/ (qua Worker hoặc PAT cục bộ)
   function utf8ToBase64(str) {
     const bytes = new TextEncoder().encode(str);
     let bin = '';
-    for (let i = 0; i < bytes.length; i += 0x8000) {
-      bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
-    }
+    for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
     return btoa(bin);
   }
 
-  async function pushDropJsonToGithub(fileName, jsonObj) {
+  async function pushDropJsonFallback(fileName, jsonObj) {
     const workerUrl = getWorkerUrl();
     if (workerUrl) {
-      const res = await callViaWorker({ action: 'commit_drop_json', fileName, data: jsonObj }, workerUrl);
+      const res = await callBackend({ action: 'commit_drop_json', fileName, data: jsonObj }, workerUrl);
       if (res && res.pushedToGithub) return { ok: true, via: 'Cloudflare Worker', url: res.url || '' };
     }
     const pat = getGithubPat();
     if (pat) {
       const apiUrl = `https://api.github.com/repos/${GH_REPO}/contents/docs/gemini-8h-drop/${encodeURIComponent(fileName)}`;
-      const headers = {
-        Authorization: 'Bearer ' + pat,
-        Accept: 'application/vnd.github+json',
-        'Content-Type': 'application/json'
-      };
+      const headers = { Authorization: 'Bearer ' + pat, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' };
       let sha;
       const getR = await fetch(apiUrl, { headers });
-      if (getR.ok) { const info = await getR.json(); sha = info.sha; }
-      const payload = {
-        message: `upload(web-pmu): nap van ban tu PDF/JSON (${fileName})`,
-        content: utf8ToBase64(JSON.stringify(jsonObj, null, 2)),
-        branch: 'main'
-      };
+      if (getR.ok) { sha = (await getR.json()).sha; }
+      const payload = { message: `upload(web-pmu): nap ${fileName}`, content: utf8ToBase64(JSON.stringify(jsonObj, null, 2)), branch: 'main' };
       if (sha) payload.sha = sha;
       const putR = await fetch(apiUrl, { method: 'PUT', headers, body: JSON.stringify(payload) });
-      if (!putR.ok) {
-        const errTxt = await putR.text();
-        throw new Error(`GitHub HTTP ${putR.status}: ${errTxt.slice(0, 160)}`);
-      }
+      if (!putR.ok) throw new Error('GitHub HTTP ' + putR.status);
       const out = await putR.json();
-      return { ok: true, via: 'GitHub API trực tiếp', url: out?.content?.html_url || '' };
+      return { ok: true, via: 'GitHub API', url: out?.content?.html_url || '' };
     }
-    return { ok: false, reason: 'no_creds' };
+    return { ok: false };
   }
 
   function downloadJsonFile(fileName, jsonObj) {
@@ -271,52 +272,27 @@
 
   function buildPdfExtractPrompt(fileName) {
     const today = vnToday();
-    return `Bạn là Tổ Pháp chế PMU Việt Nam. Hãy đọc TOÀN BỘ tệp PDF đính kèm ("${fileName}") và trích xuất thành DUY NHẤT 1 khối JSON thuần chuẩn PMU (không giải thích ngoài JSON):
-{
-  "date": "${today}",
-  "khung_co_so": {
-    "nguyen_tac_ap_dung": "Tóm tắt hiệu lực và văn bản cũ bị thay thế/sửa đổi",
-    "luu_y_pmu": "Việc Ban QLDA cần áp dụng ngay"
-  },
-  "items": [
-    {
-      "so_hieu": "Số hiệu chính xác in trên văn bản (VD: 89/2025/QH15 hoặc 206/2026/NĐ-CP)",
-      "ten": "Tên đầy đủ chính xác của văn bản",
-      "loai": "Luật|Nghị định|Thông tư|Quyết định|VBHN|QCVN|TCVN",
-      "categoryId": "luat|nghi-dinh|thong-tu|quyet-dinh|tcvn-pccc|tcvn-thiet-ke|tcvn-thi-cong-nghiem-thu|tcvn-vat-lieu|tcvn-an-toan-bvmt|cap-nhat-moi",
-      "ngay_ban_hanh": "YYYY-MM-DD",
-      "ngay_hieu_luc": "YYYY-MM-DD",
-      "co_quan": "Cơ quan ban hành",
-      "nguoi_ky": "Người ký (nếu có trong PDF)",
-      "linh_vuc": "dau-tu-cong|xay-dung|dat-dai|dau-thau|moi-truong|pccc|quy-hoach|chi-phi|hop-dong|vat-lieu|khoang-san|khac",
-      "tom_tat": "Tóm tắt chuẩn pháp lý 3-4 câu",
-      "diem_moi": ["Điểm mới / nội dung cốt lõi 1", "Điểm 2", "Điểm 3"],
-      "anh_huong_pmu": "PMU phải làm gì cụ thể trong BCNCKT/TMĐT/HSMT/nghiệm thu",
-      "van_ban_lien_quan": ["Số hiệu văn bản bị sửa đổi/thay thế/bãi bỏ"],
-      "link_tham_khao": "",
-      "muc_do": "moi|sua_doi|thay_the|huong_dan",
-      "articles": [
-        { "number": "1", "title": "Điều 1. ...", "body": "Nội dung nguyên văn Điều 1 trích từ PDF..." },
-        { "number": "SO-SANH", "title": "Điều SO-SANH. So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ", "body": "Liệt kê chi tiết các mục sửa đổi/thay thế/bãi bỏ..." }
-      ]
-    }
-  ]
-}
-Quy tắc: Trích xuất tối đa đầy đủ các Điều/Khoản có trong PDF (không bịa đặt), luôn kèm 1 mục SO-SANH ở cuối mảng articles.`;
+    return `Bạn là Tổ Pháp chế PMU Việt Nam. Đọc tệp PDF đính kèm ("${fileName}") và trả DUY NHẤT 1 khối JSON thuần (không giải thích):
+{"is_blurry_or_incomplete":false,"date":"${today}","khung_co_so":{"nguyen_tac_ap_dung":"1-2 câu về hiệu lực & văn bản thay thế","luu_y_pmu":"Việc PMU làm ngay"},"items":[{"so_hieu":"Số hiệu chính xác","ten":"Tên đầy đủ","loai":"Luật|Nghị định|Thông tư|Quyết định|VBHN|QCVN|TCVN","categoryId":"luat|nghi-dinh|thong-tu|quyet-dinh|tcvn-pccc|tcvn-thiet-ke|tcvn-thi-cong-nghiem-thu|tcvn-vat-lieu|tcvn-an-toan-bvmt|cap-nhat-moi","ngay_ban_hanh":"YYYY-MM-DD","ngay_hieu_luc":"YYYY-MM-DD","co_quan":"","linh_vuc":"xay-dung","tom_tat":"","diem_moi":[],"anh_huong_pmu":"","van_ban_lien_quan":[],"link_tham_khao":"","muc_do":"moi","articles":[{"number":"1","title":"Điều 1. ...","body":"..."},{"number":"SO-SANH","title":"Điều SO-SANH. So sánh & Chi tiết Điều/Khoản thay đổi","body":"..."}]}]}
+Nếu PDF là bản scan bị mờ/mất chữ, đặt "is_blurry_or_incomplete": true nhưng vẫn trích chính xác so_hieu và ten để tự tra mạng bổ sung bản chuẩn.`;
   }
 
   function pmuResearchPrompt(question) {
-    return 'Bạn là Tổ Pháp chế PMU Việt Nam. Người dùng vừa mở hoặc tra cứu văn bản trên web PMU: "' + question + '".\n' +
+    return 'Bạn là Tổ Pháp chế PMU Việt Nam. Người dùng vừa tra cứu trên web PMU: "' + question + '".\n' +
       'Hãy trả lời CHÍNH XÁC theo đúng 4 phần (tuyệt đối không bịa số hiệu):\n' +
-      '1) TÌNH TRẠNG HIỆU LỰC & TÓM TẮT: Số hiệu đầy đủ, tên văn bản, cơ quan ban hành, ngày ban hành, ngày hiệu lực, CÒN HIỆU LỰC hay ĐÃ HẾT HIỆU LỰC (nêu rõ văn bản thay thế/hợp nhất mới nhất).\n' +
-      '2) NỘI DUNG CỐT LÕI THEO TỪNG ĐIỀU / MỤC liên quan trực tiếp đến Ban QLDA (PMU).\n' +
-      '3) SO SÁNH CŨ / MỚI & CHI TIẾT ĐIỀU KHOẢN THAY ĐỔI: Liệt kê rõ sửa đổi, bổ sung, thay thế hoặc bãi bỏ mục nào.\n' +
-      '4) HÀNH ĐỘNG PMU PHẢI LÀM NGAY (BCNCKT, TMĐT, HSMT, Hợp đồng, Nghiệm thu) + Nguồn đối chiếu chính thức.';
+      '1) TÌNH TRẠNG HIỆU LỰC & TÓM TẮT: Số hiệu đầy đủ, tên văn bản, cơ quan ban hành, ngày ban hành, ngày hiệu lực, CÒN HIỆU LỰC hay ĐÃ HẾT HIỆU LỰC (văn bản thay thế mới nhất).\n' +
+      '2) NỘI DUNG CỐT LÕI THEO TỪNG ĐIỀU / MỤC liên quan Ban QLDA (PMU).\n' +
+      '3) SO SÁNH CŨ / MỚI & CHI TIẾT ĐIỀU KHOẢN THAY ĐỔI.\n' +
+      '4) HÀNH ĐỘNG PMU PHẢI LÀM NGAY + Nguồn đối chiếu chính thức.';
   }
 
   async function autoResearchAndSync(question) {
+    const st = await checkBuiltinApi();
+    if (st.hasGemini) {
+      return await callBackend({ action: 'auto_fetch_and_push', query: question, prompt: pmuResearchPrompt(question) }, BUILTIN_API);
+    }
     const workerUrl = getWorkerUrl();
-    if (workerUrl) return await callViaWorker({ action: 'auto_fetch_and_push', query: question, prompt: pmuResearchPrompt(question) }, workerUrl);
+    if (workerUrl) return await callBackend({ action: 'auto_fetch_and_push', query: question, prompt: pmuResearchPrompt(question) }, workerUrl);
     const apiKey = getApiKey();
     if (apiKey) return await callGeminiDirect(pmuResearchPrompt(question), apiKey);
     return null;
@@ -361,27 +337,21 @@ Quy tắc: Trích xuất tối đa đầy đủ các Điều/Khoản có trong P
     const statusBox = document.createElement('div');
     statusBox.className = 'mt-2';
     panel.appendChild(statusBox);
-
-    const hasBackend = Boolean(getWorkerUrl() || getApiKey());
-    if (!hasBackend) {
-      statusBox.innerHTML =
-        '<div class="fw-bold text-primary mb-1">⚡ ' + esc(reasonText) + '</div>' +
-        '<div class="small text-muted">Kho cục bộ chưa có toàn văn <b>' + esc(query) + '</b>. Để web tự gọi Gemini nghiên cứu &amp; đồng bộ GitHub, hãy dán <b>Worker URL</b> hoặc <b>Gemini API Key</b> trong nút <b>Bảo mật</b>.</div>';
-      container.appendChild(panel);
-      return;
-    }
+    container.appendChild(panel);
 
     statusBox.innerHTML =
       '<div class="d-flex align-items-center gap-2 text-primary fw-bold">' +
       '<span class="spinner-border spinner-border-sm"></span>' +
-      '<span>' + esc(reasonText) + ' — Đang tự động gọi Gemini nghiên cứu chuẩn 4 lớp cho "' + esc(query) + '"...</span></div>';
-    container.appendChild(panel);
+      '<span>' + esc(reasonText) + ' — Đang tự động gửi sang Gemini nghiên cứu &amp; đồng bộ GitHub cho "' + esc(query) + '"...</span></div>';
 
     autoResearchAndSync(query).then((res) => {
-      if (!res || !res.text) { statusBox.innerHTML = '<div class="text-warning small">Không nhận được phản hồi từ Gemini.</div>'; return; }
+      if (!res || !res.text) {
+        statusBox.innerHTML = '<div class="small text-muted">⚡ Hệ thống chưa gắn <b>GEMINI_API_KEY</b> (tại Cloudflare Pages hoặc nút Bảo mật) nên chưa tự tra cứu ngoài kho được.</div>';
+        return;
+      }
       const syncBadge = res.pushedToGithub
         ? '<span class="badge bg-success ms-2">✅ Đã đẩy ngược GitHub tự nạp vào kho PMU (~30s)</span>'
-        : '<span class="badge bg-info text-dark ms-2">🔎 Đã nghiên cứu trực tiếp từ Gemini (' + esc(res.model || 'flash-lite') + ')</span>';
+        : '<span class="badge bg-info text-dark ms-2">🔎 Đã nghiên cứu từ Gemini (' + esc(res.model || 'flash-lite') + ')</span>';
       statusBox.innerHTML =
         '<div class="mb-2"><b>🤖 Phân tích chuẩn 4 lớp từ Gemini</b>' + syncBadge + '</div>' +
         '<div class="small">' + mdToSimpleHtml(res.text) + '</div>';
@@ -391,8 +361,8 @@ Quy tắc: Trích xuất tối đa đầy đủ các Điều/Khoản có trong P
     });
   }
 
-  // ==================== REAL PDF & JSON AUTO-UPLOADER ====================
-  function openRealPdfJsonUploader() {
+  // ==================== CLEAN 1-STEP PDF / JSON UPLOADER (NO TOKEN BOX!) ====================
+  async function openRealPdfJsonUploader() {
     let modalEl = document.getElementById('pmuPdfUploadModal');
     if (!modalEl) {
       modalEl = document.createElement('div');
@@ -403,49 +373,44 @@ Quy tắc: Trích xuất tối đa đầy đủ các Điều/Khoản có trong P
         <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
           <div class="modal-content border-0 shadow-lg rounded-4">
             <div class="modal-header bg-primary text-white py-3">
-              <h5 class="modal-title h6 fw-bold mb-0"><i class="bi bi-cloud-arrow-up-fill me-2"></i>Nạp File PDF / JSON Luật → Tự Động Đẩy Lên GitHub PMU</h5>
+              <h5 class="modal-title h6 fw-bold mb-0"><i class="bi bi-cloud-arrow-up-fill me-2"></i>Nạp File PDF / JSON Luật → Tự Động Phân Tích &amp; Cập Nhật PMU</h5>
               <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
             </div>
             <div class="modal-body p-3">
-              <div class="mb-3">
-                <label class="form-label fw-bold small">1. Chọn tệp văn bản (.PDF gốc hoặc .JSON từ Gemini):</label>
-                <input type="file" id="pmuRealFileInput" class="form-control" accept=".pdf,.json,application/pdf,application/json">
-                <small class="text-muted">• Chọn <b>.PDF</b> (≤ 15MB): Gemini tự đọc PDF, tách Điều/Khoản + bảng So sánh thành JSON chuẩn.<br>• Chọn <b>.JSON</b>: Kiểm tra hợp lệ và đẩy thẳng lên GitHub <code>docs/gemini-8h-drop/</code> ngay lập tức.</small>
+              <div id="pmuBackendBanner" class="alert alert-info py-2 px-3 small mb-3">
+                <span class="spinner-border spinner-border-sm me-2"></span>Đang kiểm tra kết nối tự động PMU ↔ GitHub ↔ Gemini...
               </div>
-              <div class="mb-3 p-2 rounded border bg-light">
-                <div class="d-flex justify-content-between align-items-center">
-                  <span class="small fw-bold text-secondary"><i class="bi bi-key-fill me-1 text-warning"></i>2. Kết nối đẩy tự động lên GitHub (chỉ cần nhập 1 lần):</span>
-                  <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" class="small">Tạo Token (Contents: Read & Write)</a>
-                </div>
-                <div class="input-group input-group-sm mt-1">
-                  <input type="password" id="pmuGhPatInput" class="form-control font-monospace" placeholder="Dán GitHub Token (hoặc bỏ trống nếu đã cài Cloudflare Worker URL)...">
+              <div class="mb-3">
+                <label class="form-label fw-bold small">Chọn file văn bản (.PDF hoặc .JSON):</label>
+                <input type="file" id="pmuRealFileInput" class="form-control" accept=".pdf,.json,application/pdf,application/json">
+                <small class="text-muted d-block mt-1">
+                  • <b>File PDF (kể cả bản scan bị mờ):</b> Gemini tự đọc PDF; nếu phát hiện mờ/thiếu chữ sẽ <b>tự tra mạng lấy bản chuẩn 100%</b>, tách Điều/Khoản + So sánh thay đổi và đẩy thẳng lên GitHub.<br>
+                  • <b>File JSON:</b> Đẩy thẳng lên GitHub <code>docs/gemini-8h-drop/</code> và tự gộp vào kho web ngay lập tức.
+                </small>
+              </div>
+              <details id="pmuAdvBox" class="mb-2 border rounded p-2 bg-light d-none">
+                <summary class="small fw-semibold text-secondary" style="cursor:pointer">⚙️ Tùy chọn dự phòng (chỉ dùng nếu Cloudflare Pages chưa gắn biến môi trường)</summary>
+                <div class="input-group input-group-sm mt-2">
+                  <input type="password" id="pmuGhPatInput" class="form-control font-monospace" placeholder="GitHub Token dự phòng (tùy chọn)...">
                   <button type="button" id="pmuSaveGhPatBtn" class="btn btn-outline-primary">Lưu</button>
                 </div>
-                <small id="pmuGhPatStatus" class="text-muted d-block mt-1"></small>
-              </div>
+              </details>
               <div id="pmuUploadStatusBox" class="d-none p-3 rounded border bg-white small"></div>
             </div>
             <div class="modal-footer bg-light justify-content-between">
               <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-dismiss="modal">Đóng</button>
-              <button type="button" id="pmuRunUploadBtn" class="btn btn-sm btn-primary fw-semibold px-3"><i class="bi bi-rocket-takeoff-fill me-1"></i>Xử lý &amp; Đẩy Lên GitHub Ngay</button>
+              <button type="button" id="pmuRunUploadBtn" class="btn btn-sm btn-primary fw-semibold px-4"><i class="bi bi-rocket-takeoff-fill me-1"></i>Tự Động Phân Tích &amp; Đẩy Lên PMU</button>
             </div>
           </div>
         </div>`;
       document.body.appendChild(modalEl);
 
       const patInput = modalEl.querySelector('#pmuGhPatInput');
-      const patStatus = modalEl.querySelector('#pmuGhPatStatus');
-      const refreshPatStatus = () => {
-        if (getWorkerUrl()) patStatus.innerHTML = '<span class="text-success">✅ Đang kết nối qua Cloudflare Worker (tự động đẩy không cần token).</span>';
-        else if (getGithubPat()) patStatus.innerHTML = '<span class="text-success">✅ Đã lưu GitHub Token cục bộ trên trình duyệt — bấm 1 nút là tự đẩy thẳng lên repo PMU!</span>';
-        else patStatus.innerHTML = '<span class="text-warning">⚠️ Chưa có Worker/Token: hệ thống vẫn trích xuất JSON chuẩn và tải về để bạn thả lên GitHub.</span>';
-      };
       patInput.value = getGithubPat();
-      refreshPatStatus();
-
       modalEl.querySelector('#pmuSaveGhPatBtn').onclick = () => {
         localStorage.setItem(LS_GH_PAT, patInput.value.trim());
-        refreshPatStatus();
+        modalEl.querySelector('#pmuBackendBanner').className = 'alert alert-success py-2 px-3 small mb-3';
+        modalEl.querySelector('#pmuBackendBanner').innerHTML = '✅ Đã lưu kết nối dự phòng — bấm 1 nút là tự đẩy thẳng lên GitHub PMU!';
       };
 
       modalEl.querySelector('#pmuRunUploadBtn').onclick = async () => {
@@ -456,63 +421,91 @@ Quy tắc: Trích xuất tối đa đầy đủ các Điều/Khoản có trong P
         if (!file) { box.className = 'p-2 rounded border alert alert-warning small'; box.textContent = 'Vui lòng chọn 1 file .PDF hoặc .JSON trước.'; return; }
 
         btn.disabled = true;
+        const t0 = Date.now();
         box.className = 'p-3 rounded border bg-light small';
         try {
-          let jsonObj = null;
-          let targetName = '';
+          const st = await checkBuiltinApi(true);
           const today = vnToday();
 
+          // ĐƯỜNG 1 (CHUẨN NHẤT — 100% TỰ ĐỘNG KHÔNG CẦN DÁN GÌ): Gọi thẳng /api/pmu trên Cloudflare Pages!
+          if (st.configured && /\.pdf$/i.test(file.name)) {
+            if (file.size > 16 * 1024 * 1024) throw new Error('File PDF vượt quá 16MB.');
+            box.innerHTML = `<span class="spinner-border spinner-border-sm me-2 text-primary"></span>Đang gửi PDF <b>${esc(file.name)}</b> sang PMU Server ↔ Gemini (tự đọc + tự tra mạng nếu PDF mờ + đẩy thẳng GitHub)...`;
+            const b64 = await fileToBase64(file);
+            const res = await callBackend({ action: 'process_pdf_and_push', fileName: file.name, pdfBase64: b64 }, BUILTIN_API);
+            const sec = ((Date.now() - t0) / 1000).toFixed(1);
+            box.className = 'p-3 rounded border border-success bg-white small';
+            box.innerHTML = `
+              <div class="fw-bold text-success mb-2">🎉 HOÀN TẤT TRONG ${sec} GIÂY — ĐÃ ĐẨY THẲNG LÊN GITHUB PMU!</div>
+              <div>• Văn bản: <b>${esc(res.firstDoc?.so_hieu || '')}</b> — ${esc(res.firstDoc?.ten || '')}</div>
+              <div>• Kết quả trích xuất: <b>${res.itemCount} văn bản / ${res.articleCount} Điều-Mục</b>${res.recoveredFromWeb ? ' <span class="badge bg-info text-dark">🔎 PDF mờ — Đã tự tra mạng lấy bản chuẩn!</span>' : ''}</div>
+              <div>• File đã lưu GitHub: <code>docs/gemini-8h-drop/${esc(res.fileName)}</code> → Bot V5.1 đang tự gộp lên web!</div>
+              <div class="mt-2 d-flex gap-2 flex-wrap">
+                ${res.githubUrl ? `<a href="${esc(res.githubUrl)}" target="_blank" class="btn btn-sm btn-outline-success">Xem file trên GitHub</a>` : ''}
+                <a href="https://github.com/${GH_REPO}/actions" target="_blank" class="btn btn-sm btn-outline-primary">Xem Bot đang gộp</a>
+              </div>`;
+            setTimeout(() => loadSearchIndex(true), 45000);
+            return;
+          }
+
+          // ĐƯỜNG 2 (JSON trực tiếp qua /api/pmu)
+          if (st.hasGithub && /\.json$/i.test(file.name)) {
+            box.innerHTML = '<span class="spinner-border spinner-border-sm me-2 text-primary"></span>Đang kiểm tra & đẩy thẳng JSON lên GitHub PMU...';
+            let jsonObj = JSON.parse(await file.text());
+            if (Array.isArray(jsonObj)) jsonObj = { date: today, items: jsonObj };
+            const targetName = file.name.startsWith('daily-') ? file.name : `daily-${today}-${slug(file.name.replace(/\.json$/i, ''))}.json`;
+            const res = await callBackend({ action: 'commit_drop_json', fileName: targetName, data: jsonObj }, BUILTIN_API);
+            const sec = ((Date.now() - t0) / 1000).toFixed(1);
+            box.className = 'p-3 rounded border border-success bg-white small';
+            box.innerHTML = `<div class="fw-bold text-success">🎉 ĐÃ ĐẨY THẲNG LÊN GITHUB TRONG ${sec}s!</div><div>• File: <code>docs/gemini-8h-drop/${esc(targetName)}</code> → Bot V5.1 đang tự gộp vào kho web!</div>`;
+            setTimeout(() => loadSearchIndex(true), 45000);
+            return;
+          }
+
+          // ĐƯỜNG 3 (DỰ PHÒNG khi Cloudflare Pages chưa gắn biến GEMINI_API_KEY + GITHUB_TOKEN): xử lý bằng key cục bộ + tự tra mạng nếu PDF mờ
+          let jsonObj = null, targetName = '', recoveredFromWeb = false;
           if (/\.json$/i.test(file.name)) {
-            box.innerHTML = '<span class="spinner-border spinner-border-sm me-2 text-primary"></span>Đang kiểm tra tệp JSON...';
-            const txt = await file.text();
-            jsonObj = JSON.parse(txt);
-            const items = Array.isArray(jsonObj.items) ? jsonObj.items : (Array.isArray(jsonObj) ? jsonObj : []);
-            if (!items.length) throw new Error('File JSON không có mảng items hợp lệ.');
-            if (Array.isArray(jsonObj)) jsonObj = { date: today, items };
+            jsonObj = JSON.parse(await file.text());
+            if (Array.isArray(jsonObj)) jsonObj = { date: today, items: jsonObj };
             targetName = file.name.startsWith('daily-') ? file.name : `daily-${today}-${slug(file.name.replace(/\.json$/i, ''))}.json`;
           } else if (/\.pdf$/i.test(file.name)) {
-            if (file.size > 16 * 1024 * 1024) throw new Error('File PDF vượt quá 16MB. Hãy nén nhẹ hoặc gửi qua Gemini LUAT PMU.');
+            if (file.size > 16 * 1024 * 1024) throw new Error('File PDF vượt quá 16MB.');
             const apiKey = getApiKey();
-            const workerUrl = getWorkerUrl();
-            if (!apiKey && !workerUrl) throw new Error('Chưa có Gemini API Key. Hãy dán Gemini API Key 1 lần vào nút Bảo mật ở góc trên.');
-            box.innerHTML = `<span class="spinner-border spinner-border-sm me-2 text-primary"></span>Đang đọc file PDF <b>${esc(file.name)}</b> (${Math.round(file.size / 1024)} KB) và cho Gemini trích xuất chuẩn 4 lớp... (15–35 giây)`;
+            if (!apiKey) throw new Error('Cần gắn 2 biến GEMINI_API_KEY + GITHUB_TOKEN trên Cloudflare Pages (1 lần duy nhất) để chạy hoàn toàn tự động không cần dán gì!');
+            box.innerHTML = `<span class="spinner-border spinner-border-sm me-2 text-primary"></span>Đang đọc PDF <b>${esc(file.name)}</b> bằng Gemini...`;
             const b64 = await fileToBase64(file);
-            const prompt = buildPdfExtractPrompt(file.name);
-            const res = apiKey
-              ? await callGeminiDirect(prompt, apiKey, b64)
-              : await callViaWorker({ action: 'extract_pdf', fileName: file.name, pdfBase64: b64, prompt }, workerUrl);
-            jsonObj = extractJson(res.text);
-            const items = Array.isArray(jsonObj?.items) ? jsonObj.items : [];
-            if (!items.length) throw new Error('Gemini không trích xuất được văn bản hợp lệ từ PDF này.');
-            targetName = `daily-${today}-pdf-${slug(items[0].so_hieu || file.name.replace(/\.pdf$/i, ''))}.json`;
+            const r1 = await callGeminiDirect(buildPdfExtractPrompt(file.name), apiKey, b64, false);
+            jsonObj = extractJson(r1.text);
+            const it0 = (jsonObj?.items || [])[0];
+            if (it0 && (jsonObj.is_blurry_or_incomplete || (it0.articles || []).length < 4)) {
+              box.innerHTML = `<span class="spinner-border spinner-border-sm me-2 text-info"></span>Phát hiện PDF bị mờ/thiếu chữ (<b>${esc(it0.so_hieu || file.name)}</b>) — Đang tự tra mạng lấy bản chuẩn 100%...`;
+              const webPrompt = `File PDF bị mờ. Hãy tra cứu web trực tiếp lấy bản chuẩn đầy đủ của "${it0.so_hieu || ''} ${it0.ten || file.name}" và trả DUY NHẤT 1 JSON chuẩn PMU (đủ articles[] + SO-SANH): {"date":"${today}","items":[{"so_hieu":"${it0.so_hieu || ''}","ten":"${it0.ten || ''}","loai":"${it0.loai || 'Nghị định'}","categoryId":"${it0.categoryId || 'cap-nhat-moi'}","ngay_ban_hanh":"YYYY-MM-DD","ngay_hieu_luc":"YYYY-MM-DD","co_quan":"","linh_vuc":"xay-dung","tom_tat":"","diem_moi":[],"anh_huong_pmu":"","van_ban_lien_quan":[],"link_tham_khao":"","muc_do":"moi","articles":[{"number":"1","title":"Điều 1. ...","body":"..."},{"number":"SO-SANH","title":"Điều SO-SANH. So sánh & Chi tiết thay đổi","body":"..."}]}]}`;
+              try {
+                const r2 = await callGeminiDirect(webPrompt, apiKey, null, true);
+                const j2 = extractJson(r2.text);
+                if (j2 && Array.isArray(j2.items) && j2.items.length) { jsonObj = j2; recoveredFromWeb = true; }
+              } catch {}
+            }
+            delete jsonObj.is_blurry_or_incomplete;
+            targetName = `daily-${today}-pdf-${slug(jsonObj.items?.[0]?.so_hieu || file.name.replace(/\.pdf$/i, ''))}.json`;
           } else {
             throw new Error('Chỉ hỗ trợ file .PDF hoặc .JSON.');
           }
 
           const items = jsonObj.items || [];
           const artCount = items.reduce((s, it) => s + (Array.isArray(it.articles) ? it.articles.length : 0), 0);
-          box.innerHTML = `<div class="text-primary fw-bold mb-2">✅ Đã chuẩn hóa xong: ${items.length} văn bản (${artCount} Điều/Mục) → <code>${esc(targetName)}</code></div>
-            <div><span class="spinner-border spinner-border-sm me-2 text-success"></span>Đang đẩy tự động lên GitHub <code>docs/gemini-8h-drop/</code>...</div>`;
-
-          const pushRes = await pushDropJsonToGithub(targetName, jsonObj);
+          const pushRes = await pushDropJsonFallback(targetName, jsonObj);
+          const sec = ((Date.now() - t0) / 1000).toFixed(1);
           if (pushRes.ok) {
             box.className = 'p-3 rounded border border-success bg-white small';
-            box.innerHTML = `
-              <div class="fw-bold text-success mb-2">🎉 ĐÃ ĐẨY THÀNH CÔNG LÊN GITHUB (${esc(pushRes.via)})!</div>
-              <div>• File: <code>docs/gemini-8h-drop/${esc(targetName)}</code> (${items.length} văn bản, ${artCount} Điều/Mục)</div>
-              <div class="mt-1">• Bot <b>PMU Gemini Intake V5.1</b> đang tự động gộp vào kho web — sau <b>~1–2 phút</b> tải lại trang là tra cứu được ngay!</div>
-              <div class="mt-2 d-flex gap-2 flex-wrap">
-                ${pushRes.url ? `<a href="${esc(pushRes.url)}" target="_blank" class="btn btn-sm btn-outline-success">Xem file trên GitHub</a>` : ''}
-                <a href="https://github.com/${GH_REPO}/actions" target="_blank" class="btn btn-sm btn-outline-primary">Xem Bot đang gộp (Actions)</a>
-              </div>`;
-            setTimeout(() => loadSearchIndex(true), 60000);
+            box.innerHTML = `<div class="fw-bold text-success mb-1">🎉 HOÀN TẤT TRONG ${sec}s — ĐÃ ĐẨY LÊN GITHUB (${esc(pushRes.via)})!</div>
+              <div>• ${items.length} văn bản (${artCount} Điều/Mục)${recoveredFromWeb ? ' • 🔎 Đã tự tra mạng thay bản PDF mờ!' : ''}</div>`;
           } else {
             downloadJsonFile(targetName, jsonObj);
             box.className = 'p-3 rounded border border-warning bg-white small';
-            box.innerHTML = `
-              <div class="fw-bold text-success mb-1">✅ Đã trích xuất xong ${items.length} văn bản (${artCount} Điều/Mục) và tải file <code>${esc(targetName)}</code> về máy!</div>
-              <div class="text-muted mb-2">Để lần sau tự động đẩy thẳng 1-click không cần tải tay, hãy dán GitHub Token ở mục 2 bên trên. Hiện bạn có thể thả ngay file vừa tải vào GitHub:</div>
-              <a href="https://github.com/${GH_REPO}/upload/main/docs/gemini-8h-drop" target="_blank" class="btn btn-sm btn-primary">Mở trang Upload GitHub PMU</a>`;
+            box.innerHTML = `<div class="fw-bold text-success mb-1">✅ Đã trích xuất xong trong ${sec}s (${items.length} VB, ${artCount} Điều/Mục${recoveredFromWeb ? ' — Đã tự tra mạng thay bản PDF mờ!' : ''})</div>
+              <div class="text-muted mb-2">Cloudflare Pages chưa gắn biến <code>GITHUB_TOKEN</code> nên file <code>${esc(targetName)}</code> đã được tải xuống máy để thả nhanh lên GitHub:</div>
+              <a href="https://github.com/${GH_REPO}/upload/main/docs/gemini-8h-drop" target="_blank" class="btn btn-sm btn-primary">Thả file lên GitHub PMU</a>`;
           }
         } catch (err) {
           box.className = 'p-3 rounded border alert alert-danger small mb-0';
@@ -523,18 +516,30 @@ Quy tắc: Trích xuất tối đa đầy đủ các Điều/Khoản có trong P
       };
     }
 
-    if (window.bootstrap) {
-      const inst = window.bootstrap.Modal.getOrCreateInstance(modalEl);
-      inst.show();
-    }
+    // Cập nhật banner trạng thái kết nối tự động mỗi khi mở modal
+    const banner = modalEl.querySelector('#pmuBackendBanner');
+    const advBox = modalEl.querySelector('#pmuAdvBox');
+    checkBuiltinApi(true).then((st) => {
+      if (st.configured) {
+        banner.className = 'alert alert-success py-2 px-3 small mb-3';
+        banner.innerHTML = '✅ <b>Đã kết nối tự động 100% (PMU ↔ Gemini ↔ GitHub)</b> — Bạn chỉ cần chọn file PDF/JSON rồi bấm nút bên dưới, <b>không cần dán bất kỳ mã gì</b>!';
+        advBox.classList.add('d-none');
+      } else {
+        banner.className = 'alert alert-warning py-2 px-3 small mb-3';
+        banner.innerHTML = '⚡ <b>Hệ thống xử lý PDF + Tự tra mạng khi PDF mờ đã sẵn sàng!</b> Để đẩy thẳng lên GitHub không cần dán gì trên mọi thiết bị, chỉ cần gắn 1 lần 2 biến <code>GEMINI_API_KEY</code> &amp; <code>GITHUB_TOKEN</code> trong <b>Cloudflare Pages → Settings → Variables and Secrets</b>.';
+        advBox.classList.remove('d-none');
+      }
+    });
+
+    if (window.bootstrap) window.bootstrap.Modal.getOrCreateInstance(modalEl).show();
   }
 
   window.PMU_AI_UPGRADE = {
-    version: '5.0-real-pdf-uploader-and-2way-sync',
+    version: '5.1-pages-api-zero-token-blurry-pdf',
     ask: async function (question) {
       const r = await autoResearchAndSync(question);
-      if (!r) throw new Error('Chưa cấu hình Worker URL hoặc Gemini API Key trong nút Bảo mật.');
-      return (r.text || '') + '\n\n_(model: ' + (r.model || 'worker') + (r.pushedToGithub ? ' • ✅ Đã đẩy tự động lên GitHub PMU' : '') + ')_';
+      if (!r) throw new Error('Chưa cấu hình GEMINI_API_KEY trên Cloudflare Pages hoặc nút Bảo mật.');
+      return (r.text || '') + '\n\n_(model: ' + (r.model || 'api') + (r.pushedToGithub ? ' • ✅ Đã đẩy tự động lên GitHub PMU' : '') + ')_';
     },
     openPdfUploader: openRealPdfJsonUploader,
     autoResearchAndSync,
@@ -551,17 +556,14 @@ Quy tắc: Trích xuất tối đa đầy đủ các Điều/Khoản có trong P
     }
   };
 
-  // WATCHER 1: Vá triệt để hộp đỏ trên màn hình xem văn bản (#docContent)
   function attachDocViewerErrorHealer() {
     const docContent = document.getElementById('docContent');
     if (!docContent) return;
     const obs = new MutationObserver(() => {
       const txt = docContent.textContent || '';
       const m = txt.match(/Không tìm thấy dữ liệu văn bản:\s*([^\)\s]+)/i);
-      if (!m || !m[1]) return;
-      if (docContent.querySelector('.pmu-doc-healed')) return;
-      const missingId = m[1].trim();
-      const readable = humanizeDocId(missingId);
+      if (!m || !m[1] || docContent.querySelector('.pmu-doc-healed')) return;
+      const missingId = m[1].trim(), readable = humanizeDocId(missingId);
       const wrap = document.createElement('div');
       wrap.className = 'pmu-doc-healed';
       docContent.appendChild(wrap);
@@ -578,14 +580,12 @@ Quy tắc: Trích xuất tối đa đầy đủ các Điều/Khoản có trong P
     obs.observe(docContent, { childList: true, subtree: true });
   }
 
-  // WATCHER 2: Vá triệt để popup "Đối Chiếu Quy Định"
   function attachCrossRefModalHealer() {
     const modalContent = document.getElementById('crossRefModalContent');
     if (!modalContent) return;
     const obs = new MutationObserver(() => {
       const txt = modalContent.textContent || '';
-      if (!txt.includes('Không tìm thấy chi tiết điều khoản tham chiếu trong cơ sở dữ liệu')) return;
-      if (modalContent.querySelector('.pmu-crossref-healed')) return;
+      if (!txt.includes('Không tìm thấy chi tiết điều khoản tham chiếu trong cơ sở dữ liệu') || modalContent.querySelector('.pmu-crossref-healed')) return;
       const titleEl = document.getElementById('crossRefModalLabel');
       const refText = (titleEl ? titleEl.textContent : '').replace(/^Đối Chiếu Quy Định:\s*/i, '').trim();
       if (!refText) return;
@@ -607,13 +607,9 @@ Quy tắc: Trích xuất tối đa đầy đủ các Điều/Khoản có trong P
     obs.observe(modalContent, { childList: true, subtree: true });
   }
 
-  // WATCHER 3: Tab 3 Trợ Lý AI
-  let lastSubmittedQuery = '';
-  let lastHandledTime = 0;
+  let lastSubmittedQuery = '', lastHandledTime = 0;
   function attachChatAutoSyncWatcher() {
-    const form = document.getElementById('chatForm');
-    const input = document.getElementById('chatInput');
-    const box = document.getElementById('chatMessages');
+    const form = document.getElementById('chatForm'), input = document.getElementById('chatInput'), box = document.getElementById('chatMessages');
     if (form && input) {
       form.addEventListener('submit', () => {
         const q = (input.value || '').trim();
@@ -629,9 +625,13 @@ Quy tắc: Trích xuất tối đa đầy đủ các Điều/Khoản có trong P
               const wrap = document.createElement('div');
               wrap.className = 'pmu-auto-sync-card my-2';
               box.appendChild(wrap);
-              const reason = hasFullExact
-                ? `Đã tìm thấy văn bản nguyên văn khớp "${parsed.core}" trong kho PMU`
-                : (!exact.length ? `Kho PMU CHƯA CÓ "${parsed.core}" (chặn nhảy nhầm sang văn bản khác)` : `Kho PMU mới có bản tóm tắt cho "${parsed.core}"`);
+              if (hasFullExact) {
+                renderLocalMatchesBar(wrap, exact, `✅ Đã có TOÀN VĂN khớp "${parsed.core}" trong kho PMU (bấm để mở ngay):`);
+                return;
+              }
+              const reason = !exact.length
+                ? `Kho PMU CHƯA CÓ "${parsed.core}" (chặn nhảy nhầm sang văn bản khác)`
+                : `Kho PMU mới có bản tóm tắt cho "${parsed.core}"`;
               renderAutoSyncPanel(wrap, q, reason, exact, related);
             }, 450);
           });
@@ -663,6 +663,7 @@ Quy tắc: Trích xuất tối đa đầy đủ các Điều/Khoản có trong P
 
   document.addEventListener('DOMContentLoaded', () => {
     loadSearchIndex();
+    checkBuiltinApi();
     try { attachDocViewerErrorHealer(); } catch (e) {}
     try { attachCrossRefModalHealer(); } catch (e) {}
     try { attachChatAutoSyncWatcher(); } catch (e) {}
@@ -673,7 +674,7 @@ Quy tắc: Trích xuất tối đa đầy đủ các Điều/Khoản có trong P
         b.id = 'pmuPdfBtn';
         b.type = 'button';
         b.className = 'btn btn-sm btn-outline-primary my-2 w-100 fw-semibold';
-        b.innerHTML = '<i class="bi bi-cloud-arrow-up-fill me-1"></i>Tải PDF / JSON luật → AI trích xuất &amp; đẩy thẳng lên GitHub (tự gộp ngay)';
+        b.innerHTML = '<i class="bi bi-cloud-arrow-up-fill me-1"></i>Tải PDF / JSON luật → Tự động đọc (tự tra mạng nếu mờ) &amp; đẩy lên PMU';
         b.onclick = openRealPdfJsonUploader;
         bar.appendChild(b);
       }
