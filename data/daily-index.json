@@ -181,5 +181,13 @@
     "count_moi_thuc": 0,
     "updated_at_vn": "23:50:04 16/12/2026",
     "nguon": "gemini-v5-fulltext-auto"
+  },
+  {
+    "date": "2026-12-17-gemini8h",
+    "file": "data/updates/daily-2026-12-17-gemini8h.json",
+    "count": 270,
+    "count_moi_thuc": 8,
+    "updated_at_vn": "00:11:26 17/12/2026",
+    "nguon": "gemini-v5-fulltext-auto"
   }
 ]

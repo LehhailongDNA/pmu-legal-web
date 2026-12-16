@@ -1584,6 +1584,60 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "34_2025_nd_cp",
+              "docCode": "34/2025/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "102_2021_nd_cp",
+              "docCode": "102/2021/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của các nghị định hướng dẫn Luật Đất đai",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "31_2021_nd_cp",
+              "docCode": "31/2021/NĐ-CP",
+              "title": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đầu tư",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "37_2019_nd_cp",
+              "docCode": "37/2019/NĐ-CP",
+              "title": "Nghị định quy định chi tiết thi hành một số điều của Luật Quy hoạch",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "37_2017_nd_cp",
+              "docCode": "37/2017/NĐ-CP",
+              "title": "Nghị định quy định về điều kiện kinh doanh y tế",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "78_2016_nd_cp",
+              "docCode": "78/2016/NĐ-CP",
+              "title": "Nghị định quy định về đầu tư theo hình thức đối tác công tư",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2676,6 +2730,15 @@
               "id": "tcvn_7393_2",
               "docCode": "TCVN 7393-2:2009",
               "title": "Đồ bảo vệ mắt - Kính bảo mắt kỹ thuật nghiệp vụ và kính chống laser - Phần 2: Kính chống laser",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_05_2013_btnmt",
+              "docCode": "QCVN 05:2013/BTNMT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về chất lượng không khí",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
@@ -3952,6 +4015,24 @@
               "id": "tcvn_6016",
               "docCode": "TCVN 6016:1995",
               "title": "ISO 679:1989 Xi măng. Phương pháp thử. Xác định độ bền",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7572_18",
+              "docCode": "TCVN 7572-18:2006",
+              "title": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 18: Xác định hàm lượng mica trong cát nghiền",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4314",
+              "docCode": "TCVN 4314:2003",
+              "title": "Vữa xây dựng - Yêu cầu kỹ thuật",
               "categoryId": "tcvn-vat-lieu",
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
