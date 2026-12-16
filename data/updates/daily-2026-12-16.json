@@ -1,13 +1,9 @@
 {
   "date": "2026-12-16",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật mới được ban hành trong giai đoạn từ 09/12/2026 đến 16/12/2026 do đây là thời điểm trong tương lai.",
-    "luu_y_pmu": [
-      "Rà soát lại mốc thời gian tra cứu vì năm 2026 chưa diễn ra.",
-      "Tiếp tục áp dụng các quy định pháp luật về đầu tư công, xây dựng và đấu thầu có hiệu lực tại thời điểm hiện tại năm 2024.",
-      "Cập nhật các dự thảo Luật và Nghị định mới đang được Quốc hội và Chính phủ xem xét trong kỳ họp gần nhất."
-    ]
+    "nguyen_tac_ap_dung": "Trong khoảng thời gian từ ngày 09/12/2026 đến 16/12/2026, hệ thống dữ liệu chưa ghi nhận văn bản QPPL, QCVN hoặc TCVN mới ban hành liên quan đến lĩnh vực đầu tư xây dựng.",
+    "luu_y_pmu": "Tiếp tục áp dụng các quy chuẩn, tiêu chuẩn kỹ thuật và văn bản quy phạm pháp luật hiện hành đang có hiệu lực; thường xuyên theo dõi Cổng thông tin điện tử Chính phủ và Bộ Xây dựng để cập nhật kịp thời khi có văn bản mới."
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-flash-latest"
 }
