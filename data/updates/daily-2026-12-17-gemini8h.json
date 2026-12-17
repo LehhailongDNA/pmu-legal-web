@@ -1,12 +1,8 @@
 {
   "date": "2026-12-17",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực tại thời điểm thực hiện thủ tục và tuân thủ quy định chuyển tiếp của các Luật mới.",
-    "luu_y_pmu": [
-      "Rà soát toàn bộ hồ sơ thiết kế cơ sở và thiết kế kỹ thuật đối với các dự án đang chuẩn bị đấu thầu để cập nhật quy định PCCC mới.",
-      "Kiểm tra lại phân cấp thẩm quyền phê duyệt dự án và quy hoạch theo Thông tư hướng dẫn mới của Bộ Xây dựng.",
-      "Cập nhật danh mục vật liệu xây dựng và định mức chi phí nhân công theo công bố giá mới nhất của địa phương."
-    ]
+    "nguyen_tac_ap_dung": "Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).",
+    "luu_y_pmu": "- Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.\n- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn."
   },
   "items": [
     {
@@ -2651,84 +2647,6 @@
       "hasFullText": true
     },
     {
-      "so_hieu": "54/2024/NĐ-CP",
-      "ten": "Nghị định quy định về việc kết nối, chia sẻ dữ liệu đất đai giữa cơ sở dữ liệu đất đai quốc gia với cơ sở dữ liệu của các Bộ, ngành, địa phương",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2024-05-16",
-      "ngay_hieu_luc": "2024-05-16",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "dat-dai",
-      "tom_tat": "Quy định cơ chế chia sẻ thông tin đất đai, hỗ trợ công tác giải phóng mặt bằng và quản lý quy hoạch thông qua hệ thống dữ liệu số.",
-      "diem_moi": [
-        "Bắt buộc kết nối dữ liệu giữa các cơ quan quản lý đầu tư và quản lý đất đai.",
-        "Rút ngắn thời gian xác minh nguồn gốc đất phục vụ bồi thường."
-      ],
-      "anh_huong_pmu": "Hỗ trợ PMU trong việc tra cứu nhanh tình trạng pháp lý đất đai phục vụ lập dự án và đẩy nhanh tiến độ bồi thường giải phóng mặt bằng.",
-      "van_ban_lien_quan": [
-        "Luật Đất đai 2024"
-      ],
-      "link_tham_khao": "https://thuvienphapluat.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-17",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "01/2024/TT-BXD",
-      "ten": "Thông tư quy định về phân cấp và ủy quyền trong quản lý nhà nước về xây dựng thuộc phạm vi quản lý của Bộ Xây dựng",
-      "loai": "Thông tư",
-      "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2024-05-14",
-      "ngay_hieu_luc": "2024-07-01",
-      "co_quan": "Bộ Xây dựng",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Quy định chi tiết việc phân cấp cho Sở Xây dựng và các cơ quan chuyên môn địa phương trong việc thẩm định dự án, thiết kế và kiểm tra công tác nghiệm thu.",
-      "diem_moi": [
-        "Đẩy mạnh phân cấp cho địa phương quản lý các dự án nhóm B, C.",
-        "Quy định rõ quy trình ủy quyền giữa cơ quan trung ương và địa phương."
-      ],
-      "anh_huong_pmu": "Thay đổi đầu mối nộp hồ sơ thẩm định thiết kế triển khai sau thiết kế cơ sở đối với các dự án do Bộ Xây dựng quản lý trước đây.",
-      "van_ban_lien_quan": [
-        "Luật Xây dựng 2014",
-        "Luật sửa đổi bổ sung một số điều của Luật Xây dựng 2020"
-      ],
-      "link_tham_khao": "https://moc.gov.vn/vn/pages/VanBan.aspx",
-      "muc_do": "huong_dan",
-      "ngay_cap_nhat": "2026-12-17",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "50/2024/NĐ-CP",
-      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
-      "loai": "Nghị định",
-      "categoryId": "tcvn-pccc",
-      "ngay_ban_hanh": "2024-05-10",
-      "ngay_hieu_luc": "2024-05-10",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "pccc",
-      "tom_tat": "Sửa đổi quy định về thẩm duyệt thiết kế, nghiệm thu về phòng cháy và chữa cháy. Phân cấp mạnh mẽ thẩm quyền cho Công an cấp huyện và thay đổi danh mục dự án thuộc diện phải thẩm duyệt.",
-      "diem_moi": [
-        "Cắt giảm nhiều thủ tục hành chính trong thẩm duyệt thiết kế PCCC.",
-        "Bổ sung quy định về cải tạo, thay đổi tính chất sử dụng công trình.",
-        "Quy định rõ các trường hợp miễn thủ tục thẩm duyệt thiết kế."
-      ],
-      "anh_huong_pmu": "PMU cần rà soát lại danh mục dự án đang triển khai để xác định lại cơ quan thẩm duyệt (Cấp Cục, Cấp Tỉnh hay Cấp Huyện) nhằm nộp hồ sơ đúng địa chỉ.",
-      "van_ban_lien_quan": [
-        "136/2020/NĐ-CP",
-        "Luật Phòng cháy và chữa cháy"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210145",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-17",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
       "id": "34_2024_nd-cp",
       "so_hieu": "34/2024/NĐ-CP",
       "ten": "Nghị định quy định về danh mục vật chứng, phương tiện, tài liệu, mẫu vật được lưu giữ tại cơ quan tiến hành tố tụng; việc thu gom, vận chuyển, bàn giao, bảo quản, niêm phong, mở niêm phong, tiêu hủy vật chứng, tài liệu, mẫu vật trong tố tụng hình sự",
@@ -3675,6 +3593,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_3115",
+      "so_hieu": "TCVN 3115:2022",
+      "ten": "Đất xây dựng - Phương pháp xác định dung trọng trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2022-12-30",
+      "ngay_hieu_luc": "2023-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 3115:2022 hiện CÒN HIỆU LỰC, thay thế cho TCVN 3115:1993. Tiêu chuẩn này quy định phương pháp xác định dung trọng (trọng lượng thể tích tự nhiên) của đất trong phòng thí nghiệm phục vụ công tác khảo sát địa chất và thi công công trình xây dựng.",
+      "diem_moi": [
+        "Cập nhật các thuật ngữ kỹ thuật phù hợp với tiêu chuẩn quốc tế và các tiêu chuẩn thí nghiệm địa kỹ thuật hiện hành.",
+        "Quy định chặt chẽ hơn về thiết bị đo, dung sai cho phép và quy trình thao tác mẫu trong phòng thí nghiệm.",
+        "Chuẩn hóa biểu mẫu ghi chép kết quả thí nghiệm và phương pháp tính toán dung trọng đất."
+      ],
+      "anh_huong_pmu": "Ban QLDA và bộ phận tư vấn giám sát cần yêu cầu các phòng thí nghiệm LAS-XD áp dụng TCVN 3115:2022 cho các chỉ tiêu cơ lý đất của dự án. Không chấp nhận các kết quả thí nghiệm dựa trên TCVN 3115:1993 đã hết hiệu lực.",
+      "van_ban_lien_quan": [
+        "TCVN 3115:1993",
+        "TCVN 8729:2012"
+      ],
+      "link_tham_khao": "https://vbn.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "11_2022_qh15",
       "so_hieu": "11/2022/QH15",
       "ten": "Luật Phòng, chống bạo lực gia đình",
@@ -4559,6 +4505,34 @@
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_12252_2020",
+      "so_hieu": "TCVN 12252:2020",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12252:2020 về Công trình đường sắt - Hầm đường sắt - Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-04-16",
+      "ngay_hieu_luc": "2020-04-20",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản HIỆN CÒN HIỆU LỰC. TCVN 12252:2020 quy định các yêu cầu kỹ thuật bắt buộc khi thiết kế xây dựng mới hoặc cải tạo, nâng cấp hầm đường sắt quốc gia, đường sắt đô thị, quy định chi tiết về khổ giới hạn, kết cấu vỏ hầm, hệ thống thoát nước, thông gió, chiếu sáng và an toàn phòng cháy chữa cháy trong hầm.",
+      "diem_moi": [
+        "Quy định cụ thể các yêu cầu thiết kế kết cấu vỏ hầm bê tông cốt thép và bê tông phun trong điều kiện địa chất phức tạp.",
+        "Bổ sung các yêu cầu kỹ thuật khắt khe về hệ thống thông gió, thoát khói và chiếu sáng sự cố trong hầm đường sắt dài.",
+        "Đồng bộ hóa các tiêu chuẩn an toàn kết cấu hầm với xu thế phát triển giao thông đường sắt tốc độ cao và đường sắt đô thị."
+      ],
+      "anh_huong_pmu": "PMU và các đơn vị tư vấn thiết kế, nhà thầu thi công phải tuân thủ nghiêm ngặt các thông số về khổ giới hạn, tính toán tải trọng địa chất tác dụng lên vỏ hầm và bố trí các thiết bị an toàn, phòng cháy chữa cháy trong giai đoạn lập BCNCN, Thiết kế kỹ thuật và Thi công các gói thầu hầm đường sắt.",
+      "van_ban_lien_quan": [
+        "Luật Đường sắt số 06/2017/QH14",
+        "QCVN 08:2018/BGTVT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -7771,6 +7745,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8860_11",
+      "so_hieu": "TCVN 8860-11:2011",
+      "ten": "Bê tông nhựa - Phương pháp thử - Phần 11: Xác định độ ổn định, độ dẻo Marshall",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-29",
+      "ngay_hieu_luc": "2011-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn quy định phương pháp xác định độ ổn định và độ dẻo Marshall của bê tông nhựa dùng trong xây dựng công trình giao thông.",
+      "diem_moi": [
+        "Quy định quy trình chuẩn bị mẫu thử Marshall",
+        "Quy định thiết bị đo độ ổn định và độ dẻo",
+        "Phương pháp tính toán và báo cáo kết quả"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thực hiện thí nghiệm kiểm tra chất lượng bê tông nhựa tại hiện trường theo đúng quy trình này để nghiệm thu vật liệu đầu vào.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8818_1",
       "so_hieu": "TCVN 8818-1:2011",
       "ten": "Nhựa đường lỏng - Phần 1: Yêu cầu kỹ thuật",
@@ -7902,6 +7901,34 @@
       "van_ban_lien_quan": [
         "TCVN 8819:2011",
         "TCVN 8860-1 đến TCVN 8860-12"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8860_5",
+      "so_hieu": "TCVN 8860-5:2011",
+      "ten": "Bê tông nhựa - Phương pháp thử - Phần 5: Xác định độ ổn định, độ dẻo Marshall",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ ổn định và độ dẻo Marshall của bê tông nhựa đầm nén bằng búa đầm tiêu chuẩn hoặc búa đầm quay, phục vụ công tác thiết kế thành phần hỗn hợp bê tông nhựa và kiểm tra chất lượng thi công mặt đường ô tô.",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ chuẩn để đúc mẫu và đo đạc độ ổn định Marshall.",
+        "Xác định chính xác thông số độ ổn định (lực phá hủy mẫu ở 60°C) và độ dẻo (độ biến dạng của mẫu).",
+        "Làm cơ sở kỹ thuật bắt buộc để nghiệm thu chất lượng bê tông nhựa tại các công trình giao thông."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát phải yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt phương pháp thử này trong quá trình thí nghiệm kiểm tra chất lượng vật liệu bê tông nhựa trước và trong khi thi công thảm mặt đường.",
+      "van_ban_lien_quan": [
+        "TCVN 8819:2011",
+        "TCVN 8860-1:2011 đến TCVN 8860-12:2011"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -8559,6 +8586,59 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7915_2",
+      "so_hieu": "TCVN 7915-2:2008",
+      "ten": "Thiết bị áp lực - Phần 2: Vật liệu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2008-12-31",
+      "ngay_hieu_luc": "2008-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu về vật liệu kim loại dùng để chế tạo các bộ phận chịu áp lực của thiết bị áp lực, đảm bảo an toàn trong quá trình vận hành.",
+      "diem_moi": [
+        "Quy định tiêu chuẩn kỹ thuật cho vật liệu kim loại chịu áp lực",
+        "Yêu cầu về kiểm tra, thử nghiệm vật liệu trước khi chế tạo",
+        "Các tiêu chuẩn về độ bền, độ dẻo và khả năng chịu nhiệt của vật liệu"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ xuất xứ và chất lượng (CO/CQ) của vật liệu đối với các thiết bị áp lực (bình chứa, nồi hơi) trong các gói thầu cơ điện, đảm bảo tuân thủ đúng mác thép và tiêu chuẩn quy định.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4399",
+      "so_hieu": "TCVN 4399:2008",
+      "ten": "Tiêu chuẩn quốc gia TCVN 4399:2008 về Cần trục - Biểu đồ và ký hiệu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2008-12-31",
+      "ngay_hieu_luc": "2009-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Tiêu chuẩn này quy định các biểu đồ và ký hiệu dùng cho cần trục nhằm thống nhất các tài liệu kỹ thuật, bản vẽ thiết kế và hướng dẫn vận hành trong xây dựng và công nghiệp.",
+      "diem_moi": [
+        "Quy định hệ thống ký hiệu quy ước cho các cơ cấu và bộ phận của cần trục.",
+        "Thống nhất cách thể hiện biểu đồ tải trọng và các thông số kỹ thuật.",
+        "Phù hợp với các tiêu chuẩn quốc tế tương đương về an toàn và thiết bị nâng."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công phải áp dụng chuẩn hóa các ký hiệu này trong bản vẽ biện pháp thi công, hồ sơ thiết kế thiết bị nâng và thuyết minh an toàn lao động tại công trường.",
+      "van_ban_lien_quan": [
+        "TCVN 4244:2005",
+        "QCVN 07:2012/BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "so_hieu": "QCVN QTĐ-7: 2009/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về kỹ thuật điện - Tập 7: Thi công các công trình điện",
       "loai": "QCVN",
@@ -8608,6 +8688,34 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7915_1",
+      "so_hieu": "TCVN 7915-1:2008",
+      "ten": "Thiết bị áp lực - Phần 1: Thiết kế và chế tạo",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2008-08-28",
+      "ngay_hieu_luc": "2008-08-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với thiết kế và chế tạo các thiết bị áp lực, đảm bảo an toàn trong quá trình vận hành và sử dụng tại các công trình xây dựng và công nghiệp.",
+      "diem_moi": [
+        "Quy định chi tiết về vật liệu chế tạo thiết bị áp lực",
+        "Yêu cầu về tính toán độ bền và thiết kế cấu trúc",
+        "Quy trình kiểm tra, thử nghiệm và nghiệm thu thiết bị"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra các thiết bị áp lực (nồi hơi, bình chứa khí nén) trong dự án phải đáp ứng tiêu chuẩn này và có chứng nhận kiểm định an toàn theo quy định.",
+      "van_ban_lien_quan": [
+        "Luật Chất lượng sản phẩm, hàng hóa",
+        "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thiết bị áp lực"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
@@ -8770,6 +8878,34 @@
       "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu nhà thầu cung cấp chứng chỉ thí nghiệm, chứng nhận hợp chuẩn/hợp quy (nếu có) đối với các thiết bị điện, trạm biến áp, thiết bị thông tin tín hiệu phải đạt tiêu chuẩn thử nghiệm môi trường theo TCVN 7699-2.",
       "van_ban_lien_quan": [
         "IEC 60068-2-2"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4732_2007",
+      "so_hieu": "TCVN 4732:2007",
+      "ten": "Đá ốp lát tự nhiên - Tiêu chuẩn kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-12-28",
+      "ngay_hieu_luc": "2008-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn hiện vẫn đang còn hiệu lực, quy định các chỉ tiêu kỹ thuật, yêu cầu về cơ lý tính, ngoại quan và phương pháp thử đối với các loại đá ốp lát tự nhiên sử dụng trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định phân loại các dòng đá ốp lát tự nhiên phổ biến.",
+        "Xác định các chỉ tiêu cơ lý: độ hút nước, dung trọng, độ bền nén, độ bền uốn, độ mài mòn.",
+        "Quy định sai số cho phép về kích thước và chất lượng bề mặt gia công."
+      ],
+      "anh_huong_pmu": "PMU và tư vấn giám sát cần áp dụng để nghiệm thu vật liệu đầu vào đối với các hạng mục ốp lát đá tự nhiên (sảnh, mặt tiền, bậc cấp, vỉa hè) trong các dự án đầu tư công.",
+      "van_ban_lien_quan": [
+        "TCVN 4732:2016 (nếu có cập nhật mới, tuy nhiên TCVN 4732:2007 là mã tiêu chuẩn gốc phổ biến trong hợp đồng)",
+        "QCVN 16:2023/BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -9018,6 +9154,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7572_14_2006",
+      "so_hieu": "TCVN 7572-14:2006",
+      "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 14: Xác định hàm lượng clorua",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2006-08-01",
+      "ngay_hieu_luc": "2006-08-16",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định hàm lượng clorua trong cốt liệu mịn và cốt liệu thô dùng cho bê tông và vữa.",
+      "diem_moi": [
+        "Quy định nguyên tắc thử nghiệm bằng phương pháp chuẩn độ bạc nitrat ( Mohr hoặc Volhard)",
+        "Xác định chính xác hàm lượng ion clorua để kiểm soát nguy cơ ăn mòn cốt thép trong kết cấu bê tông",
+        "Quy định rõ cách lấy mẫu và chuẩn bị mẫu thử"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công và đơn vị tư vấn giám sát tuân thủ nghiêm ngặt việc thí nghiệm kiểm tra hàm lượng clorua trong cốt liệu (đặc biệt là cát nhiễm mặn) trước khi đưa vào trộn bê tông cho các hạng mục cầu, cảng và công trình giao thông trọng điểm.",
+      "van_ban_lien_quan": [
+        "TCVN 7572-1:2006 đến TCVN 7572-20:2006"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
       "hasFullText": true
     },
