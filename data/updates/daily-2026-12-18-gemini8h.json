@@ -1,8 +1,12 @@
 {
   "date": "2026-12-18",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).",
-    "luu_y_pmu": "- Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.\n- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn."
+    "nguyen_tac_ap_dung": "Ưu tiên áp dụng văn bản quy phạm pháp luật chuyên ngành có hiệu lực tại thời điểm thực hiện và các quy định chuyển tiếp tại văn bản mới.",
+    "luu_y_pmu": [
+      "Rà soát lại toàn bộ hồ sơ thiết kế PCCC và giấy phép môi trường cho các dự án đang chuẩn bị đầu tư.",
+      "Cập nhật danh mục tiêu chuẩn kỹ thuật mới vào hồ sơ mời thầu các gói lắp đặt thiết bị và thi công.",
+      "Điều chỉnh dự toán chi phí theo các quy định mới về quản lý hành lang bảo vệ nguồn nước và tài nguyên."
+    ]
   },
   "items": [
     {
@@ -2812,6 +2816,107 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "54/2024/NĐ-CP",
+      "ten": "Nghị định quy định việc hành lang bảo vệ nguồn nước",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-16",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "moi-truong",
+      "tom_tat": "Quy định chi tiết về việc lập, quản lý và bảo vệ hành lang nguồn nước đối với sông, suối, kênh, rạch và hồ chứa. Xác định rõ trách nhiệm của chủ đầu tư trong việc cắm mốc giới hành lang bảo vệ.",
+      "diem_moi": [
+        "Quy định cụ thể khoảng cách hành lang bảo vệ dựa trên chức năng nguồn nước",
+        "Phân cấp mạnh cho UBND cấp tỉnh trong việc phê duyệt phương án cắm mốc"
+      ],
+      "anh_huong_pmu": "Các dự án hạ tầng giao thông, thủy lợi có cắt ngang hoặc nằm gần nguồn nước phải bổ sung chi phí cắm mốc và tuân thủ khoảng cách an toàn.",
+      "van_ban_lien_quan": [
+        "Luật Tài nguyên nước 2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210214",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "417/QĐ-TTg",
+      "ten": "Quyết định thành lập Hội đồng điều phối vùng Trung du và miền núi phía Bắc",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2024-05-14",
+      "ngay_hieu_luc": "2024-05-14",
+      "co_quan": "Thủ tướng Chính phủ",
+      "linh_vuc": "quy-hoach",
+      "tom_tat": "Thành lập cơ quan điều phối nhằm giải quyết các vấn đề liên kết vùng trong đầu tư hạ tầng, đặc biệt là các dự án giao thông trọng điểm kết nối liên tỉnh.",
+      "diem_moi": [
+        "Tập trung điều phối các dự án đầu tư công có tính chất liên vùng",
+        "Ưu tiên nguồn lực cho các trục hành lang kinh tế Đông - Tây"
+      ],
+      "anh_huong_pmu": "Các PMU khu vực phía Bắc cần bám sát các quyết nghị của Hội đồng vùng để đề xuất danh mục dự án ưu tiên và phương án kết nối kỹ thuật.",
+      "van_ban_lien_quan": [
+        "Nghị quyết 11-NQ/TW"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "414/QĐ-TTg",
+      "ten": "Phê duyệt Quy hoạch tỉnh Cao Bằng thời kỳ 2021-2030, tầm nhìn đến năm 2050",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2024-05-13",
+      "ngay_hieu_luc": "2024-05-13",
+      "co_quan": "Thủ tướng Chính phủ",
+      "linh_vuc": "quy-hoach",
+      "tom_tat": "Xác định khung hạ tầng kỹ thuật, các khu kinh tế cửa khẩu và định hướng phát triển không gian đô thị, nông thôn của tỉnh Cao Bằng.",
+      "diem_moi": [
+        "Xác định cao tốc Đồng Đăng - Trà Lĩnh là trục động lực chính",
+        "Quy hoạch chi tiết các khu vực khai thác khoáng sản làm vật liệu xây dựng"
+      ],
+      "anh_huong_pmu": "Cơ sở pháp lý quan trọng để triển khai các dự án hạ tầng giao thông và khu tái định cư trên địa bàn tỉnh.",
+      "van_ban_lien_quan": [
+        "Luật Quy hoạch 2017"
+      ],
+      "link_tham_khao": "https://moc.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "50/2024/NĐ-CP",
+      "ten": "Sửa đổi, bổ sung một số điều của Nghị định 136/2020/NĐ-CP về Luật Phòng cháy và chữa cháy",
+      "loai": "Nghị định",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2024-05-10",
+      "ngay_hieu_luc": "2024-05-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "pccc",
+      "tom_tat": "Thay đổi căn bản về thẩm quyền thẩm duyệt thiết kế PCCC và danh mục các công trình thuộc diện phải thẩm duyệt. Đơn giản hóa thủ tục nghiệm thu PCCC cho các dự án đầu tư công.",
+      "diem_moi": [
+        "Cắt giảm nhiều loại hình công trình không bắt buộc phải thẩm duyệt thiết kế",
+        "Phân cấp thẩm quyền thẩm duyệt từ Cục PCCC về Công an cấp tỉnh và cấp huyện"
+      ],
+      "anh_huong_pmu": "Rút ngắn thời gian thực hiện thủ tục hành chính; cần cập nhật lại danh mục hồ sơ trình thẩm duyệt cho các dự án dân dụng và công nghiệp.",
+      "van_ban_lien_quan": [
+        "Nghị định 136/2020/NĐ-CP",
+        "Luật Phòng cháy và chữa cháy"
+      ],
+      "link_tham_khao": "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Nghi-dinh-50-2024-ND-CP-sua-doi-Nghi-dinh-136-2020-ND-CP-huong-dan-Luat-Phong-chay-va-chua-chay-565451.aspx",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "34_2024_nd-cp",
