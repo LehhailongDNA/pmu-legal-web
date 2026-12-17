@@ -3751,6 +3751,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_10600_1",
+              "docCode": "TCVN 10600-1:2015",
+              "title": "Cần cẩu - An toàn - Phần 1: Quy định chung",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5459,6 +5468,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_5438_2015",
+              "docCode": "TCVN 5438:2015",
+              "title": "Xi măng - Thuật ngữ và định nghĩa",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_10271",
+              "docCode": "TCVN 10271:2014",
+              "title": "Đất xây dựng công trình - Phương pháp thí nghiệm xác định góc ma sát trong và lực dính cắt theo sơ đồ cắt phẳng trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2118",
+              "docCode": "TCVN 2118:1993",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng khô",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6353,6 +6389,33 @@
               "id": "tcvn_8866",
               "docCode": "TCVN 8866:2011",
               "title": "Công trình giao thông - Áo đường mềm - Phương pháp đo độ bằng phẳng bằng thước 3 mét",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12300_2018",
+              "docCode": "TCVN 12300:2018",
+              "title": "Cọc ống bê tông cốt thép dự ứng lực - Tiêu chuẩn thiết kế, thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7711",
+              "docCode": "TCVN 7711:2007",
+              "title": "Cọc - Phương pháp thí nghiệm nén tĩnh dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2231",
+              "docCode": "TCVN 2231:1989",
+              "title": "Cần trục. Phương pháp thử",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -7395,6 +7458,24 @@
               "id": "tcvn_10885_2",
               "docCode": "TCVN 10885-2:2015",
               "title": "Tiêu chuẩn quốc gia TCVN 10885-2:2015 (ISO 15143-2:2010) về Máy dùng cho công việc đất và máy khai thác mỏ - Giao tiếp dữ liệu máy và văn phòng - Phần 2: Truy cập dữ liệu",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13899",
+              "docCode": "TCVN 13899:2023",
+              "title": "Tiêu chuẩn quốc gia TCVN 13899:2023 về Cầu đường bộ - Yêu cầu thiết kế kết cấu chống va",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11807",
+              "docCode": "TCVN 11807:2017",
+              "title": "Tiêu chuẩn quốc gia TCVN 11807:2017 về Công trình thủy lợi - Cống - Yêu cầu thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
