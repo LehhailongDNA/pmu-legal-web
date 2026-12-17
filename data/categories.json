@@ -1809,6 +1809,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "37_2015_nd_cp",
+              "docCode": "37/2015/NĐ-CP",
+              "title": "Nghị định quy định chi tiết về hợp đồng xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3054,6 +3063,33 @@
               "id": "tcvn_4086_1985",
               "docCode": "TCVN 4086:1985",
               "title": "An toàn điện trong xây dựng - Yêu cầu chung",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_03_2019_byt",
+              "docCode": "QCVN 03:2019/BYT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về giá trị giới hạn cho phép của bụi tổng số trong không khí tại khu vực làm việc",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_22_2016_byt",
+              "docCode": "QCVN 22:2016/BYT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về chiếu sáng - Mức cho phép chiếu sáng tại nơi làm việc",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_26_2016_byt",
+              "docCode": "QCVN 26:2016/BYT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về tiếng ồn - Cho phép tiếng ồn tại các khu vực công cộng và khu dân cư",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
@@ -6340,6 +6376,51 @@
               "id": "tcvn_7568_5_2013",
               "docCode": "TCVN 7568-5:2013",
               "title": "Hệ thống báo cháy - Phần 5: Thiết bị phát hiện cháy điểm kiểu nhiệt",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_06_2021_bxd",
+              "docCode": "QCVN 06:2021/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_23_2016",
+              "docCode": "TCVN 7568-23:2016",
+              "title": "Hệ thống báo cháy - Phần 23: Thiết bị báo cháy điểm",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_3_2015",
+              "docCode": "TCVN 7568-3:2015",
+              "title": "Hệ thống báo cháy - Phần 3: Thiết bị báo cháy cục bộ",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_11_2015",
+              "docCode": "TCVN 7568-11:2015",
+              "title": "Hệ thống báo cháy - Phần 11: Thiết bị gọi cháy điểm thủ công",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6305_1_2007",
+              "docCode": "TCVN 6305-1:2007",
+              "title": "Phòng cháy, chữa cháy - Hệ thống sprinkler tự động - Phần 1: Yêu cầu kỹ thuật và phương pháp thử",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,

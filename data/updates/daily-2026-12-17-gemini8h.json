@@ -3812,6 +3812,34 @@
       "hasFullText": true
     },
     {
+      "id": "qcvn_06_2021_bxd",
+      "so_hieu": "QCVN 06:2021/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình",
+      "loai": "QCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2021-12-31",
+      "ngay_hieu_luc": "2022-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 06:2022/BXD và các sửa đổi bổ sung sau đó (hiện hành là QCVN 06:2022/BXD kèm Sửa đổi 1:2023 QCVN 06:2022/BXD). Quy chuẩn quy định các yêu cầu chung về an toàn cháy cho nhà và công trình.",
+      "diem_moi": [
+        "Quy định phân loại kỹ thuật về cháy cho nhà và công trình",
+        "Yêu cầu về giải pháp ngăn cháy lan và thoát nạn",
+        "Quy định về trang bị hệ thống báo cháy và chữa cháy"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật áp dụng theo QCVN 06:2022/BXD và Sửa đổi 1:2023 QCVN 06:2022/BXD cho các dự án đang triển khai thiết kế và thi công.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2022/BXD",
+        "Sửa đổi 1:2023 QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "102_2021_nd-cp",
       "so_hieu": "102/2021/NĐ-CP",
       "ten": "Nghị định sửa đổi, bổ sung một số điều của các nghị định hướng dẫn Luật Đất đai",
@@ -4581,6 +4609,35 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_03_2019_byt",
+      "so_hieu": "QCVN 03:2019/BYT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về giá trị giới hạn cho phép của bụi tổng số trong không khí tại khu vực làm việc",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2020-07-01",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Quy định giá trị giới hạn cho phép của bụi tổng số (bụi toàn phần) trong không khí tại khu vực làm việc nhằm bảo vệ sức khỏe người lao động, áp dụng đối với các cơ quan quản lý nhà nước, các tổ chức, cá nhân có hoạt động sản xuất, xây dựng, dịch vụ sử dụng lao động.",
+      "diem_moi": [
+        "Quy định giá trị giới hạn tiếp xúc cho phép của bụi tổng số tại khu vực làm việc (thường không quá 4 mg/m3 đối với bụi không có SiO2 hoặc tuân theo nồng độ giới hạn cụ thể tùy loại bụi khoáng/bụi vô định hình).",
+        "Yêu cầu về phương pháp đo lường, phân tích mẫu không khí tại hiện trường thi công và khu vực sản xuất.",
+        "Trách nhiệm của người sử dụng lao động trong việc quan trắc môi trường lao động định kỳ."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và các nhà thầu thi công xây dựng phải tuân thủ nghiêm ngặt quy định về kiểm soát nồng độ bụi tại công trường, thực hiện quan trắc môi trường lao động định kỳ, trang bị bảo hộ lao động đạt chuẩn cho công nhân nhằm tránh vi phạm pháp luật về an toàn vệ sinh lao động.",
+      "van_ban_lien_quan": [
+        "Luật An toàn, vệ sinh lao động năm 2015",
+        "Nghị định số 44/2016/NĐ-CP",
+        "Thông tư số 02/2019/TT-BYT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -5693,6 +5750,35 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7568_23_2016",
+      "so_hieu": "TCVN 7568-23:2016",
+      "ten": "Hệ thống báo cháy - Phần 23: Thiết bị báo cháy điểm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí tính năng đối với các thiết bị báo cháy điểm (bao gồm đầu báo khói, đầu báo nhiệt) sử dụng trong các hệ thống phát hiện cháy lắp đặt trong và xung quanh các tòa nhà.",
+      "diem_moi": [
+        "Quy định chi tiết về yêu cầu kỹ thuật đối với thiết bị báo cháy điểm (đầu báo nhiệt, đầu báo khói điểm).",
+        "Chuẩn hóa phương pháp thử nghiệm độ nhạy, độ ổn định và khả năng chống nhiễu của thiết bị.",
+        "Đồng bộ với tiêu chuẩn quốc tế ISO 7242-23 trong công tác thiết kế và nghiệm thu hệ thống PCCC."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi lập hồ sơ thiết kế bản vẽ thi công và dự toán hệ thống PCCC, phải đảm bảo các thiết bị báo cháy điểm được lựa chọn phải có chứng nhận hợp chuẩn/hợp quy theo đúng TCVN 7568-23:2016.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2013",
+        "TCVN 3890:2023",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_09_2016_btttt",
       "so_hieu": "QCVN 09:2016/BTTTT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về hạ tầng kỹ thuật viễn thông - Công trình trạm thu, phát sóng thông tin di động",
@@ -5739,6 +5825,62 @@
       "van_ban_lien_quan": [
         "Bộ luật Lao động năm 2019",
         "Luật An toàn, vệ sinh lao động năm 2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_22_2016_byt",
+      "so_hieu": "QCVN 22:2016/BYT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về chiếu sáng - Mức cho phép chiếu sáng tại nơi làm việc",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2016-12-14",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Quy định các mức giới hạn tối thiểu về độ rọi và các chỉ tiêu quang học khác cho phép đối với chiếu sáng tại nơi làm việc trong các cơ sở sản xuất, văn phòng, công trường xây dựng nhằm bảo vệ sức khỏe người lao động.",
+      "diem_moi": [
+        "Quy định mức độ rọi tối thiểu (lux) cho từng loại công việc và khu vực làm việc cụ thể.",
+        "Quy định về độ đồng đều độ rọi và hạn chế lóa lóa (UGR) tại nơi làm việc.",
+        "Áp dụng cho các nhà thầu thi công, văn phòng ban quản lý dự án và các khu vực làm việc trực thuộc PMU."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công cần đảm bảo điều kiện chiếu sáng tại công trường, lán trại và văn phòng ban QLDA đạt tiêu chuẩn theo quy chuẩn này để đảm bảo an toàn lao động và sức khỏe cho cán bộ, kỹ sư, công nhân.",
+      "van_ban_lien_quan": [
+        "Bộ Luật Lao động 2019",
+        "QCVN 09:2017/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_26_2016_byt",
+      "so_hieu": "QCVN 26:2016/BYT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về tiếng ồn - Cho phép tiếng ồn tại các khu vực công cộng và khu dân cư",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2016-12-14",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Quy chuẩn này quy định mức giới hạn tối đa cho phép về tiếng ồn tại các khu vực công cộng và khu dân cư, áp dụng đối với các cơ quan, tổ chức, cá nhân có hoạt động gây ra tiếng ồn ảnh hưởng đến khu vực công cộng và khu dân cư.",
+      "diem_moi": [
+        "Quy định mức giới hạn tối đa cho phép về tiếng ồn theo từng loại khu vực (Khu vực đặc biệt, khu vực thông thường như chung cư, nhà ở, trường học, bệnh viện...).",
+        "Quy định mức giới hạn tiếng ồn áp dụng cho các khoảng thời gian khác nhau trong ngày (Từ 06h00 đến 21h00 và từ 21h00 đến 06h00 sáng hôm sau).",
+        "Làm căn cứ pháp lý để đo đạc, đánh giá tác động môi trường và xử lý vi phạm đối với các nguồn phát sinh tiếng ồn trong quá trình thi công xây dựng dự án."
+      ],
+      "anh_huong_pmu": "Ban QLDA và nhà thầu thi công phải tuân thủ nghiêm ngặt các giới hạn tiếng ồn quy định trong QCVN 26:2016/BYT, đặc biệt là khi thi công các công trình giao thông, hạ tầng đô thị gần khu dân cư, bệnh viện, trường học và trong thời gian ban đêm (từ 21h00 đến 06h00). Cần bố trí biện pháp giảm thanh, cách âm và lập kế hoạch thi công phù hợp để tránh khiếu nại từ người dân và xử phạt vi phạm hành chính.",
+      "van_ban_lien_quan": [
+        "QCVN 27:2016/BYT",
+        "Luật Bảo vệ môi trường số 72/2020/QH14"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -6105,6 +6247,63 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7568_3_2015",
+      "so_hieu": "TCVN 7568-3:2015",
+      "ten": "Hệ thống báo cháy - Phần 3: Thiết bị báo cháy cục bộ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2016-01-20",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định yêu cầu kỹ thuật, phương pháp thử và tiêu chí hoạt động đối với các thiết bị báo cháy cục bộ được sử dụng trong hệ thống báo cháy của các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết yêu cầu kỹ thuật cho thiết bị báo cháy cục bộ",
+        "Xác định rõ phương pháp thử nghiệm các chỉ tiêu kỹ thuật",
+        "Đảm bảo tính đồng bộ với hệ thống tiêu chuẩn quốc gia về phòng cháy chữa cháy"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý yêu cầu kỹ thuật của thiết bị báo cháy cục bộ khi lập thiết kế bản vẽ thi công, thẩm duyệt thiết kế PCCC và nghiệm thu công trình xây dựng.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2006",
+        "TCVN 7568-2:2013",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7568_11_2015",
+      "so_hieu": "TCVN 7568-11:2015",
+      "ten": "Hệ thống báo cháy - Phần 11: Thiết bị gọi cháy điểm thủ công",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2016-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí tính năng đối với thiết bị gọi cháy điểm thủ công (nút ấn báo cháy) được sử dụng trong hệ thống phát hiện cháy và báo cháy lắp đặt trong và xung quanh các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết về yêu cầu kỹ thuật đối với nút ấn báo cháy loại A (tác động đơn) và loại B (tác động kép).",
+        "Quy định rõ các phương pháp thử nghiệm cơ, điện và môi trường để đánh giá độ bền của thiết bị.",
+        "Đồng bộ hóa với hệ thống tiêu chuẩn quốc tế ISO 7240-11:2005."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi thẩm tra thiết kế bản vẽ thi công và nghiệm thu hệ thống PCCC, đảm bảo các thiết bị nút ấn báo cháy thủ công phải đạt chuẩn TCVN 7568-11:2015, có đầy đủ chứng chỉ xuất xứ và chất lượng theo quy định hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2006",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "91_2015_qh13",
       "so_hieu": "92/2015/QH13",
       "ten": "Bộ luật Tố tụng dân sự",
@@ -6238,6 +6437,34 @@
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "37_2015_nd-cp",
+      "so_hieu": "37/2015/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết về hợp đồng xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2015-04-22",
+      "ngay_hieu_luc": "2015-06-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: ĐÃ BỊ SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU bởi Nghị định số 50/2021/NĐ-CP. Nghị định này quy định chi tiết về hợp đồng xây dựng bao gồm nguyên tắc ký kết, nội dung hợp đồng, các loại hợp đồng, hồ sơ hợp đồng, đồng tiền và giá hợp đồng, thanh toán, điều chỉnh hợp đồng, nghiệm thu, bàn giao, thanh lý hợp đồng xây dựng và thưởng, phạt hợp đồng, giải quyết tranh chấp.",
+      "diem_moi": [
+        "Quy định rõ nguyên tắc ký kết hợp đồng xây dựng giữa các bên tham gia hoạt động xây dựng.",
+        "Xác định cụ thể 3 loại hợp đồng chính: Hợp đồng trọn gói, hợp đồng theo đơn giá cố định, hợp đồng theo đơn giá điều chỉnh và hợp đồng theo thời gian (hoặc kết hợp).",
+        "Quy định chi tiết về điều kiện, phương pháp và thẩm quyền điều chỉnh giá hợp đồng, đặc biệt là các hợp đồng sử dụng vốn ngân sách nhà nước.",
+        "Quy định rõ về tỷ lệ tạm ứng, mức tạm ứng tối thiểu và việc thu hồi tạm ứng qua các lần thanh toán."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng chặt chẽ khi lập, thương thảo, ký kết và quản lý thực hiện hợp đồng xây dựng. Đặc biệt lưu ý các điều khoản về điều chỉnh giá, tạm ứng, phạt vi phạm hợp đồng và bồi thường thiệt hại để tránh rủi ro suất đầu tư vượt tổng mức đầu tư hoặc bị cơ quan thanh tra, kiểm toán xuất toán.",
+      "van_ban_lien_quan": [
+        "Nghị định số 50/2021/NĐ-CP ngày 01/4/2021 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 37/2015/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=180183",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -8217,6 +8444,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6305_1_2007",
+      "so_hieu": "TCVN 6305-1:2007",
+      "ten": "Phòng cháy, chữa cháy - Hệ thống sprinkler tự động - Phần 1: Yêu cầu kỹ thuật và phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2007-12-28",
+      "ngay_hieu_luc": "2008-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện VẪN CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật và phương pháp thử đối với đầu phun sprinkler tự động sử dụng trong hệ thống phòng cháy, chữa cháy của các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết về cấu tạo, vật liệu của đầu phun sprinkler tự động.",
+        "Quy định các yêu cầu về đặc tính kỹ thuật: nhiệt độ tác động danh định, hệ số lưu lượng (K-factor), độ bền cơ học.",
+        "Quy định rõ các phương pháp thử nghiệm: thử độ bền nhiệt, thử áp suất, thử phun nước."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công hệ thống PCCC phải tuân thủ nghiêm ngặt khi lựa chọn, nghiệm thu vật tư thiết bị đầu phun sprinkler cho các gói thầu xây lắp công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 7336:2003",
+        "TCVN 3890:2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
       "hasFullText": true
     },
