@@ -15,16 +15,16 @@
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện đang còn hiệu lực. Thông tư quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các định mức kinh tế kỹ thuật mới áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước.",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các thủ tục hành chính trong quản lý dự án đầu tư xây dựng, thay thế các quy định cũ về quản lý chi phí.",
       "diem_moi": [
-        "Cập nhật phương pháp tính chi phí quản lý dự án theo quy mô mới",
-        "Quy định chi tiết về điều chỉnh dự toán trong bối cảnh biến động giá vật liệu",
-        "Đơn giản hóa thủ tục phê duyệt dự toán chi phí tư vấn"
+        "Cập nhật định mức chi phí quản lý dự án theo quy mô mới",
+        "Đơn giản hóa thủ tục thẩm định dự toán điều chỉnh",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc kiểm soát chi phí phát sinh"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại các gói thầu đang trong giai đoạn lập dự toán để áp dụng định mức mới, tránh sai sót trong khâu phê duyệt dự toán.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các gói thầu đang lập dự toán để áp dụng định mức mới, đảm bảo tính tuân thủ khi trình phê duyệt.",
       "van_ban_lien_quan": [
-        "Nghị định 10/2021/NĐ-CP",
-        "Thông tư 11/2021/TT-BXD"
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Nghị định 10/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -32,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về phương pháp xác định chi phí quản lý dự án, chi phí tư vấn và các chi phí khác trong tổng mức đầu tư."
+          "body": "Quy định về phương pháp lập, thẩm định và phê duyệt dự toán chi phí quản lý dự án và tư vấn đầu tư xây dựng."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế một số nội dung của Thông tư 11/2021/TT-BXD về quản lý chi phí."
+          "body": "Thay thế các quy định tại Thông tư cũ về quản lý chi phí đã không còn phù hợp với thực tiễn thị trường."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư quyết định áp dụng quy định mới."
+          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp điều chỉnh dự án."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với Thông tư 11/2021/TT-BXD, Thông tư 42/2025/TT-BXD điều chỉnh tăng định mức chi phí quản lý dự án đối với các dự án có quy mô nhỏ dưới 5 tỷ đồng."
+          "body": "Tăng định mức chi phí quản lý dự án cho các dự án quy mô nhỏ và bổ sung hướng dẫn chi tiết về chi phí dự phòng."
         }
       ]
     },
@@ -9174,6 +9174,459 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Thay thế cho các quy định an toàn cũ trong khai thác mỏ lộ thiên, cập nhật các tiêu chuẩn kỹ thuật hiện đại hơn về thiết bị và quản lý rủi ro."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_06_2020_bct",
+      "so_hieu": "QCVN 06:2020/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ hầm lò",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2021-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Được thay thế bởi QCVN 06:2023/BCT kể từ ngày 01/01/2024. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn trong khai thác mỏ hầm lò nhằm phòng ngừa tai nạn và sự cố.",
+      "diem_moi": [
+        "Quy định chi tiết về thông gió mỏ hầm lò",
+        "Yêu cầu về an toàn điện và thiết bị phòng nổ",
+        "Quy định về công tác vận tải và trục tải trong hầm lò"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA liên quan đến dự án khai thác mỏ cần cập nhật áp dụng QCVN 06:2023/BCT thay thế cho văn bản này trong công tác lập dự án, thiết kế và nghiệm thu.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2023/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành từ ngày 01/01/2024. Phạm vi điều chỉnh bao gồm các hoạt động thiết kế, thi công, vận hành và bảo trì trong khai thác mỏ hầm lò."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về an toàn thông gió, khí mỏ, bụi, an toàn điện, thiết bị phòng nổ, vận tải, trục tải và công tác cứu hộ cứu nạn trong hầm lò."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế hiện hành là QCVN 06:2023/BCT ban hành kèm theo Thông tư số 19/2023/TT-BCT."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực. Các dự án đang thực hiện cần rà soát để chuyển đổi áp dụng theo quy chuẩn mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 06:2023/BCT cập nhật các tiêu chuẩn kỹ thuật mới phù hợp với công nghệ khai thác hiện đại và tăng cường các yêu cầu về an toàn cháy nổ so với QCVN 06:2020/BCT."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_20_2015_bgtvt",
+      "so_hieu": "QCVN 20:2015/BGTVT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 41:2019/BGTVT. Quy chuẩn quy định về hệ thống báo hiệu đường bộ bao gồm biển báo, vạch kẻ đường, đèn tín hiệu và các thiết bị an toàn giao thông khác.",
+      "diem_moi": [
+        "Quy định chi tiết về kích thước, hình dáng, màu sắc biển báo",
+        "Quy định về vạch kẻ đường và các thiết bị an toàn giao thông",
+        "Hướng dẫn lắp đặt và sử dụng báo hiệu trong thi công công trình"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng văn bản này cho các dự án mới. Phải cập nhật và áp dụng theo QCVN 41:2019/BGTVT trong công tác thiết kế, thi công và nghiệm thu hệ thống an toàn giao thông.",
+      "van_ban_lien_quan": [
+        "QCVN 41:2019/BGTVT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành, được thay thế bởi QCVN 41:2019/BGTVT. Phạm vi điều chỉnh bao gồm các quy định về báo hiệu đường bộ trên mạng lưới đường bộ Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về hệ thống biển báo hiệu, vạch kẻ đường, đèn tín hiệu giao thông và các thiết bị an toàn giao thông khác nhằm đảm bảo an toàn cho người và phương tiện tham gia giao thông."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "QCVN 20:2015/BGTVT đã bị thay thế hoàn toàn bởi QCVN 41:2019/BGTVT. Các đơn vị phải rà soát hồ sơ thiết kế để đảm bảo tuân thủ quy chuẩn mới nhất."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản đã hết hiệu lực từ ngày QCVN 41:2019/BGTVT có hiệu lực thi hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 41:2019/BGTVT cập nhật nhiều quy định về kích thước biển báo, bổ sung các loại biển báo mới và điều chỉnh quy cách vạch kẻ đường phù hợp với thực tế giao thông hiện đại so với QCVN 20:2015/BGTVT."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_23_2016_bgtvt",
+      "so_hieu": "QCVN 23:2016/BGTVT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2016-04-08",
+      "ngay_hieu_luc": "2016-11-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định về hệ thống báo hiệu đường bộ bao gồm: biển báo hiệu, tín hiệu đèn, vạch kẻ đường, cọc tiêu, rào chắn, đinh phản quang và các thiết bị an toàn giao thông khác.",
+      "diem_moi": [
+        "Quy định chi tiết về kích thước, hình dáng, màu sắc và ý nghĩa của các loại biển báo.",
+        "Quy định về vị trí lắp đặt và khoảng cách đặt biển báo theo tốc độ thiết kế.",
+        "Tiêu chuẩn kỹ thuật đối với vật liệu phản quang và độ bền của thiết bị báo hiệu."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần tuân thủ nghiêm ngặt trong khâu thiết kế, phê duyệt phương án tổ chức giao thông và nghiệm thu hạng mục an toàn giao thông trên các dự án hạ tầng giao thông.",
+      "van_ban_lien_quan": [
+        "Thông tư 06/2016/TT-BGTVT",
+        "Quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ (QCVN 41:2019/BGTVT - Lưu ý: QCVN 41:2019/BGTVT đã thay thế QCVN 41:2016/BGTVT, cần phân biệt rõ phạm vi áp dụng)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi điều chỉnh bao gồm các quy định về báo hiệu đường bộ trên hệ thống đường bộ tại Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về biển báo, vạch kẻ đường, tín hiệu đèn và các thiết bị an toàn giao thông khác nhằm đảm bảo an toàn cho người và phương tiện tham gia giao thông."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Cần cập nhật thường xuyên các Thông tư sửa đổi bổ sung của Bộ GTVT liên quan đến Quy chuẩn báo hiệu đường bộ."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 01/11/2016. Các dự án đang triển khai cần áp dụng theo quy định tại thời điểm phê duyệt thiết kế hoặc theo chỉ đạo của cấp có thẩm quyền."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 23:2016/BGTVT tập trung vào các tiêu chuẩn kỹ thuật cụ thể, cần đối chiếu với QCVN 41:2019/BGTVT để đảm bảo tính đồng bộ trong thiết kế hạ tầng."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_39_2020_bgtvt",
+      "so_hieu": "QCVN 39:2020/BGTVT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về đường ô tô - Yêu cầu thiết kế",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2021-07-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Quy chuẩn quy định các yêu cầu kỹ thuật cơ bản trong thiết kế mới, nâng cấp, cải tạo đường ô tô, đảm bảo an toàn giao thông và hiệu quả đầu tư.",
+      "diem_moi": [
+        "Quy định chi tiết về phân cấp kỹ thuật đường ô tô theo lưu lượng xe và tốc độ thiết kế.",
+        "Bổ sung các yêu cầu về an toàn giao thông, tầm nhìn và các yếu tố hình học của đường.",
+        "Quy định về cấu tạo mặt đường, nền đường và các công trình phụ trợ trên đường ô tô."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng làm căn cứ chính trong công tác lập dự án, thiết kế cơ sở và thiết kế bản vẽ thi công cho các dự án đường bộ.",
+      "van_ban_lien_quan": [
+        "Thông tư 06/2021/TT-BGTVT ban hành QCVN 39:2020/BGTVT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi điều chỉnh áp dụng cho việc thiết kế mới, nâng cấp, cải tạo đường ô tô trên phạm vi cả nước."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về phân cấp đường, các yếu tố hình học (bình đồ, trắc dọc, trắc ngang), cấu tạo nền mặt đường và các công trình an toàn giao thông."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là quy chuẩn hiện hành, thay thế cho các quy định cũ về thiết kế đường ô tô trước năm 2020."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 01/07/2021. Các dự án đã phê duyệt thiết kế trước thời điểm này tiếp tục thực hiện theo quy định cũ hoặc điều chỉnh tùy theo giai đoạn dự án."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 39:2020/BGTVT cập nhật các tiêu chuẩn kỹ thuật hiện đại hơn, đồng bộ hóa với các quy định về an toàn giao thông và tải trọng xe so với các tiêu chuẩn thiết kế đường cũ (như TCVN 4054:2005)."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_42_2015_bgtvt",
+      "so_hieu": "QCVN 42:2015/BGTVT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về thiết bị giám sát hành trình của xe ô tô",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 42:2020/BGTVT ban hành kèm theo Thông tư số 31/2020/TT-BGTVT.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật đối với thiết bị giám sát hành trình",
+        "Quy định về phương pháp thử nghiệm thiết bị",
+        "Quy định về quản lý nhà nước đối với thiết bị"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý các dự án đầu tư phương tiện hoặc hạ tầng giao thông thông minh phải áp dụng quy chuẩn mới nhất là QCVN 42:2020/BGTVT thay vì văn bản cũ này.",
+      "van_ban_lien_quan": [
+        "QCVN 42:2020/BGTVT",
+        "Thông tư 31/2020/TT-BGTVT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành kể từ ngày 01/01/2021 theo quy định tại Thông tư 31/2020/TT-BGTVT."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các yêu cầu kỹ thuật tối thiểu đối với thiết bị giám sát hành trình lắp trên xe ô tô tham gia giao thông."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi QCVN 42:2020/BGTVT."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực, không còn áp dụng cho các dự án mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 42:2020/BGTVT cập nhật các yêu cầu về truyền dẫn dữ liệu, bảo mật thông tin và độ chính xác của định vị GPS so với phiên bản 2015."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_67_2018_bgtvt",
+      "so_hieu": "QCVN 67:2018/BGTVT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về thiết bị giám sát hành trình của xe ô tô",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-07-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện CÒN HIỆU LỰC. Quy chuẩn quy định các yêu cầu kỹ thuật, phương pháp thử đối với thiết bị giám sát hành trình lắp trên xe ô tô nhằm đảm bảo an toàn giao thông và quản lý vận tải.",
+      "diem_moi": [
+        "Quy định chi tiết về yêu cầu kỹ thuật phần cứng và phần mềm của thiết bị giám sát hành trình.",
+        "Yêu cầu về khả năng truyền dẫn dữ liệu về máy chủ của đơn vị kinh doanh vận tải và Tổng cục Đường bộ Việt Nam.",
+        "Quy định về tính năng cảnh báo lái xe và lưu trữ dữ liệu trong điều kiện mất kết nối mạng."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra các phương tiện vận tải phục vụ dự án hoặc các gói thầu liên quan đến vận tải phải đảm bảo thiết bị giám sát hành trình tuân thủ đúng quy chuẩn này để đáp ứng yêu cầu nghiệm thu và quản lý.",
+      "van_ban_lien_quan": [
+        "Nghị định 10/2020/NĐ-CP về kinh doanh và điều kiện kinh doanh vận tải bằng xe ô tô"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi điều chỉnh áp dụng đối với các tổ chức, cá nhân liên quan đến sản xuất, nhập khẩu, kinh doanh và sử dụng thiết bị giám sát hành trình trên xe ô tô."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về yêu cầu kỹ thuật (độ bền, khả năng chịu nhiệt, chống nhiễu), yêu cầu về chức năng (ghi nhận hành trình, tốc độ, thời gian lái xe) và yêu cầu về truyền dữ liệu."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung thay thế hoàn toàn QCVN 67:2018/BGTVT."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 01/07/2019. Các thiết bị đã lắp đặt trước thời điểm này phải tuân thủ lộ trình chuyển đổi theo quy định của Bộ GTVT."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 67:2018/BGTVT thay thế QCVN 31:2014/BGTVT, nâng cao tiêu chuẩn về độ chính xác của định vị GPS và khả năng bảo mật dữ liệu truyền về máy chủ."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_73_2019_bgtvt",
+      "so_hieu": "QCVN 73:2019/BGTVT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về thiết bị giám sát hành trình của xe ô tô",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2020-07-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn CÒN HIỆU LỰC. Quy chuẩn quy định các yêu cầu kỹ thuật, phương pháp thử đối với thiết bị giám sát hành trình của xe ô tô lắp đặt trên các phương tiện giao thông đường bộ tại Việt Nam.",
+      "diem_moi": [
+        "Quy định chi tiết về yêu cầu kỹ thuật phần cứng và phần mềm của thiết bị.",
+        "Yêu cầu về truyền dẫn dữ liệu về máy chủ của đơn vị kinh doanh vận tải và máy chủ của Cục Đường bộ Việt Nam.",
+        "Quy định về các tính năng cảnh báo lái xe và ghi nhận thay đổi lái xe."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra việc trang bị thiết bị giám sát hành trình trên các phương tiện vận tải phục vụ dự án phải đảm bảo hợp quy theo QCVN 73:2019/BGTVT.",
+      "van_ban_lien_quan": [
+        "Nghị định 10/2020/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi điều chỉnh áp dụng đối với các tổ chức, cá nhân liên quan đến sản xuất, nhập khẩu, kinh doanh và sử dụng thiết bị giám sát hành trình trên xe ô tô."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về yêu cầu kỹ thuật (phần cứng, phần mềm), yêu cầu về chức năng (ghi nhận, truyền dữ liệu, cảnh báo) và phương pháp thử nghiệm thiết bị."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, QCVN 73:2019/BGTVT vẫn là quy chuẩn kỹ thuật áp dụng cho thiết bị giám sát hành trình."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành kể từ ngày 01/07/2020. Các thiết bị đã lắp đặt trước thời điểm này phải tuân thủ lộ trình chuyển đổi theo quy định của Bộ GTVT."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế cho QCVN 31:2014/BGTVT, bổ sung các yêu cầu khắt khe hơn về bảo mật dữ liệu và tốc độ truyền tải thông tin về hệ thống quản lý của cơ quan quản lý nhà nước."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_94_2016_bgtvt",
+      "so_hieu": "QCVN 94:2016/BGTVT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về thiết bị tín hiệu đường sắt",
+      "loai": "QCVN",
+      "categoryId": "cap-nhat-moi",
+      "ngay_ban_hanh": "2016-12-15",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "QCVN 94:2016/BGTVT quy định các yêu cầu kỹ thuật đối với thiết bị tín hiệu đường sắt lắp đặt mới hoặc cải tạo trên mạng lưới đường sắt quốc gia. Tình trạng hiệu lực: Còn hiệu lực.",
+      "diem_moi": [
+        "Quy định kỹ thuật cụ thể về tín hiệu đường sắt",
+        "Áp dụng cho các dự án đầu tư xây dựng mới, nâng cấp, cải tạo đường sắt",
+        "Đảm bảo tính đồng bộ, an toàn chạy tàu trên toàn mạng lưới"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) khi triển khai các gói thầu hạ tầng, thiết bị tín hiệu đường sắt phải tuân thủ nghiêm ngặt các thông số kỹ thuật, quy chuẩn này trong khâu thiết kế, thi công và nghiệm thu.",
+      "van_ban_lien_quan": [
+        "Luật Đường sắt năm 2017",
+        "Các tiêu chuẩn kỹ thuật quốc gia về đường sắt liên quan"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "QCVN 94:2016/BGTVT hiện đang Còn hiệu lực. Quy chuẩn này quy định các chỉ tiêu kỹ thuật, yêu cầu an toàn đối với các thiết bị tín hiệu đường sắt áp dụng trong hoạt động xây dựng mới, nâng cấp, cải tạo hệ thống tín hiệu đường sắt quốc gia."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về các thông số kỹ thuật của thiết bị tín hiệu, hệ thống thông tin tín hiệu, điều khiển tàu chạy, đảm bảo tương thích và an toàn tuyệt đối trong vận hành khai thác đường sắt."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đến nay, QCVN 94:2016/BGTVT chưa có văn bản thay thế và vẫn đang được áp dụng trực tiếp trong các dự án đầu tư xây dựng đường sắt."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Quy chuẩn có hiệu lực thi hành từ ngày 01 tháng 7 năm 2017. Các dự án đang triển khai phải rà soát để áp dụng phù hợp theo tiến độ hợp đồng và quy định pháp luật."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là bộ Quy chuẩn kỹ thuật quốc gia chuyên ngành đầu tiên ban hành đầy đủ cho hệ thống thiết bị tín hiệu đường sắt, làm nền tảng kỹ thuật thay thế cho các tiêu chuẩn ngành cũ trước đây."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_97_2016_bgtvt",
+      "so_hieu": "QCVN 97:2016/BGTVT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về thiết bị giám sát hành trình của xe ô tô",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2016-12-30",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Được thay thế bởi QCVN 97:2019/BGTVT. Quy chuẩn quy định các yêu cầu kỹ thuật tối thiểu đối với thiết bị giám sát hành trình lắp trên xe ô tô.",
+      "diem_moi": [
+        "Quy định về yêu cầu kỹ thuật phần cứng",
+        "Quy định về yêu cầu kỹ thuật phần mềm",
+        "Quy định về phương pháp thử nghiệm thiết bị"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý các dự án đầu tư phương tiện vận tải hoặc thiết bị giám sát phải tuân thủ quy chuẩn hiện hành mới nhất (QCVN 97:2019/BGTVT) thay vì văn bản này.",
+      "van_ban_lien_quan": [
+        "QCVN 97:2019/BGTVT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành kể từ ngày 01/01/2020 theo Thông tư 09/2019/TT-BGTVT. Phạm vi điều chỉnh áp dụng cho thiết bị giám sát hành trình của xe ô tô."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các chỉ tiêu kỹ thuật về truyền dẫn dữ liệu, lưu trữ thông tin, độ bền thiết bị và các yêu cầu về an toàn điện."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi QCVN 97:2019/BGTVT ban hành kèm theo Thông tư 09/2019/TT-BGTVT."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực, không còn áp dụng các điều khoản chuyển tiếp."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 97:2019/BGTVT cập nhật các yêu cầu về công nghệ truyền dẫn dữ liệu (4G), nâng cao độ chính xác của định vị GPS và các tiêu chuẩn về bảo mật thông tin so với phiên bản 2016."
         }
       ]
     }
