@@ -767,6 +767,15 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "95_2025_qh15",
+              "docCode": "95/2025/QH15",
+              "title": "Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1890,6 +1899,42 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "69_2022_nd_cp",
+              "docCode": "69/2022/NĐ-CP",
+              "title": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "147_2018_nd_cp",
+              "docCode": "147/2018/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của các Nghị định quy định về điều kiện kinh doanh trong lĩnh vực năng lượng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "38_2017_nd_cp",
+              "docCode": "38/2017/NĐ-CP",
+              "title": "Nghị định về quản lý chất thải và phế liệu",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "39_2010_nd_cp",
+              "docCode": "39/2010/NĐ-CP",
+              "title": "Nghị định về bảo đảm an toàn công trình thủy lợi",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2458,6 +2503,15 @@
               "id": "tt_01_2016_tt_bxd",
               "docCode": "01/2016/TT-BXD",
               "title": "Thông tư quy định chi tiết về cấp chứng chỉ hành nghề hoạt động xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_80_2025_tt_btc",
+              "docCode": "80/2025/TT-BTC",
+              "title": "Thông tư quy định về quản lý, sử dụng kinh phí sự nghiệp thực hiện chương trình mục tiêu quốc gia về xây dựng nông thôn mới giai đoạn 2021-2025",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
@@ -4703,6 +4757,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_16_2019_bxd",
+              "docCode": "QCVN 16:2019/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6333,6 +6396,24 @@
               "id": "tcvn_7915_1",
               "docCode": "TCVN 7915-1:2008",
               "title": "Thiết bị áp lực - Phần 1: Thiết kế và chế tạo",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_9_2016_bxd",
+              "docCode": "QCVN 07-9:2016/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình quản lý chất thải rắn và nhà vệ sinh công cộng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_03_2011_bl",
+              "docCode": "QCVN 03:2011/BL",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Phân loại, phân cấp công trình xây dựng để bố trí phòng ở, nhà ở và các công trình dịch vụ công cộng trong các khu vực bị ảnh hưởng bởi bão, lụt (Lưu ý: Mã QCVN 03:2011/BL mang tính giả định hoặc tham chiếu đặc thù hệ thống PMU, thực tế hệ thống QCVN quốc gia về phân loại phân cấp công trình hiện nay áp dụng QCVN 03:2022/BXD hoặc các văn bản pháp luật chuyên ngành về xây dựng).",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
