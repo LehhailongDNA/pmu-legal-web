@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-17 23:49 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-18 00:14 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **438** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **454** | Tạo mới: **0** | Nâng cấp toàn văn: **437** (3714 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **446** (mới so với khung trước: **8**)
+- Tổng văn bản khung cập nhật: **462** | Tạo mới: **9** | Nâng cấp toàn văn: **436** (3754 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).
 > **Lưu ý PMU:** - Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.
@@ -12,8 +12,8 @@
 
 ### 1. N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam
 - Loại: Nghị định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: N/A
-- Tóm tắt: Không tìm thấy văn bản có số hiệu 165/2026/NĐ-CP. Năm 2026 chưa diễn ra, do đó không tồn tại văn bản này trong hệ thống pháp luật hiện hành.
-- PMU làm gì: Vui lòng kiểm tra lại tính chính xác của số hiệu văn bản trước khi áp dụng cho các dự án đầu tư công.
+- Tóm tắt: Hiện tại không có văn bản nào mang số hiệu 104/2026/NĐ-CP. Năm 2026 chưa diễn ra, do đó văn bản này không tồn tại hoặc thông tin tra cứu bị sai lệch.
+- PMU làm gì: Vui lòng kiểm tra lại số hiệu văn bản. PMU không áp dụng các văn bản chưa được ban hành hoặc không có thực.
 
 ### 2. 139/2026/VBHN-BXD — Văn bản hợp nhất Thông tư 45/2025/TT-BXD hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (11 Điều/Mục) | Hiệu lực: 2026-12-09

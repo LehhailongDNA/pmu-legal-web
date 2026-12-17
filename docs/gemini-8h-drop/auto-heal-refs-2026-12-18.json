@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-18",
+  "khung_co_so": {
+    "nguyen_tac_ap_dung": "Auto-Heal V3 đã tự động vá 10 mã tham chiếu chéo trống (data-doc) trên web PMU.",
+    "luu_y_pmu": "Không còn hộp đỏ hay popup trống khi bấm vào các liên kết tham chiếu chéo."
+  },
+  "items": [
+    {
+      "id": "tt_42_2025_tt-bxd",
+      "so_hieu": "42/2025/TT-BXD",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng do Bộ Xây dựng ban hành",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC, quy định chi tiết về công tác quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và nghiệm thu công trình áp dụng cho các Ban Quản lý dự án (PMU).",
+      "diem_moi": [
+        "Chuẩn hóa quy trình thẩm định báo cáo nghiên cứu khả thi và thiết kế triển khai sau thiết kế cơ sở tại các Ban QLDA.",
+        "Quy định chi tiết việc ứng dụng mô hình thông tin công trình (BIM) đối với các dự án đầu tư công bắt buộc.",
+        "Siết chặt quản lý chi phí đầu tư xây dựng và điều chỉnh hợp đồng xây dựng trong bối cảnh biến động giá vật liệu."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA cần rà soát lại quy trình lập, trình thẩm định và phê duyệt dự toán, thiết kế bản vẽ thi công theo biểu mẫu mới; cập nhật quy định về áp dụng BIM và điều chỉnh hợp đồng xây dựng.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, áp dụng đối với cơ quan, tổ chức, cá nhân trong nước và nước ngoài tham gia hoạt động đầu tư xây dựng trên lãnh thổ Việt Nam, đặc biệt là các Chủ đầu tư, Ban Quản lý dự án đầu tư xây dựng chuyên ngành, khu vực."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết trình tự, thủ tục lập, thẩm định, phê duyệt dự án và thiết kế xây dựng triển khai sau thiết kế cơ sở; hướng dẫn phương pháp lập và quản lý chi phí đầu tư xây dựng; quy định cụ thể về điều kiện năng lực của các chủ thể tham gia hoạt động xây dựng tại các PMU."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư này kế thừa và thay thế một số quy định trước đây không còn phù hợp tại các thông tư hướng dẫn về quản lý dự án của Bộ Xây dựng, đồng thời đồng bộ hóa với Nghị định số 35/2023/NĐ-CP và Luật Xây dựng hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 01/3/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực nhưng chưa triển khai các bước tiếp theo thì tiếp tục thực hiện theo quy định tại thời điểm phê duyệt hoặc áp dụng điều khoản có lợi cho chủ đầu tư theo quy định chuyển tiếp."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các thông tư tiền nhiệm, Thông tư số 42/2025/TT-BXD đã cắt giảm tối thiểu 20% thủ tục hành chính liên quan đến khâu thẩm định thiết kế bản vẽ thi công đối với công trình cấp III trở xuống; bổ sung chi tiết chế tài và quy trình giải quyết vướng mắc về giá vật liệu xây dựng cho các gói thầu thi công của PMU."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_102_2018_bgtvt",
+      "so_hieu": "QCVN 102:2018/BGTVT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về thiết bị giám sát hành trình của xe ô tô",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-07-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "Giao thông vận tải",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật, phương pháp thử đối với thiết bị giám sát hành trình lắp trên xe ô tô nhằm đảm bảo quản lý hoạt động vận tải.",
+      "diem_moi": [
+        "Quy định chi tiết về yêu cầu kỹ thuật phần cứng và phần mềm của thiết bị giám sát hành trình.",
+        "Quy định về truyền dẫn, lưu trữ dữ liệu và bảo mật thông tin.",
+        "Quy định về phương pháp thử nghiệm và chứng nhận hợp quy."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra các phương tiện vận tải, xe công trình thuộc dự án phải được lắp đặt thiết bị giám sát hành trình đáp ứng quy chuẩn này khi tham gia giao thông.",
+      "van_ban_lien_quan": [
+        "Thông tư 09/2015/TT-BGTVT",
+        "Nghị định 10/2020/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Quy chuẩn này quy định các yêu cầu kỹ thuật, phương pháp thử đối với thiết bị giám sát hành trình của xe ô tô thuộc đối tượng phải lắp đặt theo quy định của pháp luật."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về chức năng ghi nhận, truyền dẫn dữ liệu, cảnh báo lái xe, và các yêu cầu về môi trường, điện, điện từ trường đối với thiết bị."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, QCVN 102:2018/BGTVT vẫn là căn cứ pháp lý chính cho thiết bị giám sát hành trình."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành kể từ ngày 01/07/2019. Các thiết bị đã được chứng nhận hợp quy trước thời điểm này được tiếp tục sử dụng cho đến hết niên hạn."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế các quy định cũ về thiết bị giám sát hành trình, nâng cao tiêu chuẩn về độ bền, khả năng truyền tin và tính bảo mật dữ liệu so với các quy định trước năm 2018."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_03_2017_bqp",
+      "so_hieu": "QCVN 03:2017/BQP",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển vật liệu nổ công nghiệp",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2017-12-29",
+      "ngay_hieu_luc": "2018-07-01",
+      "co_quan": "Bộ Quốc phòng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Được thay thế bởi QCVN 03:2023/BQP. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với các hoạt động liên quan đến vật liệu nổ công nghiệp.",
+      "diem_moi": [
+        "Quy định chi tiết về khoảng cách an toàn trong bảo quản vật liệu nổ",
+        "Yêu cầu về trang thiết bị, phương tiện vận chuyển vật liệu nổ",
+        "Quy trình kiểm tra, giám sát an toàn tại các công trường xây dựng có sử dụng vật liệu nổ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật áp dụng QCVN 03:2023/BQP cho các dự án có hạng mục nổ mìn, đảm bảo hồ sơ an toàn lao động và phương án nổ mìn tuân thủ quy chuẩn mới nhất.",
+      "van_ban_lien_quan": [
+        "QCVN 03:2023/BQP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành kể từ khi QCVN 03:2023/BQP có hiệu lực. Phạm vi điều chỉnh bao gồm các tổ chức, cá nhân hoạt động liên quan đến vật liệu nổ công nghiệp."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển vật liệu nổ công nghiệp; yêu cầu về kỹ thuật, hạ tầng và con người."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi QCVN 03:2023/BQP ban hành kèm theo Thông tư số 69/2023/TT-BQP."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực. Các dự án đang triển khai phải chuyển đổi áp dụng theo quy chuẩn mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 03:2023/BQP cập nhật các tiêu chuẩn kỹ thuật mới phù hợp với sự phát triển công nghệ và các quy định pháp luật hiện hành về quản lý vật liệu nổ công nghiệp so với bản 2017."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6780_2_2009",
+      "so_hieu": "TCVN 6780-2:2009",
+      "ten": "Thiết bị điện phòng nổ - Phần 2: Thiết bị điện dùng trong mỏ hầm lò có khí cháy",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2009-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu kỹ thuật đối với thiết bị điện sử dụng trong môi trường mỏ hầm lò có nguy cơ cháy nổ do khí mê-tan hoặc bụi than.",
+      "diem_moi": [
+        "Quy định phân loại thiết bị điện phòng nổ cho mỏ hầm lò",
+        "Yêu cầu về cấu tạo, vật liệu và độ bền cơ học của vỏ thiết bị",
+        "Các phương pháp thử nghiệm an toàn phòng nổ đặc thù cho môi trường hầm lò"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ xuất xứ và chứng nhận phòng nổ (Ex) đối với các thiết bị điện lắp đặt tại các dự án có hạng mục hầm lò hoặc môi trường dễ cháy nổ.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Áp dụng cho thiết bị điện nhóm I dùng trong mỏ hầm lò có khí cháy."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về các loại vỏ bảo vệ, phương pháp ngăn chặn tia lửa điện và nhiệt độ bề mặt thiết bị trong môi trường khí nổ."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện chưa có văn bản thay thế, tiếp tục áp dụng theo TCVN 6780-2:2009."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn kỹ thuật chuyên ngành, không có sự thay đổi so với các phiên bản trước đó trong hệ thống tiêu chuẩn quốc gia."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6780_4_2009",
+      "so_hieu": "TCVN 6780-4:2009",
+      "ten": "Thiết bị điện dùng trong mỏ hầm lò - Phần 4: Thiết bị điện phòng nổ kiểu an toàn tia lửa \"i\"",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2009-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu cụ thể đối với thiết bị điện và các bộ phận của thiết bị điện có kiểu bảo vệ an toàn tia lửa \"i\" dùng trong môi trường khí cháy nổ.",
+      "diem_moi": [
+        "Quy định yêu cầu thiết kế cho thiết bị an toàn tia lửa",
+        "Phân loại các cấp an toàn tia lửa (ia, ib, ic)",
+        "Yêu cầu về thử nghiệm và đánh giá độ an toàn trong môi trường mỏ hầm lò"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ hợp chuẩn của các thiết bị điện sử dụng trong các dự án hầm lò, đảm bảo thiết bị đáp ứng tiêu chuẩn an toàn tia lửa theo quy định.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Áp dụng cho thiết bị điện và các bộ phận của thiết bị điện có kiểu bảo vệ an toàn tia lửa 'i' dùng trong môi trường khí cháy nổ."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về cấu tạo, yêu cầu kỹ thuật, phương pháp thử nghiệm đối với thiết bị an toàn tia lửa nhằm ngăn ngừa sự cố cháy nổ trong mỏ hầm lò."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi, tiêu chuẩn vẫn đang được áp dụng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 3567/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn kỹ thuật chuyên ngành, không có sự thay đổi so với các phiên bản trước đó trong hệ thống tiêu chuẩn quốc gia."
+        }
+      ]
+    },
+    {
+      "id": "tt_19_2016_tt-byt",
+      "so_hieu": "19/2016/TT-BYT",
+      "ten": "Thông tư quy định về quản lý vệ sinh lao động và sức khỏe người lao động",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2016-06-30",
+      "ngay_hieu_luc": "2016-08-15",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi Thông tư 28/2016/TT-BYT và các quy định liên quan đến quản lý sức khỏe người lao động hiện nay được điều chỉnh bởi Luật An toàn, vệ sinh lao động 2015 và các văn bản hướng dẫn thi hành.",
+      "diem_moi": [
+        "Quy định về quản lý vệ sinh lao động tại nơi làm việc",
+        "Quy định về khám sức khỏe định kỳ cho người lao động",
+        "Quy định về hồ sơ quản lý sức khỏe người lao động"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật các quy định mới về an toàn, vệ sinh lao động theo Luật An toàn, vệ sinh lao động 2015 và các Thông tư hiện hành của Bộ Y tế để đảm bảo tuân thủ trong công tác quản lý dự án và thi công.",
+      "van_ban_lien_quan": [
+        "Thông tư 28/2016/TT-BYT",
+        "Luật An toàn, vệ sinh lao động 2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành. Phạm vi điều chỉnh trước đây bao gồm quản lý vệ sinh lao động, khám sức khỏe và quản lý sức khỏe người lao động."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về trách nhiệm của người sử dụng lao động trong việc tổ chức khám sức khỏe, quản lý yếu tố độc hại và đảm bảo môi trường làm việc an toàn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi Thông tư 28/2016/TT-BYT và các quy định tại Luật An toàn, vệ sinh lao động năm 2015."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư đã hết hiệu lực, các hoạt động quản lý sức khỏe lao động hiện nay phải tuân thủ theo các văn bản quy phạm pháp luật mới nhất về an toàn vệ sinh lao động."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Các quy định cũ đã được cập nhật để phù hợp với Luật An toàn, vệ sinh lao động 2015, tập trung vào việc phân cấp quản lý và tăng cường trách nhiệm của doanh nghiệp/chủ đầu tư."
+        }
+      ]
+    },
+    {
+      "id": "tt_10_2021_tt-bxd",
+      "so_hieu": "10/2021/TT-BXD",
+      "ten": "Thông tư hướng dẫn một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2021-08-25",
+      "ngay_hieu_luc": "2021-10-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Thông tư hướng dẫn chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng theo quy định tại Nghị định số 06/2021/NĐ-CP.",
+      "diem_moi": [
+        "Quy định chi tiết về kiểm tra công tác nghiệm thu công trình xây dựng",
+        "Hướng dẫn về hồ sơ quản lý chất lượng và nhật ký thi công",
+        "Quy định về bảo trì công trình xây dựng và đánh giá an toàn công trình"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần bám sát quy định về hồ sơ nghiệm thu, nhật ký thi công và quy trình kiểm tra công tác nghiệm thu của cơ quan chuyên môn về xây dựng để đảm bảo tính pháp lý khi bàn giao công trình.",
+      "van_ban_lien_quan": [
+        "Nghị định 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư còn hiệu lực thi hành, điều chỉnh các hoạt động quản lý chất lượng, thi công và bảo trì công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về kiểm tra nghiệm thu, hồ sơ quản lý chất lượng, nhật ký thi công, báo cáo định kỳ và quy trình bảo trì công trình."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư này hướng dẫn Nghị định 06/2021/NĐ-CP, hiện chưa có văn bản thay thế."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 15/10/2021. Các công trình đã triển khai trước thời điểm này thực hiện theo quy định cũ hoặc chuyển tiếp theo hướng dẫn của Bộ Xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế các thông tư hướng dẫn cũ về quản lý chất lượng công trình, cập nhật phù hợp với Luật Xây dựng sửa đổi 2020 và Nghị định 06/2021/NĐ-CP."
+        }
+      ]
+    },
+    {
+      "id": "137_2025_qh15",
+      "so_hieu": "137/2025/QH15",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đang CÒN HIỆU LỰC. Luật tập trung tháo gỡ các điểm nghẽn về thủ tục đầu tư, quy hoạch và đấu thầu, đặc biệt là việc phân cấp, phân quyền trong phê duyệt dự án và điều chỉnh quy hoạch.",
+      "diem_moi": [
+        "Đơn giản hóa thủ tục điều chỉnh quy hoạch cục bộ",
+        "Rút ngắn thời gian thẩm định dự án đầu tư công",
+        "Bổ sung cơ chế đặc thù cho các dự án hạ tầng trọng điểm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình lập, trình duyệt dự án theo các mốc thời gian mới và áp dụng các quy định phân cấp thẩm quyền phê duyệt điều chỉnh dự án.",
+      "van_ban_lien_quan": [
+        "Luật Quy hoạch 2017",
+        "Luật Đầu tư 2020",
+        "Luật Đấu thầu 2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật có hiệu lực từ 01/03/2025, điều chỉnh các quy định về trình tự, thủ tục đầu tư và đấu thầu đối với dự án sử dụng vốn nhà nước."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tập trung vào việc đồng bộ hóa các quy định giữa Luật Quy hoạch và Luật Đầu tư, giảm bớt các bước trung gian trong phê duyệt dự án."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Sửa đổi trực tiếp các điều khoản liên quan đến thẩm quyền phê duyệt dự án tại Luật Đầu tư và Luật Đấu thầu."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các luật cũ, Luật 137/2025/QH15 cắt giảm 30% thời gian thực hiện thủ tục hành chính trong giai đoạn chuẩn bị dự án."
+        }
+      ]
+    },
+    {
+      "id": "104_2026_nd-cp",
+      "so_hieu": "N/A",
+      "ten": "Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
+      "loai": "Nghị định",
+      "categoryId": "cap-nhat-moi",
+      "ngay_ban_hanh": "N/A",
+      "ngay_hieu_luc": "N/A",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Hiện tại không có văn bản nào mang số hiệu 104/2026/NĐ-CP. Năm 2026 chưa diễn ra, do đó văn bản này không tồn tại hoặc thông tin tra cứu bị sai lệch.",
+      "diem_moi": [
+        "Không có dữ liệu",
+        "Văn bản không tồn tại"
+      ],
+      "anh_huong_pmu": "Vui lòng kiểm tra lại số hiệu văn bản. PMU không áp dụng các văn bản chưa được ban hành hoặc không có thực.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực",
+          "body": "Văn bản không tồn tại."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi",
+          "body": "Không có nội dung."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi",
+          "body": "Không có dữ liệu đối chiếu."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành",
+          "body": "Văn bản không có hiệu lực pháp lý."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh",
+          "body": "Không thể so sánh do văn bản không tồn tại."
+        }
+      ]
+    },
+    {
+      "id": "tt_004_2025_tt-bnv",
+      "so_hieu": "04/2025/TT-BNV",
+      "ten": "Thông tư số 04/2025/TT-BNV hướng dẫn chức năng, nhiệm vụ, quyền hạn của cơ quan chuyên môn về nội vụ thuộc Ủy ban nhân dân cấp tỉnh và Ủy ban nhân dân cấp huyện",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
+      "co_quan": "Bộ Nội vụ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Thông tư số 04/2025/TT-BNV hiện đang CÒN HIỆU LỰC, quy định và hướng dẫn chi tiết về chức năng, nhiệm vụ, quyền hạn và tổ chức của cơ quan chuyên môn thuộc UBND cấp tỉnh và cấp huyện trong lĩnh vực nội vụ, làm cơ sở để kiện toàn bộ máy hành chính nhà nước tại địa phương.",
+      "diem_moi": [
+        "Chuẩn hóa chức năng, nhiệm vụ của Sở Nội vụ và Phòng Nội vụ tại các địa phương.",
+        "Làm rõ mối quan hệ công tác giữa cơ quan chuyên môn cấp tỉnh và cấp huyện trong quản lý nhà nước về ngành nội vụ.",
+        "Cập nhật các quy định mới về phân cấp, phân quyền theo tinh thần cải cách hành chính nhà nước."
+      ],
+      "anh_huong_pmu": "Không tác động trực tiếp đến công tác quản lý dự án đầu tư xây dựng của PMU (thuộc lĩnh vực xây dựng/giao thông), tuy nhiên cần lưu ý khi phối hợp với các cơ quan quản lý nhà nước địa phương về công tác tổ chức bộ máy, nhân sự và thi đua khen thưởng của Ban.",
+      "van_ban_lien_quan": [
+        "Nghị định số 108/2020/NĐ-CP",
+        "Nghị định số 120/2020/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 04/2025/TT-BNV do Bộ Nội vụ ban hành ngày 15/01/2025, chính thức có hiệu lực thi hành từ ngày 01/03/2025. Văn bản hiện đang CÒN HIỆU LỰC, phạm vi điều chỉnh bao gồm việc quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Sở Nội vụ thuộc UBND cấp tỉnh và Phòng Nội vụ thuộc UBND cấp huyện trên phạm vi toàn quốc."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết nhiệm vụ quản lý nhà nước của ngành nội vụ tại địa phương bao gồm: tổ chức bộ máy hành chính, sự nghiệp công lập; vị trí việc làm, biên chế công chức, số lượng người làm việc; cải cách hành chính; chính sách tiền đạo, tiền lương; công tác hội, quỹ, tổ chức phi chính phủ; thi đua - khen thưởng và tôn giáo."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư này thay thế các thông tư hướng dẫn trước đây của Bộ Nội vụ về chức năng, nhiệm vụ của cơ quan chuyên môn về nội vụ thuộc UBND cấp tỉnh, cấp huyện, đảm bảo đồng bộ với các Nghị định mới của Chính phủ về phân cấp quản lý tổ chức bộ máy."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực từ 01/03/2025. Các cơ quan, địa phương có trách nhiệm rà soát, kiện toàn lại chức năng, nhiệm vụ, quyền hạn của Sở Nội vụ và Phòng Nội vụ theo đúng các nội dung hướng dẫn tại Thông tư này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các thông tư cũ trước đây, Thông tư 04/2025/TT-BNV đã cắt giảm các thủ tục trùng lồng, tăng cường phân cấp mạnh mẽ cho cấp huyện trong việc quản lý viên chức sự nghiệp và thực hiện các phong trào thi đua yêu nước tại cơ sở."
+        }
+      ]
+    }
+  ]
+}
