@@ -3031,6 +3031,33 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_10356_2017",
+              "docCode": "TCVN 10356:2017",
+              "title": "Đường cáp treo - Yêu cầu kỹ thuật an toàn",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6104_4",
+              "docCode": "TCVN 6104-4:2014",
+              "title": "Chất lượng nước - Lấy mẫu - Phần 4: Hướng dẫn lấy mẫu nước hồ chứa và nước tự nhiên",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4086_1985",
+              "docCode": "TCVN 4086:1985",
+              "title": "An toàn điện trong xây dựng - Yêu cầu chung",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4442,6 +4469,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_1651_3_2018",
+              "docCode": "TCVN 1651-3:2018",
+              "title": "Thép cốt bê tông - Phần 3: Thép tấm dập gân",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9204_2012",
+              "docCode": "TCVN 9204:2012",
+              "title": "Xi măng - Phương pháp xác định độ mịn bằng thiết bị khí nén Blaine",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6070_2005",
+              "docCode": "TCVN 6070:2005",
+              "title": "Chất lượng nước - Xác định độ đục",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5174,6 +5228,24 @@
               "id": "tcvn_9258_2012",
               "docCode": "TCVN 9258:2012",
               "title": "Cọc nhồi bê tông - Phương pháp thí nghiệm bằng sóng ứng suất biến dạng thấp",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_14177_2_2024",
+              "docCode": "TCVN 14177-2:2024",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế, thi công và nghiệm thu - Phần 2: Công trình đập đất",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5726",
+              "docCode": "TCVN 5726:1993",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng khô tại hiện trường",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -6178,6 +6250,15 @@
               "id": "qcvn_01_2012_bct",
               "docCode": "QCVN 01:2012/BCT",
               "title": "Quy chuẩn kỹ thuật quốc gia về điều kiện an toàn phòng cháy và chữa cháy cho chợ",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5738_2021",
+              "docCode": "TCVN 5738:2021",
+              "title": "Phòng cháy chữa cháy - Hệ thống báo cháy - Yêu cầu thiết kế",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
