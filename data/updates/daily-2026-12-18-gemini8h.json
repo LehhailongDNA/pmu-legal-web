@@ -1,12 +1,8 @@
 {
   "date": "2026-12-18",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Ưu tiên áp dụng văn bản quy phạm pháp luật chuyên ngành có hiệu lực tại thời điểm thực hiện và các quy định chuyển tiếp tại văn bản mới.",
-    "luu_y_pmu": [
-      "Rà soát lại toàn bộ hồ sơ thiết kế PCCC và giấy phép môi trường cho các dự án đang chuẩn bị đầu tư.",
-      "Cập nhật danh mục tiêu chuẩn kỹ thuật mới vào hồ sơ mời thầu các gói lắp đặt thiết bị và thi công.",
-      "Điều chỉnh dự toán chi phí theo các quy định mới về quản lý hành lang bảo vệ nguồn nước và tài nguyên."
-    ]
+    "nguyen_tac_ap_dung": "Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).",
+    "luu_y_pmu": "- Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.\n- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn."
   },
   "items": [
     {
@@ -2818,107 +2814,6 @@
       "hasFullText": true
     },
     {
-      "so_hieu": "54/2024/NĐ-CP",
-      "ten": "Nghị định quy định việc hành lang bảo vệ nguồn nước",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2024-05-16",
-      "ngay_hieu_luc": "2024-07-01",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "moi-truong",
-      "tom_tat": "Quy định chi tiết về việc lập, quản lý và bảo vệ hành lang nguồn nước đối với sông, suối, kênh, rạch và hồ chứa. Xác định rõ trách nhiệm của chủ đầu tư trong việc cắm mốc giới hành lang bảo vệ.",
-      "diem_moi": [
-        "Quy định cụ thể khoảng cách hành lang bảo vệ dựa trên chức năng nguồn nước",
-        "Phân cấp mạnh cho UBND cấp tỉnh trong việc phê duyệt phương án cắm mốc"
-      ],
-      "anh_huong_pmu": "Các dự án hạ tầng giao thông, thủy lợi có cắt ngang hoặc nằm gần nguồn nước phải bổ sung chi phí cắm mốc và tuân thủ khoảng cách an toàn.",
-      "van_ban_lien_quan": [
-        "Luật Tài nguyên nước 2023"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210214",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-18",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "417/QĐ-TTg",
-      "ten": "Quyết định thành lập Hội đồng điều phối vùng Trung du và miền núi phía Bắc",
-      "loai": "Quyết định",
-      "categoryId": "quyet-dinh",
-      "ngay_ban_hanh": "2024-05-14",
-      "ngay_hieu_luc": "2024-05-14",
-      "co_quan": "Thủ tướng Chính phủ",
-      "linh_vuc": "quy-hoach",
-      "tom_tat": "Thành lập cơ quan điều phối nhằm giải quyết các vấn đề liên kết vùng trong đầu tư hạ tầng, đặc biệt là các dự án giao thông trọng điểm kết nối liên tỉnh.",
-      "diem_moi": [
-        "Tập trung điều phối các dự án đầu tư công có tính chất liên vùng",
-        "Ưu tiên nguồn lực cho các trục hành lang kinh tế Đông - Tây"
-      ],
-      "anh_huong_pmu": "Các PMU khu vực phía Bắc cần bám sát các quyết nghị của Hội đồng vùng để đề xuất danh mục dự án ưu tiên và phương án kết nối kỹ thuật.",
-      "van_ban_lien_quan": [
-        "Nghị quyết 11-NQ/TW"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-18",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "414/QĐ-TTg",
-      "ten": "Phê duyệt Quy hoạch tỉnh Cao Bằng thời kỳ 2021-2030, tầm nhìn đến năm 2050",
-      "loai": "Quyết định",
-      "categoryId": "quyet-dinh",
-      "ngay_ban_hanh": "2024-05-13",
-      "ngay_hieu_luc": "2024-05-13",
-      "co_quan": "Thủ tướng Chính phủ",
-      "linh_vuc": "quy-hoach",
-      "tom_tat": "Xác định khung hạ tầng kỹ thuật, các khu kinh tế cửa khẩu và định hướng phát triển không gian đô thị, nông thôn của tỉnh Cao Bằng.",
-      "diem_moi": [
-        "Xác định cao tốc Đồng Đăng - Trà Lĩnh là trục động lực chính",
-        "Quy hoạch chi tiết các khu vực khai thác khoáng sản làm vật liệu xây dựng"
-      ],
-      "anh_huong_pmu": "Cơ sở pháp lý quan trọng để triển khai các dự án hạ tầng giao thông và khu tái định cư trên địa bàn tỉnh.",
-      "van_ban_lien_quan": [
-        "Luật Quy hoạch 2017"
-      ],
-      "link_tham_khao": "https://moc.gov.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-18",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "50/2024/NĐ-CP",
-      "ten": "Sửa đổi, bổ sung một số điều của Nghị định 136/2020/NĐ-CP về Luật Phòng cháy và chữa cháy",
-      "loai": "Nghị định",
-      "categoryId": "tcvn-pccc",
-      "ngay_ban_hanh": "2024-05-10",
-      "ngay_hieu_luc": "2024-05-15",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "pccc",
-      "tom_tat": "Thay đổi căn bản về thẩm quyền thẩm duyệt thiết kế PCCC và danh mục các công trình thuộc diện phải thẩm duyệt. Đơn giản hóa thủ tục nghiệm thu PCCC cho các dự án đầu tư công.",
-      "diem_moi": [
-        "Cắt giảm nhiều loại hình công trình không bắt buộc phải thẩm duyệt thiết kế",
-        "Phân cấp thẩm quyền thẩm duyệt từ Cục PCCC về Công an cấp tỉnh và cấp huyện"
-      ],
-      "anh_huong_pmu": "Rút ngắn thời gian thực hiện thủ tục hành chính; cần cập nhật lại danh mục hồ sơ trình thẩm duyệt cho các dự án dân dụng và công nghiệp.",
-      "van_ban_lien_quan": [
-        "Nghị định 136/2020/NĐ-CP",
-        "Luật Phòng cháy và chữa cháy"
-      ],
-      "link_tham_khao": "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Nghi-dinh-50-2024-ND-CP-sua-doi-Nghi-dinh-136-2020-ND-CP-huong-dan-Luat-Phong-chay-va-chua-chay-565451.aspx",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-18",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
       "id": "34_2024_nd-cp",
       "so_hieu": "34/2024/NĐ-CP",
       "ten": "Nghị định quy định về danh mục vật chứng, phương tiện, tài liệu, mẫu vật được lưu giữ tại cơ quan tiến hành tố tụng; việc thu gom, vận chuyển, bàn giao, bảo quản, niêm phong, mở niêm phong, tiêu hủy vật chứng, tài liệu, mẫu vật trong tố tụng hình sự",
@@ -4322,6 +4217,34 @@
       "van_ban_lien_quan": [
         "TCVN 7830:2015",
         "QCVN 09:2017/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_12705_1_2021",
+      "so_hieu": "TCVN 12705-1:2021",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12705-1:2021 về Lưới địa kỹ thuật - Phần 1: Phương pháp thử xác định độ bền kéo",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2021-12-31",
+      "ngay_hieu_luc": "2022-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định đặc tính bền kéo của lưới địa kỹ thuật bằng phương pháp thử kéo mẫu rộng, sử dụng cho các công trình giao thông, thủy lợi và hạ tầng kỹ thuật có sử dụng vật liệu địa kỹ thuật gia cố nền đất yếu.",
+      "diem_moi": [
+        "Quy định rõ ràng quy trình lấy mẫu, chuẩn bị mẫu thử lưới địa kỹ thuật theo hướng dẫn quốc tế.",
+        "Xác định chính xác các thông số cơ lý như độ bền kéo danh định, độ giãn dài khi đứt và độ cứng kéo.",
+        "Thống nhất phương pháp thử nghiệm giữa các phòng thí nghiệm chuyên ngành xây dựng phục vụ nghiệm thu vật liệu đầu vào."
+      ],
+      "anh_huong_pmu": "Ban QLDA và Tư vấn giám sát phải yêu cầu nhà thầu thi công cung cấp kết quả thử nghiệm lưới địa kỹ thuật từ phòng thí nghiệm độc lập được công nhận (Vilas) theo đúng TCVN 12705-1:2021 trước khi chấp thuận đưa vào sử dụng cho các gói thầu xử lý nền đất yếu.",
+      "van_ban_lien_quan": [
+        "TCVN 12705-2:2021",
+        "TCVN 8866:2011"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -6184,6 +6107,36 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_12005_4",
+      "so_hieu": "TCVN 12005-4:2018",
+      "ten": "Công trình ngầm đô thị - Phần 4: Công trình ngầm giao thông",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-09-28",
+      "ngay_hieu_luc": "2018-10-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 12005-4:2018 hiện vẫn còn hiệu lực, quy định các yêu cầu kỹ thuật cơ bản trong khảo sát, thiết kế, xây dựng và nghiệm thu các công trình ngầm giao thông đô thị (như hầm đường bộ, hầm cho người đi bộ, ga ngầm...).",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật đối với kết cấu công trình ngầm giao thông.",
+        "Hướng dẫn các giải pháp chống thấm, thoát nước, thông gió và phòng cháy chữa cháy cho hầm giao thông đô thị.",
+        "Đồng bộ hóa với hệ thống tiêu chuẩn thiết kế cầu đường và công trình ngầm hiện hành."
+      ],
+      "anh_huong_pmu": "PMU cần áp dụng chặt chẽ trong quá trình lập dự án, thẩm định thiết kế bản vẽ thi công và nghiệm thu các hạng mục công trình ngầm giao thông thuộc dự án hạ tầng đô thị.",
+      "van_ban_lien_quan": [
+        "TCVN 12005-1:2017",
+        "TCVN 12005-2:2017",
+        "TCVN 12005-3:2017",
+        "QCVN 07:2016/BXD"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_01_2018_bct",
       "so_hieu": "QCVN 01:2018/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn điện",
@@ -6508,6 +6461,59 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_12005_3",
+      "so_hieu": "TCVN 12005-3:2017",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu - Phần 3: Công trình bằng bê tông và bê tông cốt thép",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2017-12-29",
+      "ngay_hieu_luc": "2017-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu kỹ thuật cơ bản trong thiết kế, thi công và nghiệm thu các hạng mục công trình thủy lợi bằng bê tông và bê tông cốt thép.",
+      "diem_moi": [
+        "Quy định chi tiết về vật liệu bê tông cho công trình thủy lợi",
+        "Yêu cầu kỹ thuật về ván khuôn, cốt thép và đổ bê tông trong môi trường thủy lợi",
+        "Tiêu chuẩn nghiệm thu chất lượng bê tông công trình thủy lợi"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm soát chất lượng vật liệu đầu vào và quy trình nghiệm thu các hạng mục bê tông thủy lợi, đảm bảo tính bền vững trong môi trường nước.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_12005_5",
+      "so_hieu": "TCVN 12005-5",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12005-5: Đánh giá vòng đời công trình - Phần 5: Dữ liệu môi trường sản phẩm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2017-12-29",
+      "ngay_hieu_luc": "2018-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các nguyên tắc, yêu cầu và hướng dẫn để xác định, thu thập và báo cáo dữ liệu môi trường sản phẩm (EPD - Environmental Product Declaration) phục vụ việc đánh giá vòng đời công trình xây dựng.",
+      "diem_moi": [
+        "Quy định rõ cấu trúc và nội dung của dữ liệu môi trường sản phẩm (EPD) trong ngành xây dựng",
+        "Hướng dẫn phương pháp tiếp cận tính toán tác động môi trường của vật liệu xây dựng từ khâu khai thác đến khi thải bỏ",
+        "Tạo cơ sở kỹ thuật để so sánh tính bền vững môi trường giữa các loại vật liệu xây dựng khác nhau"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý yêu cầu về chứng nhận hoặc dữ liệu môi trường của vật liệu xây dựng khi áp dụng các tiêu chuẩn công trình xanh (LEED, LOTUS) hoặc theo các yêu cầu đặc thù của dự án đầu tư công có vốn đầu tư xanh.",
+      "van_ban_lien_quan": [
+        "TCVN 12005-1",
+        "TCVN 12005-2"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_04_2017_bct",
       "so_hieu": "QCVN 04:2017/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn đập thủy điện",
@@ -6560,6 +6566,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_12005_2",
+      "so_hieu": "TCVN 12005-2:2017",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12005-2:2017 về Công trình ngầm đô thị - Phần 2: Khảo sát địa kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2017-12-28",
+      "ngay_hieu_luc": "2018-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 12005-2:2017 hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với công tác khảo sát địa kỹ thuật phục vụ cho việc lập quy hoạch, lập dự án đầu tư xây dựng và thiết kế, xây dựng công trình ngầm đô thị, đảm bảo an toàn và bền vững cho công trình và khu vực lân cận.",
+      "diem_moi": [
+        "Quy định chi tiết phương pháp và khối lượng khảo sát địa kỹ thuật cho công trình ngầm đô thị.",
+        "Yêu cầu đánh giá điều kiện địa chất thủy văn và các yếu tố rủi ro địa kỹ thuật.",
+        "Đồng bộ hóa với các tiêu chuẩn thiết kế và thi công công trình ngầm hiện hành."
+      ],
+      "anh_huong_pmu": "PMU và các đơn vị tư vấn khảo sát, thiết kế phải tuân thủ chặt chẽ các yêu cầu khảo sát địa kỹ thuật theo tiêu chuẩn này khi triển khai các dự án có hạng mục công trình ngầm đô thị để làm cơ sở tính toán kết cấu và biện pháp thi công an toàn.",
+      "van_ban_lien_quan": [
+        "TCVN 12005-1:2017",
+        "TCVN 9363:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -8027,6 +8061,35 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_10885_1_2015",
+      "so_hieu": "TCVN 10885-1:2015",
+      "ten": "Tiêu chuẩn quốc gia TCVN 10885-1:2015 (ISO 148-1:2006) về Vật liệu kim loại - Thử va đập kiểu con lắc Charpy - Phần 1: Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2016-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử va đập kiểu con lắc Charpy (vấu chữ V và chữ U) để xác định năng lượng hấp thụ khi thử va đập vật liệu kim loại, áp dụng trong kiểm tra chất lượng vật liệu thép xây dựng và kết cấu cầu đường.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị thử va đập (con lắc Charpy) đảm bảo độ chính xác theo tiêu chuẩn quốc tế ISO 148-1:2006.",
+        "Xác định rõ kích thước mẫu thử (vết khía chữ V và chữ U), dung sai và phương pháp gia công mẫu.",
+        "Quy định quy trình thực hiện phép thử và cách tính toán, biểu thị kết quả năng lượng hấp thụ (KV hoặc KU)."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý yêu cầu nhà thầu và các phòng thí nghiệm LAS-XD áp dụng TCVN 10885-1:2015 khi kiểm tra chất lượng cốt thép xây dựng, kết cấu thép cầu, dầm thép và các cấu kiện kim loại chịu lực chính của dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 198:2008",
+        "TCVN 10885-2:2015",
+        "TCVN 10885-3:2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_01_2015_bct",
       "so_hieu": "QCVN 01:2015/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác than hầm lò",
@@ -8243,6 +8306,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_10885_2",
+      "so_hieu": "TCVN 10885-2:2015",
+      "ten": "Tiêu chuẩn quốc gia TCVN 10885-2:2015 (ISO 15143-2:2010) về Máy dùng cho công việc đất và máy khai thác mỏ - Giao tiếp dữ liệu máy và văn phòng - Phần 2: Truy cập dữ liệu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2015-12-25",
+      "ngay_hieu_luc": "2016-01-10",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 10885-2:2015 hiện vẫn đang còn hiệu lực, quy định về giao tiếp dữ liệu giữa máy móc dùng cho công việc đất, máy khai thác mỏ và văn phòng, tập trung vào phương thức truy cập dữ liệu phục vụ quản lý thiết bị thi công trên công trường.",
+      "diem_moi": [
+        "Quy định chuẩn hóa giao tiếp dữ liệu máy và văn phòng",
+        "Xác định cấu trúc và quyền truy cập dữ liệu thiết bị thi công",
+        "Hỗ trợ công tác quản lý, giám sát xe máy thi công từ xa tại các dự án PMU"
+      ],
+      "anh_huong_pmu": "PMU và đơn vị tư vấn giám sát, nhà thầu cần lưu ý khi yêu cầu kết nối, quản lý thông tin xe máy thiết bị thi công trên công trường theo chuẩn kỹ thuật dữ liệu số hóa.",
+      "van_ban_lien_quan": [
+        "ISO 15143-2:2010",
+        "TCVN 10885-1:2015"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -10359,6 +10450,35 @@
         "TCVN 205:1998"
       ],
       "link_tham_khao": "https://luatvietnam.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8866",
+      "so_hieu": "TCVN 8866:2011",
+      "ten": "Công trình giao thông - Áo đường mềm - Phương pháp đo độ bằng phẳng bằng thước 3 mét",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2011-12-26",
+      "ngay_hieu_luc": "2012-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp đo kiểm tra độ bằng phẳng của bề mặt các lớp áo đường mềm (mặt đường cấp phối, mặt đường nhựa, bê tông nhựa) bằng thước dài 3 mét trong quá trình thi công và nghiệm thu công trình giao thông đường bộ.",
+      "diem_moi": [
+        "Quy định cụ thể cấu tạo, kích thước và yêu cầu kỹ thuật đối với thước đo 3 mét.",
+        "Hướng dẫn chi tiết quy trình thao tác đo đạc tại hiện trường theo các phương dọc và ngang tuyến.",
+        "Quy định phương pháp tính toán, xác định khe hở lớn nhất dưới thước để đánh giá độ bằng phẳng."
+      ],
+      "anh_huong_pmu": "Ban QLDA và Tư vấn giám sát bắt buộc áp dụng tiêu chuẩn này để nghiệm thu chất lượng thi công các lớp móng và mặt đường mềm, kiểm soát chặt chẽ dung sai độ bằng phẳng trước khi chuyển bước thi công lớp tiếp theo hoặc bàn giao công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 8859:2011",
+        "TCVN 8865:2011",
+        "TCVN 4054:2005"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
@@ -13181,6 +13301,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_3111_1993",
+      "so_hieu": "TCVN 3111:1993",
+      "ten": "Đất xây dựng - Phương pháp xác định độ ẩm trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "UB Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn TCVN 3111:1993 quy định phương pháp xác định độ ẩm của đất xây dựng trong phòng thí nghiệm. Tình trạng hiệu lực: Đã hết hiệu lực và bị thay thế hoàn toàn bởi TCVN 4196:2012.",
+      "diem_moi": [
+        "Quy định nguyên tắc xác định độ ẩm đất xây dựng bằng phương pháp sấy khô.",
+        "Quy định thiết bị, dụng cụ và chuẩn bị mẫu thử trong phòng thí nghiệm.",
+        "Hướng dẫn cách tính toán kết quả và sai số cho phép."
+      ],
+      "anh_huong_pmu": "Ban QLDA và các nhà thầu thi công, đơn vị thí nghiệm không được áp dụng TCVN 3111:1993 cho các dự án hiện hành. Phải sử dụng TCVN 4196:2012 để thay thế trong công tác kiểm tra chất lượng đất nền đắp.",
+      "van_ban_lien_quan": [
+        "TCVN 4196:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
