@@ -5250,6 +5250,33 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_12110",
+              "docCode": "TCVN 12110:2018",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu hệ thống tưới tiết kiệm nước cho cây trồng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_239",
+              "docCode": "TCXDVN 239:2006",
+              "title": "Bê tông nặng - Chỉ dẫn đánh giá cường độ bê tông trong kết cấu công trình",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6834_2_2001",
+              "docCode": "TCVN 6834-2:2001",
+              "title": "ISO 10012-2:1997 (TCVN 6834-2:2001) Quản lý chất lượng trang thiết bị đo - Phần 2: Hướng dẫn kiểm soát đo lường các quá trình",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6259,6 +6286,60 @@
               "id": "tcvn_5738_2021",
               "docCode": "TCVN 5738:2021",
               "title": "Phòng cháy chữa cháy - Hệ thống báo cháy - Yêu cầu thiết kế",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_7_2015",
+              "docCode": "TCVN 7568-7:2015",
+              "title": "Hệ thống báo cháy - Phần 7: Thiết bị báo cháy điểm sử dụng cảm biến khói",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_12_2015",
+              "docCode": "TCVN 7568-12:2015",
+              "title": "Hệ thống báo cháy - Phần 12: Thiết bị báo cháy cục bộ",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_15_2015",
+              "docCode": "TCVN 7568-15:2015",
+              "title": "Hệ thống báo cháy - Phần 15: Thiết bị thông báo truyền thanh khẩn cấp",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_8_2015",
+              "docCode": "TCVN 7568-8:2015",
+              "title": "Hệ thống báo cháy - Phần 8: Thiết bị báo động âm thanh",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_2_2013",
+              "docCode": "TCVN 7568-2:2013",
+              "title": "Hệ thống báo cháy - Phần 2: Thiết bị điều khiển và chỉ thị",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_5_2013",
+              "docCode": "TCVN 7568-5:2013",
+              "title": "Hệ thống báo cháy - Phần 5: Thiết bị phát hiện cháy điểm kiểu nhiệt",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
