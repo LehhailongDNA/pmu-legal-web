@@ -4035,6 +4035,33 @@
       "hasFullText": true
     },
     {
+      "id": "20_2022_nd-cp",
+      "so_hieu": "20/2022/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 119/2015/NĐ-CP ngày 13 tháng 11 năm 2015 của Chính phủ quy định bảo hiểm bắt buộc trong hoạt động đầu tư xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2022-03-10",
+      "ngay_hieu_luc": "2022-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Nghị định sửa đổi, bổ sung các quy định về bảo hiểm bắt buộc trong hoạt động đầu tư xây dựng, bao gồm bảo hiểm trách nhiệm nghề nghiệp tư vấn đầu tư xây dựng và bảo hiểm công trình trong thời gian xây dựng.",
+      "diem_moi": [
+        "Điều chỉnh đối tượng và phạm vi bảo hiểm bắt buộc trong hoạt động đầu tư xây dựng",
+        "Quy định rõ trách nhiệm của chủ đầu tư và nhà thầu trong việc mua bảo hiểm",
+        "Cập nhật các mức phí bảo hiểm và trách nhiệm bồi thường phù hợp với thực tế"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra hồ sơ mời thầu và hợp đồng xây dựng để đảm bảo các nhà thầu đã mua bảo hiểm bắt buộc theo đúng quy định mới, tránh rủi ro pháp lý khi xảy ra sự cố công trình.",
+      "van_ban_lien_quan": [
+        "Nghị định 119/2015/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "04_2022_nd-cp",
       "so_hieu": "04/2022/NĐ-CP",
       "ten": "Nghị định sửa đổi, bổ sung một số điều của các nghị định về xử phạt vi phạm hành chính trong lĩnh vực đất đai; tài nguyên nước và khoáng sản; khí tượng thủy văn; đo đạc và bản đồ",
@@ -4201,6 +4228,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_13331_2021",
+      "so_hieu": "TCVN 13331:2021",
+      "ten": "Tiêu chuẩn quốc gia TCVN 13331:2021 về Công nghệ thông tin - Thiết bị họp trực tuyến - Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2021-11-26",
+      "ngay_hieu_luc": "2021-12-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia TCVN 13331:2021 quy định các yêu cầu chung về kỹ thuật, chức năng, an toàn và độ tin cậy đối với các thiết bị họp trực tuyến được sử dụng trong các cơ quan, tổ chức, doanh nghiệp, phục vụ cho công tác chuyển đổi số và hội họp từ xa.",
+      "diem_moi": [
+        "Quy định chuẩn hóa các yêu cầu kỹ thuật đối với thiết bị phần cứng và phần mềm họp trực tuyến.",
+        "Đảm bảo khả năng tương thích và bảo mật thông tin trong quá trình truyền dẫn hình ảnh, âm thanh.",
+        "Làm căn cứ kỹ thuật để các Ban QLDA (PMU) lựa chọn, đấu thầu và nghiệm thu trang thiết bị công nghệ thông tin, phòng họp thông minh."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát các gói thầu mua sắm trang thiết bị CNTT, thiết bị phòng họp trực tuyến để yêu cầu nhà thầu tuân thủ TCVN 13331:2021 làm tiêu chuẩn kỹ thuật bắt buộc trong hồ sơ mời thầu và nghiệm thu.",
+      "van_ban_lien_quan": [
+        "Luật Tiêu chuẩn và Quy chuẩn kỹ thuật 2006",
+        "Nghị định số 73/2019/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "102_2021_nd-cp",
       "so_hieu": "102/2021/NĐ-CP",
       "ten": "Nghị định sửa đổi, bổ sung một số điều của các nghị định hướng dẫn Luật Đất đai",
@@ -4224,6 +4279,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "97_2021_nd-cp",
+      "so_hieu": "97/2021/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 23/2020/NĐ-CP ngày 24 tháng 2 năm 2020 của Chính phủ quy định về quản lý cát, sỏi lòng sông và bảo vệ lòng, bờ, bãi sông",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-11-08",
+      "ngay_hieu_luc": "2021-11-08",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Nghị định này sửa đổi, bổ sung một số điều của Nghị định số 23/2020/NĐ-CP nhằm tăng cường công tác quản lý nhà nước đối với hoạt động khai thác, kinh doanh cát, sỏi lòng sông, bảo vệ lòng, bờ, bãi sông, gắn với trách nhiệm của chủ đầu tư và nhà thầu thi công các dự án đầu tư xây dựng sử dụng nguồn vốn ngân sách (bao gồm các dự án giao thông, hạ tầng do PMU làm chủ đầu tư).",
+      "diem_moi": [
+        "Sửa đổi, bổ sung quy định về thẩm quyền cấp phép khai thác cát, sỏi lòng sông phục vụ dự án quan trọng quốc gia, dự án đầu tư công.",
+        "Bổ sung các quy định chặt chẽ hơn về đăng ký khối lượng khai thác, xác định trữ lượng cát, sỏi làm vật liệu xây dựng thông thường phục vụ các công trình hạ tầng.",
+        "Tăng cường cơ chế giám sát bằng thiết bị hành trình đối với phương tiện khai thác, vận chuyển cát, sỏi, yêu cầu minh bạch nguồn gốc vật liệu đầu vào cho các gói thầu xây lắp."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công dự án cần đặc biệt lưu ý kiểm tra nguồn gốc hợp pháp của vật liệu cát, sỏi san lấp, cát bê tông sử dụng cho công trình. Hồ sơ nghiệm thu vật liệu đầu vào phải tuân thủ nghiêm ngặt các quy định về mỏ vật liệu được cấp phép theo Nghị định này và Nghị định 23/2020/NĐ-CP để tránh rủi ro pháp lý và suất đầu tư.",
+      "van_ban_lien_quan": [
+        "Nghị định số 23/2020/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -4448,6 +4530,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "03_2021_nd-cp",
+      "so_hieu": "03/2021/NĐ-CP",
+      "ten": "Nghị định quy định về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-01-15",
+      "ngay_hieu_luc": "2021-03-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định quy định về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới, mức phí bảo hiểm, giới hạn trách nhiệm bảo hiểm, việc bồi thường bảo hiểm và quản lý nhà nước đối với bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới, áp dụng cho các Ban QLDA (PMU) khi quản lý và sử dụng xe ô tô, xe máy thi công thuộc sở hữu của đơn vị.",
+      "diem_moi": [
+        "Quy định rõ ràng về mức trách nhiệm bảo hiểm bắt buộc đối với thiệt hại về sức khỏe, tính mạng và tài sản do xe cơ giới gây ra.",
+        "Đơn giản hóa hồ sơ bồi thường thiệt hại bảo hiểm, tạo thuận lợi cho chủ xe và doanh nghiệp bảo hiểm.",
+        "Quy định về thời hạn thanh toán bồi thường và tạm ứng bồi thường nhanh chóng khi tai nạn xảy ra."
+      ],
+      "anh_huong_pmu": "PMU cần đảm bảo toàn bộ phương tiện ô tô, xe máy thi công hoặc xe phục vụ công tác thuộc sở hữu/quản lý của Ban phải mua và duy trì đầy đủ bảo hiểm bắt buộc trách nhiệm dân sự theo quy định; thực hiện đúng quy trình thông báo và lập hồ sơ bồi thường khi xảy ra tai nạn giao thông liên quan đến xe của Ban.",
+      "van_ban_lien_quan": [
+        "Nghị định số 67/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -6383,6 +6492,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "84_2017_nd-cp",
+      "so_hieu": "84/2017/NĐ-CP",
+      "ten": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2017-07-18",
+      "ngay_hieu_luc": "2017-07-18",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Nghị định 84/2017/NĐ-CP ĐÃ HẾT HIỆU LỰC toàn bộ và bị thay thế bởi Nghị định số 52/2022/NĐ-CP ngày 08/08/2022 của Chính phủ.",
+      "diem_moi": [
+        "Quy định vị trí và chức năng của Bộ Xây dựng là cơ quan của Chính phủ thực hiện chức năng quản lý nhà nước về ngành xây dựng.",
+        "Quy định nhiệm vụ, quyền hạn cụ thể của Bộ Xây dựng trong các lĩnh vực quy hoạch, kiến trúc, hoạt động đầu tư xây dựng, phát triển đô thị, nhà ở, công sở, vật liệu xây dựng, giao thông đô thị và hạ tầng kỹ thuật.",
+        "Quy định cơ cấu tổ chức của Bộ Xây dựng bao gồm các vụ, cục, thanh tra và các đơn vị sự nghiệp công lập phục vụ chức năng quản lý nhà nước."
+      ],
+      "anh_huong_pmu": "Văn bản này đã hết hiệu lực pháp luật. Các Ban QLDA (PMU) không được căn cứ vào Nghị định này để làm cơ sở pháp lý trong các quan hệ hành chính hoặc viện dẫn thẩm quyền của Bộ Xây dựng. Cần cập nhật và áp dụng Nghị định thay thế hiện hành là Nghị định số 52/2022/NĐ-CP.",
+      "van_ban_lien_quan": [
+        "Nghị định số 52/2022/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -8840,6 +8976,34 @@
       "hasFullText": true
     },
     {
+      "id": "tt_06_2013_tt-bxd",
+      "so_hieu": "06/2013/TT-BXD",
+      "ten": "Thông tư hướng dẫn nội dung bảo trì công trình xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2013-05-13",
+      "ngay_hieu_luc": "2013-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Thông tư này quy định chi tiết về nội dung bảo trì công trình xây dựng nhằm đảm bảo sự làm việc bình thường, an toàn của công trình trong quá trình khai thác, sử dụng. Văn bản đã bị thay thế hoàn toàn bởi các quy định pháp luật về quản lý chất lượng và bảo trì công trình xây dựng sau này (Nghị định số 46/2015/NĐ-CP, Nghị định số 06/2021/NĐ-CP và Thông tư số 05/2015/TT-BXD, Thông tư số 10/2021/TT-BXD).",
+      "diem_moi": [
+        "Quy định về quy trình bảo trì công trình xây dựng",
+        "Hướng dẫn lập kế hoạch và dự toán kinh phí bảo trì",
+        "Trách nhiệm của chủ đầu tư, chủ sở hữu và đơn vị quản lý vận hành trong công tác bảo trì"
+      ],
+      "anh_huong_pmu": "Đối với các dự án do PMU quản lý, Thông tư này đã hết hiệu lực pháp lý. Ban QLDA không áp dụng văn bản này để lập hoặc thẩm định quy trình bảo trì công trình hiện hành, mà phải tuân thủ theo Nghị định số 06/2021/NĐ-CP và Thông tư số 10/2021/TT-BXD.",
+      "van_ban_lien_quan": [
+        "Thông tư số 10/2021/TT-BXD",
+        "Nghị định số 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "11_2013_nd-cp",
       "so_hieu": "11/2013/NĐ-CP",
       "ten": "Nghị định về quản lý đầu tư phát triển đô thị",
@@ -9274,6 +9438,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "26_2012_qh13",
+      "so_hieu": "17/2012/QH13",
+      "ten": "Luật Hợp tác xã",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2012-11-20",
+      "ngay_hieu_luc": "2013-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Được thay thế bởi Luật Hợp tác xã năm 2023 (Luật số 17/2023/QH15). Khoản 16 Điều 4 Luật này quy định về 'Vốn góp' của thành viên.",
+      "diem_moi": [
+        "Quy định về tư cách thành viên hợp tác xã",
+        "Quy định về vốn góp và tài sản của hợp tác xã",
+        "Quy định về quản lý và điều hành hợp tác xã"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát các hợp đồng kinh tế hoặc các đơn vị tư vấn/thầu là Hợp tác xã theo quy định mới nhất của Luật Hợp tác xã 2023.",
+      "van_ban_lien_quan": [
+        "Luật Hợp tác xã 2023 (số 17/2023/QH15)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -12547,6 +12738,61 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_1765_1975",
+      "so_hieu": "TCVN 1765:1975",
+      "ten": "Thép các bon kết cấu thông thường - Mác thép và yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1975-01-01",
+      "ngay_hieu_luc": "1975-01-01",
+      "co_quan": "Tổng cục Tiêu chuẩn Đo lường Chất lượng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 1765:1986 và sau đó là các tiêu chuẩn hiện hành về thép kết cấu như TCVN 1659:1975 hoặc các tiêu chuẩn quốc tế tương đương được chấp nhận.",
+      "diem_moi": [
+        "Quy định phân loại mác thép các bon",
+        "Yêu cầu về thành phần hóa học",
+        "Yêu cầu về tính chất cơ lý"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng trong công tác nghiệm thu vật liệu xây dựng hiện nay. Cần sử dụng các tiêu chuẩn mới nhất về thép kết cấu theo quy định của Bộ Xây dựng.",
+      "van_ban_lien_quan": [
+        "TCVN 1765:1986"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_1766_1975",
+      "so_hieu": "TCVN 1766:1975",
+      "ten": "Đất xây dựng - Phân loại",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1975-01-01",
+      "ngay_hieu_luc": "1975-01-01",
+      "co_quan": "Viện Khoa học Công nghệ Xây dựng - Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này ĐÃ HẾT HIỆU LỰC. TCVN 1766:1975 quy định về việc phân loại đất xây dựng phục vụ cho công tác khảo sát, thiết kế và thi công các công trình xây dựng. Hiện tại tiêu chuẩn này đã bị thay thế bởi các tiêu chuẩn quốc gia mới hơn về phân loại đất và đá trong xây dựng như TCVN 9153:2012 và các tiêu chuẩn khảo sát địa chất công trình hiện hành.",
+      "diem_moi": [
+        "Quy định các chỉ tiêu cơ bản để phân loại đất xây dựng trong giai đoạn công nghệ cũ",
+        "Làm cơ sở để xác định khối lượng đào đắp trong thi công nền móng",
+        "Phân loại đất theo tính chất cơ lý phục vụ thiết kế sơ bộ kết cấu công trình"
+      ],
+      "anh_huong_pmu": "Ban QLDA tuyệt đối không sử dụng TCVN 1766:1975 làm căn cứ pháp lý và kỹ thuật trong hồ sơ mời thầu, hồ sơ thiết kế và nghiệm thu khối lượng hiện nay. Phải rà soát các hồ sơ cũ nếu có và cập nhật áp dụng các TCVN khảo sát, phân loại đất mới nhất.",
+      "van_ban_lien_quan": [
+        "TCVN 9153:2012",
+        "TCVN 9363:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     }
