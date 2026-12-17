@@ -1286,6 +1286,34 @@
       "hasFullText": true
     },
     {
+      "id": "tt_24_2026_tt-bxd",
+      "so_hieu": "24/2026/TT-BXD",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-01-01",
+      "ngay_hieu_luc": "2026-02-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Phụ lục III quy định về mẫu báo cáo giám sát, đánh giá đầu tư và các biểu mẫu quản lý chi phí dự án áp dụng cho các Ban Quản lý dự án chuyên ngành và khu vực.",
+      "diem_moi": [
+        "Chuẩn hóa biểu mẫu báo cáo giám sát đầu tư",
+        "Quy định chi tiết về hồ sơ quản lý chi phí",
+        "Số hóa quy trình trình duyệt hồ sơ tại PMU"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật các biểu mẫu trong Phụ lục III vào quy trình quản lý dự án nội bộ để đảm bảo tính pháp lý khi trình cấp có thẩm quyền.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Nghị định 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "42_2025_tt_bxd",
       "so_hieu": "42/2025/TT-BXD",
       "ten": "Thông tư ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật",
@@ -3103,6 +3131,34 @@
       "hasFullText": true
     },
     {
+      "id": "tt_21_2023_tt-bkh",
+      "so_hieu": "21/2023/TT-BKHĐT",
+      "ten": "Thông tư quy định về mẫu hồ sơ đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2023-12-29",
+      "ngay_hieu_luc": "2024-02-15",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định chi tiết về các mẫu hồ sơ mời thầu, hồ sơ yêu cầu đối với dự án đầu tư có sử dụng đất theo quy định của Luật Đấu thầu 2023.",
+      "diem_moi": [
+        "Quy định mẫu hồ sơ mời thầu một giai đoạn hai túi hồ sơ",
+        "Quy định mẫu hồ sơ mời thầu một giai đoạn một túi hồ sơ",
+        "Quy định mẫu hồ sơ yêu cầu cho chỉ định nhà đầu tư"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng đúng các mẫu hồ sơ này khi thực hiện lựa chọn nhà đầu tư cho các dự án có sử dụng đất để đảm bảo tính pháp lý và đồng bộ.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu số 22/2023/QH15",
+        "Nghị định số 23/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_05_2023_btnmt",
       "so_hieu": "QCVN 05:2023/BTNMT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về chất lượng không khí",
@@ -3679,6 +3735,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_13469_1_2022",
+      "so_hieu": "TCVN 13469-1:2022",
+      "ten": "Công trình ngầm đô thị - Phần 1: Quy định chung về thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2022-12-31",
+      "ngay_hieu_luc": "2023-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang Còn hiệu lực. Quy định các yêu cầu chung về thiết kế công trình ngầm đô thị, làm căn cứ áp dụng cho công tác lập quy hoạch, lập dự án đầu tư xây dựng công trình ngầm đô thị.",
+      "diem_moi": [
+        "Quy định chung về hệ thống công trình ngầm đô thị",
+        "Yêu cầu về khảo sát, hướng tuyến và vị trí đặt công trình ngầm",
+        "Quy định về an toàn, phòng cháy chữa cháy và bảo vệ môi trường trong công trình ngầm"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý áp dụng khi triển khai lập báo cáo nghiên cứu khả thi, thiết kế xây dựng các dự án có hạng mục công trình ngầm đô thị, tuân thủ chặt chẽ khoảng cách an toàn và quy chuẩn kỹ thuật liên quan.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2016/BXD",
+        "QCVN 07:2023/BXD"
+      ],
+      "link_tham_khao": "https://sokhoahoccongnghe.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_13592",
       "so_hieu": "TCVN 13592:2022",
       "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
@@ -3816,6 +3900,31 @@
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
       "ngay_het_hieu_luc": "2025-03-01",
       "tinh_trang_hieu_luc": "Hết hiệu lực toàn bộ từ 2025-03-01 — Đã thay thế bởi Nghị định 33/2025/NĐ-CP ngày 25/02/2025 (được sửa đổi, bổ sung bởi 109/2025/NĐ-CP, 193/2025/NĐ-CP, 35/2026/NĐ-CP, 354/2026/NĐ-CP và 429/2026/NĐ-CP)",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_13472_2022",
+      "so_hieu": "TCVN 13472:2022",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2022-06-28",
+      "ngay_hieu_luc": "2022-06-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn còn hiệu lực. Quy định các yêu cầu kỹ thuật cơ bản trong thiết kế đập đất cho công trình thủy lợi, bao gồm khảo sát, tính toán ổn định, thấm và cấu tạo đập.",
+      "diem_moi": [
+        "Cập nhật các phương pháp tính toán ổn định mái đập theo tiêu chuẩn hiện đại",
+        "Quy định chi tiết về yêu cầu vật liệu đắp đập và kiểm soát chất lượng",
+        "Bổ sung các yêu cầu về quan trắc và an toàn đập trong quá trình thiết kế"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để rà soát hồ sơ thiết kế các dự án thủy lợi có hạng mục đập đất, đảm bảo tính tuân thủ về an toàn và kỹ thuật.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -4033,6 +4142,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7830_2021",
+      "so_hieu": "TCVN 7830:2021",
+      "ten": "Máy điều hòa không khí không ống gió - Hiệu suất năng lượng theo mùa và mức hiệu suất năng lượng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2021-12-31",
+      "ngay_hieu_luc": "2022-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. TCVN 7830:2021 quy định về hiệu suất năng lượng theo mùa (CSPF) và mức hiệu suất năng lượng đối với máy điều hòa không khí không ống gió. Tiêu chuẩn này thay thế cho TCVN 7830:2015, nâng cao yêu cầu về tiết kiệm năng lượng đối với các thiết bị lắp đặt trong công trình.",
+      "diem_moi": [
+        "Quy định mức hiệu suất năng lượng theo mùa (CSPF) khắt khe hơn so với phiên bản TCVN 7830:2015.",
+        "Áp dụng phương pháp thử nghiệm cập nhật theo tiêu chuẩn quốc tế ISO 5151 và ISO 16358.",
+        "Bổ sung các phân loại mức hiệu suất năng lượng để định hướng sử dụng thiết bị tiết kiệm điện trong các dự án đầu tư công."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý khi lập hồ sơ thiết kế bản vẽ thi công và dự toán, yêu cầu nhà thầu cơ điện (M&E) cung cấp thiết bị điều hòa không khí phải đáp ứng mức CSPF tối thiểu theo TCVN 7830:2021, đảm bảo tiêu chuẩn xanh và tiết kiệm năng lượng cho công trình xây dựng.",
+      "van_ban_lien_quan": [
+        "TCVN 7830:2015",
+        "QCVN 09:2017/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -4669,6 +4806,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_13101_2020",
+      "so_hieu": "TCVN 13101:2020",
+      "ten": "Tiêu chuẩn quốc gia TCVN 13101:2020 về Công trình ngầm đô thị - Mạng lưới đường ống kỹ thuật hạ tầng - Yêu cầu chung về thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-07-28",
+      "ngay_hieu_luc": "2020-08-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu chung về thiết kế mạng lưới đường ống kỹ thuật hạ tầng đô thị đặt ngầm, bao gồm cấp nước, thoát nước, cấp điện, thông tin liên lạc, cấp nhiệt, khí đốt, đảm bảo sự đồng bộ, an toàn và mỹ quan đô thị.",
+      "diem_moi": [
+        "Quy định rõ khoảng cách an toàn theo chiều ngang và chiều đứng giữa các đường ống kỹ thuật ngầm với nhau và với các công trình ngầm khác",
+        "Đưa ra yêu cầu về bố trí đường ống kỹ thuật trong hào và tuynel kỹ thuật",
+        "Đảm bảo tính đồng bộ trong thiết kế hạ tầng kỹ thuật đô thị, kết nối hệ thống công trình ngầm hiện hữu và tương lai"
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu các tư vấn thiết kế tuân thủ nghiêm ngặt khoảng cách ly an toàn giữa các tuyến ống kỹ thuật ngầm, đặc biệt trong các dự án phát triển đô thị mới, cải tạo mặt đường giao thông kết hợp hạ ngầm đường dây, đường ống để tránh xung đột công trình ngầm.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2023/BXD",
+        "TCVN 9257:2012"
+      ],
+      "link_tham_khao": "https://vbn.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "67_2020_qh14",
       "so_hieu": "67/2020/QH14",
       "ten": "Luật Đầu tư theo phương thức đối tác công tư",
@@ -4810,6 +4975,33 @@
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6576_2020",
+      "so_hieu": "TCVN 6576:2020",
+      "ten": "Cầu đường sắt - Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-05-15",
+      "ngay_hieu_luc": "2020-05-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật khi thiết kế mới hoặc cải tạo, nâng cấp cầu đường sắt trên mạng lưới đường sắt quốc gia, đường sắt tốc độ cao và đường sắt chuyên dùng.",
+      "diem_moi": [
+        "Cập nhật các tiêu chuẩn về tải trọng thiết kế đoàn tàu phù hợp với tốc độ và tải trọng trục mới.",
+        "Quy định rõ các yêu cầu về khổ giới hạn cầu đường sắt.",
+        "Bổ sung các yêu cầu về độ bền, tuổi thọ kết cấu bê tông cốt thép và kết cấu thép trong điều kiện khí hậu Việt Nam."
+      ],
+      "anh_huong_pmu": "Ban QLDA khi triển khai các dự án đường sắt cần yêu cầu đơn vị tư vấn thiết kế áp dụng chính xác các thông số về tải trọng, khổ giới hạn và vật liệu theo TCVN 6576:2020 để đảm bảo đồng bộ với kết cấu hạ tầng đường sắt.",
+      "van_ban_lien_quan": [
+        "TCVN 6576:1999"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -5193,6 +5385,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tt_08_2019_tt-bkh",
+      "so_hieu": "08/2019/TT-BKHĐT",
+      "ten": "Thông tư quy định chi tiết việc cung cấp, đăng tải thông tin về đấu thầu và lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2019-12-16",
+      "ngay_hieu_luc": "2020-02-01",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Thông tư số 06/2021/TT-BKHĐT và sau đó là Thông tư số 08/2022/TT-BKHĐT.",
+      "diem_moi": [
+        "Quy định về đăng tải thông tin đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
+        "Hướng dẫn quy trình lựa chọn nhà thầu qua mạng",
+        "Quy định về quản lý và sử dụng chứng thư số"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, PMU cần áp dụng theo Thông tư 08/2022/TT-BKHĐT và các văn bản hướng dẫn mới nhất về đấu thầu qua mạng.",
+      "van_ban_lien_quan": [
+        "Thông tư 08/2022/TT-BKHĐT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -8034,6 +8253,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_12_2014_bxd",
+      "so_hieu": "QCVN 12:2014/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Hệ thống điện của các công trình nhà ở và công trình công cộng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2014-12-19",
+      "ngay_hieu_luc": "2015-06-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện VẪN CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi thiết kế, xây dựng mới hoặc cải tạo hệ thống điện trong nhà ở và công trình công cộng nhằm đảm bảo an toàn điện, phòng chống cháy nổ và vận hành ổn định.",
+      "diem_moi": [
+        "Quy định mức độ an toàn cho hệ thống phân phối điện trong nhà ở và công trình công cộng.",
+        "Yêu cầu kỹ thuật đối với trạm biến áp, thiết bị đóng cắt, bảo vệ và chiếu sáng sự cố.",
+        "Quy định về tiếp địa, chống sét và bảo vệ quá tải, ngắn mạch."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần chỉ đạo đơn vị tư vấn thiết kế, nhà thầu thi công tuân thủ nghiêm ngặt các yêu cầu về an toàn điện, thiết kế hệ thống tiếp địa và chống sét phù hợp với công trình dân dụng, công cộng do PMU làm chủ đầu tư.",
+      "van_ban_lien_quan": [
+        "QCVN 02:2022/BXD",
+        "TCVN 7447:2004 (Hệ thống lắp đặt điện hạ áp)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },

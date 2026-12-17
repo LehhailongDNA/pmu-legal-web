@@ -2561,6 +2561,33 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tt_24_2026_tt_bxd",
+              "docCode": "24/2026/TT-BXD",
+              "title": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_21_2023_tt_bkh",
+              "docCode": "21/2023/TT-BKHĐT",
+              "title": "Thông tư quy định về mẫu hồ sơ đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_08_2019_tt_bkh",
+              "docCode": "08/2019/TT-BKHĐT",
+              "title": "Thông tư quy định chi tiết việc cung cấp, đăng tải thông tin về đấu thầu và lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5180,6 +5207,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7830_2021",
+              "docCode": "TCVN 7830:2021",
+              "title": "Máy điều hòa không khí không ống gió - Hiệu suất năng lượng theo mùa và mức hiệu suất năng lượng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6891,6 +6927,51 @@
               "id": "qcvn_42_2015_bgtvt",
               "docCode": "QCVN 42:2015/BGTVT",
               "title": "Quy chuẩn kỹ thuật quốc gia về thiết bị giám sát hành trình của xe ô tô",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13469_1_2022",
+              "docCode": "TCVN 13469-1:2022",
+              "title": "Công trình ngầm đô thị - Phần 1: Quy định chung về thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13472_2022",
+              "docCode": "TCVN 13472:2022",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13101_2020",
+              "docCode": "TCVN 13101:2020",
+              "title": "Tiêu chuẩn quốc gia TCVN 13101:2020 về Công trình ngầm đô thị - Mạng lưới đường ống kỹ thuật hạ tầng - Yêu cầu chung về thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6576_2020",
+              "docCode": "TCVN 6576:2020",
+              "title": "Cầu đường sắt - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_12_2014_bxd",
+              "docCode": "QCVN 12:2014/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Hệ thống điện của các công trình nhà ở và công trình công cộng",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
