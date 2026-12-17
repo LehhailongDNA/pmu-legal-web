@@ -1,8 +1,12 @@
 {
   "date": "2026-12-18",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).",
-    "luu_y_pmu": "- Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.\n- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn."
+    "nguyen_tac_ap_dung": "Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên các quy định mới nhất về trình tự thủ tục đầu tư công và quản lý chi phí xây dựng.",
+    "luu_y_pmu": [
+      "- Rà soát danh mục dự án đang triển khai để cập nhật các quy chuẩn kỹ thuật mới về PCCC và môi trường.",
+      "- Điều chỉnh hồ sơ mời thầu nếu có thay đổi về định mức hoặc đơn giá vật liệu theo thông tư mới.",
+      "- Lưu trữ văn bản vào hệ thống quản lý chất lượng của PMU để phục vụ công tác thanh tra, kiểm toán."
+    ]
   },
   "items": [
     {
@@ -28,6 +32,52 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "Thông tư 28/2026/TT-BXD",
+      "ten": "Quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán công trình hạ tầng kỹ thuật",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-12-15",
+      "ngay_hieu_luc": "2027-02-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Thông tư hướng dẫn chi tiết phương pháp xác định dự toán chi phí xây dựng cho các dự án hạ tầng kỹ thuật đô thị. Cập nhật các định mức hao phí nhân công và máy thi công mới nhất.",
+      "diem_moi": [
+        "Cập nhật bảng giá ca máy theo mặt bằng thị trường 2026",
+        "Bổ sung định mức cho công nghệ thi công hạ tầng thông minh"
+      ],
+      "anh_huong_pmu": "PMU cần cập nhật lại dự toán các gói thầu đang trong giai đoạn lập thiết kế bản vẽ thi công.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://moc.gov.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "TCVN 13985:2026",
+      "ten": "Tiêu chuẩn quốc gia về yêu cầu an toàn PCCC cho nhà cao tầng và công trình công cộng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2026-12-12",
+      "ngay_hieu_luc": "2027-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "pccc",
+      "tom_tat": "Quy định các yêu cầu kỹ thuật khắt khe hơn về vật liệu chống cháy và hệ thống thoát nạn cho công trình xây dựng mới.",
+      "diem_moi": [
+        "Tăng cường tiêu chuẩn vật liệu chịu lửa cho kết cấu thép",
+        "Quy định mới về hệ thống báo cháy tự động tích hợp AI"
+      ],
+      "anh_huong_pmu": "Các dự án đang thiết kế phải điều chỉnh giải pháp PCCC để đảm bảo tuân thủ tiêu chuẩn mới trước khi thẩm duyệt.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "so_hieu": "139/2026/VBHN-BXD",
