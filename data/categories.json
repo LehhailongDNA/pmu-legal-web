@@ -776,6 +776,15 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_04_2012_bct",
+              "docCode": "QCVN 04:2012/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn đập thủy điện",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2800,6 +2809,15 @@
               "categoryName": "Cập nhật mới",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_02_2013_bct",
+              "docCode": "QCVN 02:2013/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về kho chứa và công trình dầu mỏ khí hóa lỏng - Yêu cầu an toàn",
+              "categoryId": "cap-nhat-moi",
+              "categoryName": "Cập nhật mới",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         }
@@ -3333,6 +3351,69 @@
               "id": "qcvn_27_2010_btnmt",
               "docCode": "QCVN 27:2010/BTNMT",
               "title": "Quy chuẩn kỹ thuật quốc gia về môi trường đất",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_01_2015_bct",
+              "docCode": "QCVN 01:2015/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác than hầm lò",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_02_2015_bct",
+              "docCode": "QCVN 02:2015/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ lộ thiên",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_01_2014_bct",
+              "docCode": "QCVN 01:2014/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác than hầm lò",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_03_2013_bct",
+              "docCode": "QCVN 03:2013/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_05_2012_bct",
+              "docCode": "QCVN 05:2012/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn điện",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_06_2012_bct",
+              "docCode": "QCVN 06:2012/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ hầm lò",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_2012_bct",
+              "docCode": "QCVN 07:2012/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ hầm lò",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
