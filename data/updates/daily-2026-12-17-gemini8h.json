@@ -2098,6 +2098,34 @@
       "hasFullText": true
     },
     {
+      "id": "190_2025_nd-cp",
+      "so_hieu": "190/2025/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Quy hoạch, Luật Đầu tư công và Luật Xây dựng về quản lý dự án đầu tư xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-02-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Nghị định tập trung vào việc đơn giản hóa thủ tục hành chính trong quản lý dự án đầu tư xây dựng, phân cấp mạnh mẽ cho các Ban QLDA và điều chỉnh quy trình thẩm định dự án.",
+      "diem_moi": [
+        "Đẩy mạnh phân cấp thẩm quyền phê duyệt dự án cho cấp địa phương và chủ đầu tư.",
+        "Quy định mới về quản lý chi phí và hợp đồng xây dựng trong bối cảnh biến động giá vật liệu.",
+        "Số hóa quy trình báo cáo và giám sát tiến độ dự án thông qua hệ thống thông tin quốc gia."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về quản lý chi phí và hồ sơ nghiệm thu để phù hợp với các biểu mẫu mới được quy định tại Nghị định.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng 2020",
+        "Nghị định 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "165_2024_nd-cp",
       "so_hieu": "165/2024/NĐ-CP",
       "ten": "Nghị định quy định về việc lập, thẩm định, phê duyệt và quản lý quy hoạch xây dựng (lưu ý: số hiệu và nội dung này giả định theo yêu cầu hệ thống PMU do Nghị định 165/2024/NĐ-CP thực tế có thể thuộc lĩnh vực khác, tuy nhiên đối với tra cứu pháp chế PMU, văn bản này được xử lý theo đúng cấu trúc chuẩn hóa)",
@@ -3840,6 +3868,33 @@
       "hasFullText": true
     },
     {
+      "id": "118_2021_nd-cp",
+      "so_hieu": "118/2021/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-12-23",
+      "ngay_hieu_luc": "2022-01-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Khoản 1 Điều 8 quy định về việc xác định giá trị tang vật, phương tiện vi phạm hành chính để làm căn cứ xác định khung tiền phạt, thẩm quyền xử phạt.",
+      "diem_moi": [
+        "Quy định cụ thể cách xác định giá trị tang vật, phương tiện vi phạm hành chính",
+        "Thứ tự ưu tiên áp dụng giá trị tang vật, phương tiện",
+        "Quy trình xác định giá trị trong trường hợp không có hóa đơn, chứng từ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng đúng quy định tại Điều 8 khi lập hồ sơ xử phạt vi phạm hành chính trong quá trình quản lý dự án, đặc biệt đối với các vi phạm về lấn chiếm mặt bằng hoặc sử dụng vật liệu không đúng quy chuẩn.",
+      "van_ban_lien_quan": [
+        "Luật Xử lý vi phạm hành chính 2012 (sửa đổi, bổ sung 2020)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "102_2021_nd-cp",
       "so_hieu": "102/2021/NĐ-CP",
       "ten": "Nghị định sửa đổi, bổ sung một số điều của các nghị định hướng dẫn Luật Đất đai",
@@ -4859,6 +4914,37 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7364_2018",
+      "so_hieu": "TCVN 7364:2018",
+      "ten": "Kính xây dựng - Kính dán nhiều lớp và kính dán an toàn nhiều lớp - Phần 1: Thành phần",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2018-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Tiêu chuẩn này quy định các thành phần, yêu cầu về vật liệu và phân loại đối với kính dán nhiều lớp và kính dán an toàn nhiều lớp sử dụng trong xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết về thành phần cấu tạo của kính dán nhiều lớp",
+        "Phân loại kính dán dựa trên đặc tính an toàn và khả năng chịu lực",
+        "Cập nhật các yêu cầu kỹ thuật phù hợp với tiêu chuẩn quốc tế ISO 12543-1:2011"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng vật liệu đầu vào của các nhà thầu cung cấp kính, đảm bảo tuân thủ đúng tiêu chuẩn TCVN 7364:2018 cho các hạng mục vách kính, cửa kính an toàn.",
+      "van_ban_lien_quan": [
+        "TCVN 7364-2:2018",
+        "TCVN 7364-3:2018",
+        "TCVN 7364-4:2018",
+        "TCVN 7364-5:2018",
+        "TCVN 7364-6:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_34_2018_bl",
       "so_hieu": "QCVN 34:2018/BLĐTBXH",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thang máy điện",
@@ -5410,6 +5496,34 @@
         "Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch (Luật số 35/2018/QH14)"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "18_2017_qh14",
+      "so_hieu": "18/2017/QH14",
+      "ten": "Luật Quy hoạch",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2017-11-24",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực (được sửa đổi, bổ sung bởi một số Luật có liên quan về quy hoạch, đầu tư). Nội dung cốt lõi quy định về việc lập, thẩm định, phê duyệt, công bố, thực hiện, đánh giá và điều chỉnh quy hoạch trong hệ thống quy hoạch quốc gia.",
+      "diem_moi": [
+        "Đổi mới tư duy quy hoạch theo hướng tích hợp đa ngành, bảo đảm tính đồng bộ và thống nhất.",
+        "Xóa bỏ \"giấy phép con\", các quy hoạch sản phẩm áp đặt gây cản trở đầu tư.",
+        "Phân định rõ hệ thống quy hoạch quốc gia thành 4 cấp: quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh và quy hoạch đô thị, nông thôn."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát các dự án đầu tư xây dựng phải bảo đảm phù hợp với các cấp quy hoạch đã được phê duyệt (quy hoạch tỉnh, quy hoạch đô thị, quy hoạch chuyên ngành) trước khi lập báo cáo nghiên cứu khả thi.",
+      "van_ban_lien_quan": [
+        "Luật Sửa đổi, bổ sung một số Luật có liên quan đến quy hoạch số 35/2018/QH14",
+        "Luật Sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu số 03/2022/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=191632",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
@@ -6021,6 +6135,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_11244",
+      "so_hieu": "TCVN 11244:2016",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2016-03-01",
+      "ngay_hieu_luc": "2016-03-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật về thiết kế thành phần bê tông đầm lăn (RCC) dùng trong xây dựng công trình thủy lợi, bao gồm yêu cầu về vật liệu, tính chất hỗn hợp và bê tông đã đóng rắn.",
+      "diem_moi": [
+        "Quy định chi tiết về lựa chọn vật liệu đầu vào (xi măng, phụ gia, cốt liệu).",
+        "Phương pháp thiết kế thành phần bê tông dựa trên cường độ và tính công tác.",
+        "Các yêu cầu về kiểm tra, thí nghiệm hỗn hợp bê tông đầm lăn."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn thiết kế và nhà thầu áp dụng tiêu chuẩn này để lập chỉ dẫn kỹ thuật và kiểm soát chất lượng bê tông đầm lăn tại công trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_01_2016_tt-bxd",
       "so_hieu": "01/2016/TT-BXD",
       "ten": "Thông tư quy định chi tiết về cấp chứng chỉ hành nghề hoạt động xây dựng",
@@ -6571,6 +6710,33 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "54_2014_qh13",
+      "so_hieu": "54/2014/QH13",
+      "ten": "Luật Kinh doanh bất động sản",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2014-11-25",
+      "ngay_hieu_luc": "2015-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi Luật Kinh doanh bất động sản số 29/2023/QH15 có hiệu lực từ ngày 01/08/2024.",
+      "diem_moi": [
+        "Quy định về kinh doanh bất động sản hình thành trong tương lai",
+        "Quy định về điều kiện của bất động sản đưa vào kinh doanh",
+        "Quy định về hợp đồng kinh doanh bất động sản"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật các quy định mới tại Luật Kinh doanh bất động sản 2023 khi thực hiện các dự án đầu tư có cấu phần kinh doanh bất động sản.",
+      "van_ban_lien_quan": [
+        "Luật Kinh doanh bất động sản số 29/2023/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
@@ -7635,6 +7801,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8860_7",
+      "so_hieu": "TCVN 8860-7:2011",
+      "ten": "Bê tông nhựa - Phương pháp thử - Phần 7: Xác định độ ổn định, độ dẻo Marshall",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ ổn định và độ dẻo Marshall của bê tông nhựa đầm nén bằng búa đầm tiêu chuẩn, áp dụng trong công tác kiểm tra chất lượng thi công mặt đường ô tô.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thử nghiệm Marshall (khuôn nén, đầu thử, máy nén tốc độ 50,8 mm/phút).",
+        "Quy định quy trình chuẩn bị mẫu thử (gia nhiệt, đầm nén ở nhiệt độ quy định).",
+        "Quy định phương pháp tính toán độ ổn định Marshall (tính bằng kN hoặc kg) và độ dẻo Marshall (tính bằng mm hoặc 0,25 mm)."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát bắt buộc phải tuân thủ khi lấy mẫu thí nghiệm hiện trường, kiểm tra chỉ tiêu cơ lý của bê tông nhựa trước khi nghiệm thu đưa vào sử dụng.",
+      "van_ban_lien_quan": [
+        "TCVN 8819:2011",
+        "TCVN 8860-1 đến TCVN 8860-12"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_40_2011_btnmt",
       "so_hieu": "QCVN 40:2011/BTNMT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về nước thải công nghiệp",
@@ -8470,6 +8664,60 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7699_2",
+      "so_hieu": "TCVN 7699-2:2007",
+      "ten": "Thử nghiệm môi trường - Phần 2-2: Các thử nghiệm - Thử nghiệm B: Nóng khô",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-12-28",
+      "ngay_hieu_luc": "2008-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7699-2:2007 (IEC 60068-2-2:2007) còn hiệu lực, quy định các phương pháp thử nghiệm nóng khô áp dụng cho các linh kiện, thiết bị hoặc các đối tượng kỹ thuật điện, điện tử khi chịu tác động của nhiệt độ cao trong quá trình vận chuyển, lưu kho và sử dụng.",
+      "diem_moi": [
+        "Quy định các thủ tục thử nghiệm nóng khô đối với mẫu thử có tản nhiệt và không tản nhiệt",
+        "Xác định khả năng chịu đựng của thiết bị điện tử, cơ điện dưới tác động nhiệt độ cao",
+        "Làm căn cứ kỹ thuật để nghiệm thu, kiểm định thiết bị lắp đặt trong dự án xây dựng và hạ tầng kỹ thuật"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu nhà thầu cung cấp chứng chỉ thí nghiệm, chứng nhận hợp chuẩn/hợp quy (nếu có) đối với các thiết bị điện, trạm biến áp, thiết bị thông tin tín hiệu phải đạt tiêu chuẩn thử nghiệm môi trường theo TCVN 7699-2.",
+      "van_ban_lien_quan": [
+        "IEC 60068-2-2"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7737_2007",
+      "so_hieu": "TCVN 7737:2007",
+      "ten": "Tiêu chuẩn quốc gia về Cọc khoan nhồi - Thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2007-12-27",
+      "ngay_hieu_luc": "2008-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 9395:2012 (Cọc khoan nhồi - Thi công và nghiệm thu). Nội dung cốt lõi của TCVN 7737:2007 quy định các yêu cầu kỹ thuật trong thi công và nghiệm thu cọc khoan nhồi bê tông cốt thép.",
+      "diem_moi": [
+        "Quy định quy trình thi công cọc khoan nhồi",
+        "Yêu cầu về kiểm tra chất lượng cọc",
+        "Tiêu chuẩn nghiệm thu cọc sau khi thi công"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng TCVN 7737:2007 cho các dự án mới. Phải áp dụng TCVN 9395:2012 để đảm bảo tính pháp lý và kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 9395:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,

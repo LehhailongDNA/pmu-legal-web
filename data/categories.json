@@ -722,6 +722,24 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "18_2017_qh14",
+              "docCode": "18/2017/QH14",
+              "title": "Luật Quy hoạch",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "54_2014_qh13",
+              "docCode": "54/2014/QH13",
+              "title": "Luật Kinh doanh bất động sản",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1814,6 +1832,24 @@
               "id": "37_2015_nd_cp",
               "docCode": "37/2015/NĐ-CP",
               "title": "Nghị định quy định chi tiết về hợp đồng xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "190_2025_nd_cp",
+              "docCode": "190/2025/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Quy hoạch, Luật Đầu tư công và Luật Xây dựng về quản lý dự án đầu tư xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "118_2021_nd_cp",
+              "docCode": "118/2021/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -4532,6 +4568,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7364_2018",
+              "docCode": "TCVN 7364:2018",
+              "title": "Kính xây dựng - Kính dán nhiều lớp và kính dán an toàn nhiều lớp - Phần 1: Thành phần",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8860_7",
+              "docCode": "TCVN 8860-7:2011",
+              "title": "Bê tông nhựa - Phương pháp thử - Phần 7: Xác định độ ổn định, độ dẻo Marshall",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7699_2",
+              "docCode": "TCVN 7699-2:2007",
+              "title": "Thử nghiệm môi trường - Phần 2-2: Các thử nghiệm - Thử nghiệm B: Nóng khô",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5313,6 +5376,15 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7737_2007",
+              "docCode": "TCVN 7737:2007",
+              "title": "Tiêu chuẩn quốc gia về Cọc khoan nhồi - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6090,6 +6162,15 @@
               "id": "qcvn_07_10_2023",
               "docCode": "QCVN 07-10:2023/BXD",
               "title": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Phần 10: Công trình chiếu sáng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11244",
+              "docCode": "TCVN 11244:2016",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

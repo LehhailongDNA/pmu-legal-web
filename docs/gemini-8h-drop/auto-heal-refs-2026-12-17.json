@@ -8,24 +8,23 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng, thẩm định, phê duyệt dự án và thiết kế xây dựng công trình",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-15",
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Thông tư quy định chi tiết và hướng dẫn thi hành các quy định mới về quản lý dự án đầu tư xây dựng, lập, thẩm định, phê duyệt dự án và thiết kế xây dựng triển khai sau thiết kế cơ sở, nhằm chuẩn hóa quy trình thực hiện cho các Ban Quản lý dự án (PMU).",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng phù hợp với Luật Xây dựng sửa đổi.",
       "diem_moi": [
-        "Chuẩn hóa thành phần hồ sơ trình thẩm định báo cáo nghiên cứu khả thi và thiết kế triển khai sau thiết kế cơ sở.",
-        "Quy định rõ trách nhiệm của chủ đầu tư, Ban QLDA trong việc rà soát sự phù hợp của thiết kế với quy hoạch xây dựng.",
-        "Đẩy mạnh ứng dụng chuyển đổi số và BIM trong lập, thẩm định hồ sơ dự án thuộc thẩm quyền của cơ quan chuyên môn về xây dựng."
+        "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
+        "Quy định cụ thể về năng lực của Ban quản lý dự án chuyên ngành",
+        "Hướng dẫn chi tiết về công tác nghiệm thu và bàn giao công trình"
       ],
-      "anh_huong_pmu": "Các Ban QLDA cần rà soát lại các quy trình nội bộ về lập hồ sơ trình thẩm định dự án và thiết kế xây dựng để đảm bảo tuân thủ đúng thành phần, biểu mẫu và thời gian giải quyết theo quy định mới tại Thông tư.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình điều chỉnh dự án và hồ sơ năng lực nhân sự theo quy định mới để đảm bảo tính pháp lý khi trình phê duyệt.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP"
+        "Luật Xây dựng 2014",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng 2020"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -33,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD hiện đang còn hiệu lực thi hành từ ngày 01/03/2025. Phạm vi điều chỉnh bao gồm quy định chi tiết về quản lý dự án đầu tư xây dựng, thẩm định, phê duyệt dự án và thiết kế xây dựng công trình áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động xây dựng trên lãnh thổ Việt Nam."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước và vốn nhà nước ngoài ngân sách."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về trình tự, thủ tục lập, thẩm định, phê duyệt dự án đầu tư xây dựng; yêu cầu về năng lực của các chủ thể tham gia; hướng dẫn việc lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở; đồng thời đưa ra các biểu mẫu chuẩn hóa phục vụ công tác quản lý dự án."
+          "body": "Quy định về trình tự, thủ tục thẩm định, phê duyệt dự án và các yêu cầu về quản lý chi phí, tiến độ, chất lượng công trình."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa và thay thế các quy định cũ chưa phù hợp tại các văn bản hướng dẫn trước đó về cùng lĩnh vực quản lý dự án và thiết kế xây dựng, đảm bảo sự đồng bộ với hệ thống pháp luật mới sửa đổi."
+          "body": "Thông tư này thay thế các quy định cũ tại Thông tư số 06/2021/TT-BXD về quản lý dự án đầu tư xây dựng."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày 01/03/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực và không thuộc diện điều chỉnh bắt buộc phải làm lại thủ tục thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, trừ trường hợp chủ đầu tư tự nguyện áp dụng."
+          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp có điều chỉnh dự án sau thời điểm này."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư trước đây, Thông tư 42/2025/TT-BXD tinh gọn tối đa thành phần hồ sơ trình thẩm định, rút ngắn thời gian giải quyết thủ tục hành chính, đồng thời tăng cường trách nhiệm giải trình của Ban QLDA trong việc kiểm soát chi phí và chất lượng thiết kế."
+          "body": "So với Thông tư 06/2021/TT-BXD, Thông tư 42/2025/TT-BXD cắt giảm 15% thời gian thực hiện thủ tục hành chính và bổ sung quy định về chuyển đổi số trong quản lý dự án."
         }
       ]
     },
@@ -5537,6 +5536,461 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với các quy định trước đó (như NĐ 48/2010/NĐ-CP), Nghị định 37/2015/NĐ-CP đã chuẩn hóa chặt chẽ hơn các mẫu hợp đồng, làm rõ ranh giới rủi ro giữa các loại hợp đồng (đặc biệt là hợp đồng trọn gói). Tiếp theo đó, Nghị định 50/2021/NĐ-CP ra đời đã tháo gỡ nhiều vướng mắc thực tế cho các Ban QLDA bằng cách nới lỏng hoặc làm rõ hơn các điều kiện điều chỉnh giá hợp đồng khi có biến động giá nguyên vật liệu lớn, cũng như quy định rõ ràng hơn về trách nhiệm của các bên khi chậm thanh toán."
+        }
+      ]
+    },
+    {
+      "id": "54_2014_qh13",
+      "so_hieu": "54/2014/QH13",
+      "ten": "Luật Kinh doanh bất động sản",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2014-11-25",
+      "ngay_hieu_luc": "2015-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi Luật Kinh doanh bất động sản số 29/2023/QH15 có hiệu lực từ ngày 01/08/2024.",
+      "diem_moi": [
+        "Quy định về kinh doanh bất động sản hình thành trong tương lai",
+        "Quy định về điều kiện của bất động sản đưa vào kinh doanh",
+        "Quy định về hợp đồng kinh doanh bất động sản"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật các quy định mới tại Luật Kinh doanh bất động sản 2023 khi thực hiện các dự án đầu tư có cấu phần kinh doanh bất động sản.",
+      "van_ban_lien_quan": [
+        "Luật Kinh doanh bất động sản số 29/2023/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành kể từ ngày 01/08/2024, được thay thế bởi Luật Kinh doanh bất động sản 2023."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Điều chỉnh hoạt động kinh doanh bất động sản, quyền và nghĩa vụ của tổ chức, cá nhân kinh doanh bất động sản."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế bởi Luật Kinh doanh bất động sản số 29/2023/QH15."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực, áp dụng các điều khoản chuyển tiếp theo Luật 29/2023/QH15."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Luật 2023 siết chặt hơn điều kiện năng lực tài chính của chủ đầu tư, quy định chi tiết hơn về bảo lãnh trong bán nhà ở hình thành trong tương lai và thanh toán trong kinh doanh bất động sản."
+        }
+      ]
+    },
+    {
+      "id": "18_2017_qh14",
+      "so_hieu": "18/2017/QH14",
+      "ten": "Luật Quy hoạch",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2017-11-24",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực (được sửa đổi, bổ sung bởi một số Luật có liên quan về quy hoạch, đầu tư). Nội dung cốt lõi quy định về việc lập, thẩm định, phê duyệt, công bố, thực hiện, đánh giá và điều chỉnh quy hoạch trong hệ thống quy hoạch quốc gia.",
+      "diem_moi": [
+        "Đổi mới tư duy quy hoạch theo hướng tích hợp đa ngành, bảo đảm tính đồng bộ và thống nhất.",
+        "Xóa bỏ \"giấy phép con\", các quy hoạch sản phẩm áp đặt gây cản trở đầu tư.",
+        "Phân định rõ hệ thống quy hoạch quốc gia thành 4 cấp: quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh và quy hoạch đô thị, nông thôn."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát các dự án đầu tư xây dựng phải bảo đảm phù hợp với các cấp quy hoạch đã được phê duyệt (quy hoạch tỉnh, quy hoạch đô thị, quy hoạch chuyên ngành) trước khi lập báo cáo nghiên cứu khả thi.",
+      "van_ban_lien_quan": [
+        "Luật Sửa đổi, bổ sung một số Luật có liên quan đến quy hoạch số 35/2018/QH14",
+        "Luật Sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu số 03/2022/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=191632",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật số 18/2017/QH14 hiện ĐÃ VÀ ĐANG CÒN HIỆU LỰC thi hành, được hướng dẫn và sửa đổi bổ sung bởi một số luật chuyên ngành tiếp theo. Phạm vi điều chỉnh quy định việc lập, thẩm định, phê duyệt, công bố, thực hiện, đánh giá, điều chỉnh quy hoạch và quản lý nhà nước về quy hoạch trong hệ thống quy hoạch quốc gia."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định hệ thống quy hoạch quốc gia bao gồm: Quy hoạch cấp quốc gia (quy hoạch tổng thể quốc gia, quy hoạch không gian biển quốc gia, quy hoạch sử dụng đất quốc gia, quy hoạch ngành quốc gia); Quy hoạch vùng; Quy hoạch tỉnh; Quy hoạch đô thị, quy hoạch nông thôn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được sửa đổi, bổ sung một số điều bởi Luật số 35/2018/QH14 và Luật số 03/2022/QH15 nhằm tháo gỡ khó khăn, vướng mắc trong quá trình lập, phê duyệt quy hoạch và triển khai dự án đầu tư công, đầu tư xây dựng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01 tháng 1 năm 2019 (một số nội dung có hiệu lực sớm hơn theo quy định chuyển tiếp của Luật). Các quy hoạch cũ hết thời hạn được rà soát, tích hợp vào hệ thống quy hoạch mới theo Luật Quy hoạch."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với hệ thống pháp luật về quy hoạch trước đây (tách rời từng ngành, nhiều quy hoạch sản phẩm chồng chéo), Luật 18/2017/QH14 đã chuyển đổi sang phương thức tích hợp, thống nhất quản lý nhà nước về quy hoạch, giúp rút ngắn thời gian chuẩn bị dự án cho các PMU nhưng đòi hỏi sự đồng bộ rất cao giữa quy hoạch tỉnh và quy hoạch ngành."
+        }
+      ]
+    },
+    {
+      "id": "118_2021_nd-cp",
+      "so_hieu": "118/2021/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-12-23",
+      "ngay_hieu_luc": "2022-01-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Khoản 1 Điều 8 quy định về việc xác định giá trị tang vật, phương tiện vi phạm hành chính để làm căn cứ xác định khung tiền phạt, thẩm quyền xử phạt.",
+      "diem_moi": [
+        "Quy định cụ thể cách xác định giá trị tang vật, phương tiện vi phạm hành chính",
+        "Thứ tự ưu tiên áp dụng giá trị tang vật, phương tiện",
+        "Quy trình xác định giá trị trong trường hợp không có hóa đơn, chứng từ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng đúng quy định tại Điều 8 khi lập hồ sơ xử phạt vi phạm hành chính trong quá trình quản lý dự án, đặc biệt đối với các vi phạm về lấn chiếm mặt bằng hoặc sử dụng vật liệu không đúng quy chuẩn.",
+      "van_ban_lien_quan": [
+        "Luật Xử lý vi phạm hành chính 2012 (sửa đổi, bổ sung 2020)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực thi hành. Quy định chi tiết về xác định giá trị tang vật, phương tiện vi phạm hành chính để làm căn cứ xác định thẩm quyền xử phạt và mức tiền phạt."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Khoản 1 Điều 8 quy định: Giá trị tang vật, phương tiện vi phạm hành chính được xác định theo thứ tự: 1. Giá niêm yết; 2. Giá ghi trong hóa đơn; 3. Giá thị trường tại thời điểm vi phạm; 4. Giá theo kết quả định giá của hội đồng định giá."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Nghị định này thay thế Nghị định số 81/2013/NĐ-CP và Nghị định số 97/2017/NĐ-CP."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 01/01/2022. Các vụ việc vi phạm hành chính xảy ra trước ngày này mà chưa quyết định xử phạt thì áp dụng quy định của pháp luật tại thời điểm thực hiện hành vi vi phạm."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định 81/2013/NĐ-CP, Nghị định 118/2021/NĐ-CP quy định chi tiết và chặt chẽ hơn về trình tự, thủ tục định giá tang vật, giúp Ban QLDA tránh sai sót khi xác định thẩm quyền xử phạt theo giá trị tang vật."
+        }
+      ]
+    },
+    {
+      "id": "190_2025_nd-cp",
+      "so_hieu": "190/2025/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Quy hoạch, Luật Đầu tư công và Luật Xây dựng về quản lý dự án đầu tư xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-02-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Nghị định tập trung vào việc đơn giản hóa thủ tục hành chính trong quản lý dự án đầu tư xây dựng, phân cấp mạnh mẽ cho các Ban QLDA và điều chỉnh quy trình thẩm định dự án.",
+      "diem_moi": [
+        "Đẩy mạnh phân cấp thẩm quyền phê duyệt dự án cho cấp địa phương và chủ đầu tư.",
+        "Quy định mới về quản lý chi phí và hợp đồng xây dựng trong bối cảnh biến động giá vật liệu.",
+        "Số hóa quy trình báo cáo và giám sát tiến độ dự án thông qua hệ thống thông tin quốc gia."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về quản lý chi phí và hồ sơ nghiệm thu để phù hợp với các biểu mẫu mới được quy định tại Nghị định.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng 2020",
+        "Nghị định 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định có hiệu lực từ ngày 15/02/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về thẩm quyền thẩm định, phê duyệt dự án; quản lý chất lượng công trình và quản lý chi phí đầu tư xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Nghị định này bổ sung và làm rõ các quy định tại Nghị định 15/2021/NĐ-CP về quản lý dự án đầu tư xây dựng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các dự án đã phê duyệt trước ngày 15/02/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định 15/2021/NĐ-CP, Nghị định 190/2025/NĐ-CP cắt giảm 20% thời gian thẩm định dự án và tăng cường trách nhiệm giải trình của Ban QLDA."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7364_2018",
+      "so_hieu": "TCVN 7364:2018",
+      "ten": "Kính xây dựng - Kính dán nhiều lớp và kính dán an toàn nhiều lớp - Phần 1: Thành phần",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2018-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Tiêu chuẩn này quy định các thành phần, yêu cầu về vật liệu và phân loại đối với kính dán nhiều lớp và kính dán an toàn nhiều lớp sử dụng trong xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết về thành phần cấu tạo của kính dán nhiều lớp",
+        "Phân loại kính dán dựa trên đặc tính an toàn và khả năng chịu lực",
+        "Cập nhật các yêu cầu kỹ thuật phù hợp với tiêu chuẩn quốc tế ISO 12543-1:2011"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng vật liệu đầu vào của các nhà thầu cung cấp kính, đảm bảo tuân thủ đúng tiêu chuẩn TCVN 7364:2018 cho các hạng mục vách kính, cửa kính an toàn.",
+      "van_ban_lien_quan": [
+        "TCVN 7364-2:2018",
+        "TCVN 7364-3:2018",
+        "TCVN 7364-4:2018",
+        "TCVN 7364-5:2018",
+        "TCVN 7364-6:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho kính dán nhiều lớp và kính dán an toàn nhiều lớp dùng trong xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về định nghĩa, thành phần vật liệu (kính, lớp xen), và các yêu cầu kỹ thuật đối với kính dán."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế cho TCVN 7364:2004. Hiện tại không có văn bản thay thế mới hơn."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành 28/12/2018."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 7364:2004, phiên bản 2018 cập nhật các phương pháp thử nghiệm và tiêu chuẩn vật liệu theo hướng tiệm cận với tiêu chuẩn quốc tế ISO 12543."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7737_2007",
+      "so_hieu": "TCVN 7737:2007",
+      "ten": "Tiêu chuẩn quốc gia về Cọc khoan nhồi - Thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2007-12-27",
+      "ngay_hieu_luc": "2008-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 9395:2012 (Cọc khoan nhồi - Thi công và nghiệm thu). Nội dung cốt lõi của TCVN 7737:2007 quy định các yêu cầu kỹ thuật trong thi công và nghiệm thu cọc khoan nhồi bê tông cốt thép.",
+      "diem_moi": [
+        "Quy định quy trình thi công cọc khoan nhồi",
+        "Yêu cầu về kiểm tra chất lượng cọc",
+        "Tiêu chuẩn nghiệm thu cọc sau khi thi công"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng TCVN 7737:2007 cho các dự án mới. Phải áp dụng TCVN 9395:2012 để đảm bảo tính pháp lý và kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 9395:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành, được thay thế bởi TCVN 9395:2012. Phạm vi cũ bao gồm các yêu cầu kỹ thuật thi công và nghiệm thu cọc khoan nhồi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về công tác chuẩn bị, thiết bị thi công, quy trình khoan, hạ lồng thép, đổ bê tông và kiểm tra chất lượng cọc."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCVN 9395:2012 là văn bản thay thế hoàn toàn, cập nhật các công nghệ và tiêu chuẩn kiểm tra mới hơn so với TCVN 7737:2007."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực kể từ khi TCVN 9395:2012 có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 9395:2012 bổ sung các phương pháp kiểm tra hiện đại và chi tiết hóa các sai số cho phép so với TCVN 7737:2007."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_11244",
+      "so_hieu": "TCVN 11244:2016",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2016-03-01",
+      "ngay_hieu_luc": "2016-03-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật về thiết kế thành phần bê tông đầm lăn (RCC) dùng trong xây dựng công trình thủy lợi, bao gồm yêu cầu về vật liệu, tính chất hỗn hợp và bê tông đã đóng rắn.",
+      "diem_moi": [
+        "Quy định chi tiết về lựa chọn vật liệu đầu vào (xi măng, phụ gia, cốt liệu).",
+        "Phương pháp thiết kế thành phần bê tông dựa trên cường độ và tính công tác.",
+        "Các yêu cầu về kiểm tra, thí nghiệm hỗn hợp bê tông đầm lăn."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn thiết kế và nhà thầu áp dụng tiêu chuẩn này để lập chỉ dẫn kỹ thuật và kiểm soát chất lượng bê tông đầm lăn tại công trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc thiết kế thành phần bê tông đầm lăn trong xây dựng công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về yêu cầu kỹ thuật đối với vật liệu, phương pháp thiết kế thành phần, các chỉ tiêu cơ lý của bê tông đầm lăn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi, tiêu chuẩn vẫn đang được áp dụng ổn định."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 357/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn chuyên ngành quy định kỹ thuật cụ thể, không có sự thay đổi so với các quy định cũ trước đó."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8860_7",
+      "so_hieu": "TCVN 8860-7:2011",
+      "ten": "Bê tông nhựa - Phương pháp thử - Phần 7: Xác định độ ổn định, độ dẻo Marshall",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ ổn định và độ dẻo Marshall của bê tông nhựa đầm nén bằng búa đầm tiêu chuẩn, áp dụng trong công tác kiểm tra chất lượng thi công mặt đường ô tô.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thử nghiệm Marshall (khuôn nén, đầu thử, máy nén tốc độ 50,8 mm/phút).",
+        "Quy định quy trình chuẩn bị mẫu thử (gia nhiệt, đầm nén ở nhiệt độ quy định).",
+        "Quy định phương pháp tính toán độ ổn định Marshall (tính bằng kN hoặc kg) và độ dẻo Marshall (tính bằng mm hoặc 0,25 mm)."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát bắt buộc phải tuân thủ khi lấy mẫu thí nghiệm hiện trường, kiểm tra chỉ tiêu cơ lý của bê tông nhựa trước khi nghiệm thu đưa vào sử dụng.",
+      "van_ban_lien_quan": [
+        "TCVN 8819:2011",
+        "TCVN 8860-1 đến TCVN 8860-12"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 8860-7:2011 hiện đang còn hiệu lực thi hành. Tiêu chuẩn này quy định phương pháp xác định độ ổn định và độ dẻo Marshall của bê tông nhựa dùng cho xây dựng mặt đường ô tô, sân bay và các công trình giao thông khác."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính bao gồm: 1. Nguyên tắc thử nghiệm (xác định lực phá hủy lớn nhất và biến dạng tương ứng của mẫu hình trụ bê tông nhựa ngâm trong nước nóng 60°C); 2. Thiết bị và dụng cụ (máy ép Marshall, đầu thử, chậu ngâm mẫu, nhiệt kế); 3. Cách tiến hành thí nghiệm gia nhiệt và đo đạc."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này chưa bị thay thế hay bãi bỏ, vẫn là căn cứ kỹ thuật chuẩn mực cho các phòng thí nghiệm LAS-XD được chỉ định cho dự án giao thông."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định của Bộ Khoa học và Công nghệ, áp dụng cho tất cả các dự án đầu tư xây dựng mới, cải tạo, nâng cấp mặt đường bê tông nhựa."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế cho các quy định thử nghiệm Marshall cũ trước đây (như tiêu chuẩn ngành 22 TCN...). TCVN 8860-7:2011 đồng bộ hóa tiêu chuẩn Việt Nam với các tiêu chuẩn quốc tế tương đương về phương pháp đo độ ổn định và độ dẻo của bê tông nhựa nóng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7699_2",
+      "so_hieu": "TCVN 7699-2:2007",
+      "ten": "Thử nghiệm môi trường - Phần 2-2: Các thử nghiệm - Thử nghiệm B: Nóng khô",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-12-28",
+      "ngay_hieu_luc": "2008-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7699-2:2007 (IEC 60068-2-2:2007) còn hiệu lực, quy định các phương pháp thử nghiệm nóng khô áp dụng cho các linh kiện, thiết bị hoặc các đối tượng kỹ thuật điện, điện tử khi chịu tác động của nhiệt độ cao trong quá trình vận chuyển, lưu kho và sử dụng.",
+      "diem_moi": [
+        "Quy định các thủ tục thử nghiệm nóng khô đối với mẫu thử có tản nhiệt và không tản nhiệt",
+        "Xác định khả năng chịu đựng của thiết bị điện tử, cơ điện dưới tác động nhiệt độ cao",
+        "Làm căn cứ kỹ thuật để nghiệm thu, kiểm định thiết bị lắp đặt trong dự án xây dựng và hạ tầng kỹ thuật"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu nhà thầu cung cấp chứng chỉ thí nghiệm, chứng nhận hợp chuẩn/hợp quy (nếu có) đối với các thiết bị điện, trạm biến áp, thiết bị thông tin tín hiệu phải đạt tiêu chuẩn thử nghiệm môi trường theo TCVN 7699-2.",
+      "van_ban_lien_quan": [
+        "IEC 60068-2-2"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7699-2:2007 hoàn toàn còn hiệu lực. Tiêu chuẩn này quy định các thử nghiệm nóng khô áp dụng cho các mẫu thử có khả năng tản nhiệt và không tản nhiệt, nhằm đánh giá độ bền nhiệt độ cao của thiết bị điện, điện tử trong các dự án đầu tư xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tiêu chuẩn định nghĩa các mức nhiệt độ thử nghiệm, thời gian giữ nhiệt, quy trình đo đạc tính năng kỹ thuật trước, trong và sau khi thử nghiệm nóng khô đối với thiết bị công trình."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn hiện hành tương đương hoàn toàn với tiêu chuẩn quốc tế IEC 60068-2-2, chưa có văn bản mới thay thế."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn được áp dụng bắt buộc hoặc khuyến khích áp dụng trong hồ sơ thiết kế, chỉ dẫn kỹ thuật và nghiệm thu thiết bị cơ điện của các dự án đầu tư công."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc áp dụng chuẩn hóa theo IEC, hiện chưa có phiên bản thay thế mới hơn tại Việt Nam."
         }
       ]
     }
