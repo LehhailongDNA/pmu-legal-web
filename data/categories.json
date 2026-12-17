@@ -3013,6 +3013,24 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_02_2020_bct",
+              "docCode": "QCVN 02:2020/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về An toàn đập thủy điện",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_14_2008",
+              "docCode": "QCVN 14:2008/BTNMT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về nước thải sinh hoạt",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4411,6 +4429,15 @@
               "id": "tcvn_3121",
               "docCode": "TCVN 3121:1979",
               "title": "Vữa xây dựng - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6522_2018",
+              "docCode": "TCVN 6522:2018",
+              "title": "Thép tấm cán nóng dùng cho kết cấu chịu áp lực",
               "categoryId": "tcvn-vat-lieu",
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
@@ -5896,6 +5923,42 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_7_2023",
+              "docCode": "QCVN 07-7:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật - Công trình chiếu sáng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_8_2023",
+              "docCode": "QCVN 07-8:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình chiếu sáng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_7_3_2023_bxd",
+              "docCode": "QCVN 7-3:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Hạ tầng kỹ thuật đô thị - Phần 3: Công trình giao thông",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_10_2023",
+              "docCode": "QCVN 07-10:2023/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Phần 10: Công trình chiếu sáng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6097,6 +6160,24 @@
               "id": "qcvn_06_2023_bxd",
               "docCode": "QCVN 06:2023/BXD",
               "title": "Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_01_2019_bca",
+              "docCode": "QCVN 01:2019/BCA",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Phương tiện phòng cháy và chữa cháy",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_01_2012_bct",
+              "docCode": "QCVN 01:2012/BCT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về điều kiện an toàn phòng cháy và chữa cháy cho chợ",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
