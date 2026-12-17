@@ -3706,6 +3706,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7526_2005",
+              "docCode": "TCVN 7526:2005",
+              "title": "Thiết bị bảo vệ chống sét cho các trạm viễn thông - Yêu cầu kỹ thuật và phương pháp đo",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5288,6 +5297,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6115_2015",
+              "docCode": "TCVN 6115:2015",
+              "title": "Tiêu chuẩn quốc gia TCVN 6115:2015 (ISO 10484:1993) về Thép cốt bê tông - Xác định khả năng uốn lại",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5709_2009",
+              "docCode": "TCVN 5709:2009",
+              "title": "Thép cốt bê tông - Thép thanh cán nóng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3104_1979",
+              "docCode": "TCVN 3104:1979",
+              "title": "Hỗn hợp bê tông nặng - Phương pháp xác định độ sụt",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6101,6 +6137,15 @@
               "id": "tcvn_4091",
               "docCode": "TCVN 4091:1985",
               "title": "Tiêu chuẩn quốc gia TCVN 4091:1985 về Nghiệm thu các công trình thi công",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6834_2001",
+              "docCode": "TCVN 6834:2001",
+              "title": "Đường ống dẫn chính bằng thép - Hệ thống bảo vệ catốt",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -7057,6 +7102,33 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7506_2011",
+              "docCode": "TCVN 7506:2011",
+              "title": "Tiêu chuẩn quốc gia về thiết bị điện gia dụng và các thiết bị điện tương tự - An toàn - Phần 2-15: Yêu cầu cụ thể đối với thiết bị đun chất lỏng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5408_2007",
+              "docCode": "TCVN 5408:2007",
+              "title": "Hệ thống tài liệu thiết kế xây dựng - Ký hiệu đường nét và ghi kích thước trên bản vẽ",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7474_2005",
+              "docCode": "TCVN 7474:2005",
+              "title": "TCVN 7474:2005 về Chống sét cho các công trình xây dựng - Hướng dẫn thiết kế, kiểm tra và bảo trì hệ thống",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7393,6 +7465,15 @@
               "id": "qcvn_06_2012_bl",
               "docCode": "QCVN 06:2012/BL",
               "title": "Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7456_2004",
+              "docCode": "TCVN 7456:2004",
+              "title": "Tiêu chuẩn quốc gia TCVN 7456:2004 về Phòng cháy chữa cháy - Hệ thống phun nước tự động - Yêu cầu thiết kế và lắp đặt",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
