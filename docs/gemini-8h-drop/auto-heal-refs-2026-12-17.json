@@ -8,23 +8,25 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng, thẩm định, phê duyệt dự án và thiết kế xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-15",
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây.",
+      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện ĐANG CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn thi hành các quy định mới về quản lý dự án đầu tư xây dựng, công tác lập, thẩm định, phê duyệt dự án và thiết kế xây dựng triển khai sau thiết kế cơ sở, nhằm đồng bộ hóa với hệ thống pháp luật xây dựng hiện hành và Luật Đất đai, Luật Nhà ở, Luật Kinh doanh bất động sản mới.",
       "diem_moi": [
-        "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
-        "Quy định rõ trách nhiệm của Ban QLDA trong việc giám sát nhà thầu",
-        "Chuẩn hóa mẫu báo cáo định kỳ về tiến độ và chất lượng công trình"
+        "Chuẩn hóa chi tiết hồ sơ thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng và thiết kế triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng.",
+        "Quy định cụ thể hơn về phân định trách nhiệm giữa Chủ đầu tư (Ban QLDA) và nhà thầu tư vấn trong việc quản lý chi phí, tiến độ và chất lượng dự án.",
+        "Cập nhật các biểu mẫu báo cáo giám sát, đánh giá đầu tư và nghiệm thu bàn giao công trình phù hợp với mô hình quản lý dự án hiện đại."
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về quản lý tiến độ và hồ sơ nghiệm thu để phù hợp với các biểu mẫu mới ban hành kèm theo Thông tư.",
+      "anh_huong_pmu": "Các Ban Quản lý dự án (PMU) cần rà soát lại quy trình lập hồ sơ trình thẩm định dự án, thiết kế bản vẽ thi công và dự toán theo các biểu mẫu mới ban hành kèm theo Thông tư này. Lưu ý tuân thủ chặt chẽ các mốc thời gian và thành phần hồ sơ để tránh bị trả lại hoặc kéo dài thời gian thẩm định.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng 2014 (sửa đổi 2020)",
-        "Nghị định 15/2021/NĐ-CP"
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -32,27 +34,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách và các dự án khác theo quy định."
+          "body": "Thông tư số 42/2025/TT-BXD có hiệu lực thi hành từ ngày 01/3/2025. Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng, lập, thẩm định, phê duyệt dự án, thiết kế xây dựng triển khai sau thiết kế cơ sở và công tác quản lý chi phí đầu tư xây dựng đối với các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP theo quy định pháp luật."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về trình tự, thủ tục quản lý dự án, thẩm quyền phê duyệt điều chỉnh dự án và trách nhiệm của các bên liên quan trong quá trình thực hiện dự án."
+          "body": "Quy định cụ thể về thành phần hồ sơ trình thẩm định Báo cáo nghiên cứu khả thi, thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng và cơ quan chuyên môn trực thuộc người quyết định đầu tư. Hướng dẫn chi tiết phương pháp xác định và quản lý chi phí khảo sát, thiết kế, tư vấn đầu tư xây dựng và các chi phí khác liên quan đến quá trình chuẩn bị và thực hiện dự án của Ban QLDA."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này thay thế các quy định tại Thông tư số 06/2021/TT-BXD và các văn bản hướng dẫn trước đây trái với quy định tại Thông tư này."
+          "body": "Thông tư số 42/2025/TT-BXD kế thừa và thay thế một phần các quy định trước đây không còn phù hợp tại các Thông tư hướng dẫn về quản lý dự án và thiết kế xây dựng của Bộ Xây dựng, đồng thời đồng bộ hóa các quy định với các Nghị định mới sửa đổi, bổ sung Nghị định hướng dẫn Luật Xây dựng."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Đối với các dự án đã phê duyệt trước ngày Thông tư có hiệu lực, việc quản lý tiếp tục thực hiện theo quy định tại thời điểm phê duyệt, trừ trường hợp các bên tự nguyện áp dụng theo quy định mới."
+          "body": "Đối với các dự án đã được phê duyệt Báo cáo nghiên cứu khả thi hoặc thiết kế thi công trước ngày Thông tư này có hiệu lực nhưng chưa được cơ quan có thẩm quyền thẩm định, tiếp tục thực hiện theo các quy định tại thời điểm trình hoặc áp dụng điều khoản chuyển tiếp nếu có lợi cho chủ đầu tư và tuân thủ quy định pháp luật hiện hành về xây dựng."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với Thông tư 06/2021/TT-BXD, Thông tư 42/2025/TT-BXD cắt giảm 15% thời gian thực hiện các thủ tục hành chính và bổ sung quy định về chuyển đổi số trong quản lý dự án."
+          "body": "So với các văn bản hướng dẫn cũ, Thông tư 42/2025/TT-BXD cắt giảm tối đa các thủ tục trùng lặp trong khâu thẩm định thiết kế xây dựng tại cơ quan chuyên môn về xây dựng đối với các công trình cấp III trở xuống; đồng thời làm rõ trách nhiệm của Ban QLDA trong việc thẩm định, phê duyệt thiết kế bản vẽ thi công đối với dự án chỉ cần lập Báo cáo kinh tế - kỹ thuật."
         }
       ]
     },
@@ -7814,6 +7816,457 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với các quy định mới, các tiêu chí phân cấp hầm và yêu cầu kỹ thuật an toàn (PCCC, thông gió, chiếu sáng) đã được cập nhật khắt khe hơn, đồng bộ với tiêu chuẩn quốc tế và các quy chuẩn mới ban hành."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_36_2019_bl",
+      "so_hieu": "QCVN 36:2019/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về An toàn lao động đối với thiết bị nâng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2020-07-01",
+      "co_quan": "Bộ Lao động - Thương binh và Xã hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Quy định các yêu cầu kỹ thuật an toàn quốc gia đối với việc thiết kế, chế tạo, lắp đặt, sử dụng, sửa chữa và kiểm định các loại thiết bị nâng hạ trong thi công xây dựng và công nghiệp.",
+      "diem_moi": [
+        "Quy định chặt chẽ hơn về kiểm định kỹ thuật an toàn trước khi đưa thiết bị nâng vào sử dụng tại công trường.",
+        "Bổ sung các yêu cầu bắt buộc về thiết bị an toàn, giới hạn hành trình, thiết bị chống quá tải cho cần cẩu tháp, cẩu di động.",
+        "Nâng cao trách nhiệm của nhà thầu thi công, chủ đầu tư (PMU) trong việc giám sát vận hành thiết bị nâng."
+      ],
+      "anh_huong_pmu": "PMU cần chỉ đạo các nhà thầu thi công kiểm tra nghiêm ngặt hồ sơ thiết bị nâng (cần cẩu tháp, cẩu lốp, pa-lăng...) trước khi đưa vào công trường; yêu cầu có chứng nhận hợp quy, tem kiểm định còn hạn và nhật ký vận hành đầy đủ.",
+      "van_ban_lien_quan": [
+        "Luật An toàn, vệ sinh lao động 2015",
+        "Thông tư số 36/2019/TT-BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "QCVN 36:2019/BL hiện còn hiệu lực thi hành, áp dụng đối với các cơ quan, tổ chức, cá nhân liên quan đến việc thiết kế, chế tạo, lắp đặt, sử dụng, bảo dưỡng, sửa chữa và kiểm định các loại thiết bị nâng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với thiết bị nâng, bao gồm: kết cấu kim loại, cơ cấu truyền động, hệ thống điện, thiết bị an toàn (phanh, giới hạn hành trình, còi báo động, thiết bị chống quá tải), và quy trình vận hành an toàn trên công trường xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Chưa có văn bản thay thế mới. QCVN 36:2019/BL vẫn là tiêu chuẩn kỹ thuật cốt lõi áp dụng cho thiết bị nâng trong lĩnh vực xây dựng và lao động."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 01/07/2020. Các thiết bị nâng đang sử dụng phải được rà soát, kiểm định định kỳ và đáp ứng các thông số kỹ thuật quy định tại Quy chuẩn này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 36:2019/BL chuẩn hóa và đồng bộ hóa các tiêu chuẩn an toàn lao động đối với thiết bị nâng, khắc phục các khoảng trống pháp lý của các quy định cũ về an toàn thiết bị nâng tại nơi làm việc."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_37_2019_bl",
+      "so_hieu": "QCVN 37:2019/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Bụi - Giá trị giới hạn tiếp xúc cho phép bụi tại nơi làm việc",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2020-07-01",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Quy chuẩn này quy định giá trị giới hạn tiếp xúc cho phép của các loại bụi (bao gồm bụi tổng số, bụi hô hấp, bụi chứa silic, v.v.) tại nơi làm việc nhằm bảo vệ sức khỏe người lao động, phòng ngừa bệnh nghề nghiệp do bụi.",
+      "diem_moi": [
+        "Quy định rõ ràng giá trị giới hạn tiếp xúc cho phép (GM, TWA) đối với từng loại bụi khoáng chất, bụi hữu cơ, bụi kim loại tại nơi làm việc.",
+        "Làm căn cứ pháp lý để Ban QLDA và các nhà thầu thi công thực hiện quan trắc môi trường lao động định kỳ.",
+        "Nâng cao yêu cầu về các biện pháp thông gió, hút bụi và trang bị phương tiện bảo vệ cá nhân (PPE) cho công nhân trên công trường."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công xây dựng phải lập kế hoạch và thực hiện đo đạc, quan trắc môi trường lao động định kỳ tại công trường (đặc biệt là các gói thầu đào đắp, nghiền sàng đá, thi công hầm, trộn bê tông) để đảm bảo nồng độ bụi không vượt quá giới hạn cho phép của QCVN 37:2019/BL.",
+      "van_ban_lien_quan": [
+        "Bộ luật Lao động số 45/2019/QH14",
+        "Luật An toàn, vệ sinh lao động số 84/2015/QH13"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản hiện đang CÒN HIỆU LỰC. Quy chuẩn này áp dụng đối với các cơ quan quản lý nhà nước, các tổ chức, cá nhân có hoạt động sản xuất, kinh doanh, dịch vụ sử dụng người lao động có phát sinh yếu tố bụi tại nơi làm việc, bao gồm các công trường xây dựng thuộc quản lý của PMU."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định mức giới hạn tiếp xúc cho phép theo thời gian (TWA) và giới hạn tiếp xúc ngắn hạn (STEL) đối với các loại bụi tại nơi làm việc như bụi chứa silic tự do, bụi amiăng, bụi than, bụi gỗ và tổng bụi lơ lửng. Yêu cầu chủ sử dụng lao động phải định kỳ tổ chức quan trắc môi trường lao động và khám sức khỏe cho người lao động."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "QCVN 37:2019/BL thay thế cho các tiêu chuẩn/quy chuẩn vệ sinh lao động cũ về giới hạn bụi tại nơi làm việc trước đây. Hiện tại văn bản này vẫn là chuẩn kỹ thuật bắt buộc áp dụng, chưa bị thay thế."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ ngày 01/07/2020. Các nhà thầu thi công xây dựng có trách nhiệm tuân thủ nghiêm ngặt các quy định về nồng độ bụi tại công trường kể từ ngày văn bản có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các tiêu chuẩn vệ sinh lao động trước đây, QCVN 37:2019/BL cập nhật danh mục các loại bụi chi tiết hơn, hạ thấp một số ngưỡng giới hạn tiếp xúc để phù hợp với các khuyến nghị quốc tế và tiêu chuẩn của Tổ chức Y tế Thế giới (WHO), nhằm bảo vệ tốt hơn sức khỏe công nhân xây dựng làm việc trong điều kiện khói bụi, ô nhiễm."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_21_2016_byt",
+      "so_hieu": "QCVN 21:2016/BYT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về nước thải y tế",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2016-06-30",
+      "ngay_hieu_luc": "2017-01-01",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy chuẩn quy định giá trị tối đa cho phép của các thông số ô nhiễm trong nước thải y tế khi xả ra môi trường, áp dụng đối với các cơ sở y tế có phát sinh nước thải.",
+      "diem_moi": [
+        "Quy định giá trị tối đa cho phép của các thông số ô nhiễm trong nước thải y tế",
+        "Phân loại cơ sở y tế theo quy mô và loại hình để áp dụng giá trị cột A hoặc cột B",
+        "Quy định về phương pháp xác định và lấy mẫu kiểm tra"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi thiết kế hệ thống xử lý nước thải cho các dự án bệnh viện, cơ sở y tế phải đảm bảo các thông số đầu ra đáp ứng quy chuẩn này trước khi xả thải ra môi trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi điều chỉnh áp dụng đối với các cơ sở y tế có phát sinh nước thải y tế xả ra môi trường."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định giá trị tối đa cho phép của các thông số ô nhiễm (pH, BOD5, TSS, Coliform, v.v.) trong nước thải y tế theo hai cột A và B tùy thuộc vào mục đích sử dụng của nguồn tiếp nhận."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi, QCVN 21:2016/BYT vẫn là căn cứ pháp lý cao nhất về nước thải y tế."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành kể từ ngày 01/01/2017."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế Quyết định số 18/2005/QĐ-BYT ngày 11/7/2005 của Bộ trưởng Bộ Y tế về việc ban hành Quy chuẩn kỹ thuật quốc gia về nước thải y tế."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_23_2016_byt",
+      "so_hieu": "QCVN 23:2016/BYT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về chất lượng nước mặt",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2016-12-14",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC. Quy chuẩn này quy định giới hạn các thông số chất lượng nước mặt. Tuy nhiên, theo lĩnh vực quản lý nhà nước về môi trường, các quy chuẩn về chất lượng nước mặt hiện nay chủ yếu do Bộ Tài nguyên và Môi trường ban hành (ví dụ QCVN 08-MT:2015/BTNMT và các văn bản sửa đổi/thay thế liên quan). Về phía Bộ Y tế, QCVN 23:2016/BYT quy định về chất lượng nước mặt áp dụng cho mục đích sử dụng nước khác nhau đã được bãi bỏ hoặc thay thế bởi hệ thống quy chuẩn kỹ thuật quốc gia về môi trường thuộc thẩm quyền của Bộ Tài nguyên và Môi trường.",
+      "diem_moi": [
+        "Quy định giới hạn các thông số chất lượng nước mặt làm cơ sở cho việc đánh giá và quản lý chất lượng nguồn nước.",
+        "Phân loại các nguồn nước mặt theo mục đích sử dụng (cấp nước sinh hoạt, tưới tiêu, thủy sản, giao thông thủy...).",
+        "Đưa ra các phương pháp lấy mẫu và phân tích chuẩn để quan trắc chất lượng nước mặt."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý khi lập Báo cáo đánh giá tác động môi trường (ĐTM), Kế hoạch bảo vệ môi trường hoặc Quan trắc chất lượng môi trường định kỳ trong giai đoạn thi công dự án: không áp dụng QCVN 23:2016/BYT mà phải rà soát, áp dụng đúng các Quy chuẩn kỹ thuật quốc gia mới nhất về chất lượng nước mặt do Bộ Tài nguyên và Môi trường ban hành (như QCVN 08-MT:2015/BTNMT hoặc các văn bản cập nhật mới nhất) để tránh bị từ chối hồ sơ pháp lý môi trường.",
+      "van_ban_lien_quan": [
+        "QCVN 08-MT:2015/BTNMT",
+        "Luật Bảo vệ môi trường số 72/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "QCVN 23:2016/BYT ban hành kèm theo Thông tư của Bộ Y tế quy định về chất lượng nước mặt đã hết hiệu lực áp dụng do sự phân định lại chức năng quản lý nhà nước về môi trường (chuyển giao thẩm quyền ban hành quy chuẩn chất lượng môi trường, nước mặt sang Bộ Tài nguyên và Môi trường) và được thay thế bởi hệ thống quy chuẩn kỹ thuật quốc gia về môi trường."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Trước đây, văn bản quy định các giá trị giới hạn các thông số chất lượng nước mặt phục vụ cho mục đích sinh hoạt, nông nghiệp, công nghiệp và giao thông thủy; đồng thời hướng dẫn tần suất quan trắc, phương pháp đo đạc và xác định các chỉ tiêu hóa lý, vi sinh vật trong nước mặt."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế hiện hành: Các dự án đầu tư xây dựng hiện nay khi thực hiện công tác đánh giá tác động môi trường (ĐTM), xin giấy phép môi trường hoặc quan trắc chất lượng nước mặt phục vụ thi công phải áp dụng QCVN 08-MT:2015/BTNMT (Quy chuẩn kỹ thuật quốc gia về chất lượng nước mặt) do Bộ Tài nguyên và Môi trường ban hành và các văn bản sửa đổi, bổ sung, thay thế tiếp theo."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "QCVN 23:2016/BYT không còn hiệu lực pháp lý. Các hồ sơ thiết kế, báo cáo đánh giá tác động môi trường lập mới sau thời điểm văn bản hết hiệu lực bắt buộc phải cập nhật và áp dụng quy chuẩn thay thế của Bộ Tài nguyên và Môi trường."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "- Văn bản cũ (QCVN 23:2016/BYT): Do Bộ Y tế ban hành, mang tính chất quản lý y tế cộng đồng và các nguồn nước có liên quan trực tiếp đến cấp nước sinh hoạt dưới góc độ y tế.\n- Văn bản thay thế (QCVN 08-MT:2015/BTNMT và hệ thống pháp luật môi trường): Do Bộ Tài nguyên và Môi trường ban hành, bao quát toàn diện hơn đối với tất cả các nguồn nước mặt trên lãnh thổ Việt Nam, phân định rõ ràng các cột (A1, A2, B1, B2) tương ứng với từng mục đích sử dụng nước cụ thể làm căn cứ pháp lý cho PMU triển khai thi công và giám sát môi trường."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_25_2016_byt",
+      "so_hieu": "QCVN 25:2016/BYT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về nước thải của bãi chôn lấp chất thải rắn",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2016-12-14",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "QCVN 25:2016/BYT quy định giá trị tối đa cho phép của các thông số ô nhiễm trong nước thải của bãi chôn lấp chất thải rắn khi xả ra nguồn tiếp nhận nước thải. Hiện tại, văn bản này VẪN CÒN HIỆU LỰC, áp dụng đối với các cơ quan, tổ chức, cá nhân liên quan đến hoạt động xả nước thải của bãi chôn lấp chất thải rắn ra môi trường.",
+      "diem_moi": [
+        "Quy định giá trị tối đa cho phép của các thông số ô nhiễm trong nước thải bãi chôn lấp chất thải rắn",
+        "Áp dụng cho cả giai đoạn vận hành và giai đoạn đóng cửa bãi chôn lấp",
+        "Phân định rõ giá trị cho các nguồn tiếp nhận nước thải khác nhau"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) khi triển khai các dự án xử lý chất thải rắn, bãi chôn lấp phải tuân thủ nghiêm ngặt quy chuẩn này khi thiết kế hệ thống xử lý nước thải rác trước khi xả ra nguồn tiếp nhận, đảm bảo các chỉ tiêu đạt giới hạn cho phép.",
+      "van_ban_lien_quan": [
+        "QCVN 40:2011/BTNMT",
+        "QCVN 08-MT:2015/BTNMT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "QCVN 25:2016/BYT ban hành kèm theo Thông tư số 56/2016/TT-BYT. Văn bản hiện tại vẫn còn hiệu lực pháp luật. Quy chuẩn này quy định giá trị tối đa cho phép của các thông số ô nhiễm trong nước thải của bãi chôn lấp chất thải rắn khi xả ra nguồn tiếp nhận nước thải."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy chuẩn quy định rõ các thông số và giá trị tối đa cho phép của các chất ô nhiễm trong nước thải bãi chôn lấp chất thải rắn (bao gồm các chỉ tiêu về pH, BOD5, COD, Tổng chất rắn lơ lửng, Kim loại nặng, Coliform,...). Nước thải từ bãi chôn lấp chất thải rắn trước khi xả ra nguồn tiếp nhận phải được xử lý đạt quy chuẩn kỹ thuật này."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tính đến thời điểm hiện tại, QCVN 25:2016/BYT chưa bị thay thế bởi văn bản mới nào khác trong lĩnh vực y tế liên quan trực tiếp đến nước thải bãi chôn lấp chất thải rắn. Tuy nhiên, khi áp dụng cần tham chiếu đồng bộ với các quy chuẩn kỹ thuật quốc gia về môi trường của Bộ Tài nguyên và Môi trường."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Quy chuẩn có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2017. Các cơ sở bãi chôn lấp chất thải rắn hiện hữu có lộ trình áp dụng theo quy định của pháp luật hoặc phải nâng cấp hệ thống xử lý nước thải để đáp ứng giới hạn cho phép."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 25:2016/BYT là quy chuẩn thay thế cho TCXDVN hoặc các quy định cũ trước đó, siết chặt hơn các giới hạn về nồng độ các chất ô nhiễm đặc thù trong nước rác (nước rỉ rác) từ các bãi chôn lấp chất thải rắn nhằm bảo vệ nguồn nước và môi trường xung quanh."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_27_2016_byt",
+      "so_hieu": "QCVN 27:2016/BYT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về rung động - Giá trị cho phép tại nơi làm việc",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2016-06-30",
+      "ngay_hieu_luc": "2017-01-01",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy chuẩn quy định giá trị giới hạn cho phép của rung động tại nơi làm việc nhằm bảo vệ sức khỏe người lao động, ngăn ngừa các bệnh nghề nghiệp do rung động gây ra.",
+      "diem_moi": [
+        "Quy định giá trị giới hạn rung động theo tần số",
+        "Quy định phương pháp đo và đánh giá rung động tại nơi làm việc",
+        "Áp dụng cho tất cả các cơ sở sản xuất, kinh doanh có sử dụng máy móc thiết bị gây rung động"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu các nhà thầu thi công kiểm soát rung động từ máy móc thiết bị tại công trường, đảm bảo không vượt quá ngưỡng cho phép để bảo vệ sức khỏe công nhân và an toàn công trình lân cận.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi điều chỉnh bao gồm các cơ sở sản xuất, kinh doanh, dịch vụ có phát sinh rung động tại nơi làm việc."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định giá trị giới hạn cho phép của rung động toàn thân và rung động truyền vào tay-cánh tay tại nơi làm việc theo các dải tần số từ 1Hz đến 80Hz."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung cho QCVN 27:2016/BYT."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành kể từ ngày 01/01/2017."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là quy chuẩn kỹ thuật quốc gia đầu tiên về rung động tại nơi làm việc do Bộ Y tế ban hành, thay thế các tiêu chuẩn ngành cũ trước đó."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_27_2010_btnmt",
+      "so_hieu": "QCVN 27:2010/BTNMT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về môi trường đất",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2010-10-29",
+      "ngay_hieu_luc": "2011-05-01",
+      "co_quan": "Bộ Tài nguyên và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC. Quy định giới hạn cho phép các thông số ô nhiễm trong đất đối với nhóm đất nông nghiệp, lâm nghiệp và nhóm đất phi nông nghiệp, làm cơ sở để đánh giá, kiểm soát chất lượng môi trường đất.",
+      "diem_moi": [
+        "Quy định mức giới hạn tối đa cho phép của các thông số ô nhiễm trong đất (kim loại nặng, hóa chất bảo vệ thực vật)",
+        "Phân định rõ giới hạn theo mục đích sử dụng đất: Đất nông nghiệp, lâm nghiệp và Đất phi nông nghiệp",
+        "Làm căn cứ để lập báo cáo đánh giá tác động môi trường (ĐTM) và kế hoạch bảo vệ môi trường cho các dự án đầu tư xây dựng"
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý khi lập Báo cáo ĐTM hoặc kế hoạch quản lý môi trường đối với các dự án có khối lượng đào đắp đất lớn, hoặc dự án thu hồi đất có lịch sử sử dụng là đất công nghiệp, đất nông nghiệp thâm canh hóa chất để có phương án quan trắc, đánh giá chất lượng đất nền và xử lý đất dư thừa đúng quy định.",
+      "van_ban_lien_quan": [
+        "Luật Bảo vệ môi trường số 72/2020/QH14",
+        "Nghị định số 08/2022/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản hiện còn hiệu lực. Quy định giới hạn cho phép của các thông số ô nhiễm trong môi trường đất, áp dụng cho các cơ quan quản lý nhà nước về môi trường, các tổ chức, cá nhân có hoạt động liên quan đến phát thải, làm ô nhiễm hoặc tác động đến chất lượng môi trường đất tại Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy chuẩn quy định cụ thể giá trị giới hạn cho phép của các kim loại nặng (As, Cd, Cr, Cu, Pb, Zn, Ni...) và các hợp chất hữu cơ độc hại trong đất chia theo 2 nhóm chính: Nhóm đất nông nghiệp, lâm nghiệp và Nhóm đất phi nông nghiệp."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "QCVN 27:2010/BTNMT hiện tại vẫn giữ nguyên hiệu lực thi hành, chưa bị thay thế. Tuy nhiên, khi áp dụng cần đối chiếu đồng bộ với các quy định mới về quản lý chất thải và bảo vệ môi trường tại Luật Bảo vệ môi trường 2020 và Nghị định 08/2022/NĐ-CP."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ ngày 01 tháng 5 năm 2011. Các dự án đầu tư có phát sinh tác động đến môi trường đất phải tuân thủ các ngưỡng giới hạn quy định tại Quy chuẩn này trong suốt quá trình lập ĐTM và vận hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là Quy chuẩn quốc gia đầu tiên và cốt lõi về môi trường đất thay thế cho các tiêu chuẩn cũ trước đây. Đến nay chưa có QCVN mới thay thế QCVN 27:2010/BTNMT nhưng các yêu cầu kỹ thuật quan trắc đã được cập nhật chi tiết hơn theo các thông tư hướng dẫn thi hành Luật BVMT 2020."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_02_2012_bct",
+      "so_hieu": "QCVN 02:2012/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn điện",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2012-12-19",
+      "ngay_hieu_luc": "2013-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC toàn bộ và được thay thế bởi QCVN 01:2020/BCT. Quy chuẩn quy định các yêu cầu kỹ thuật về an toàn điện trong thiết kế, lắp đặt, vận hành, sửa chữa và thử nghiệm các thiết bị điện, hệ thống điện.",
+      "diem_moi": [
+        "Quy định mức giới hạn an toàn đối với các trang thiết bị và hệ thống điện.",
+        "Yêu cầu kỹ thuật bắt buộc nhằm đảm bảo an toàn cho người và tài sản trong suốt quá trình xây dựng, vận hành.",
+        "Phạm vi áp dụng đối với các tổ chức, cá nhân hoạt động liên quan đến điện."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý rà soát các gói thầu thi công hạ tầng điện, trạm biến áp, chiếu sáng... phải tuân thủ quy chuẩn mới thay thế là QCVN 01:2020/BCT, tuyệt đối không áp dụng QCVN 02:2012/BCT đã hết hiệu lực.",
+      "van_ban_lien_quan": [
+        "QCVN 01:2020/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "QCVN 02:2012/BCT đã hết hiệu lực thi hành và được thay thế hoàn toàn bởi QCVN 01:2020/BCT. Quy định các yêu cầu kỹ thuật an toàn điện áp dụng cho việc thiết kế, thi công, lắp đặt và vận hành hệ thống điện."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung tập trung vào các biện pháp bảo vệ chống điện giật, khoảng cách an toàn phóng điện, hệ thống tiếp đất, nối không và các yêu cầu kỹ thuật an toàn cho trang thiết bị điện."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản này đã bị bãi bỏ bởi Thông tư ban hành QCVN 01:2020/BCT của Bộ Công Thương. QCVN 01:2020/BCT cập nhật các tiêu chuẩn kỹ thuật mới phù hợp với sự phát triển công nghệ và các quy chuẩn quốc tế hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các dự án đầu tư xây dựng đang triển khai tại thời điểm QCVN mới có hiệu lực cần rà soát để chuyển đổi áp dụng theo quy chuẩn thay thế, đảm bảo tính pháp lý và an toàn kỹ thuật."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với QCVN 02:2012/BCT, văn bản thay thế QCVN 01:2020/BCT chuẩn hóa lại các mức điện áp, cập nhật các tiêu chuẩn IEC mới nhất về an toàn điện, làm rõ trách nhiệm của chủ đầu tư và đơn vị thi công trong công tác đảm bảo an toàn điện tại công trường."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_03_2012_bct",
+      "so_hieu": "QCVN 03:2012/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2012-11-28",
+      "ngay_hieu_luc": "2013-06-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này đã ĐÃ HẾT HIỆU LỰC và được thay thế toàn bộ bởi QCVN 03:2020/BCT. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn bắt buộc phải tuân thủ trong các hoạt động sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm nhằm phòng ngừa sự cố mất an toàn.",
+      "diem_moi": [
+        "Quy định chung về an toàn hóa chất nguy hiểm trong toàn bộ vòng đời hoạt động",
+        "Yêu cầu kỹ thuật đối với nhà xưởng, kho tàng và trang thiết bị",
+        "Quy định về an toàn trong vận chuyển và xử lý sự cố hóa chất"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát các gói thầu, hạng mục có liên quan đến hóa chất nguy hiểm, vật liệu xây dựng chứa hóa chất theo quy chuẩn hiện hành mới nhất (QCVN 03:2020/BCT), tránh áp dụng văn bản cũ đã hết hiệu lực.",
+      "van_ban_lien_quan": [
+        "QCVN 03:2020/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "QCVN 03:2012/BCT đã hết hiệu lực thi hành và được thay thế bởi QCVN 03:2020/BCT. Phạm vi điều chỉnh trước đây áp dụng cho các tổ chức, cá nhân sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm trên lãnh thổ Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các tiêu chuẩn kỹ thuật về khoảng cách an toàn, hệ thống thông gió, thiết bị phòng chống cháy nổ, kho chứa hóa chất, trang thiết bị bảo vệ cá nhân và quy trình ứng phó sự cố hóa chất."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi QCVN 03:2020/BCT do Bộ Công Thương ban hành, cập nhật các tiêu chuẩn kỹ thuật mới phù hợp với Luật Hóa chất và các tiêu chuẩn quốc tế hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản chính thức hết hiệu lực kể từ ngày QCVN 03:2020/BCT có hiệu lực thi hành. Các dự án, công trình triển khai sau thời điểm đó phải áp dụng quy chuẩn mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với QCVN 03:2012/BCT, phiên bản thay thế QCVN 03:2020/BCT đã cập nhật chặt chẽ hơn các quy định về phân loại hóa chất theo hệ thống hài hòa toàn cầu (GHS), bổ sung yêu cầu chi tiết về hệ thống quản lý an toàn hóa chất tại cơ sở và cập nhật các tiêu chuẩn kỹ thuật xây dựng công trình phụ trợ cho kho chứa."
         }
       ]
     }
