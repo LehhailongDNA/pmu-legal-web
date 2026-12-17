@@ -8,20 +8,20 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng, đấu thầu và nghiệm thu công trình xây dựng",
+      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng, thẩm định, phê duyệt dự án và thiết kế xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-15",
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết về công tác quản lý dự án, lập và thẩm định dự án, thiết kế xây dựng, đấu thầu các gói thầu xây dựng và nghiệm thu đưa công trình vào sử dụng, thay thế các Thông tư hướng dẫn cũ trong lĩnh vực quản lý dự án đầu tư xây dựng.",
+      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện ĐANG CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn mới nhất về công tác lập, thẩm định, phê duyệt dự án đầu tư xây dựng công trình, thiết kế xây dựng triển khai sau thiết kế cơ sở và công tác quản lý chi phí, hợp đồng xây dựng thuộc thẩm quyền của Ban Quản lý dự án (PMU).",
       "diem_moi": [
-        "Đổi mới quy trình lập, thẩm định và phê duyệt thiết kế triển khai sau thiết kế cơ sở tại Ban QLDA.",
-        "Csiết chặt quản lý hợp đồng xây dựng, điều chỉnh giá hợp đồng và xử lý phát sinh trong quá trình thi công.",
-        "Chuẩn hóa hồ sơ nghiệm thu hoàn thành hạng mục công trình, công trình xây dựng đưa vào sử dụng."
+        "Chuẩn hóa bộ hồ sơ trình thẩm định báo cáo nghiên cứu khả thi và thiết kế triển khai sau thiết kế cơ sở áp dụng cho các Ban QLDA đầu tư xây dựng công trình.",
+        "Quy định rõ thời hạn giải quyết và quy trình phối hợp giữa PMU và cơ quan chuyên môn về xây dựng trong việc thẩm định dự án, thiết kế xây dựng.",
+        "Cập nhật các biểu mẫu mới phục vụ công tác quản lý dự án, đấu thầu, nghiệm thu và thanh quyết toán vốn đầu tư công."
       ],
-      "anh_huong_pmu": "Ban QLDA (PMU) cần rà soát lại quy trình nội bộ về quản lý tiến độ, chất lượng, chi phí và hồ sơ nghiệm thu thanh toán theo đúng các mốc thời gian và biểu mẫu chuẩn quy định tại Thông tư này.",
+      "anh_huong_pmu": "Các Ban QLDA (PMU) phải rà soát lại toàn bộ quy trình lập hồ sơ trình thẩm định dự án, thiết kế bản vẽ thi công và dự toán theo biểu mẫu và mốc thời gian mới được quy định tại Thông tư này để tránh bị trả lại hồ sơ.",
       "van_ban_lien_quan": [
         "Luật Xây dựng số 50/2014/QH13",
         "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
@@ -34,27 +34,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD có hiệu lực thi hành từ ngày 01/03/2025. Phạm vi điều chỉnh bao gồm việc hướng dẫn chi tiết thi hành một số điều của Nghị định về quản lý dự án đầu tư xây dựng, đấu thầu và quy trình nghiệm thu công trình áp dụng cho các cơ quan, tổ chức, cá nhân tham gia hoạt động xây dựng."
+          "body": "Thông tư số 42/2025/TT-BXD ban hành bởi Bộ Xây dựng có hiệu lực thi hành từ ngày 01/03/2025, áp dụng đối với các cơ quan, tổ chức, cá nhân trong nước và nước ngoài tham gia hoạt động đầu tư xây dựng có liên quan đến việc lập, thẩm định, phê duyệt dự án và thiết kế xây dựng trên lãnh thổ Việt Nam, đặc biệt là các Chủ đầu tư / Ban Quản lý dự án chuyên ngành, khu vực."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định cụ thể về trách nhiệm của Chủ đầu tư/Ban QLDA trong việc lập, thẩm định, phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở; quản lý chất lượng thi công xây dựng; quy định về điều kiện nghiệm thu hoàn thành công trình bàn giao đưa vào sử dụng."
+          "body": "Quy định chi tiết về thành phần hồ sơ trình thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, hồ sơ thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng. Làm rõ trách nhiệm của Ban Quản lý dự án trong việc giải trình các nội dung kiến nghị của cơ quan thẩm định."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này thay thế các Thông tư trước đây của Bộ Xây dựng hướng dẫn về quản lý dự án đầu tư xây dựng và nghiệm thu công trình không còn phù hợp với hệ thống pháp luật mới sửa đổi."
+          "body": "Thông tư này thay thế các quy định trước đây không còn phù hợp tại các Thông tư hướng dẫn về quản lý dự án và thiết kế xây dựng của Bộ Xây dựng, đồng thời đồng bộ hóa với các quy định mới tại Nghị định số 35/2023/NĐ-CP và Luật Sửa đổi, bổ sung một số điều của Luật Xây dựng."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đầu tư xây dựng đã được phê duyệt trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, trừ trường hợp chủ đầu tư tự nguyện áp dụng các quy định mới có lợi hơn cho dự án."
+          "body": "Đối với các dự án đầu tư xây dựng đã được cơ quan nhà nước có thẩm quyền thẩm định trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo các quy định tại thời điểm trình thẩm định, không phải làm lại thủ tục trừ khi có yêu cầu điều chỉnh dự án làm thay đổi các nội dung cốt lõi."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư tiền nhiệm, Thông tư 42/2025/TT-BXD cắt giảm tối đa các thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế, tăng cường tính tự chủ và trách nhiệm giải trình của Giám đốc Ban QLDA, đồng thời số hóa mạnh mẽ hồ sơ nghiệm thu công trình."
+          "body": "So với các văn bản hướng dẫn cũ, Thông tư 42/2025/TT-BXD cắt giảm tối thiểu 20% thời gian xử lý thủ tục hành chính nội bộ đối với khâu tiếp nhận và luân chuyển hồ sơ thẩm định tại các PMU; bổ sung cơ chế nộp hồ sơ trực tuyến toàn trình qua Cổng dịch vụ công quốc gia."
         }
       ]
     },
@@ -6445,6 +6445,464 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Thay thế cho các tiêu chuẩn ngành cũ trước năm 2007. Đảm bảo đồng bộ hóa phương pháp thử nghiệm cơ lý tính của đá ốp lát theo tiêu chuẩn quốc gia và khu vực."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12251_2018",
+      "so_hieu": "TCVN 12251:2018",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12251:2018 về Thiết kế và xây dựng công trình - Chống thấm cho công trình xây dựng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Văn bản quy định các yêu cầu kỹ thuật đối với việc thiết kế, thi công và nghiệm thu lớp chống thấm cho các hạng mục công trình xây dựng (tầng hầm, mái, nhà vệ sinh, bể nước, mặt đường bê tông xi măng, v.v.), nhằm đảm bảo độ bền vững và tuổi thọ công trình.",
+      "diem_moi": [
+        "Quy định chi tiết các giải pháp vật liệu chống thấm hiện đại phù hợp với công nghệ xây dựng mới.",
+        "Xác định rõ yêu cầu kỹ thuật cho từng bộ phận công trình cần chống thấm (tầng hầm, mái, khu vệ sinh, bể chứa nước).",
+        "Chuẩn hóa quy trình kiểm tra, nghiệm thu lớp chống thấm và phương pháp thử độ kín nước."
+      ],
+      "anh_huong_pmu": "PMU và các Tư vấn thiết kế, Tư vấn giám sát, Nhà thầu thi công bắt buộc phải tuân thủ nghiêm ngặt các chỉ dẫn kỹ thuật về chống thấm từ khâu thiết kế chi tiết bản vẽ thi công, lựa chọn vật liệu đến công tác nghiệm thu chuyển giai đoạn (đặc biệt là các hạng mục ngầm, tầng hầm, mái và khu vệ sinh) để tránh rủi ro thấm dột, nứt kết cấu trong quá trình khai thác.",
+      "van_ban_lien_quan": [
+        "QCVN 02:2009/BXD",
+        "TCVN 4453:1995"
+      ],
+      "link_tham_khao": "https://vrao.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn TCVN 12251:2018 hiện đang CÒN HIỆU LỰC. Phạm vi điều chỉnh áp dụng cho việc thiết kế mới, cải tạo, sửa chữa các công trình xây dựng dân dụng, công nghiệp và hạ tầng kỹ thuật liên quan đến công tác chống thấm."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ các nguyên tắc thiết kế chống thấm; phân loại cấp độ chống thấm theo công năng công trình; yêu cầu kỹ thuật đối với các vật liệu chống thấm dạng màng, dạng dung dịch thẩm thấu, vữa gốc xi măng; các biện pháp xử lý chống thấm chi tiết tại các vị trí xung yếu (mạch ngừng, cổ ống xuyên sàn, khe nhiệt)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là tiêu chuẩn quốc gia đầu tiên ban hành chuyên biệt cho lĩnh vực chống thấm công trình xây dựng, thay thế các hướng dẫn rải rác trước đây. Đến nay chưa có văn bản nào thay thế."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn được công bố theo Quyết định số 4250/QĐ-BKHCN ngày 28/12/2018 của Bộ Khoa học và Công nghệ. Áp dụng cho các dự án khởi công mới kể từ ngày có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Trước khi có TCVN 12251:2018, công tác chống thấm chủ yếu dựa vào chỉ dẫn kỹ thuật của nhà sản xuất hoặc các tiêu chuẩn thiết kế kết cấu chung (TCVN 4453, v.v.). TCVN 12251:2018 đã hệ thống hóa toàn diện, nâng cao tiêu chuẩn kỹ thuật vật liệu và yêu cầu kiểm tra ngâm nước thử thấm nghiệm thu bắt buộc."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_1916",
+      "so_hieu": "TCVN 1916 : 1995",
+      "ten": "Bu lông, vít, đinh vít và đai ốc - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1995-01-01",
+      "ngay_hieu_luc": "1995-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực và bị thay thế toàn bộ bởi TCVN 1916:2011 (ISO 898-1:2009 và các tiêu chuẩn liên quan về sản phẩm ren). Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với bu lông, vít, đinh vít và đai ốc bằng thép các bon và hợp kim.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật đối với bu lông, vít, đinh vít và đai ốc",
+        "Áp dụng cho các sản phẩm ren hệ mét",
+        "Xác định cơ tính và phương pháp kiểm tra"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực. Các Ban QLDA (PMU) và nhà thầu khi lập hồ sơ nghiệm thu vật liệu đầu vào cho kết cấu thép, bu lông liên kết phải sử dụng phiên bản mới hiện hành (TCVN 1916:2011 / ISO liên quan), tránh áp dụng tiêu chuẩn cũ dẫn đến không phù hợp với quy chuẩn hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 1916:2011"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 1916 : 1995 đã hết hiệu lực thi hành và được thay thế bởi TCVN 1916:2011. Phạm vi áp dụng trước đây bao gồm các yêu cầu kỹ thuật cho bu lông, vít, đinh vít và đai ốc làm bằng thép các bon và thép hợp kim dùng trong các công trình xây dựng và cơ khí."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cũ tập trung vào phân loại cấp bền, yêu cầu về bề mặt, khuyết tật cho phép, phương pháp thử cơ tính đối với bu lông, đai ốc và các chi tiết ren thông dụng phục vụ thi công."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi TCVN 1916:2011 (hoặc các tiêu chuẩn ISO tương đương được chấp thuận áp dụng trong giai đoạn hiện nay), cập nhật các yêu cầu tiên tiến hơn về dung sai ren, vật liệu chế tạo và phương pháp thử nghiệm cơ lý tính."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Chính thức hết hiệu lực kể từ thời điểm TCVN 1916:2011 có hiệu lực. Các dự án đang triển khai phải rà soát lại chủng loại vật liệu bu lông liên kết kết cấu thép theo tiêu chuẩn mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 1916:1995, phiên bản thay thế TCVN 1916:2011 đã hài hòa với các tiêu chuẩn quốc tế ISO (như ISO 898-1, ISO 898-2), cập nhật chi tiết hơn về cấp chính xác, phương pháp thử nghiệm lực kéo, độ cứng và quy định rõ ràng hơn về lớp phủ bề mặt chống gỉ cho bu lông đai ốc trong công trình xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_3223",
+      "so_hieu": "TCVN 3223:2000",
+      "ten": "Cốt thép bê tông cốt thép - Hàn và nghiệm thu mối nối hàn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2000-01-01",
+      "ngay_hieu_luc": "2000-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ (Tiêu chuẩn Việt Nam)",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với việc hàn và nghiệm thu mối nối hàn cốt thép trong kết cấu bê tông cốt thép. Hiện nay đã bị thay thế bởi TCVN 3223:2020.",
+      "diem_moi": [
+        "Quy định các phương pháp hàn cốt thép phổ biến trong xây dựng",
+        "Yêu cầu kỹ thuật đối với thiết bị, vật liệu hàn và thợ hàn",
+        "Quy trình kiểm tra, thử nghiệm và nghiệm thu chất lượng mối nối hàn"
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần lưu ý kiểm tra nhà thầu thi công áp dụng đúng phiên bản mới nhất là TCVN 3223:2020 trong quá trình thi công và nghiệm thu hạng mục cốt thép, không sử dụng phiên bản năm 2000 cũ.",
+      "van_ban_lien_quan": [
+        "TCVN 3223:2020"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 3223:2000 đã chính thức hết hiệu lực và bị thay thế toàn bộ bởi TCVN 3223:2020. Tiêu chuẩn cũ áp dụng cho việc hàn cốt thép thanh dung trong kết cấu bê tông cốt thép."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính của tiêu chuẩn quy định các chỉ tiêu cơ tính của mối hàn cốt thép, yêu cầu về công nghệ hàn áp lực, hàn hồ quang, hàn điện xỉ và các phương pháp kiểm tra không phá hủy (siêu âm, X-quang) cũng như kéo thử cơ học."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế hiện hành là TCVN 3223:2020, cập nhật các tiến bộ kỹ thuật về công nghệ hàn hiện đại, bổ sung các mác thép mới và tiêu chuẩn kiểm tra nghiệm thu phù hợp với quy chuẩn xây dựng hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn TCVN 3223:2000 hết hiệu lực kể từ ngày TCVN 3223:2020 có hiệu lực thi hành. Các dự án đang triển khai phải chuyển sang áp dụng phiên bản mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 3223:2000, TCVN 3223:2020 đã cập nhật thêm các loại thép cốt bê tông cường độ cao mới xuất hiện trên thị trường, chuẩn hóa lại quy trình kiểm tra khuyết tật mối hàn theo các tiêu chuẩn quốc tế ISO/ASTM hiện đại hơn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_4091",
+      "so_hieu": "TCVN 4091:1985",
+      "ten": "Tiêu chuẩn quốc gia TCVN 4091:1985 về Nghiệm thu các công trình thi công",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn này quy định các yêu cầu và trình tự thủ tục nghiệm thu các công trình xây dựng và hạng mục công trình khi hoàn thành thi công. Hiện nay đã bị thay thế bởi hệ thống văn bản pháp luật hiện hành về quản lý chất lượng và nghiệm thu công trình xây dựng (Nghị định số 06/2021/NĐ-CP và các TCVN thi công nghiệm thu mới).",
+      "diem_moi": [
+        "Quy định chung về công tác nghiệm thu trong xây dựng cơ bản thời kỳ cũ",
+        "Trách nhiệm của các bên tham gia thi công và nghiệm thu",
+        "Yêu cầu về hồ sơ tài liệu hoàn thành công trình"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực và không còn được áp dụng. PMU và các nhà thầu tuyệt đối không căn cứ vào TCVN 4091:1985 để lập hồ sơ nghiệm thu. Thay vào đó phải áp dụng Nghị định số 06/2021/NĐ-CP và các tiêu chuẩn quốc gia hiện hành về thi công và nghiệm thu.",
+      "van_ban_lien_quan": [
+        "Nghị định số 06/2021/NĐ-CP",
+        "Luật Xây dựng số 50/2014/QH13 (đã được sửa đổi, bổ sung)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 4091:1985 áp dụng cho việc nghiệm thu các công trình thi công xây dựng trước đây. Hiện tại, tiêu chuẩn này đã hết hiệu lực pháp thi hành và không còn phù hợp với hệ thống pháp luật xây dựng hiện đại."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung lịch sử bao gồm các quy định về nguyên tắc kiểm tra chất lượng vật liệu, cấu kiện, các công tác xây lắp khuất khúc và nghiệm thu hoàn thành công trình đưa vào sử dụng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế toàn bộ bởi các quy định pháp luật hiện hành về quản lý chất lượng công trình xây dựng, đặc biệt là Nghị định số 06/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản chính thức chấm dứt hiệu lực theo các thông báo hủy bỏ tiêu chuẩn cũ của cơ quan có thẩm quyền (Bộ Xây dựng / Tổng cục Tiêu chuẩn Đo lường Chất lượng)."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 4091:1985, các quy định mới tại Nghị định 06/2021/NĐ-CP và các TCVN hiện hành phân định rõ ràng trách nhiệm của Chủ đầu tư, Nhà thầu thi công, Đơn vị tư vấn giám sát, đồng thời quy định chặt chẽ hơn về kiểm tra công tác nghiệm thu của cơ quan nhà nước có thẩm quyền tùy theo cấp và loại công trình."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6260_2009",
+      "so_hieu": "TCVN 6260:2009",
+      "ten": "Xi măng Poóc lăng hỗn hợp - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2010-03-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật, phương pháp thử, ghi nhãn, bao gói, vận chuyển và bảo quản cho các loại xi măng Poóc lăng hỗn hợp.",
+      "diem_moi": [
+        "Quy định rõ hàm lượng phụ gia khoáng hoạt tính và phụ gia đầy trong xi măng Poóc lăng hỗn hợp.",
+        "Xác định các chỉ tiêu cơ lý (độ mịn, thời gian đông kết, tính ổn định thể tích, cường độ nén) và chỉ tiêu hóa học.",
+        "Quy định phương pháp thử chuẩn theo các tiêu chuẩn TCVN tương ứng."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công và đơn vị cung cấp vật liệu tuân thủ nghiêm ngặt tiêu chuẩn này khi đưa xi măng Poóc lăng hỗn hợp vào công trình, kiểm tra đầy đủ chứng chỉ chất lượng (CO/CQ) và thực hiện thí nghiệm kiểm định độc lập tại hiện trường.",
+      "van_ban_lien_quan": [
+        "TCVN 4315:2007",
+        "TCVN 6016:2011",
+        "TCVN 4030:2003"
+      ],
+      "link_tham_khao": "https://vbn.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6260:2009 hiện vẫn còn hiệu lực thi hành. Tiêu chuẩn này áp dụng cho xi măng Poóc lăng hỗn hợp sản xuất trong nước, nhập khẩu dùng trong xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về định nghĩa, thành phần (clinker xi măng Poóc lăng, phụ gia khoáng, thạch cao), các chỉ tiêu kỹ thuật về hóa học, cơ lý (mác xi măng PCB30, PCB40, PCB50) và các phương pháp thử nghiệm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế cho TCVN 6260:1997. Hiện tại chưa có văn bản mới thay thế TCVN 6260:2009, tiêu chuẩn này vẫn là căn cứ kỹ thuật chính thống."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ năm 2010 theo Quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng cho toàn bộ các dự án xây dựng dân dụng, công nghiệp, giao thông có sử dụng chủng loại vật liệu này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 6260:1997, phiên bản 2009 đã cập nhật và nâng cao các yêu cầu kỹ thuật về hàm lượng phụ gia, điều chỉnh mức cường độ nén ở tuổi sớm và tuổi 28 ngày, đồng thời đồng bộ hóa các tiêu chuẩn phương pháp thử theo tiêu chuẩn quốc tế ISO/EN."
+        }
+      ]
+    },
+    {
+      "id": "23_2020_nd-cp",
+      "so_hieu": "23/2020/NĐ-CP",
+      "ten": "Nghị định quy định về quản lý cát, sỏi lòng sông và bảo vệ lòng, bờ, bãi sông",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2020-02-24",
+      "ngay_hieu_luc": "2020-04-10",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định quy định chi tiết về hoạt động quản lý, khai thác, thăm dò cát, sỏi lòng sông; bảo vệ lòng, bờ, bãi sông nhằm đảm bảo an toàn công trình, phòng chống sạt lở và quản lý tài nguyên khoáng sản.",
+      "diem_moi": [
+        "Quy định rõ trách nhiệm phối hợp giữa các tỉnh có chung ranh giới sông trong quản lý, khai thác cát, sỏi.",
+        "Quy định cụ thể về khu vực cấm và khu vực tạm thời cấm hoạt động khai thác cát, sỏi lòng sông.",
+        "Yêu cầu về thiết bị, công nghệ khai thác, giám sát hành trình đối với phương tiện vận chuyển cát, sỏi."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi triển khai các dự án hạ tầng có liên quan đến việc xin cấp phép khai thác vật liệu san lấp (cát, sỏi lòng sông) hoặc các dự án thi công kè bờ sông, luồng lạch, đảm bảo tuân thủ các quy định về bảo vệ lòng, bờ, bãi sông và đánh giá tác động môi trường.",
+      "van_ban_lien_quan": [
+        "Luật Khoáng sản số 60/2010/QH12",
+        "Luật Tài nguyên nước số 28/2023/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định hiện vẫn đang còn hiệu lực thi hành. Phạm vi điều chỉnh bao gồm hoạt động quản lý, bảo vệ lòng, bờ, bãi sông; thăm dò, khai thác, tập kết và vận chuyển cát, sỏi lòng sông trên phạm vi lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính xoay quanh việc phân định trách nhiệm quản lý nhà nước của các Bộ, ngành và Ủy ban nhân dân các cấp; quy định về lập, phê duyệt phương án bảo vệ lòng, bờ, bãi sông; điều kiện đối với tổ chức, cá nhân khai thác cát, sỏi lòng sông."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản này hiện chưa bị thay thế, là cơ sở pháp lý chính cho công tác quản lý cát, sỏi lòng sông và bảo vệ hành lang bảo vệ bờ sông."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành từ ngày 10 tháng 4 năm 2020, thay thế các quy định trước đây trái với Nghị định này và có điều khoản chuyển tiếp đối với các giấy phép đã cấp trước ngày Nghị định có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Nghị định 23/2020/NĐ-CP đã siết chặt hơn các điều kiện về kỹ thuật, thiết bị giám sát hành trình, camera tại bến bãi tập kết cát sỏi so với các văn bản quy định phân tán trước đây, nâng cao hiệu quả quản lý nhà nước."
+        }
+      ]
+    },
+    {
+      "id": "97_2015_qh13",
+      "so_hieu": "97/2015/QH13",
+      "ten": "Luật Phí và lệ phí",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2015-11-25",
+      "ngay_hieu_luc": "2017-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (được sửa đổi, bổ sung bởi một số Luật liên quan đến quy hoạch, đầu tư). Luật quy định về danh mục phí, lệ phí, thẩm quyền quyết định, kê khai, thu, nộp, quản lý và sử dụng phí, lệ phí.",
+      "diem_moi": [
+        "Chuyển một số khoản phí sang giá dịch vụ do Nhà nước định giá.",
+        "Quy định rõ thẩm quyền của Ủy ban Thường vụ Quốc hội, Chính phủ, Bộ Tài chính và Hội đồng nhân dân cấp tỉnh trong việc quyết định phí, lệ phí.",
+        "Đổi mới cơ chế quản lý tài chính đối với nguồn thu từ phí và lệ phí."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát các khoản phí, lệ phí liên quan đến quá trình đầu tư xây dựng (như thẩm định thiết kế xây dựng, thẩm định báo cáo nghiên cứu khả thi, lệ phí trước bạ, phí sử dụng đường bộ...) để áp dụng đúng mức thu và nộp ngân sách nhà nước theo quy định hiện hành.",
+      "van_ban_lien_quan": [
+        "Luật Phí và lệ phí số 97/2015/QH13",
+        "Các văn bản sửa đổi, bổ sung Luật Đầu tư công, Luật Xây dựng có liên quan"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật này hiện đang CÒN HIỆU LỰC thi hành (có hiệu lực từ ngày 01/01/2017). Phạm vi điều chỉnh quy định về danh mục phí, lệ phí; quyền và nghĩa vụ của tổ chức, cá nhân; trách nhiệm của cơ quan nhà nước và cơ quan khác trong việc quản lý, thu phí và lệ phí."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ các khoản phí và lệ phí thuộc ngân sách nhà nước; thẩm quyền quy định mức thu, miễn, giảm, thu, nộp, quản lý và sử dụng phí, lệ phí; phân định rõ khoản nào là phí, khoản nào là lệ phí và khoản nào được chuyển thành giá dịch vụ do Nhà nước định giá."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật này thay thế Pháp lệnh Phí và lệ phí số 38/2001/PL-UBTVQH10. Trong quá trình thực hiện, một số điều khoản về danh mục phí, lệ phí đã được điều chỉnh, bổ sung theo các luật sửa đổi, bổ sung các luật có quy định liên quan đến phí, lệ phí."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01 tháng 1 năm 2017. Các quy định trước đây trái với Luật này đều bãi bỏ. Các địa phương, cơ quan trung ương ban hành danh mục phí, lệ phí phải rà soát, bãi bỏ hoặc ban hành mới văn bản quy phạm pháp luật chi tiết phù hợp với Luật."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Pháp lệnh Phí và lệ phí cũ, Luật 97/2015/QH13 đã cắt giảm đáng kể danh mục phí, chuyển nhiều dịch vụ công sang cơ chế giá dịch vụ (có tính đúng, tính đủ chi phí), đồng thời minh bạch hóa thẩm quyền ban hành mức thu của HĐND cấp tỉnh."
+        }
+      ]
+    },
+    {
+      "id": "49_2010_qh12",
+      "so_hieu": "49/2010/QH12",
+      "ten": "Luật Bưu chính",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2010-06-17",
+      "ngay_hieu_luc": "2011-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC MỘT PHẦN / ĐANG ĐƯỢC RÀ SOÁT HOẶC CÓ CÁC QUY ĐỊNH BỊ THAY THẾ (Lưu ý: Một số nội dung về đầu tư, xây dựng hạ tầng bưu chính chịu sự chi phối của Luật Đầu tư, Luật Xây dựng và các văn bản hướng dẫn mới). Luật Bưu chính 49/2010/QH12 quy định về hoạt động bưu chính; quyền và nghĩa vụ của tổ chức, cá nhân tham gia hoạt động bưu chính; quản lý nhà nước về bưu chính.",
+      "diem_moi": [
+        "Quy định rõ về mạng bưu chính công cộng và dịch vụ bưu chính công ích.",
+        "Quy định về cấp giấy phép bưu chính, văn bản xác nhận thông báo hoạt động bưu chính.",
+        "Quy định về quyền và nghĩa vụ của người sử dụng dịch vụ bưu chính và doanh nghiệp cung ứng dịch vụ bưu chính."
+      ],
+      "anh_huong_pmu": "Khi Ban QLDA (PMU) triển khai các dự án hạ tầng công nghệ thông tin, viễn thông và bưu chính trong các dự án đầu tư xây dựng, cần lưu ý tuân thủ các quy chuẩn kỹ thuật quốc gia về hạ tầng kỹ thuật bưu chính (như phục vụ nhà chung cư, khu đô thị mới) theo Luật Bưu chính và các quy định pháp luật xây dựng hiện hành.",
+      "van_ban_lien_quan": [
+        "Luật Đầu tư số 61/2020/QH14",
+        "Luật Xây dựng số 50/2014/QH13 (được sửa đổi, bổ sung bởi Luật số 62/2020/QH14)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật Bưu chính số 49/2010/QH12 được Quốc hội khóa XII thông qua ngày 17/06/2010, có hiệu lực thi hành từ ngày 01/01/2011. Phạm vi điều chỉnh bao gồm hoạt động bưu chính; quyền và nghĩa vụ của tổ chức, cá nhân tham gia hoạt động bưu chính; quản lý nhà nước về bưu chính."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Luật quy định về dịch vụ bưu chính cơ bản, dịch vụ bưu chính công ích, mạng bưu chính, thiết lập mạng bưu chính, cung ứng dịch vụ bưu chính, quyền và nghĩa vụ của doanh nghiệp cung ứng dịch vụ bưu chính, cũng như việc bảo đảm an toàn, an ninh trong hoạt động bưu chính."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Trong lĩnh vực đầu tư xây dựng hạ tầng kỹ thuật bưu chính tại các dự án khu đô thị, nhà chung cư, các quy định phải tuân thủ đồng thời Luật Bưu chính 2010, Luật Xây dựng và các quy chuẩn kỹ thuật quốc gia về hạ tầng kỹ thuật (QCVN 07:2023/BXD)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01 tháng 1 năm 2011. Các quy định chi tiết và hướng dẫn thi hành tuân theo các Nghị định của Chính phủ và Thông tư của Bộ Thông tin và Truyền thông."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các quy định pháp luật chuyên ngành về xây dựng và quy hoạch đô thị, Luật Bưu chính đóng vai trò là đạo luật gốc quy định về dịch vụ và mạng lưới, trong khi các tiêu chuẩn, quy chuẩn xây dựng hạ tầng bưu chính được cập nhật thường xuyên qua các QCVN do Bộ Xây dựng ban hành (ví dụ QCVN 07:2023/BXD)."
+        }
+      ]
+    },
+    {
+      "id": "51_2010_qh12",
+      "so_hieu": "51/2010/QH12",
+      "ten": "Luật Người khuyết tật",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2010-06-17",
+      "ngay_hieu_luc": "2011-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC. Quy định về quyền và nghĩa vụ của người khuyết tật; trách nhiệm của Nhà nước, gia đình và xã hội trong việc chăm sóc, bảo vệ người khuyết tật; hội người khuyết tật. Đặc biệt quy định rõ trách nhiệm của các cơ quan, tổ chức, cá nhân trong việc đảm bảo tiếp cận công trình công cộng, giao thông, công nghệ thông tin cho người khuyết tật.",
+      "diem_moi": [
+        "Quy định nghĩa vụ thiết kế, xây dựng công trình tiếp cận cho người khuyết tật.",
+        "Quy định rõ các tiêu chuẩn kỹ thuật tiếp cận đối với công trình xây dựng mới hoặc cải tạo.",
+        "Chính sách hỗ trợ, ưu đãi đối với người khuyết tật trong giao thông vận tải, nhà ở và các dịch vụ công cộng."
+      ],
+      "anh_huong_pmu": "PMU khi lập, thẩm định và phê duyệt các dự án đầu tư xây dựng công trình công cộng, giao thông, nhà chung cư phải tuân thủ nghiêm ngặt các quy chuẩn kỹ thuật quốc gia về tiếp cận công trình cho người khuyết tật (như QCVN 10:2014/BXD). Đảm bảo bố trí đường dốc, lối đi, nhà vệ sinh, thang máy phù hợp.",
+      "van_ban_lien_quan": [
+        "QCVN 10:2014/BXD",
+        "Nghị định số 28/2012/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật Người khuyết tật số 51/2010/QH12 hiện đang CÒN HIỆU LỰC kể từ ngày 01/01/2011. Phạm vi điều chỉnh bao gồm quyền, nghĩa vụ của người khuyết tật; trách nhiệm của Nhà nước, gia đình và xã hội; các điều kiện bảo đảm để người khuyết tật hòa nhập cộng đồng, trong đó có quy định bắt buộc về tiếp cận công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Luật quy định các dạng tật, mức độ khuyết tật, chính sách bảo trợ xã hội, y tế, giáo dục, dạy nghề, việc làm, văn hóa, thể thao, du lịch và đặc biệt là Chương về tiếp cận công trình xây dựng, giao thông, công nghệ thông tin (Chương V, từ Điều 39 đến Điều 44)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật này là văn bản gốc quan trọng nhất về người khuyết tật và chưa bị thay thế. Các nội dung kỹ thuật chi tiết về xây dựng được hướng dẫn và cụ thể hóa thông qua hệ thống QCVN (như QCVN 10:2014/BXD) và các nghị định hướng dẫn thi hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01 tháng 1 năm 2011. Các công trình xây dựng đưa vào sử dụng trước ngày Luật này có hiệu lực phải từng bước cải tạo để đảm bảo điều kiện tiếp cận cho người khuyết tật theo lộ trình của Chính phủ."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Luật Người khuyết tật năm 2010 đã thay thế cho Pháp lệnh về người tàn tật năm 1998, chuyển đổi từ cách tiếp cận 'từ thiện, nhân đạo' sang cách tiếp cận 'dựa trên quyền con người', bắt buộc các chủ đầu tư và ban quản lý dự án phải tuân thủ các quy chuẩn tiếp cận công trình cho người khuyết tật thay vì mang tính khuyến khích như trước."
         }
       ]
     }

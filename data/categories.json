@@ -740,6 +740,33 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "97_2015_qh13",
+              "docCode": "97/2015/QH13",
+              "title": "Luật Phí và lệ phí",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "49_2010_qh12",
+              "docCode": "49/2010/QH12",
+              "title": "Luật Bưu chính",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "51_2010_qh12",
+              "docCode": "51/2010/QH12",
+              "title": "Luật Người khuyết tật",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1850,6 +1877,15 @@
               "id": "118_2021_nd_cp",
               "docCode": "118/2021/NĐ-CP",
               "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "23_2020_nd_cp",
+              "docCode": "23/2020/NĐ-CP",
+              "title": "Nghị định quy định về quản lý cát, sỏi lòng sông và bảo vệ lòng, bờ, bãi sông",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -4649,6 +4685,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6260_2009",
+              "docCode": "TCVN 6260:2009",
+              "title": "Xi măng Poóc lăng hỗn hợp - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1916",
+              "docCode": "TCVN 1916 : 1995",
+              "title": "Bu lông, vít, đinh vít và đai ốc - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5435,6 +5489,33 @@
               "id": "tcvn_7737_2007",
               "docCode": "TCVN 7737:2007",
               "title": "Tiêu chuẩn quốc gia về Cọc khoan nhồi - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12251_2018",
+              "docCode": "TCVN 12251:2018",
+              "title": "Tiêu chuẩn quốc gia TCVN 12251:2018 về Thiết kế và xây dựng công trình - Chống thấm cho công trình xây dựng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3223",
+              "docCode": "TCVN 3223:2000",
+              "title": "Cốt thép bê tông cốt thép - Hàn và nghiệm thu mối nối hàn",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4091",
+              "docCode": "TCVN 4091:1985",
+              "title": "Tiêu chuẩn quốc gia TCVN 4091:1985 về Nghiệm thu các công trình thi công",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
