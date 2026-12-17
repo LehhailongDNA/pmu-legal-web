@@ -1,9 +1,13 @@
 {
   "date": "2026-12-17",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không ghi nhận văn bản quy phạm pháp luật hoặc tiêu chuẩn kỹ thuật xây dựng mới ban hành trong khoảng thời gian từ 2026-12-10 đến 2026-12-17.",
-    "luu_y_pmu": "- Tiếp tục thực hiện và tuân thủ các văn bản quy phạm pháp luật, quy chuẩn kỹ thuật (QCVN) và tiêu chuẩn kỹ thuật (TCVN) hiện hành đang có hiệu lực.\n- Thường xuyên rà soát, theo dõi cổng thông tin điện tử của Chính phủ và Bộ Xây dựng để cập nhật kịp thời khi có văn bản mới ban hành."
+    "nguyen_tac_ap_dung": "Áp dụng văn bản mới nhất theo nguyên tắc hiệu lực thời gian, ưu tiên văn bản chuyên ngành xây dựng và đầu tư công.",
+    "luu_y_pmu": [
+      "- Rà soát danh mục HSMT đang phát hành để cập nhật các quy định mới về đấu thầu và chi phí.",
+      "- Cập nhật hồ sơ quản lý chất lượng theo các TCVN mới ban hành về vật liệu và nghiệm thu.",
+      "- Kiểm tra tính tương thích của các hợp đồng đang thực hiện với các quy định mới về điều chỉnh giá."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-3.1-flash-lite-preview"
 }
