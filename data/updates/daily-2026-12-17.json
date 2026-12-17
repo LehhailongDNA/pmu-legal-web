@@ -1,13 +1,13 @@
 {
   "date": "2026-12-17",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Các văn bản pháp luật và tiêu chuẩn xây dựng mới ban hành trong kỳ được áp dụng ngay theo hiệu lực quy định, ưu tiên áp dụng văn bản mới nhất thay thế hoặc sửa đổi các quy định cũ về đầu tư công, đấu thầu và kỹ thuật thi công.",
+    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng nào được ban hành trong giai đoạn từ 10/12/2026 đến 17/12/2026 do đây là thời điểm trong tương lai.",
     "luu_y_pmu": [
-      "- Rà soát ngay danh mục hồ sơ mời thầu, hồ sơ dự thầu đang triển khai để cập nhật các quy định, biểu mẫu và định mức mới ban hành.",
-      "- Phổ biến kịp thời các QCVN, TCVN mới về thiết kế và thi công đến các tư vấn thiết kế, nhà thầu thi công để áp dụng chính xác vào dự án.",
-      "- Cập nhật tiến độ, chi phí đầu tư xây dựng và các thủ tục pháp lý liên quan đến đất đai, môi trường, PCCC theo đúng mốc hiệu lực của văn bản."
+      "Đảm bảo tuân thủ các văn bản quy phạm pháp luật hiện hành tính đến thời điểm thực tế.",
+      "Theo dõi các thông báo mới từ Cổng thông tin điện tử Chính phủ và Bộ Xây dựng để cập nhật kịp thời.",
+      "Rà soát lại yêu cầu về mốc thời gian tra cứu văn bản để đảm bảo tính chính xác của dữ liệu."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-lite-latest"
+  "note": "gemini:gemini-3-flash-preview"
 }
