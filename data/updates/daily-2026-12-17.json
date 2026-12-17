@@ -1,9 +1,13 @@
 {
   "date": "2026-12-17",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Khoảng thời gian tra cứu từ 2026-12-10 đến 2026-12-17 thuộc thời điểm tương lai, chưa có văn bản quy phạm pháp luật hoặc tiêu chuẩn kỹ thuật nào được ban hành.",
-    "luu_y_pmu": "- Tiếp tục theo dõi và áp dụng các văn bản QPPL, QCVN, TCVN hiện hành có hiệu lực tại thời điểm triển khai dự án.\n- Chủ động rà soát tiến độ cập nhật hệ thống định mức, quy chuẩn kỹ thuật mới của Bộ Xây dựng và các Bộ quản lý chuyên ngành.\n- Định kỳ kiểm tra tính hiệu lực của các văn bản viện dẫn trong HSMT, hợp đồng xây dựng đang thực hiện."
+    "nguyen_tac_ap_dung": "Các văn bản pháp luật và tiêu chuẩn xây dựng mới được rà soát theo nguyên tắc áp dụng hiệu lực pháp lý cao nhất và thời điểm có hiệu lực thi hành thực tế tại PMU.",
+    "luu_y_pmu": [
+      "Rà soát ngay danh mục hồ sơ mời thầu, hồ sơ thiết kế đang triển khai để cập nhật các QCVN, TCVN mới ban hành.",
+      "Cập nhật các quy định mới về quản lý chi phí đầu tư xây dựng và hợp đồng xây dựng vào công tác lập, thẩm định, phê duyệt dự toán.",
+      "Phối hợp chặt chẽ với các nhà thầu để quán triệt và tuân thủ các quy định mới về an toàn, PCCC và bảo vệ môi trường."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-flash-lite-latest"
 }
