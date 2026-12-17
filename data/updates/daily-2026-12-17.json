@@ -1,9 +1,13 @@
 {
   "date": "2026-12-17",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn/quy chuẩn xây dựng mới được ban hành trong khoảng thời gian từ 2026-12-10 đến 2026-12-17; các dự án tiếp tục thực hiện theo các quy định và tiêu chuẩn hiện hành.",
-    "luu_y_pmu": "- Tiếp tục tuân thủ nghiêm ngặt các quy định hiện hành về đầu tư công, xây dựng, đấu thầu và bảo vệ môi trường.\n- Rà soát hồ sơ mời thầu, thiết kế dự toán theo các quy chuẩn, tiêu chuẩn kỹ thuật đã có hiệu lực pháp lý.\n- Theo dõi các cổng thông tin chính thức để kịp thời cập nhật văn bản mới khi được ban hành."
+    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng nào được ban hành trong giai đoạn tương lai từ 10/12/2026 đến 17/12/2026 tính đến thời điểm hiện tại.",
+    "luu_y_pmu": [
+      "Kiểm tra lại mốc thời gian tra cứu vì giai đoạn yêu cầu thuộc về tương lai.",
+      "Tiếp tục áp dụng các văn bản quy phạm pháp luật hiện hành về đầu tư công và xây dựng của năm 2024-2025.",
+      "Theo dõi các dự thảo Luật và Nghị định mới nhất trên cổng thông tin Chính phủ để chuẩn bị kế hoạch thực hiện dự án."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-3-flash-preview"
 }
