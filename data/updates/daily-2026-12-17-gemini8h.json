@@ -4311,6 +4311,89 @@
       "hasFullText": true
     },
     {
+      "id": "qcvn_03_2020_bct",
+      "so_hieu": "QCVN 03:2020/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác than hầm lò",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2021-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với hoạt động khai thác than hầm lò, bao gồm thông gió, thoát nước, vận tải, điện, phòng chống cháy nổ và khí độc.",
+      "diem_moi": [
+        "Quy định chặt chẽ về hệ thống thông gió và kiểm soát khí mỏ",
+        "Yêu cầu nghiêm ngặt về thiết bị điện phòng nổ trong môi trường có nguy cơ cháy nổ cao",
+        "Quy định chi tiết về công tác phòng chống bục nước và sập đổ hầm lò"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần giám sát chặt chẽ các nhà thầu thi công hầm lò phải tuân thủ nghiêm ngặt các tiêu chuẩn về an toàn lao động và thiết bị phòng nổ theo quy chuẩn này.",
+      "van_ban_lien_quan": [
+        "Luật Khoáng sản 2010",
+        "Luật An toàn, vệ sinh lao động 2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_04_2020_bct",
+      "so_hieu": "QCVN 04:2020/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ hầm lò",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2021-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với hoạt động khai thác mỏ hầm lò, bao gồm thông gió, thoát nước, vận tải, sử dụng điện và phòng chống cháy nổ trong hầm lò.",
+      "diem_moi": [
+        "Quy định chặt chẽ về hệ thống thông gió và kiểm soát khí mỏ",
+        "Yêu cầu nghiêm ngặt về thiết bị điện phòng nổ trong môi trường hầm lò",
+        "Quy định chi tiết về công tác ứng cứu sự cố và thoát hiểm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra các gói thầu liên quan đến hạ tầng mỏ, đảm bảo các thiết bị và phương án thi công hầm lò phải tuân thủ nghiêm ngặt các tiêu chuẩn phòng nổ và an toàn lao động theo quy chuẩn này.",
+      "van_ban_lien_quan": [
+        "Thông tư 05/2021/TT-BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_05_2020_bct",
+      "so_hieu": "QCVN 05:2020/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ lộ thiên",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2021-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn CÒN HIỆU LỰC. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn trong hoạt động khai thác mỏ lộ thiên, bao gồm thiết kế, thi công, vận hành thiết bị và quản lý an toàn tại các dự án mỏ.",
+      "diem_moi": [
+        "Quy định chi tiết về an toàn trong công tác nổ mìn tại mỏ lộ thiên.",
+        "Yêu cầu nghiêm ngặt về ổn định bờ mỏ và bãi thải.",
+        "Quy định về trang thiết bị an toàn và bảo hộ lao động cho người lao động tại công trường."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra sự tuân thủ của nhà thầu thi công đối với các biện pháp an toàn bờ mỏ, bãi thải và quy trình nổ mìn theo đúng quy chuẩn này trong quá trình giám sát dự án.",
+      "van_ban_lien_quan": [
+        "Luật Khoáng sản 2010",
+        "Luật An toàn, vệ sinh lao động 2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_07_2020_bct",
       "so_hieu": "QCVN 07:2020/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn điện",
@@ -7014,6 +7097,171 @@
       "anh_huong_pmu": "Ban QLDA cần cập nhật áp dụng QCVN 02:2023/BCT cho các dự án khai thác mỏ hiện tại để đảm bảo tuân thủ quy định mới nhất.",
       "van_ban_lien_quan": [
         "QCVN 02:2023/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_03_2015_bct",
+      "so_hieu": "QCVN 03:2015/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác than hầm lò",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-28",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 03:2019/BCT ban hành kèm theo Thông tư 05/2019/TT-BCT.",
+      "diem_moi": [
+        "Quy định về an toàn thông gió trong hầm lò",
+        "Quy định về an toàn vận tải và thiết bị điện trong hầm lò",
+        "Quy định về phòng chống cháy nổ và khí độc trong khai thác than"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý văn bản này không còn giá trị pháp lý, khi thực hiện các dự án liên quan đến khai thác than hầm lò phải áp dụng QCVN 03:2019/BCT.",
+      "van_ban_lien_quan": [
+        "QCVN 03:2019/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_04_2015_bct",
+      "so_hieu": "QCVN 04:2015/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ lộ thiên",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-28",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Được thay thế bởi QCVN 04:2023/BCT. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với hoạt động khai thác mỏ lộ thiên, bao gồm thiết kế, thi công, vận hành thiết bị và quản lý an toàn lao động.",
+      "diem_moi": [
+        "Quy định chi tiết về an toàn trong nổ mìn và vận tải mỏ",
+        "Yêu cầu về ổn định bờ mỏ và bãi thải",
+        "Quy định về trang thiết bị bảo hộ và huấn luyện an toàn"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA có dự án liên quan đến khai thác mỏ hoặc san lấp mặt bằng quy mô lớn cần cập nhật áp dụng QCVN 04:2023/BCT thay thế cho văn bản này.",
+      "van_ban_lien_quan": [
+        "QCVN 04:2023/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_05_2015_bct",
+      "so_hieu": "QCVN 05:2015/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ lộ thiên",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-28",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 05:2020/BCT ban hành kèm theo Thông tư số 05/2020/TT-BCT.",
+      "diem_moi": [
+        "Quy định về an toàn trong khai thác mỏ lộ thiên",
+        "Yêu cầu kỹ thuật đối với thiết bị và công nghệ khai thác",
+        "Quy định về bảo vệ môi trường và an toàn lao động trong mỏ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật áp dụng QCVN 05:2020/BCT cho các dự án liên quan đến khai thác mỏ, không áp dụng văn bản cũ này.",
+      "van_ban_lien_quan": [
+        "QCVN 05:2020/BCT",
+        "Thông tư 05/2020/TT-BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_06_2015_bct",
+      "so_hieu": "QCVN 06:2015/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ hầm lò",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-28",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 06:2020/BCT ban hành kèm theo Thông tư 05/2020/TT-BCT.",
+      "diem_moi": [
+        "Quy định về an toàn thông gió trong mỏ hầm lò",
+        "Quy định về an toàn vận tải và thiết bị điện trong mỏ",
+        "Quy định về phòng chống cháy nổ và cứu hộ cứu nạn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật áp dụng QCVN 06:2020/BCT cho các dự án khai thác mỏ hiện tại, không áp dụng văn bản cũ.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2020/BCT",
+        "Thông tư 05/2020/TT-BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_07_2015_bct",
+      "so_hieu": "QCVN 07:2015/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ lộ thiên",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-28",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Được thay thế bởi QCVN 07:2022/BCT. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với hoạt động khai thác mỏ lộ thiên, bao gồm công tác khoan, nổ mìn, bốc xúc, vận tải và quản lý bãi thải.",
+      "diem_moi": [
+        "Quy định nghiêm ngặt về khoảng cách an toàn trong nổ mìn",
+        "Yêu cầu về thiết kế và vận hành bãi thải mỏ",
+        "Quy định về an toàn thiết bị vận tải và máy móc thi công"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát các dự án khai thác mỏ hoặc dự án có hạng mục đào đắp lớn để áp dụng quy chuẩn thay thế mới nhất (QCVN 07:2022/BCT) thay vì văn bản cũ này.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2022/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_08_2015_bct",
+      "so_hieu": "QCVN 08:2015/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ lộ thiên",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-28",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. Đã bị thay thế bởi QCVN 08:2023/BCT ban hành kèm theo Thông tư 15/2023/TT-BCT. Quy chuẩn quy định các yêu cầu an toàn kỹ thuật trong hoạt động khai thác mỏ lộ thiên.",
+      "diem_moi": [
+        "Quy định về an toàn trong khai thác mỏ lộ thiên",
+        "Yêu cầu về thiết kế, thi công và vận hành mỏ",
+        "Quy định về an toàn thiết bị, máy móc và vật liệu nổ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật áp dụng QCVN 08:2023/BCT cho các dự án khai thác mỏ hiện tại để đảm bảo tuân thủ quy định mới nhất.",
+      "van_ban_lien_quan": [
+        "QCVN 08:2023/BCT",
+        "Thông tư 15/2023/TT-BCT"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",

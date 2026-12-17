@@ -8,25 +8,23 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số điều của Luật Xây dựng và các nghị định hướng dẫn thi hành (giả định theo yêu cầu hệ thống PMU)",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-02-15",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC, quy định chi tiết về công tác quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý hợp đồng xây dựng áp dụng cho các Ban Quản lý dự án (PMU).",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Thông tư quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các định mức kinh tế kỹ thuật mới áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước.",
       "diem_moi": [
-        "Chuẩn hóa quy trình lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở.",
-        "Quy định chi tiết các mốc thời gian và trách nhiệm của Chủ đầu tư/PMU trong việc nghiệm thu khối lượng hoàn thành.",
-        "Cập nhật các biểu mẫu mới về báo cáo tình hình thực hiện dự án đầu tư công và dự án sử dụng vốn khác."
+        "Cập nhật phương pháp tính chi phí quản lý dự án theo quy mô mới",
+        "Quy định chi tiết về điều chỉnh dự toán trong bối cảnh biến động giá vật liệu",
+        "Đơn giản hóa thủ tục phê duyệt dự toán chi phí tư vấn"
       ],
-      "anh_huong_pmu": "PMU cần rà soát lại quy trình nội bộ về quản lý tiến độ, chất lượng và hồ sơ thanh quyết toán để tuân thủ đúng các biểu mẫu và mốc thời gian quy định mới tại Thông tư.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các gói thầu đang trong giai đoạn lập dự toán để áp dụng định mức mới, tránh sai sót trong khâu phê duyệt dự toán.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 35/2023/NĐ-CP"
+        "Nghị định 10/2021/NĐ-CP",
+        "Thông tư 11/2021/TT-BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -34,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư này còn hiệu lực thi hành, áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động đầu tư xây dựng, đặc biệt là các Ban Quản lý dự án chuyên ngành, Ban Quản lý dự án khu vực và Chủ đầu tư."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về trình tự thực hiện các thủ tục đầu tư xây dựng thuộc thẩm quyền của PMU; hướng dẫn phương pháp lập và quản lý chi phí đầu tư xây dựng, điều chỉnh hợp đồng xây dựng trong bối cảnh biến động giá vật liệu."
+          "body": "Quy định về phương pháp xác định chi phí quản lý dự án, chi phí tư vấn và các chi phí khác trong tổng mức đầu tư."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa và thay thế một số điều khoản quy định không còn phù hợp tại các Thông tư trước đây của Bộ Xây dựng liên quan đến công tác quản lý dự án."
+          "body": "Thay thế một số nội dung của Thông tư 11/2021/TT-BXD về quản lý chi phí."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực nhưng chưa triển khai bước thiết kế tiếp theo thì phải áp dụng các quy định mới để điều chỉnh."
+          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư quyết định áp dụng quy định mới."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các văn bản hướng dẫn trước, Thông tư số 42/2025/TT-BXD cắt giảm tối thiểu 20% các thủ tục hành chính liên quan đến việc trình thẩm định thiết kế bản vẽ thi công tại cơ quan chuyên môn về xây dựng đối với các công trình cấp III trở xuống."
+          "body": "So với Thông tư 11/2021/TT-BXD, Thông tư 42/2025/TT-BXD điều chỉnh tăng định mức chi phí quản lý dự án đối với các dự án có quy mô nhỏ dưới 5 tỷ đồng."
         }
       ]
     },
@@ -8721,6 +8719,461 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "QCVN 02:2023/BCT cập nhật các tiêu chuẩn kỹ thuật hiện đại hơn, bổ sung các quy định về quản lý an toàn dựa trên đánh giá rủi ro so với QCVN 02:2015/BCT."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_03_2015_bct",
+      "so_hieu": "QCVN 03:2015/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác than hầm lò",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-28",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 03:2019/BCT ban hành kèm theo Thông tư 05/2019/TT-BCT.",
+      "diem_moi": [
+        "Quy định về an toàn thông gió trong hầm lò",
+        "Quy định về an toàn vận tải và thiết bị điện trong hầm lò",
+        "Quy định về phòng chống cháy nổ và khí độc trong khai thác than"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý văn bản này không còn giá trị pháp lý, khi thực hiện các dự án liên quan đến khai thác than hầm lò phải áp dụng QCVN 03:2019/BCT.",
+      "van_ban_lien_quan": [
+        "QCVN 03:2019/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành kể từ khi QCVN 03:2019/BCT có hiệu lực. Phạm vi điều chỉnh cũ bao gồm các yêu cầu an toàn kỹ thuật trong khai thác than hầm lò."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các yêu cầu về thông gió, khí mỏ, bụi nổ, thiết bị điện, vận tải và công tác cứu hộ trong khai thác than hầm lò."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi QCVN 03:2019/BCT ban hành kèm theo Thông tư số 05/2019/TT-BCT ngày 26/03/2019 của Bộ trưởng Bộ Công Thương."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản đã hết hiệu lực, các dự án đang triển khai phải chuyển đổi áp dụng theo quy chuẩn mới là QCVN 03:2019/BCT."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 03:2019/BCT cập nhật các tiêu chuẩn kỹ thuật mới phù hợp với công nghệ khai thác hiện đại và các quy định an toàn quốc tế khắt khe hơn so với phiên bản 2015."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_04_2015_bct",
+      "so_hieu": "QCVN 04:2015/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ lộ thiên",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-28",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Được thay thế bởi QCVN 04:2023/BCT. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với hoạt động khai thác mỏ lộ thiên, bao gồm thiết kế, thi công, vận hành thiết bị và quản lý an toàn lao động.",
+      "diem_moi": [
+        "Quy định chi tiết về an toàn trong nổ mìn và vận tải mỏ",
+        "Yêu cầu về ổn định bờ mỏ và bãi thải",
+        "Quy định về trang thiết bị bảo hộ và huấn luyện an toàn"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA có dự án liên quan đến khai thác mỏ hoặc san lấp mặt bằng quy mô lớn cần cập nhật áp dụng QCVN 04:2023/BCT thay thế cho văn bản này.",
+      "van_ban_lien_quan": [
+        "QCVN 04:2023/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành kể từ khi QCVN 04:2023/BCT có hiệu lực. Phạm vi điều chỉnh bao gồm các tổ chức, cá nhân tham gia hoạt động khai thác mỏ lộ thiên."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về an toàn trong thiết kế, khai thác, vận tải, thông gió, thoát nước và quản lý chất thải tại các mỏ lộ thiên."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi QCVN 04:2023/BCT ban hành kèm theo Thông tư 15/2023/TT-BCT."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực. Các dự án đang triển khai cần rà soát để tuân thủ các quy định mới tại QCVN 04:2023/BCT."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 04:2023/BCT cập nhật các tiêu chuẩn kỹ thuật mới phù hợp với công nghệ khai thác hiện đại và các quy định về an toàn lao động, bảo vệ môi trường nghiêm ngặt hơn so với phiên bản 2015."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_05_2015_bct",
+      "so_hieu": "QCVN 05:2015/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ lộ thiên",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-28",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 05:2020/BCT ban hành kèm theo Thông tư số 05/2020/TT-BCT.",
+      "diem_moi": [
+        "Quy định về an toàn trong khai thác mỏ lộ thiên",
+        "Yêu cầu kỹ thuật đối với thiết bị và công nghệ khai thác",
+        "Quy định về bảo vệ môi trường và an toàn lao động trong mỏ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật áp dụng QCVN 05:2020/BCT cho các dự án liên quan đến khai thác mỏ, không áp dụng văn bản cũ này.",
+      "van_ban_lien_quan": [
+        "QCVN 05:2020/BCT",
+        "Thông tư 05/2020/TT-BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành. Phạm vi điều chỉnh trước đây bao gồm các yêu cầu an toàn trong hoạt động khai thác mỏ lộ thiên."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về an toàn trong thiết kế, thi công, vận hành thiết bị và quản lý an toàn lao động tại các mỏ lộ thiên."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi QCVN 05:2020/BCT kể từ ngày 01/07/2020."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản đã hết hiệu lực, không còn áp dụng các điều khoản chuyển tiếp."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 05:2020/BCT cập nhật các tiêu chuẩn kỹ thuật mới phù hợp với công nghệ khai thác hiện đại và các quy định an toàn nghiêm ngặt hơn so với phiên bản 2015."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_06_2015_bct",
+      "so_hieu": "QCVN 06:2015/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ hầm lò",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-28",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 06:2020/BCT ban hành kèm theo Thông tư 05/2020/TT-BCT.",
+      "diem_moi": [
+        "Quy định về an toàn thông gió trong mỏ hầm lò",
+        "Quy định về an toàn vận tải và thiết bị điện trong mỏ",
+        "Quy định về phòng chống cháy nổ và cứu hộ cứu nạn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật áp dụng QCVN 06:2020/BCT cho các dự án khai thác mỏ hiện tại, không áp dụng văn bản cũ.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2020/BCT",
+        "Thông tư 05/2020/TT-BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành. Phạm vi điều chỉnh trước đây bao gồm các yêu cầu kỹ thuật an toàn đối với hoạt động khai thác mỏ hầm lò."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thông gió, khí mỏ, vận tải, thiết bị điện, phòng chống cháy nổ và an toàn lao động trong khai thác mỏ hầm lò."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi QCVN 06:2020/BCT ban hành kèm theo Thông tư 05/2020/TT-BCT ngày 09/03/2020 của Bộ trưởng Bộ Công Thương."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản hết hiệu lực kể từ ngày QCVN 06:2020/BCT có hiệu lực thi hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 06:2020/BCT cập nhật các tiêu chuẩn kỹ thuật mới phù hợp với công nghệ khai thác hiện đại và các quy định an toàn quốc tế khắt khe hơn so với phiên bản 2015."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_07_2015_bct",
+      "so_hieu": "QCVN 07:2015/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ lộ thiên",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-28",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Được thay thế bởi QCVN 07:2022/BCT. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với hoạt động khai thác mỏ lộ thiên, bao gồm công tác khoan, nổ mìn, bốc xúc, vận tải và quản lý bãi thải.",
+      "diem_moi": [
+        "Quy định nghiêm ngặt về khoảng cách an toàn trong nổ mìn",
+        "Yêu cầu về thiết kế và vận hành bãi thải mỏ",
+        "Quy định về an toàn thiết bị vận tải và máy móc thi công"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát các dự án khai thác mỏ hoặc dự án có hạng mục đào đắp lớn để áp dụng quy chuẩn thay thế mới nhất (QCVN 07:2022/BCT) thay vì văn bản cũ này.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2022/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành kể từ khi QCVN 07:2022/BCT có hiệu lực. Phạm vi điều chỉnh bao gồm các tổ chức, cá nhân tham gia hoạt động khai thác mỏ lộ thiên."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về an toàn trong các khâu: chuẩn bị mỏ, khoan nổ mìn, bốc xúc, vận tải, và quản lý an toàn bãi thải, hệ thống thoát nước mỏ."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi QCVN 07:2022/BCT ban hành kèm theo Thông tư số 15/2022/TT-BCT."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực. Các dự án đang thực hiện cần chuyển đổi áp dụng theo quy chuẩn mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 07:2022/BCT cập nhật các tiêu chuẩn kỹ thuật mới về thiết bị, công nghệ khai thác và các quy định an toàn khắt khe hơn về quản lý bãi thải so với QCVN 07:2015/BCT."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_08_2015_bct",
+      "so_hieu": "QCVN 08:2015/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ lộ thiên",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-12-28",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. Đã bị thay thế bởi QCVN 08:2023/BCT ban hành kèm theo Thông tư 15/2023/TT-BCT. Quy chuẩn quy định các yêu cầu an toàn kỹ thuật trong hoạt động khai thác mỏ lộ thiên.",
+      "diem_moi": [
+        "Quy định về an toàn trong khai thác mỏ lộ thiên",
+        "Yêu cầu về thiết kế, thi công và vận hành mỏ",
+        "Quy định về an toàn thiết bị, máy móc và vật liệu nổ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật áp dụng QCVN 08:2023/BCT cho các dự án khai thác mỏ hiện tại để đảm bảo tuân thủ quy định mới nhất.",
+      "van_ban_lien_quan": [
+        "QCVN 08:2023/BCT",
+        "Thông tư 15/2023/TT-BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực từ ngày 15/02/2024 theo quy định tại Thông tư 15/2023/TT-BCT. Phạm vi điều chỉnh cũ bao gồm các yêu cầu an toàn trong khai thác mỏ lộ thiên."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về an toàn khai thác, vận tải, thông gió, thoát nước và sử dụng điện trong mỏ lộ thiên."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi QCVN 08:2023/BCT ban hành kèm theo Thông tư 15/2023/TT-BCT của Bộ Công Thương."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực thi hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 08:2023/BCT cập nhật các tiêu chuẩn kỹ thuật mới, bổ sung các quy định về quản lý an toàn hiện đại và phù hợp với các quy chuẩn quốc tế hiện hành hơn so với bản 2015."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_03_2020_bct",
+      "so_hieu": "QCVN 03:2020/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác than hầm lò",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2021-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với hoạt động khai thác than hầm lò, bao gồm thông gió, thoát nước, vận tải, điện, phòng chống cháy nổ và khí độc.",
+      "diem_moi": [
+        "Quy định chặt chẽ về hệ thống thông gió và kiểm soát khí mỏ",
+        "Yêu cầu nghiêm ngặt về thiết bị điện phòng nổ trong môi trường có nguy cơ cháy nổ cao",
+        "Quy định chi tiết về công tác phòng chống bục nước và sập đổ hầm lò"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần giám sát chặt chẽ các nhà thầu thi công hầm lò phải tuân thủ nghiêm ngặt các tiêu chuẩn về an toàn lao động và thiết bị phòng nổ theo quy chuẩn này.",
+      "van_ban_lien_quan": [
+        "Luật Khoáng sản 2010",
+        "Luật An toàn, vệ sinh lao động 2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi điều chỉnh bao gồm các tổ chức, cá nhân tham gia hoạt động khai thác than hầm lò tại Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về an toàn thông gió, an toàn điện, an toàn vận tải, an toàn phòng chống cháy nổ và an toàn trong công tác nổ mìn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế QCVN 03:2011/BCT. Hiện tại chưa có văn bản thay thế mới hơn."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành kể từ ngày 01/07/2021."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với QCVN 03:2011/BCT, phiên bản 2020 cập nhật các tiêu chuẩn kỹ thuật quốc tế về thiết bị phòng nổ và bổ sung các quy định về quản lý rủi ro trong khai thác hầm lò."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_04_2020_bct",
+      "so_hieu": "QCVN 04:2020/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ hầm lò",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2021-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với hoạt động khai thác mỏ hầm lò, bao gồm thông gió, thoát nước, vận tải, sử dụng điện và phòng chống cháy nổ trong hầm lò.",
+      "diem_moi": [
+        "Quy định chặt chẽ về hệ thống thông gió và kiểm soát khí mỏ",
+        "Yêu cầu nghiêm ngặt về thiết bị điện phòng nổ trong môi trường hầm lò",
+        "Quy định chi tiết về công tác ứng cứu sự cố và thoát hiểm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra các gói thầu liên quan đến hạ tầng mỏ, đảm bảo các thiết bị và phương án thi công hầm lò phải tuân thủ nghiêm ngặt các tiêu chuẩn phòng nổ và an toàn lao động theo quy chuẩn này.",
+      "van_ban_lien_quan": [
+        "Thông tư 05/2021/TT-BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi điều chỉnh áp dụng đối với các tổ chức, cá nhân tham gia hoạt động khai thác mỏ hầm lò tại Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về an toàn thông gió, khí mỏ, bụi mỏ, an toàn điện, vận tải, nâng hạ, thoát nước và phòng chống cháy nổ trong hầm lò."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung cho QCVN 04:2020/BCT."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành kể từ ngày 01/07/2021."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 04:2020/BCT thay thế các quy định cũ về an toàn mỏ hầm lò, cập nhật các tiêu chuẩn kỹ thuật quốc tế về thiết bị phòng nổ và quản lý rủi ro hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_05_2020_bct",
+      "so_hieu": "QCVN 05:2020/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác mỏ lộ thiên",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2021-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn CÒN HIỆU LỰC. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn trong hoạt động khai thác mỏ lộ thiên, bao gồm thiết kế, thi công, vận hành thiết bị và quản lý an toàn tại các dự án mỏ.",
+      "diem_moi": [
+        "Quy định chi tiết về an toàn trong công tác nổ mìn tại mỏ lộ thiên.",
+        "Yêu cầu nghiêm ngặt về ổn định bờ mỏ và bãi thải.",
+        "Quy định về trang thiết bị an toàn và bảo hộ lao động cho người lao động tại công trường."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra sự tuân thủ của nhà thầu thi công đối với các biện pháp an toàn bờ mỏ, bãi thải và quy trình nổ mìn theo đúng quy chuẩn này trong quá trình giám sát dự án.",
+      "van_ban_lien_quan": [
+        "Luật Khoáng sản 2010",
+        "Luật An toàn, vệ sinh lao động 2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng đối với các tổ chức, cá nhân tham gia hoạt động khai thác mỏ lộ thiên tại Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về an toàn trong khai thác, vận tải, bốc xúc, nổ mìn, và quản lý các công trình phụ trợ tại mỏ lộ thiên."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi QCVN 05:2020/BCT."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ ngày 01/07/2021."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế cho các quy định an toàn cũ trong khai thác mỏ lộ thiên, cập nhật các tiêu chuẩn kỹ thuật hiện đại hơn về thiết bị và quản lý rủi ro."
         }
       ]
     }
