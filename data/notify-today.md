@@ -1,11 +1,10 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-17 13:07 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-17 14:00 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **367** (mới so với khung trước: **9**)
-- Tổng văn bản khung cập nhật: **383** | Tạo mới: **9** | Nâng cấp toàn văn: **357** (3359 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **370** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **383** | Tạo mới: **0** | Nâng cấp toàn văn: **369** (3368 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).
-> **Lưu ý PMU:** - Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.
-- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn.
+> **Nguyên tắc áp dụng:** Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực tại thời điểm thực hiện thủ tục và tuân thủ quy định chuyển tiếp của các Luật mới.
+> **Lưu ý PMU:** Rà soát toàn bộ hồ sơ thiết kế cơ sở và thiết kế kỹ thuật đối với các dự án đang chuẩn bị đấu thầu để cập nhật quy định PCCC mới.,Kiểm tra lại phân cấp thẩm quyền phê duyệt dự án và quy hoạch theo Thông tư hướng dẫn mới của Bộ Xây dựng.,Cập nhật danh mục vật liệu xây dựng và định mức chi phí nhân công theo công bố giá mới nhất của địa phương.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

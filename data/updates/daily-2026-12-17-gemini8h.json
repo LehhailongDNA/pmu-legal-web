@@ -1,8 +1,12 @@
 {
   "date": "2026-12-17",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).",
-    "luu_y_pmu": "- Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.\n- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn."
+    "nguyen_tac_ap_dung": "Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực tại thời điểm thực hiện thủ tục và tuân thủ quy định chuyển tiếp của các Luật mới.",
+    "luu_y_pmu": [
+      "Rà soát toàn bộ hồ sơ thiết kế cơ sở và thiết kế kỹ thuật đối với các dự án đang chuẩn bị đấu thầu để cập nhật quy định PCCC mới.",
+      "Kiểm tra lại phân cấp thẩm quyền phê duyệt dự án và quy hoạch theo Thông tư hướng dẫn mới của Bộ Xây dựng.",
+      "Cập nhật danh mục vật liệu xây dựng và định mức chi phí nhân công theo công bố giá mới nhất của địa phương."
+    ]
   },
   "items": [
     {
@@ -2645,6 +2649,84 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "54/2024/NĐ-CP",
+      "ten": "Nghị định quy định về việc kết nối, chia sẻ dữ liệu đất đai giữa cơ sở dữ liệu đất đai quốc gia với cơ sở dữ liệu của các Bộ, ngành, địa phương",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-16",
+      "ngay_hieu_luc": "2024-05-16",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Quy định cơ chế chia sẻ thông tin đất đai, hỗ trợ công tác giải phóng mặt bằng và quản lý quy hoạch thông qua hệ thống dữ liệu số.",
+      "diem_moi": [
+        "Bắt buộc kết nối dữ liệu giữa các cơ quan quản lý đầu tư và quản lý đất đai.",
+        "Rút ngắn thời gian xác minh nguồn gốc đất phục vụ bồi thường."
+      ],
+      "anh_huong_pmu": "Hỗ trợ PMU trong việc tra cứu nhanh tình trạng pháp lý đất đai phục vụ lập dự án và đẩy nhanh tiến độ bồi thường giải phóng mặt bằng.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai 2024"
+      ],
+      "link_tham_khao": "https://thuvienphapluat.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "01/2024/TT-BXD",
+      "ten": "Thông tư quy định về phân cấp và ủy quyền trong quản lý nhà nước về xây dựng thuộc phạm vi quản lý của Bộ Xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-05-14",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Quy định chi tiết việc phân cấp cho Sở Xây dựng và các cơ quan chuyên môn địa phương trong việc thẩm định dự án, thiết kế và kiểm tra công tác nghiệm thu.",
+      "diem_moi": [
+        "Đẩy mạnh phân cấp cho địa phương quản lý các dự án nhóm B, C.",
+        "Quy định rõ quy trình ủy quyền giữa cơ quan trung ương và địa phương."
+      ],
+      "anh_huong_pmu": "Thay đổi đầu mối nộp hồ sơ thẩm định thiết kế triển khai sau thiết kế cơ sở đối với các dự án do Bộ Xây dựng quản lý trước đây.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng 2014",
+        "Luật sửa đổi bổ sung một số điều của Luật Xây dựng 2020"
+      ],
+      "link_tham_khao": "https://moc.gov.vn/vn/pages/VanBan.aspx",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "50/2024/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
+      "loai": "Nghị định",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2024-05-10",
+      "ngay_hieu_luc": "2024-05-10",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "pccc",
+      "tom_tat": "Sửa đổi quy định về thẩm duyệt thiết kế, nghiệm thu về phòng cháy và chữa cháy. Phân cấp mạnh mẽ thẩm quyền cho Công an cấp huyện và thay đổi danh mục dự án thuộc diện phải thẩm duyệt.",
+      "diem_moi": [
+        "Cắt giảm nhiều thủ tục hành chính trong thẩm duyệt thiết kế PCCC.",
+        "Bổ sung quy định về cải tạo, thay đổi tính chất sử dụng công trình.",
+        "Quy định rõ các trường hợp miễn thủ tục thẩm duyệt thiết kế."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại danh mục dự án đang triển khai để xác định lại cơ quan thẩm duyệt (Cấp Cục, Cấp Tỉnh hay Cấp Huyện) nhằm nộp hồ sơ đúng địa chỉ.",
+      "van_ban_lien_quan": [
+        "136/2020/NĐ-CP",
+        "Luật Phòng cháy và chữa cháy"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210145",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "34_2024_nd-cp",
