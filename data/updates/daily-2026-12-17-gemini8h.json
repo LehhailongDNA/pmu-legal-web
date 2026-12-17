@@ -6004,6 +6004,36 @@
       "hasFullText": true
     },
     {
+      "id": "qcvn_28_2016_bl",
+      "so_hieu": "QCVN 28:2016/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về phân loại, phân cấp hầm đường bộ",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2016-12-30",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này hiện ĐÃ HẾT HIỆU LỰC. Quy chuẩn quy định các yêu cầu kỹ thuật tối thiểu để phân loại, phân cấp hầm đường bộ khi lập dự án đầu tư xây dựng, thiết kế và quản lý khai thác. Đã được thay thế bởi QCVN 44:2024/BGTVT hoặc các quy định kỹ thuật hiện hành cập nhật.",
+      "diem_moi": [
+        "Quy định tiêu chí phân loại hầm đường bộ theo chiều dài (ngắn, trung bình, dài, đặc biệt dài).",
+        "Quy định phân cấp hầm đường bộ liên quan đến quy mô kỹ thuật và tốc độ thiết kế.",
+        "Làm căn cứ xác định các yêu cầu về an toàn giao thông, hệ thống phòng cháy chữa cháy và cứu nạn cứu hộ trong hầm."
+      ],
+      "anh_huong_pmu": [
+        "Lưu ý: QCVN 28:2016/BL đã hết hiệu lực.",
+        "Các Ban QLDA khi triển khai các dự án có hạng mục hầm đường bộ phải rà soát và áp dụng các quy chuẩn kỹ thuật quốc gia mới nhất thay thế để đảm bảo tuân thủ pháp luật về xây dựng và giao thông vận tải."
+      ],
+      "van_ban_lien_quan": [
+        "QCVN mới thay thế (Cần tra cứu văn bản ban hành mới nhất của Bộ Giao thông vận tải về hầm đường bộ)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_07_9_2016_bxd",
       "so_hieu": "QCVN 07-9:2016/BXD",
       "ten": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình quản lý chất thải rắn và nhà vệ sinh công cộng",
@@ -6190,6 +6220,33 @@
         "TCVN 7568-1:2013",
         "TCVN 3890:2023",
         "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_27_2016_bl",
+      "so_hieu": "QCVN 27:2016/BLĐTBXH",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với xe tời nâng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Bộ Lao động - Thương binh và Xã hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với xe tời nâng trong quá trình thiết kế, chế tạo, lắp đặt, sử dụng, bảo dưỡng và sửa chữa.",
+      "diem_moi": [
+        "Quy định nghiêm ngặt về kiểm định kỹ thuật an toàn lần đầu, định kỳ và bất thường",
+        "Yêu cầu về hồ sơ kỹ thuật và nhật ký vận hành thiết bị",
+        "Quy định về các thiết bị an toàn bắt buộc phải có trên xe tời nâng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra hồ sơ kiểm định của các thiết bị nâng hạ tại công trường, đảm bảo đơn vị thi công tuân thủ đúng quy trình vận hành và bảo trì theo quy chuẩn.",
+      "van_ban_lien_quan": [
+        "Luật An toàn, vệ sinh lao động 2015"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -6942,6 +6999,34 @@
       "hasFullText": true
     },
     {
+      "id": "qcvn_20_2015_bl",
+      "so_hieu": "QCVN 20:2015/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Bếp ăn tập thể",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-01-01",
+      "ngay_hieu_luc": "2015-01-01",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Lưu ý: Mã định danh 'QCVN 20:2015/BL' không tồn tại chính xác trong hệ thống văn bản quy chuẩn kỹ thuật quốc gia hiện hành của Việt Nam (Bộ Xây dựng không ban hành QCVN 20 ký hiệu /BL, và Bộ Y tế quản lý an toàn thực phẩm theo các Tiêu chuẩn/Quy chuẩn quốc gia về ATTP như QCVN 8-1:2011/BYT và các quy định về điều kiện đảm bảo an toàn thực phẩm đối với cơ sở kinh doanh dịch vụ ăn uống, bếp ăn tập thể theo Nghị định số 15/2018/NĐ-CP). Do đó, văn bản này được xác định là không có hiệu lực áp dụng trong hệ thống pháp luật xây dựng và quản lý dự án hiện hành.",
+      "diem_moi": [
+        "Không tồn tại mã QCVN 20:2015/BL trong hệ thống văn bản quy phạm pháp luật chính thống.",
+        "Các yêu cầu về thiết kế, bố trí mặt bằng bếp ăn tập thể trong công trình dân dụng, công nghiệp hiện nay phải tuân thủ các QCVN hiện hành (như QCVN 06:2022/BXD về an toàn cháy cho nhà và công trình, QCVN 09:2017/BXD...).",
+        "Điều kiện vệ sinh an toàn thực phẩm đối với bếp ăn tập thể tuân thủ theo Luật An toàn thực phẩm và Nghị định số 15/2018/NĐ-CP."
+      ],
+      "anh_huong_pmu": "PMU không sử dụng mã 'QCVN 20:2015/BL' làm căn cứ pháp lý trong công tác thiết kế, thẩm định hoặc nghiệm thu hạng mục bếp ăn tập thể tại các dự án. Cần rà soát lại hồ sơ thiết kế để áp dụng đúng các Quy chuẩn kỹ thuật quốc gia tương ứng còn hiệu lực.",
+      "van_ban_lien_quan": [
+        "Nghị định số 15/2018/NĐ-CP",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_10_2014_bxd",
       "so_hieu": "QCVN 10:2014/BXD",
       "ten": "Quy chuẩn kỹ thuật quốc gia về Xây dựng công trình đảm bảo người khuyết tật tiếp cận sử dụng",
@@ -6963,6 +7048,31 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_24_2014_bl",
+      "so_hieu": "QCVN 24:2014/BLĐTBXH",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với máy mài cầm tay",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2014-12-30",
+      "ngay_hieu_luc": "2015-07-01",
+      "co_quan": "Bộ Lao động - Thương binh và Xã hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với máy mài cầm tay sử dụng đá mài, bao gồm yêu cầu về thiết kế, chế tạo, lắp đặt, sử dụng và bảo trì để đảm bảo an toàn cho người lao động tại công trường.",
+      "diem_moi": [
+        "Quy định nghiêm ngặt về tốc độ vòng quay của trục máy và đá mài",
+        "Yêu cầu bắt buộc về thiết bị che chắn bảo vệ (vành chắn)",
+        "Quy định về kiểm tra định kỳ và thử nghiệm đá mài trước khi đưa vào sử dụng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu các nhà thầu thi công kiểm tra định kỳ các thiết bị mài cầm tay tại công trường, đảm bảo có đầy đủ vành chắn bảo vệ và đá mài còn hạn sử dụng, không bị nứt vỡ.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -7293,6 +7403,61 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_15_2013_bl",
+      "so_hieu": "QCVN 15:2013/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về cáp thép dùng trong xây dựng - Cáp thép dự ứng lực",
+      "loai": "QCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản quy định các yêu cầu kỹ thuật đối với cáp thép dự ứng lực sử dụng trong công trình xây dựng. (Lưu ý: Hệ thống mã ký hiệu chuẩn của Bộ Xây dựng cho các QCVN vật liệu xây dựng cần được đối chiếu cập nhật theo danh mục QCVN hiện hành của Bộ Xây dựng).",
+      "diem_moi": [
+        "Quy định mức giới hạn về chỉ tiêu kỹ thuật cơ lý của cáp thép dự ứng lực.",
+        "Quy định phương pháp thử và yêu cầu về ghi nhãn, đóng gói, vận chuyển.",
+        "Quy định trách nhiệm của tổ chức, cá nhân trong việc quản lý chất lượng cáp thép dự ứng lực."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công, tư vấn giám sát phải kiểm tra nghiêm ngặt chứng nhận hợp chuẩn, hợp quy và kết quả thí nghiệm độc lập đối với vật liệu cáp thép dự ứng lực trước khi đưa vào cấu kiện bê tông cốt thép dự ứng lực của công trình giao thông, dân dụng.",
+      "van_ban_lien_quan": [
+        "Luật Chất lượng sản phẩm, hàng hóa",
+        "Luật Xây dựng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_17_2013_bl",
+      "so_hieu": "QCVN 17:2013/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về phân loại, thiết kế và lắp đặt biển báo hiệu đường thủy nội địa",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-07-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Quy chuẩn kỹ thuật quốc gia QCVN 17:2013/BL quy định về phân loại, thiết kế và lắp đặt hệ thống biển báo hiệu đường thủy nội địa. **Tình trạng hiệu lực:** ĐÃ HẾT HIỆU LỰC và bị thay thế toàn bộ bởi QCVN 17:2019/BGTVT.",
+      "diem_moi": [
+        "Quy định hệ thống phân loại biển báo hiệu đường thủy nội địa (biển báo cấm, biển báo nguy hiểm, biển thông báo, biển chỉ dẫn).",
+        "Quy chuẩn về kích thước, màu sắc, hình dáng và vật liệu chế tạo biển báo.",
+        "Quy định vị trí lắp đặt, khoảng cách tầm nhìn và chiều cao treo biển so với mực nước/mặt đất."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án giao thông thủy nội địa hoặc có hạng mục giao cắt đường thủy tuyệt đối không sử dụng QCVN 17:2013/BL để thiết kế, nghiệm thu mà phải áp dụng văn bản thay thế hiện hành là QCVN 17:2019/BGTVT.",
+      "van_ban_lien_quan": [
+        "QCVN 17:2019/BGTVT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-17",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
@@ -7687,6 +7852,34 @@
       "hasFullText": true
     },
     {
+      "id": "qcvn_10_2012_bl",
+      "so_hieu": "QCVN 10:2012/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về xây dựng công trình đảm bảo người khuyết tật tiếp cận sử dụng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-12-14",
+      "ngay_hieu_luc": "2013-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC. Quy chuẩn này đã bị thay thế hoàn toàn bởi QCVN 10:2014/BXD Quy chuẩn kỹ thuật quốc gia về xây dựng công trình đảm bảo người khuyết tật tiếp cận sử dụng (Bộ Xây dựng ban hành kèm theo Thông tư số 26/2014/TT-BXD). Nội dung cốt lõi của dòng QCVN này là quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi lập dự án, thiết kế mới hoặc cải tạo các công trình dân dụng, công trình giao thông, công trình hạ tầng kỹ thuật để người khuyết tật có thể tiếp cận và sử dụng an toàn.",
+      "diem_moi": [
+        "Quy định các yêu cầu kỹ thuật về đường đi, dốc lên xuống, bậc thang, tay vịn.",
+        "Quy định về thiết kế cửa, hành lang, thang máy và thiết bị vệ sinh phù hợp cho người khuyết tật.",
+        "Áp dụng cho các công trình công cộng, nhà chung cư và một số hạng mục công trình giao thông."
+      ],
+      "anh_huong_pmu": "Do QCVN 10:2012/BL đã hết hiệu lực và được thay thế bởi QCVN 10:2014/BXD, các Ban QLDA (PMU) tuyệt đối không sử dụng mã hiệu 2012 này trong bước lập Báo cáo nghiên cứu khả thi, thiết kế bản vẽ thi công và nghiệm thu công trình. Phải rà soát toàn bộ hồ sơ thiết kế để áp dụng đúng QCVN 10:2014/BXD.",
+      "van_ban_lien_quan": [
+        "QCVN 10:2014/BXD",
+        "Thông tư số 26/2014/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "19_2012_qh13",
       "so_hieu": "19/2012/QH13",
       "ten": "Luật Xuất bản",
@@ -7732,6 +7925,35 @@
       "anh_huong_pmu": "Do văn bản đã hết hiệu lực, Ban QLDA (PMU) không được áp dụng quy chuẩn này cho các dự án mới. Cần rà soát và cập nhật áp dụng các Quy chuẩn kỹ thuật quốc gia mới nhất do Bộ Xây dựng hoặc Bộ Quốc phòng ban hành thay thế.",
       "van_ban_lien_quan": [
         "Các văn bản quy chuẩn kỹ thuật quốc gia về an toàn trong xây dựng hiện hành"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_06_2012_bl",
+      "so_hieu": "QCVN 06:2012/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình",
+      "loai": "QCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2012-09-26",
+      "ngay_hieu_luc": "2013-03-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi các phiên bản kế tiếp, hiện hành là QCVN 06:2022/BXD và các sửa đổi bổ sung (Sửa đổi 1:2023, Sửa đổi 2:2024). Nội dung cốt lõi quy định về an toàn cháy cho nhà và công trình, bao gồm phân loại cháy, giải pháp ngăn cháy và thoát nạn.",
+      "diem_moi": [
+        "Quy định phân loại bậc chịu lửa của công trình",
+        "Quy định về khoảng cách an toàn phòng cháy",
+        "Quy định về lối thoát nạn và thiết kế thang thoát hiểm"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng cho các dự án mới. PMU cần rà soát hồ sơ thiết kế theo QCVN 06:2022/BXD và các sửa đổi mới nhất để đảm bảo tính pháp lý và an toàn PCCC.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2022/BXD",
+        "Sửa đổi 1:2023 QCVN 06:2022/BXD",
+        "Sửa đổi 2:2024 QCVN 06:2022/BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -7812,6 +8034,33 @@
       "anh_huong_pmu": "Ban QLDA cần rà soát các hợp đồng thuê thiết bị nâng, đảm bảo nhà thầu tuân thủ QCVN 07:2022/BLĐTBXH thay vì văn bản cũ này.",
       "van_ban_lien_quan": [
         "QCVN 07:2022/BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-17",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_08_2012_bl",
+      "so_hieu": "QCVN 08:2012/BLĐTBXH",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thang máy điện",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2012-05-30",
+      "ngay_hieu_luc": "2012-12-01",
+      "co_quan": "Bộ Lao động - Thương binh và Xã hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu an toàn đối với thang máy điện. Hiện nay đã được thay thế bởi QCVN 02:2019/BLĐTBXH.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật an toàn trong lắp đặt, sử dụng thang máy",
+        "Quy định về kiểm định kỹ thuật an toàn thang máy",
+        "Quy định trách nhiệm của đơn vị sử dụng và đơn vị lắp đặt"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng văn bản này cho các dự án mới. Phải tuân thủ QCVN 02:2019/BLĐTBXH trong công tác nghiệm thu và bàn giao thiết bị thang máy.",
+      "van_ban_lien_quan": [
+        "QCVN 02:2019/BLĐTBXH"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",

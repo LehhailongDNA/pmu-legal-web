@@ -3220,6 +3220,42 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_27_2016_bl",
+              "docCode": "QCVN 27:2016/BLĐTBXH",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với xe tời nâng",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_20_2015_bl",
+              "docCode": "QCVN 20:2015/BL",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Bếp ăn tập thể",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_24_2014_bl",
+              "docCode": "QCVN 24:2014/BLĐTBXH",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với máy mài cầm tay",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_08_2012_bl",
+              "docCode": "QCVN 08:2012/BLĐTBXH",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thang máy điện",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4762,6 +4798,15 @@
               "id": "qcvn_16_2019_bxd",
               "docCode": "QCVN 16:2019/BXD",
               "title": "Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_15_2013_bl",
+              "docCode": "QCVN 15:2013/BL",
+              "title": "Quy chuẩn kỹ thuật quốc gia về cáp thép dùng trong xây dựng - Cáp thép dự ứng lực",
               "categoryId": "tcvn-vat-lieu",
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
@@ -6418,6 +6463,33 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_28_2016_bl",
+              "docCode": "QCVN 28:2016/BL",
+              "title": "Quy chuẩn kỹ thuật quốc gia về phân loại, phân cấp hầm đường bộ",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_17_2013_bl",
+              "docCode": "QCVN 17:2013/BL",
+              "title": "Quy chuẩn kỹ thuật quốc gia về phân loại, thiết kế và lắp đặt biển báo hiệu đường thủy nội địa",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_10_2012_bl",
+              "docCode": "QCVN 10:2012/BL",
+              "title": "Quy chuẩn kỹ thuật quốc gia về xây dựng công trình đảm bảo người khuyết tật tiếp cận sử dụng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6745,6 +6817,15 @@
               "id": "tcvn_6305_1_2007",
               "docCode": "TCVN 6305-1:2007",
               "title": "Phòng cháy, chữa cháy - Hệ thống sprinkler tự động - Phần 1: Yêu cầu kỹ thuật và phương pháp thử",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_06_2012_bl",
+              "docCode": "QCVN 06:2012/BL",
+              "title": "Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,

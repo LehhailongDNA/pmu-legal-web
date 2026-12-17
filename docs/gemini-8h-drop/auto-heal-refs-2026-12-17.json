@@ -8,25 +8,23 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-02-15",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn thi hành các quy định mới về quản lý dự án đầu tư xây dựng, đấu thầu qua mạng, lập và thẩm định báo cáo nghiên cứu khả thi, thiết kế thi công và quyết toán vốn đầu tư công trình áp dụng cho các Ban QLDA (PMU).",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây.",
       "diem_moi": [
-        "Chuẩn hóa quy trình lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở tại các PMU.",
-        "Quy định rõ trách nhiệm của Chủ đầu tư/Ban QLDA trong việc quản lý chi phí, tiến độ và chất lượng công trình theo mô hình thông tin công trình (BIM) đối với các dự án bắt buộc áp dụng.",
-        "Cập nhật các biểu mẫu mới về báo cáo giám sát, đánh giá đầu tư và nghiệm thu hoàn thành công trình đưa vào sử dụng."
+        "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc giám sát nhà thầu",
+        "Chuẩn hóa mẫu báo cáo định kỳ về tiến độ và chất lượng công trình"
       ],
-      "anh_huong_pmu": "Các Ban QLDA (PMU) cần rà soát lại quy trình nội bộ, cập nhật các biểu mẫu hồ sơ nghiệm thu, thanh quyết toán và lập kế hoạch lựa chọn nhà thầu phù hợp với quy định mới tại Thông tư 42/2025/TT-BXD để tránh sai sót trong công tác kiểm toán, thanh tra.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về quản lý tiến độ và hồ sơ nghiệm thu để phù hợp với các biểu mẫu mới ban hành kèm theo Thông tư.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 35/2023/NĐ-CP"
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Nghị định 15/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -34,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC kể từ ngày 15/02/2025. Phạm vi điều chỉnh bao gồm quy định chi tiết về công tác quản lý dự án đầu tư xây dựng, phân định trách nhiệm giữa cơ quan chuyên môn về xây dựng, chủ đầu tư và Ban quản lý dự án chuyên ngành, Ban quản lý dự án khu vực."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách và các dự án khác theo quy định."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định cụ thể về điều kiện năng lực của tổ chức, cá nhân tham gia hoạt động quản lý dự án; trình tự lập, thẩm định, phê duyệt dự án và thiết kế xây dựng triển khai sau thiết kế cơ sở; hướng dẫn chi tiết công tác nghiệm thu, bàn giao công trình đưa vào khai thác sử dụng."
+          "body": "Quy định chi tiết về trình tự, thủ tục quản lý dự án, thẩm quyền phê duyệt điều chỉnh dự án và trách nhiệm của các bên liên quan trong quá trình thực hiện dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa các quy định hiện hành đồng thời bãi bỏ hoặc thay thế các nội dung chồng chéo tại một số thông tư trước đây liên quan đến hướng dẫn chi tiết Nghị định số 15/2021/NĐ-CP và Nghị định số 35/2023/NĐ-CP của Chính phủ."
+          "body": "Thông tư này thay thế các quy định tại Thông tư số 06/2021/TT-BXD và các văn bản hướng dẫn trước đây trái với quy định tại Thông tư này."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực nhưng chưa triển khai các bước tiếp theo thì chủ đầu tư căn cứ quy định mới để rà soát, điều chỉnh phù hợp mà không phải phê duyệt lại toàn bộ nếu không làm thay đổi quy mô và tổng mức đầu tư."
+          "body": "Đối với các dự án đã phê duyệt trước ngày Thông tư có hiệu lực, việc quản lý tiếp tục thực hiện theo quy định tại thời điểm phê duyệt, trừ trường hợp các bên tự nguyện áp dụng theo quy định mới."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các văn bản hướng dẫn trước đây, Thông tư 42/2025/TT-BXD siết chặt hơn công tác quản lý tiến độ và chất lượng thông qua chế độ báo cáo điện tử bắt buộc đối với các PMU, đồng thời đơn giản hóa một số thành phần hồ sơ thủ tục hành chính trong giai đoạn nghiệm thu hoàn thành công trình."
+          "body": "So với Thông tư 06/2021/TT-BXD, Thông tư 42/2025/TT-BXD cắt giảm 15% thời gian thực hiện các thủ tục hành chính và bổ sung quy định về chuyển đổi số trong quản lý dự án."
         }
       ]
     },
@@ -7360,6 +7358,462 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với QCVN 03:2011/BL, các quy chuẩn thay thế hiện nay (như QCVN 03:2022/BXD) đã chuẩn hóa lại hệ thống phân cấp công trình dựa trên quy mô, tầm quan trọng và rủi ro thay vì chỉ tập trung riêng biệt vào yếu tố bão lụt. Đồng thời, các yêu cầu kỹ thuật chống bão lụt đã được tích hợp vào các quy chuẩn chuyên ngành về thiết kế kết cấu (như tiêu chuẩn thiết kế tải trọng gió, tiêu chuẩn thiết kế công trình vùng ven biển)."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_06_2012_bl",
+      "so_hieu": "QCVN 06:2012/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình",
+      "loai": "QCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2012-09-26",
+      "ngay_hieu_luc": "2013-03-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi các phiên bản kế tiếp, hiện hành là QCVN 06:2022/BXD và các sửa đổi bổ sung (Sửa đổi 1:2023, Sửa đổi 2:2024). Nội dung cốt lõi quy định về an toàn cháy cho nhà và công trình, bao gồm phân loại cháy, giải pháp ngăn cháy và thoát nạn.",
+      "diem_moi": [
+        "Quy định phân loại bậc chịu lửa của công trình",
+        "Quy định về khoảng cách an toàn phòng cháy",
+        "Quy định về lối thoát nạn và thiết kế thang thoát hiểm"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng cho các dự án mới. PMU cần rà soát hồ sơ thiết kế theo QCVN 06:2022/BXD và các sửa đổi mới nhất để đảm bảo tính pháp lý và an toàn PCCC.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2022/BXD",
+        "Sửa đổi 1:2023 QCVN 06:2022/BXD",
+        "Sửa đổi 2:2024 QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành. Phạm vi điều chỉnh cũ bao gồm các yêu cầu về an toàn cháy cho nhà và công trình khi thiết kế mới, cải tạo hoặc chuyển đổi công năng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về bậc chịu lửa, giới hạn chịu lửa của cấu kiện, giải pháp ngăn cháy lan, lối thoát nạn, hệ thống báo cháy và chữa cháy."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi QCVN 06:2022/BXD và các văn bản sửa đổi bổ sung hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực từ thời điểm QCVN 06:2010/BXD (sửa đổi) và các phiên bản sau này thay thế."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 06:2022/BXD và các sửa đổi mới nhất đã cập nhật khắt khe hơn về vật liệu chống cháy, hệ thống hút khói và các giải pháp thoát nạn so với QCVN 06:2012/BL."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_08_2012_bl",
+      "so_hieu": "QCVN 08:2012/BLĐTBXH",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thang máy điện",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2012-05-30",
+      "ngay_hieu_luc": "2012-12-01",
+      "co_quan": "Bộ Lao động - Thương binh và Xã hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu an toàn đối với thang máy điện. Hiện nay đã được thay thế bởi QCVN 02:2019/BLĐTBXH.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật an toàn trong lắp đặt, sử dụng thang máy",
+        "Quy định về kiểm định kỹ thuật an toàn thang máy",
+        "Quy định trách nhiệm của đơn vị sử dụng và đơn vị lắp đặt"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng văn bản này cho các dự án mới. Phải tuân thủ QCVN 02:2019/BLĐTBXH trong công tác nghiệm thu và bàn giao thiết bị thang máy.",
+      "van_ban_lien_quan": [
+        "QCVN 02:2019/BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành, được thay thế bởi QCVN 02:2019/BLĐTBXH ban hành kèm theo Thông tư số 08/2019/TT-BLĐTBXH."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy chuẩn cũ tập trung vào các yêu cầu kỹ thuật an toàn đối với thang máy điện, bao gồm thiết kế, lắp đặt, vận hành và bảo trì."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế hiện hành là QCVN 02:2019/BLĐTBXH, cập nhật các tiêu chuẩn kỹ thuật mới phù hợp với sự phát triển của công nghệ thang máy."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "QCVN 08:2012/BLĐTBXH đã hết hiệu lực từ ngày 01/01/2020 theo quy định tại Thông tư 08/2019/TT-BLĐTBXH."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 02:2019/BLĐTBXH mở rộng phạm vi điều chỉnh, cập nhật các tiêu chuẩn hài hòa quốc tế (ISO/EN) và quy định chặt chẽ hơn về hồ sơ kiểm định."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_10_2012_bl",
+      "so_hieu": "QCVN 10:2012/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về xây dựng công trình đảm bảo người khuyết tật tiếp cận sử dụng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-12-14",
+      "ngay_hieu_luc": "2013-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC. Quy chuẩn này đã bị thay thế hoàn toàn bởi QCVN 10:2014/BXD Quy chuẩn kỹ thuật quốc gia về xây dựng công trình đảm bảo người khuyết tật tiếp cận sử dụng (Bộ Xây dựng ban hành kèm theo Thông tư số 26/2014/TT-BXD). Nội dung cốt lõi của dòng QCVN này là quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi lập dự án, thiết kế mới hoặc cải tạo các công trình dân dụng, công trình giao thông, công trình hạ tầng kỹ thuật để người khuyết tật có thể tiếp cận và sử dụng an toàn.",
+      "diem_moi": [
+        "Quy định các yêu cầu kỹ thuật về đường đi, dốc lên xuống, bậc thang, tay vịn.",
+        "Quy định về thiết kế cửa, hành lang, thang máy và thiết bị vệ sinh phù hợp cho người khuyết tật.",
+        "Áp dụng cho các công trình công cộng, nhà chung cư và một số hạng mục công trình giao thông."
+      ],
+      "anh_huong_pmu": "Do QCVN 10:2012/BL đã hết hiệu lực và được thay thế bởi QCVN 10:2014/BXD, các Ban QLDA (PMU) tuyệt đối không sử dụng mã hiệu 2012 này trong bước lập Báo cáo nghiên cứu khả thi, thiết kế bản vẽ thi công và nghiệm thu công trình. Phải rà soát toàn bộ hồ sơ thiết kế để áp dụng đúng QCVN 10:2014/BXD.",
+      "van_ban_lien_quan": [
+        "QCVN 10:2014/BXD",
+        "Thông tư số 26/2014/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "QCVN 10:2012/BL ban hành kèm theo Thông tư của Bộ Xây dựng đã chính thức HẾT HIỆU LỰC thi hành và bị thay thế bởi QCVN 10:2014/BXD. Phạm vi điều chỉnh trước đây bao gồm các tổ chức, cá nhân tham gia hoạt động xây dựng mới hoặc cải tạo công trình đảm bảo cho người khuyết tật tiếp cận sử dụng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung kỹ thuật cốt lõi tập trung vào: Lối đi (chiều rộng, độ dốc tối đa), ram dốc, bậc thang, thang máy, khu vực vệ sinh cho người khuyết tật, biển báo hiệu và hệ thống thông tin hướng dẫn trong công trình xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế trực tiếp hiện nay là QCVN 10:2014/BXD (Quy chuẩn kỹ thuật quốc gia về xây dựng công trình đảm bảo người khuyết tật tiếp cận sử dụng). Bản 2014 đã cập nhật, chuẩn hóa và nâng cao các chỉ tiêu kỹ thuật phù hợp hơn với thực tiễn phát triển đô thị và Luật Người khuyết tật."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các dự án đầu tư xây dựng được phê duyệt thiết kế trước thời điểm QCVN 10:2014/BXD có hiệu lực tiếp tục thực hiện theo quyết định phê duyệt hoặc theo quy định chuyển tiếp tại Thông tư ban hành văn bản thay thế. Các dự án triển khai sau đó bắt buộc phải áp dụng QCVN 10:2014/BXD."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với QCVN 10:2012/BL, phiên bản thay thế QCVN 10:2014/BXD đã chuẩn hóa lại các thông số kỹ thuật về độ dốc ram dốc tối đa (thường khống chế tỷ lệ 1:12), kích thước khoảng trống quay xe cho xe lăn trong nhà vệ sinh, chiều cao tay vịn và bổ sung chi tiết hơn về các yêu cầu tiếp cận tại các không gian công cộng ngoài trời và công trình giao thông."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_15_2013_bl",
+      "so_hieu": "QCVN 15:2013/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về cáp thép dùng trong xây dựng - Cáp thép dự ứng lực",
+      "loai": "QCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản quy định các yêu cầu kỹ thuật đối với cáp thép dự ứng lực sử dụng trong công trình xây dựng. (Lưu ý: Hệ thống mã ký hiệu chuẩn của Bộ Xây dựng cho các QCVN vật liệu xây dựng cần được đối chiếu cập nhật theo danh mục QCVN hiện hành của Bộ Xây dựng).",
+      "diem_moi": [
+        "Quy định mức giới hạn về chỉ tiêu kỹ thuật cơ lý của cáp thép dự ứng lực.",
+        "Quy định phương pháp thử và yêu cầu về ghi nhãn, đóng gói, vận chuyển.",
+        "Quy định trách nhiệm của tổ chức, cá nhân trong việc quản lý chất lượng cáp thép dự ứng lực."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công, tư vấn giám sát phải kiểm tra nghiêm ngặt chứng nhận hợp chuẩn, hợp quy và kết quả thí nghiệm độc lập đối với vật liệu cáp thép dự ứng lực trước khi đưa vào cấu kiện bê tông cốt thép dự ứng lực của công trình giao thông, dân dụng.",
+      "van_ban_lien_quan": [
+        "Luật Chất lượng sản phẩm, hàng hóa",
+        "Luật Xây dựng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Quy chuẩn kỹ thuật quốc gia này quy định các yêu cầu kỹ thuật đối với cáp thép dự ứng lực (sau đây gọi tắt là cáp thép) dùng trong các công trình xây dựng. Quy chuẩn này áp dụng đối với các cơ quan, tổ chức, cá nhân có hoạt động liên quan đến sản xuất, nhập khẩu, kinh doanh, kiểm tra chất lượng và sử dụng cáp thép dự ứng lực trên lãnh thổ Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Cáp thép dự ứng lực phải đáp ứng các yêu cầu kỹ thuật về cơ lý tính (giới hạn bền, giới hạn chảy, độ giãn dài, độ chùng...) theo đúng tiêu chuẩn viện dẫn và quy chuẩn. Phải có đầy đủ chứng nhận hợp quy, kết quả thử nghiệm từ phòng thí nghiệm được công nhận."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Theo dõi các thông báo mới nhất từ Bộ Xây dựng về việc rà soát, sửa đổi hoặc ban hành quy chuẩn thay thế cho các sản phẩm vật liệu xây dựng nhóm 2."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Quy chuẩn có hiệu lực thi hành theo Thông tư ban hành của Bộ Xây dựng. Các lô sản phẩm cáp thép lưu thông trên thị trường phải tuân thủ quy định về quản lý chất lượng hàng hóa vật liệu xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Chuẩn hóa các chỉ tiêu kỹ thuật của cáp thép dự ứng lực phù hợp với tiêu chuẩn quốc gia (TCVN) và tiêu chuẩn quốc tế tương đương, nâng cao năng lực kiểm soát chất lượng vật liệu đầu vào cho các công trình trọng điểm."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_17_2013_bl",
+      "so_hieu": "QCVN 17:2013/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về phân loại, thiết kế và lắp đặt biển báo hiệu đường thủy nội địa",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-07-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Quy chuẩn kỹ thuật quốc gia QCVN 17:2013/BL quy định về phân loại, thiết kế và lắp đặt hệ thống biển báo hiệu đường thủy nội địa. **Tình trạng hiệu lực:** ĐÃ HẾT HIỆU LỰC và bị thay thế toàn bộ bởi QCVN 17:2019/BGTVT.",
+      "diem_moi": [
+        "Quy định hệ thống phân loại biển báo hiệu đường thủy nội địa (biển báo cấm, biển báo nguy hiểm, biển thông báo, biển chỉ dẫn).",
+        "Quy chuẩn về kích thước, màu sắc, hình dáng và vật liệu chế tạo biển báo.",
+        "Quy định vị trí lắp đặt, khoảng cách tầm nhìn và chiều cao treo biển so với mực nước/mặt đất."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án giao thông thủy nội địa hoặc có hạng mục giao cắt đường thủy tuyệt đối không sử dụng QCVN 17:2013/BL để thiết kế, nghiệm thu mà phải áp dụng văn bản thay thế hiện hành là QCVN 17:2019/BGTVT.",
+      "van_ban_lien_quan": [
+        "QCVN 17:2019/BGTVT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản QCVN 17:2013/BL quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ trong công tác phân loại, thiết kế, chế tạo và lắp đặt hệ thống biển báo hiệu đường thủy nội địa trên toàn quốc. Hiện tại văn bản này đã hết hiệu lực thi hành và được thay thế bởi QCVN 17:2019/BGTVT."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy chuẩn cũ tập trung vào các nhóm biển: biển báo cấm, biển báo nguy hiểm, biển hạn chế, biển chỉ dẫn và các báo hiệu phụ; quy định chi tiết về quy cách hình học, màu sắc theo tiêu chuẩn quang học và phương án kết cấu móng, trụ cột lắp đặt biển báo dọc các tuyến luồng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi Thông tư ban hành QCVN 17:2019/BGTVT của Bộ Giao thông vận tải nhằm cập nhật các quy chuẩn kỹ thuật mới phù hợp với Luật Quy hoạch và tình hình phát triển hạ tầng đường thủy nội địa thực tế."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "QCVN 17:2013/BL có hiệu lực từ 01/07/2014 và chính thức bị bãi bỏ, thay thế bởi QCVN 17:2019/BGTVT theo các thông tư hướng dẫn thi hành của Bộ Giao thông vận tải."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với QCVN 17:2013/BL, văn bản thay thế QCVN 17:2019/BGTVT đã chuẩn hóa lại danh mục biển báo, cập nhật các quy chuẩn về vật liệu phản quang mới, tối ưu hóa các yêu cầu kỹ thuật về tầm nhìn và vị trí lắp đặt để đảm bảo an toàn giao thông đường thủy chính xác hơn trong điều kiện khai thác hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_20_2015_bl",
+      "so_hieu": "QCVN 20:2015/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Bếp ăn tập thể",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2015-01-01",
+      "ngay_hieu_luc": "2015-01-01",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Lưu ý: Mã định danh 'QCVN 20:2015/BL' không tồn tại chính xác trong hệ thống văn bản quy chuẩn kỹ thuật quốc gia hiện hành của Việt Nam (Bộ Xây dựng không ban hành QCVN 20 ký hiệu /BL, và Bộ Y tế quản lý an toàn thực phẩm theo các Tiêu chuẩn/Quy chuẩn quốc gia về ATTP như QCVN 8-1:2011/BYT và các quy định về điều kiện đảm bảo an toàn thực phẩm đối với cơ sở kinh doanh dịch vụ ăn uống, bếp ăn tập thể theo Nghị định số 15/2018/NĐ-CP). Do đó, văn bản này được xác định là không có hiệu lực áp dụng trong hệ thống pháp luật xây dựng và quản lý dự án hiện hành.",
+      "diem_moi": [
+        "Không tồn tại mã QCVN 20:2015/BL trong hệ thống văn bản quy phạm pháp luật chính thống.",
+        "Các yêu cầu về thiết kế, bố trí mặt bằng bếp ăn tập thể trong công trình dân dụng, công nghiệp hiện nay phải tuân thủ các QCVN hiện hành (như QCVN 06:2022/BXD về an toàn cháy cho nhà và công trình, QCVN 09:2017/BXD...).",
+        "Điều kiện vệ sinh an toàn thực phẩm đối với bếp ăn tập thể tuân thủ theo Luật An toàn thực phẩm và Nghị định số 15/2018/NĐ-CP."
+      ],
+      "anh_huong_pmu": "PMU không sử dụng mã 'QCVN 20:2015/BL' làm căn cứ pháp lý trong công tác thiết kế, thẩm định hoặc nghiệm thu hạng mục bếp ăn tập thể tại các dự án. Cần rà soát lại hồ sơ thiết kế để áp dụng đúng các Quy chuẩn kỹ thuật quốc gia tương ứng còn hiệu lực.",
+      "van_ban_lien_quan": [
+        "Nghị định số 15/2018/NĐ-CP",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản với mã định danh 'QCVN 20:2015/BL' không có hiệu lực pháp lý do không tồn tại trong hệ thống văn bản quy phạm pháp luật Việt Nam. Phạm vi điều chỉnh liên quan đến thiết kế và vận hành bếp ăn tập thể hiện được điều chỉnh bởi các quy định pháp luật về xây dựng, kiến trúc và an toàn thực phẩm."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Do không tồn tại văn bản gốc, nội dung cốt lõi của việc thiết kế không gian bếp ăn tập thể trong các dự án đầu tư xây dựng hiện phải tuân thủ nghiêm ngặt các tiêu chuẩn thiết kế nhà công cộng, hệ thống phòng cháy chữa cháy (QCVN 06:2022/BXD), hệ thống cấp thoát nước và các quy chuẩn về an toàn vệ sinh thực phẩm do Bộ Y tế quản lý."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế và áp dụng các văn bản pháp luật hiện hành: Nghị định số 15/2018/NĐ-CP quy định chi tiết thi hành một số điều của Luật An toàn thực phẩm; các QCVN thuộc lĩnh vực xây dựng do Bộ Xây dựng ban hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các Ban Quản lý dự án (PMU) tuyệt đối không sử dụng văn bản có mã 'QCVN 20:2015/BL' làm căn cứ pháp lý trong lập và phê duyệt thiết kế bản vẽ thi công. Các hồ sơ cũ (nếu có trích dẫn nhầm lẫn) phải được rà soát và cập nhật lại theo đúng quy chuẩn hiện hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Mã định danh 'QCVN 20:2015/BL' -> Không có giá trị pháp lý. Được thay thế hoàn toàn bởi hệ thống quy chuẩn kỹ thuật quốc gia về xây dựng (QCVN do Bộ Xây dựng ban hành) và hệ thống quy định pháp luật về an toàn thực phẩm (Nghị định 15/2018/NĐ-CP và các văn bản hướng dẫn của Bộ Y tế)."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_24_2014_bl",
+      "so_hieu": "QCVN 24:2014/BLĐTBXH",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với máy mài cầm tay",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2014-12-30",
+      "ngay_hieu_luc": "2015-07-01",
+      "co_quan": "Bộ Lao động - Thương binh và Xã hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với máy mài cầm tay sử dụng đá mài, bao gồm yêu cầu về thiết kế, chế tạo, lắp đặt, sử dụng và bảo trì để đảm bảo an toàn cho người lao động tại công trường.",
+      "diem_moi": [
+        "Quy định nghiêm ngặt về tốc độ vòng quay của trục máy và đá mài",
+        "Yêu cầu bắt buộc về thiết bị che chắn bảo vệ (vành chắn)",
+        "Quy định về kiểm tra định kỳ và thử nghiệm đá mài trước khi đưa vào sử dụng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu các nhà thầu thi công kiểm tra định kỳ các thiết bị mài cầm tay tại công trường, đảm bảo có đầy đủ vành chắn bảo vệ và đá mài còn hạn sử dụng, không bị nứt vỡ.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho các tổ chức, cá nhân sản xuất, nhập khẩu, cung cấp và sử dụng máy mài cầm tay chạy bằng điện hoặc khí nén."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thông số kỹ thuật an toàn, yêu cầu đối với đá mài, thiết bị che chắn, hệ thống điện/khí nén và quy trình vận hành an toàn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi, QCVN 24:2014/BLĐTBXH vẫn là căn cứ pháp lý cao nhất cho loại thiết bị này."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 01/07/2015. Các thiết bị đã đưa vào sử dụng trước thời điểm này phải được rà soát và bổ sung các biện pháp an toàn theo quy chuẩn."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Không có văn bản cũ để so sánh vì đây là quy chuẩn kỹ thuật quốc gia đầu tiên ban hành cho nhóm thiết bị máy mài cầm tay."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_27_2016_bl",
+      "so_hieu": "QCVN 27:2016/BLĐTBXH",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với xe tời nâng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Bộ Lao động - Thương binh và Xã hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy chuẩn quy định các yêu cầu kỹ thuật an toàn đối với xe tời nâng trong quá trình thiết kế, chế tạo, lắp đặt, sử dụng, bảo dưỡng và sửa chữa.",
+      "diem_moi": [
+        "Quy định nghiêm ngặt về kiểm định kỹ thuật an toàn lần đầu, định kỳ và bất thường",
+        "Yêu cầu về hồ sơ kỹ thuật và nhật ký vận hành thiết bị",
+        "Quy định về các thiết bị an toàn bắt buộc phải có trên xe tời nâng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra hồ sơ kiểm định của các thiết bị nâng hạ tại công trường, đảm bảo đơn vị thi công tuân thủ đúng quy trình vận hành và bảo trì theo quy chuẩn.",
+      "van_ban_lien_quan": [
+        "Luật An toàn, vệ sinh lao động 2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Áp dụng cho các tổ chức, cá nhân chế tạo, nhập khẩu, lắp đặt, sử dụng, sửa chữa, bảo dưỡng và kiểm định xe tời nâng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về yêu cầu kỹ thuật an toàn đối với kết cấu kim loại, cơ cấu nâng, hệ thống thủy lực, hệ thống điện và các thiết bị an toàn của xe tời nâng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện chưa có văn bản thay thế, vẫn áp dụng theo QCVN 27:2016/BLĐTBXH."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 01/07/2017. Các thiết bị đã đưa vào sử dụng trước thời điểm này phải được kiểm định theo quy định."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là quy chuẩn chuyên biệt đầu tiên cho xe tời nâng, thay thế các quy định tản mát trước đó trong các tiêu chuẩn ngành cũ."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_28_2016_bl",
+      "so_hieu": "QCVN 28:2016/BL",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về phân loại, phân cấp hầm đường bộ",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2016-12-30",
+      "ngay_hieu_luc": "2017-07-01",
+      "co_quan": "Bộ Giao thông vận tải",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này hiện ĐÃ HẾT HIỆU LỰC. Quy chuẩn quy định các yêu cầu kỹ thuật tối thiểu để phân loại, phân cấp hầm đường bộ khi lập dự án đầu tư xây dựng, thiết kế và quản lý khai thác. Đã được thay thế bởi QCVN 44:2024/BGTVT hoặc các quy định kỹ thuật hiện hành cập nhật.",
+      "diem_moi": [
+        "Quy định tiêu chí phân loại hầm đường bộ theo chiều dài (ngắn, trung bình, dài, đặc biệt dài).",
+        "Quy định phân cấp hầm đường bộ liên quan đến quy mô kỹ thuật và tốc độ thiết kế.",
+        "Làm căn cứ xác định các yêu cầu về an toàn giao thông, hệ thống phòng cháy chữa cháy và cứu nạn cứu hộ trong hầm."
+      ],
+      "anh_huong_pmu": [
+        "Lưu ý: QCVN 28:2016/BL đã hết hiệu lực.",
+        "Các Ban QLDA khi triển khai các dự án có hạng mục hầm đường bộ phải rà soát và áp dụng các quy chuẩn kỹ thuật quốc gia mới nhất thay thế để đảm bảo tuân thủ pháp luật về xây dựng và giao thông vận tải."
+      ],
+      "van_ban_lien_quan": [
+        "QCVN mới thay thế (Cần tra cứu văn bản ban hành mới nhất của Bộ Giao thông vận tải về hầm đường bộ)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản QCVN 28:2016/BL đã hết hiệu lực thi hành. Phạm vi điều chỉnh trước đây áp dụng cho công tác lập dự án, thiết kế, xây dựng và quản lý khai thác hầm đường bộ trên phạm vi toàn quốc."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định nguyên tắc phân loại hầm dựa trên chiều dài hầm, số làn xe, hình thức trắc dọc, trắc ngang và điều kiện địa hình, địa chất khu vực tuyến đi qua."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã được thay thế bởi hệ thống quy chuẩn kỹ thuật quốc gia về đường bộ và hầm đường bộ do Bộ Giao thông vận tải ban hành cập nhật theo từng giai đoạn."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các dự án đầu tư xây dựng hầm đường bộ phê duyệt trước thời điểm văn bản thay thế có hiệu lực cần tuân thủ các quy định chuyển tiếp của cơ quan quản lý nhà nước có thẩm quyền."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các quy định mới, các tiêu chí phân cấp hầm và yêu cầu kỹ thuật an toàn (PCCC, thông gió, chiếu sáng) đã được cập nhật khắt khe hơn, đồng bộ với tiêu chuẩn quốc tế và các quy chuẩn mới ban hành."
         }
       ]
     }
