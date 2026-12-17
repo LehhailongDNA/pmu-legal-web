@@ -5324,6 +5324,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7527_2005",
+              "docCode": "TCVN 7527:2005",
+              "title": "Tiêu chuẩn quốc gia về Cáp điện lực cách điện bằng chất dẻo nhiệt rắn (XLPE) có điện áp danh định từ 1 kV đến 30 kV",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7528_2005",
+              "docCode": "TCVN 7528:2005",
+              "title": "Máy biến áp điện lực - Phần 11: Máy biến áp kiểu khô",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6146,6 +6164,33 @@
               "id": "tcvn_6834_2001",
               "docCode": "TCVN 6834:2001",
               "title": "Đường ống dẫn chính bằng thép - Hệ thống bảo vệ catốt",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12109",
+              "docCode": "TCVN 12109:2018",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật về thành phần, khối lượng khảo sát địa chất trong các giai đoạn lập dự án và thiết kế",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8267_2009",
+              "docCode": "TCVN 8267:2009",
+              "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7736_2007",
+              "docCode": "TCVN 7736:2007",
+              "title": "Cọc bê tông cốt thép - Phương pháp thử tải trọng tĩnh ép dọc trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -7125,6 +7170,42 @@
               "id": "tcvn_7474_2005",
               "docCode": "TCVN 7474:2005",
               "title": "TCVN 7474:2005 về Chống sét cho các công trình xây dựng - Hướng dẫn thiết kế, kiểm tra và bảo trì hệ thống",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12152_2017",
+              "docCode": "TCVN 12152:2017",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông cốt thép",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_10357_2014",
+              "docCode": "TCVN 10357:2014",
+              "title": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8594_2011",
+              "docCode": "TCVN 8594:2011",
+              "title": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế cửa van phẳng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7529_2005",
+              "docCode": "TCVN 7529:2005",
+              "title": "Đường ống chính cấp nước - Yêu cầu chung về thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
