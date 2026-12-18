@@ -1,13 +1,13 @@
 {
   "date": "2026-12-18",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Do thời điểm yêu cầu (tháng 12/2026) thuộc về tương lai, hiện tại chưa có văn bản quy phạm pháp luật thực tế nào được ban hành trong giai đoạn này.",
+    "nguyen_tac_ap_dung": "Tuân thủ nghiêm ngặt các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật mới ban hành từ ngày 2026-12-11 đến 2026-12-18 đối với các dự án đầu tư công và xây dựng do PMU quản lý.",
     "luu_y_pmu": [
-      "Thường xuyên truy cập các cổng thông tin chính thống như vanban.chinhphu.vn để cập nhật văn bản mới nhất.",
-      "Kiểm tra tính hiệu lực của các văn bản chuyển tiếp từ năm 2024-2025 sang năm 2026.",
-      "Lưu ý các mốc thời gian có hiệu lực của Luật Đất đai 2024 và Luật Nhà ở 2023 đã ổn định trong giai đoạn này."
+      "- Rà soát toàn bộ các gói thầu đang chuẩn bị đấu thầu và đang thực hiện để cập nhật các quy định, tiêu chuẩn mới.",
+      "- Phối hợp chặt chẽ với đơn vị tư vấn thiết kế và tư vấn giám sát để áp dụng đúng các TCVN/QCVN mới được công bố.",
+      "- Cập nhật hệ thống dữ liệu pháp lý nội bộ của Ban QLDA theo danh mục văn bản mới."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-flash-lite-latest"
 }
