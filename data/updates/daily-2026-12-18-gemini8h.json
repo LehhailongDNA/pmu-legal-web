@@ -3212,6 +3212,35 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_14135_5",
+      "so_hieu": "TCVN 14135-5:2023",
+      "ten": "Công trình ngầm đô thị - Phần 5: Khảo sát địa kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-12-28",
+      "ngay_hieu_luc": "2024-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. TCVN 14135-5:2023 quy định các yêu cầu kỹ thuật đối với công tác khảo sát địa kỹ thuật phục vụ lập quy hoạch, lập dự án đầu tư xây dựng, thiết kế và thi công công trình ngầm đô thị, đảm bảo an toàn, chính xác và đồng bộ.",
+      "diem_moi": [
+        "Quy định chi tiết phương pháp khảo sát địa chất mỏ, địa kỹ thuật chuyên sâu cho không gian ngầm đô thị",
+        "Yêu cầu về lập báo cáo khảo sát địa kỹ thuật tích hợp mô hình thông tin công trình (BIM)",
+        "Chuẩn hóa các phương pháp thử nghiệm hiện trường và trong phòng thí nghiệm đối với đất đá ngầm"
+      ],
+      "anh_huong_pmu": "PMU và các tư vấn thiết kế, tư vấn khảo sát bắt buộc phải tuân thủ các quy chuẩn, tiêu chuẩn này trong bước lập Báo cáo nghiên cứu khả thi và Thiết kế kỹ thuật cho các dự án có hạng mục ngầm đô thị.",
+      "van_ban_lien_quan": [
+        "TCVN 14135-1:2023",
+        "TCVN 14135-2:2023",
+        "TCVN 9363:2012"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_05_2023_btnmt",
       "so_hieu": "QCVN 05:2023/BTNMT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về chất lượng không khí",
@@ -4447,6 +4476,34 @@
       "hasFullText": true
     },
     {
+      "id": "60_2021_nd-cp",
+      "so_hieu": "60/2021/NĐ-CP",
+      "ten": "Nghị định quy định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-06-21",
+      "ngay_hieu_luc": "2021-08-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Nghị định số 60/2021/NĐ-CP hiện VẪN CÒN HIỆU LỰC. Văn bản này quy định chi tiết cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập (ĐVSNCL) trong các lĩnh vực kinh tế, sự nghiệp kinh tế và sự nghiệp khác, bao gồm cả các Ban Quản lý dự án (PMU) công lập.",
+      "diem_moi": [
+        "Phân loại mức độ tự chủ tài chính của đơn vị sự nghiệp công lập thành 4 nhóm (tự đảm bảo chi thường xuyên và chi đầu tư; tự đảm bảo chi thường xuyên; tự đảm bảo một phần chi thường xuyên; do ngân sách nhà nước đảm bảo chi thường xuyên).",
+        "Quy định rõ cơ chế phân phối kết quả tài chính hàng năm, trích lập các quỹ (quỹ phát triển sự nghiệp, quỹ khen thưởng, phúc lợi, quỹ bổ sung thu nhập).",
+        "Đổi mới cơ chế xác định giá dịch vụ sự nghiệp công theo hướng tính đúng, tính đủ chi phí hợp lý."
+      ],
+      "anh_huong_pmu": "Các Ban Quản lý dự án đầu tư xây dựng là đơn vị sự nghiệp công lập cần áp dụng quy định về tự chủ tài chính, quản lý thu - chi từ nguồn quản lý dự án, trích lập các quỹ và chi trả thu nhập tăng thêm theo đúng quy định tại Nghị định này.",
+      "van_ban_lien_quan": [
+        "Nghị định số 16/2015/NĐ-CP (Đã hết hiệu lực)",
+        "Nghị định số 15/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=204092",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_01",
       "so_hieu": "QCVN 01:2021/BXD",
       "ten": "Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng",
@@ -4471,6 +4528,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "50_2021_nd-cp",
+      "so_hieu": "50/2021/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 37/2015/NĐ-CP ngày 22 tháng 4 năm 2015 của Chính phủ quy định chi tiết về hợp đồng xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-04-01",
+      "ngay_hieu_luc": "2021-05-18",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC (được sửa đổi, bổ sung bởi Nghị định số 35/2023/NĐ-CP). Nghị định này sửa đổi, bổ sung các quy định quan trọng về điều chỉnh hợp đồng xây dựng, tạm ứng hợp đồng, thanh toán hợp đồng, hồ sơ thanh toán và thời gian thanh toán, nhằm tháo gỡ khó khăn cho các dự án đầu tư công và Ban QLDA.",
+      "diem_moi": [
+        "Sửa đổi tỷ lệ tạm ứng hợp đồng xây dựng tối thiểu và mức vốn tạm ứng.",
+        "Quy định rõ hơn về các trường hợp được điều chỉnh giá hợp đồng xây dựng.",
+        "Cải tiến thủ tục thanh toán, rút ngắn thời gian xác định khối lượng hoàn thành và thanh toán."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại các điều khoản về tạm ứng, điều chỉnh giá và thanh toán trong các hồ sơ mời thầu, hợp đồng xây dựng ký kết mới hoặc đang thực hiện để đảm bảo tuân thủ đúng quy định cập nhật.",
+      "van_ban_lien_quan": [
+        "Nghị định số 37/2015/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -9414,6 +9499,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7568_10",
+      "so_hieu": "TCVN 7568-10:2013",
+      "ten": "Hệ thống báo cháy - Phần 10: Bộ phát lại",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2013-12-25",
+      "ngay_hieu_luc": "2014-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7568-10:2013 hiện vẫn CÒN HIỆU LỰC. Tiêu chuẩn này quy định yêu cầu, phương pháp thử và tiêu chí tính năng đối với các bộ phát lại được sử dụng trong hệ thống phát hiện và báo cháy lắp đặt trong các tòa nhà và công trình xây dựng.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật chi tiết đối với bộ phát lại trong hệ thống báo cháy",
+        "Định nghĩa rõ phương pháp thử nghiệm các chức năng hiển thị và điều khiển từ xa",
+        "Đồng bộ với tiêu chuẩn quốc tế ISO 7240-10:2007"
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý khi thẩm định thiết kế và nghiệm thu hệ thống PCCC, các thiết bị bộ phát lại (repeater) của hệ thống báo cháy phải đáp ứng tiêu chuẩn TCVN 7568-10:2013 để đảm bảo khả năng truyền tin và hiển thị trạng thái báo cháy chính xác tại các khu vực trực ban phụ.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1 (ISO 7240-1)",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7568_5_2013",
       "so_hieu": "TCVN 7568-5:2013",
       "ten": "Hệ thống báo cháy - Phần 5: Thiết bị phát hiện cháy điểm kiểu nhiệt",
@@ -9576,6 +9689,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9760",
+      "so_hieu": "TCVN 9760:2013",
+      "ten": "Tiêu chuẩn quốc gia TCVN 9760:2013 về Côngر trinh thủy lợi - Thi công và nghiệm thu giếng giảm áp",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2013-05-31",
+      "ngay_hieu_luc": "2013-06-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định những yêu cầu kỹ thuật về thi công và nghiệm thu giếng giảm áp trong công trình thủy lợi, áp dụng cho các Ban Quản lý dự án (PMU), nhà thầu thi công, đơn vị tư vấn giám sát trong quá trình thực hiện các dự án đầu tư xây dựng công trình thủy lợi.",
+      "diem_moi": [
+        "Quy định cụ thể công tác khoan giếng, lắp đặt ống lọc, ống chống và vật liệu lọc cho giếng giảm áp.",
+        "Hướng dẫn chi tiết quy trình xúc rửa, phát triển giếng và thử lưu lượng giếng giảm áp.",
+        "Quy định các tiêu chí kỹ thuật và hồ sơ nghiệm thu kỹ thuật giếng giảm áp trước khi đưa vào vận hành."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu đơn vị tư vấn thiết kế áp dụng chính xác TCVN 9760:2013 trong hồ sơ thiết kế bản vẽ thi công; chỉ đạo nhà thầu thi công tuân thủ nghiêm ngặt quy trình khoan, lắp đặt vật liệu lọc, thử lưu lượng và lập đầy đủ hồ sơ hoàn công, nghiệm thu hạng mục giếng giảm áp.",
+      "van_ban_lien_quan": [
+        "TCVN 8216:2009",
+        "TCVN 9152:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -9906,6 +10047,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8722",
+      "so_hieu": "TCVN 8722:2012",
+      "ten": "Bitum - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với các loại bitum dầu mỏ dùng làm chất kết dính trong xây dựng công trình giao thông (đường bộ, sân bay).",
+      "diem_moi": [
+        "Quy định rõ các chỉ tiêu cơ lý của bitum như độ kim lún, điểm hóa mềm, độ kéo dài, độ hòa tan và tổn lượng sau khi nung nóng.",
+        "Phân loại các mác bitum theo độ kim lún phù hợp với điều kiện khí hậu và cấp hạng đường tại Việt Nam.",
+        "Quy định phương pháp thử và các yêu cầu về bao gói, ghi nhãn, vận chuyển và bảo quản."
+      ],
+      "anh_huong_pmu": "Ban QLDA và các nhà thầu thi công bắt buộc phải tuân thủ khi lập hồ sơ thiết kế, chỉ dẫn kỹ thuật và nghiệm thu vật liệu đầu vào (bitum, nhựa đường) cho các gói thầu giao thông.",
+      "van_ban_lien_quan": [
+        "TCVN 7493:2005",
+        "TCVN 8819:2011"
+      ],
+      "link_tham_khao": "https://sokhcn.tuyenquang.gov.vnn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -12231,6 +12400,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7745_2007",
+      "so_hieu": "TCVN 7745:2007",
+      "ten": "Đất xây dựng - Phân loại theo thành phần hạt",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-11-26",
+      "ngay_hieu_luc": "2007-12-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định việc phân loại đất xây dựng theo thành phần hạt áp dụng trong khảo sát địa kỹ thuật, thiết kế và thi công nền móng công trình xây dựng.",
+      "diem_moi": [
+        "Quy định rõ các tiêu chí phân loại đất theo kích thước thành phần hạt (sỏi, cát, bụi, sét).",
+        "Làm cơ sở kỹ thuật thống nhất cho công tác thí nghiệm cơ lý đất tại hiện trường và phòng thí nghiệm.",
+        "Phục vụ trực tiếp cho việc đánh giá tính chất chịu lực và biến dạng của nền đất công trình."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn khảo sát địa chất và nhà thầu tuân thủ nghiêm ngặt quy chuẩn phân loại đất này trong các bước lập hồ sơ thiết kế bản vẽ thi công và dự toán xử lý nền móng.",
+      "van_ban_lien_quan": [
+        "TCVN 9363:2012",
+        "TCVN 4447:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7711",
       "so_hieu": "TCVN 7711:2007",
       "ten": "Cọc - Phương pháp thí nghiệm nén tĩnh dọc trục",
@@ -13260,6 +13457,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_3121_3_2003",
+      "so_hieu": "TCVN 3121-3:2003",
+      "ten": "Vữa xây dựng - Phương pháp thử - Phần 3: Xác định độ đặc của vữa tươi (bằng phương pháp bàn dẩy)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2003-01-01",
+      "ngay_hieu_luc": "2003-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện CÒN HIỆU LỰC. Quy định phương pháp xác định độ đặc của vữa xây dựng tươi bằng phương pháp bàn dảy (flow table) tại phòng thí nghiệm.",
+      "diem_moi": [
+        "Quy định thiết bị bàn dảy và các dụng cụ kèm theo chuẩn xác để thử nghiệm vữa tươi.",
+        "Trình tự các bước tiến hành chuẩn bị mẫu, nhồi vữa vào khuôn và thao tác dảy trên bàn dảy.",
+        "Công thức tính toán và cách biểu thị kết quả thử nghiệm độ đặc của vữa tươi."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần yêu cầu Nhà thầu thi công tuân thủ nghiêm ngặt phương pháp thử này khi kiểm tra chất lượng vữa xây dựng tại hiện trường/phòng thí nghiệm hiện trường, làm cơ sở nghiệm thu vật liệu đầu vào.",
+      "van_ban_lien_quan": [
+        "TCVN 3121-1:2003 đến TCVN 3121-18:2003"
+      ],
+      "link_tham_khao": "https://vbn.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6834_2_2001",
       "so_hieu": "TCVN 6834-2:2001",
       "ten": "ISO 10012-2:1997 (TCVN 6834-2:2001) Quản lý chất lượng trang thiết bị đo - Phần 2: Hướng dẫn kiểm soát đo lường các quá trình",
@@ -13983,6 +14207,33 @@
         "TCVN 9362:2012",
         "TCVN 9363:2012",
         "TCVN 4419:1987"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_5401",
+      "so_hieu": "TCVN 5401:1991",
+      "ten": "Đất xây dựng - Phương pháp xác định độ lún theo bàn nén hiện trường",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1991-01-01",
+      "ngay_hieu_luc": "1991-01-01",
+      "co_quan": "UB Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 5401:1991 hiện đã ĐÃ HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi TCVN 9153:2012. Tiêu chuẩn này trước đây quy định phương pháp xác định độ lún của đất xây dựng bằng bàn nén tại hiện trường phục vụ khảo sát địa chất công trình.",
+      "diem_moi": [
+        "Quy định thiết bị bàn nén hiện trường để thử nghiệm đất",
+        "Trình tự thực hiện gia tải và đo độ lún của nền đất",
+        "Phương pháp xử lý số liệu để tính toán mô đun biến dạng của đất"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực. Các Ban QLDA (PMU) và đơn vị tư vấn khảo sát thiết kế không được áp dụng TCVN 5401:1991 trong hồ sơ kỹ thuật hiện hành mà phải sử dụng TCVN 9153:2012.",
+      "van_ban_lien_quan": [
+        "TCVN 9153:2012"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",

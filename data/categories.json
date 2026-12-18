@@ -1998,6 +1998,24 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "60_2021_nd_cp",
+              "docCode": "60/2021/NĐ-CP",
+              "title": "Nghị định quy định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "50_2021_nd_cp",
+              "docCode": "50/2021/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 37/2015/NĐ-CP ngày 22 tháng 4 năm 2015 của Chính phủ quy định chi tiết về hợp đồng xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5531,6 +5549,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_8722",
+              "docCode": "TCVN 8722:2012",
+              "title": "Bitum - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7745_2007",
+              "docCode": "TCVN 7745:2007",
+              "title": "Đất xây dựng - Phân loại theo thành phần hạt",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3121_3_2003",
+              "docCode": "TCVN 3121-3:2003",
+              "title": "Vữa xây dựng - Phương pháp thử - Phần 3: Xác định độ đặc của vữa tươi (bằng phương pháp bàn dẩy)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6497,6 +6542,24 @@
               "id": "tcxd_225",
               "docCode": "TCXD 225:1998",
               "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng thiết bị rót cát tại hiện trường",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9760",
+              "docCode": "TCVN 9760:2013",
+              "title": "Tiêu chuẩn quốc gia TCVN 9760:2013 về Côngر trinh thủy lợi - Thi công và nghiệm thu giếng giảm áp",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5401",
+              "docCode": "TCVN 5401:1991",
+              "title": "Đất xây dựng - Phương pháp xác định độ lún theo bàn nén hiện trường",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -7606,6 +7669,15 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_14135_5",
+              "docCode": "TCVN 14135-5:2023",
+              "title": "Công trình ngầm đô thị - Phần 5: Khảo sát địa kỹ thuật",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7996,6 +8068,15 @@
               "id": "tcvn_6305_2_2007",
               "docCode": "TCVN 6305-2:2007",
               "title": "Phòng cháy, chữa cháy - Hệ thống sprinkler tự động - Phần 2: Yêu cầu thiết kế, lắp đặt và thử nghiệm",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_10",
+              "docCode": "TCVN 7568-10:2013",
+              "title": "Hệ thống báo cháy - Phần 10: Bộ phát lại",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
