@@ -2295,6 +2295,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "81_2017_nd_cp",
+              "docCode": "81/2017/NĐ-CP",
+              "title": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6332,6 +6341,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7218_2002",
+              "docCode": "TCVN 7218:2002",
+              "title": "Xi măng ooc-lăng hỗn hợp - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4199",
+              "docCode": "TCVN 4199:1995",
+              "title": "Đất xây dựng - Phương pháp xác định sức chống cắt trong phòng thí nghiệm (cắt trực tiếp)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7496,6 +7523,42 @@
               "id": "tcvn_9029_2017",
               "docCode": "TCVN 9029:2017",
               "title": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thi công và nghiệm thu bê tông và bê tông cốt thép",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13567_3_2022",
+              "docCode": "TCVN 13567-3:2022",
+              "title": "Công trình đường sắt - Nền đường - Phần 3: Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9363",
+              "docCode": "TCVN 9363:2012",
+              "title": "Khảo sát cho xây dựng - Phương pháp thăm dò bằng xuyên tĩnh",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9354",
+              "docCode": "TCVN 9354:2012",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt của đất tại hiện trường bằng phễu rót cát",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5176_1990",
+              "docCode": "TCVN 5176:1990",
+              "title": "Chiếu sáng nhân tạo - Phương pháp đo độ rọi",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -8826,6 +8889,24 @@
               "id": "tcvn_13470_1_2022",
               "docCode": "TCVN 13470-1:2022",
               "title": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 1: Đập đất đầm nén",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5671_2012",
+              "docCode": "TCVN 5671:2012",
+              "title": "Hệ thống tài liệu thiết kế xây dựng - Tài liệu thiết kế kiến trúc - Hồ sơ thiết kế kiến trúc",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5571_2012",
+              "docCode": "TCVN 5571:2012",
+              "title": "Đường thủy nội địa - Ký hiệu sơ đồ trên bản đồ và sơ đồ kỹ thuật",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
