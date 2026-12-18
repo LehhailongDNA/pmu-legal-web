@@ -6359,6 +6359,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_4315_2007",
+              "docCode": "TCVN 4315:2007",
+              "title": "Phân bón - Phương pháp xác định hàm lượng tổng số",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6882_2001",
+              "docCode": "TCVN 6882:2001",
+              "title": "Chất kết dính thủy lực - Xi măng poóc lăng hỗn hợp - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7559,6 +7577,33 @@
               "id": "tcvn_5176_1990",
               "docCode": "TCVN 5176:1990",
               "title": "Chiếu sáng nhân tạo - Phương pháp đo độ rọi",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8816",
+              "docCode": "TCVN 8816:2011",
+              "title": "Cọc khoan nhồi - Phương pháp thí nghiệm bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8262_2009",
+              "docCode": "TCVN 8262:2009",
+              "title": "Cọc - Phương pháp thí nghiệm nén tĩnh dọc trục bằng tải trọng tĩnh",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7163",
+              "docCode": "TCVN 7163:2002",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng phương pháp rót cát trong phòng thí nghiệm",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -8907,6 +8952,42 @@
               "id": "tcvn_5571_2012",
               "docCode": "TCVN 5571:2012",
               "title": "Đường thủy nội địa - Ký hiệu sơ đồ trên bản đồ và sơ đồ kỹ thuật",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13457_1_2022",
+              "docCode": "TCVN 13457-1:2022",
+              "title": "Tiêu chuẩn quốc gia TCVN 13457-1:2022 về Công trình đường sắt - Yêu cầu thiết kế - Phần 1: Đường sắt tốc độ cao",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12792",
+              "docCode": "TCVN 12792:2019",
+              "title": "Nhà ở và công trình công cộng - Hướng dẫn đánh giá sự tiếp cận sử dụng cho người khuyết tật",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7957",
+              "docCode": "TCVN 7957:2008",
+              "title": "Thoát nước - Mạng lưới bên ngoài và công trình - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4449",
+              "docCode": "TCVN 4449:1987",
+              "title": "Quy hoạch xây dựng đô thị - Tiêu chuẩn thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
