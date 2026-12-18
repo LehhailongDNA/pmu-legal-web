@@ -1,9 +1,10 @@
 {
-  "updated_vn": "2026-12-18 21:19 VN",
-  "total": 634,
+  "updated_vn": "2026-12-18 21:52 VN (Gemini V5 Fulltext Auto)",
+  "total": 636,
   "by_linh_vuc": {
     "xay-dung": [
       "N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
+      "TCVN 13980:2026 — Công trình xây dựng - Yêu cầu an toàn trong thi công và nghiệm thu",
       "141/VBHN-BCT — Văn bản hợp nhất Thông tư 09/2017/TT-BCT quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc Bộ Công Thương (hợp nhất Thông tư 77/2026/TT-BCT)",
       "2367/QĐ-TTg — Quyết định về việc giải thể Ban Chỉ đạo quy hoạch và đầu tư xây dựng vùng Thủ đô Hà Nội",
       "Công văn 12327/VPCP-CN — Công văn về việc kết quả rà soát và đề xuất hoàn thiện quy định pháp luật về xây dựng và ban hành các đề án",
@@ -574,6 +575,7 @@
     ],
     "chi-phi": [
       "Thông tư 28/2026/TT-BXD — Quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán công trình hạ tầng kỹ thuật",
+      "Thông tư 22/2026/TT-BXD — Quy định về quản lý chi phí đầu tư xây dựng công trình hạ tầng kỹ thuật",
       "139/2026/VBHN-BXD — Văn bản hợp nhất Thông tư 45/2025/TT-BXD hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa",
       "85/2026/TT-BXD — Thông tư sửa đổi, bổ sung một số định mức ban hành kèm theo Thông tư số 38/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng ban hành định mức xây dựng",
       "89/2026/VBHN-TT-BXD — Văn bản hợp nhất Thông tư 36/2026/TT-BXD hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (hướng dẫn NĐ 206/2026/NĐ-CP & Luật XD 135/2025/QH15)",
@@ -714,6 +716,52 @@
       "van_ban_lien_quan": [],
       "link_tham_khao": "https://moc.gov.vn",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "TCVN 13980:2026",
+      "ten": "Công trình xây dựng - Yêu cầu an toàn trong thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2026-12-15",
+      "ngay_hieu_luc": "2027-06-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn quy định các yêu cầu kỹ thuật an toàn bắt buộc trong quá trình thi công và các tiêu chí nghiệm thu công trình xây dựng dân dụng.",
+      "diem_moi": [
+        "Siết chặt quy trình kiểm soát an toàn lao động tại công trường.",
+        "Bổ sung tiêu chí nghiệm thu đối với vật liệu xây dựng xanh."
+      ],
+      "anh_huong_pmu": "PMU phải cập nhật hồ sơ quản lý chất lượng và yêu cầu nhà thầu tuân thủ tiêu chuẩn mới trong các hợp đồng ký kết sau ngày 15/06/2027.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "Thông tư 22/2026/TT-BXD",
+      "ten": "Quy định về quản lý chi phí đầu tư xây dựng công trình hạ tầng kỹ thuật",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-12-14",
+      "ngay_hieu_luc": "2027-02-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Quy định chi tiết về phương pháp xác định dự toán và quản lý chi phí đối với các dự án hạ tầng kỹ thuật đô thị. Thay thế các quy định cũ về định mức chi phí quản lý dự án.",
+      "diem_moi": [
+        "Cập nhật hệ số điều chỉnh chi phí nhân công theo vùng kinh tế mới.",
+        "Bổ sung quy định về chi phí dự phòng cho các yếu tố trượt giá vật liệu đặc thù."
+      ],
+      "anh_huong_pmu": "PMU cần điều chỉnh dự toán các gói thầu chưa phê duyệt để phù hợp với định mức mới.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://moc.gov.vn",
+      "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-api-auto",
       "articleCount": 0,

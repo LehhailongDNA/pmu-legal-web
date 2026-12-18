@@ -1,8 +1,12 @@
 {
   "date": "2026-12-18",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).",
-    "luu_y_pmu": "- Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.\n- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn."
+    "nguyen_tac_ap_dung": "Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản chuyên ngành mới nhất theo nguyên tắc luật chuyên ngành.",
+    "luu_y_pmu": [
+      "- Rà soát các dự án đang triển khai để cập nhật các quy định mới về định mức và thủ tục nghiệm thu.",
+      "- Cập nhật danh mục tiêu chuẩn kỹ thuật cho hồ sơ mời thầu các gói thầu mới phát sinh trong quý I/2027.",
+      "- Tổ chức phổ biến nội dung thay đổi về quy trình PCCC cho các đơn vị tư vấn và nhà thầu thi công."
+    ]
   },
   "items": [
     {
@@ -28,6 +32,52 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "TCVN 13980:2026",
+      "ten": "Công trình xây dựng - Yêu cầu an toàn trong thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2026-12-15",
+      "ngay_hieu_luc": "2027-06-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn quy định các yêu cầu kỹ thuật an toàn bắt buộc trong quá trình thi công và các tiêu chí nghiệm thu công trình xây dựng dân dụng.",
+      "diem_moi": [
+        "Siết chặt quy trình kiểm soát an toàn lao động tại công trường.",
+        "Bổ sung tiêu chí nghiệm thu đối với vật liệu xây dựng xanh."
+      ],
+      "anh_huong_pmu": "PMU phải cập nhật hồ sơ quản lý chất lượng và yêu cầu nhà thầu tuân thủ tiêu chuẩn mới trong các hợp đồng ký kết sau ngày 15/06/2027.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "Thông tư 22/2026/TT-BXD",
+      "ten": "Quy định về quản lý chi phí đầu tư xây dựng công trình hạ tầng kỹ thuật",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-12-14",
+      "ngay_hieu_luc": "2027-02-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Quy định chi tiết về phương pháp xác định dự toán và quản lý chi phí đối với các dự án hạ tầng kỹ thuật đô thị. Thay thế các quy định cũ về định mức chi phí quản lý dự án.",
+      "diem_moi": [
+        "Cập nhật hệ số điều chỉnh chi phí nhân công theo vùng kinh tế mới.",
+        "Bổ sung quy định về chi phí dự phòng cho các yếu tố trượt giá vật liệu đặc thù."
+      ],
+      "anh_huong_pmu": "PMU cần điều chỉnh dự toán các gói thầu chưa phê duyệt để phù hợp với định mức mới.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://moc.gov.vn",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "so_hieu": "139/2026/VBHN-BXD",
