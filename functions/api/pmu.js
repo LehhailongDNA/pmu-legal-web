@@ -149,20 +149,41 @@ export async function onRequestOptions() {
 export async function onRequestGet({ env }) {
   return jsonRes({
     ok: true,
-    service: 'pmu-legal-pages-api-v1',
+    service: 'pmu-legal-pages-api-v2',
     hasGemini: Boolean(env.GEMINI_API_KEY),
     hasGithub: Boolean(env.GITHUB_TOKEN),
-    configured: Boolean(env.GEMINI_API_KEY && env.GITHUB_TOKEN)
+    configured: Boolean(env.GITHUB_TOKEN)
   });
 }
 
 export async function onRequestPost({ request, env }) {
   try {
     const body = await request.json();
-    const apiKey = (env.GEMINI_API_KEY || '').trim();
-    if (!apiKey) return jsonRes({ error: 'Chưa cấu hình GEMINI_API_KEY trong Cloudflare Pages -> Settings -> Variables and Secrets.' }, 503);
 
-    // 1) Đọc PDF (kể cả PDF mờ -> tự nhận diện số hiệu & tra mạng lấy bản chuẩn) + đẩy thẳng lên GitHub!
+    // 1) Đẩy trực tiếp JSON (đã trích toàn văn PDF bằng PDF.js hoặc từ Gemini) lên GitHub — CHỈ CẦN GITHUB_TOKEN (GitHub Actions tự dùng GEMINI_API_KEY sẵn có để phân tích!)
+    if (body.action === 'commit_drop_json' && body.data) {
+      const pushRes = await commitDropJson(env, body.fileName, body.data, `upload(pmu-web): nap ${body.fileName}`);
+      return jsonRes({ ok: true, ...pushRes });
+    }
+
+    // 2) Nếu chỉ có GITHUB_TOKEN mà người dùng hỏi văn bản thiếu -> vẫn kích hoạt GitHub Actions tìm & nạp vào kho!
+    const apiKey = (env.GEMINI_API_KEY || '').trim();
+    if (body.action === 'auto_fetch_and_push' && body.query && !apiKey && env.GITHUB_TOKEN) {
+      const q = String(body.query).trim();
+      const triggered = await triggerGithubFetchWorkflow(env, q).catch(() => false);
+      return jsonRes({
+        ok: true,
+        text: triggered
+          ? `Đã tự động gửi yêu cầu nghiên cứu văn bản **${q}** sang máy chủ GitHub ↔ Gemini. Kho PMU sẽ tự cập nhật văn bản này sau ~1–2 phút.`
+          : 'Không thể kích hoạt workflow trên GitHub.',
+        model: 'github-actions-auto',
+        pushedToGithub: triggered
+      });
+    }
+
+    if (!apiKey) return jsonRes({ error: 'Máy chủ đang chờ bật khóa nền trên Cloudflare Pages.' }, 503);
+
+    // 3) Đọc PDF scan/mờ phía server + tự tra mạng + đẩy GitHub
     if (body.action === 'process_pdf_and_push' && body.pdfBase64) {
       const today = vnToday();
       const origName = String(body.fileName || 'van-ban.pdf');
@@ -247,13 +268,7 @@ QUAN TRỌNG: Nếu PDF là bản scan bị mờ/mất chữ/không đọc rõ t
       });
     }
 
-    // 2) Đẩy trực tiếp file .JSON lên GitHub
-    if (body.action === 'commit_drop_json' && body.data) {
-      const pushRes = await commitDropJson(env, body.fileName, body.data, `upload(json-auto): nap ${body.fileName}`);
-      return jsonRes({ ok: true, ...pushRes });
-    }
-
-    // 3) Tra cứu văn bản thiếu ở Tab 3 / Popup + đẩy ngược sang GitHub Actions
+    // 4) Tra cứu văn bản thiếu ở Tab 3 / Popup + đẩy ngược sang GitHub Actions
     if (body.action === 'auto_fetch_and_push' && body.query) {
       const q = String(body.query).trim();
       const [out, triggered] = await Promise.all([
