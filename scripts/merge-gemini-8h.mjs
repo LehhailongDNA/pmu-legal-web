@@ -203,7 +203,25 @@ const syncCfgPath = path.join(root, 'docs', 'gemini-sync-sources.json');
 if (fs.existsSync(syncCfgPath)) {
   try {
     const cfg = JSON.parse(fs.readFileSync(syncCfgPath, 'utf8'));
-    const urls = Array.isArray(cfg.urls) ? cfg.urls : [];
+    const seenUrls = new Set();
+    const urls = [];
+    for (const item of (Array.isArray(cfg.urls) ? cfg.urls : [])) {
+      const u = typeof item === 'string' ? item : (item && item.url);
+      if (u && !seenUrls.has(u)) { seenUrls.add(u); urls.push(u); }
+    }
+    if (cfg.manifest_url && /^https?:\/\//i.test(cfg.manifest_url)) {
+      try {
+        const mRes = await fetch(cfg.manifest_url, { headers: { 'User-Agent': 'pmu-legal-bot' } });
+        if (mRes.ok) {
+          const mTxt = (await mRes.text()).replace(/^\uFEFF/, '');
+          const found = mTxt.match(/https?:\/\/drive\.usercontent\.google\.com\/[^\s"'<>]+/gi) || [];
+          for (const fu of found) {
+            if (!seenUrls.has(fu)) { seenUrls.add(fu); urls.push(fu); }
+          }
+          console.log(`✅ manifest: doc ${found.length} link Drive tu dong`);
+        }
+      } catch (e) { console.log(`⚠️ manifest loi: ${e.message}`); }
+    }
     for (const u of urls) {
       const url = typeof u === 'string' ? u : (u && u.url);
       if (!url || !/^https?:\/\//i.test(url)) continue;
@@ -273,7 +291,7 @@ for (const d of drops) {
   }
 }
 
-const merged = [...seen.values()].sort((a, b) => String(b.ngay_ban_hanh || '').localeCompare(String(a.ngay_ban_hanh || '')));
+const merged = [...seen.values()].sort((a, b) => String(b.ngay_ban_hanh || '').localeCompare(String(b.ngay_ban_hanh || '')));
 
 // Bản rút gọn metadata (không nhét hàng MB articles[] vào pmu-framework.json và updates/)
 function stripHeavy(it) {
