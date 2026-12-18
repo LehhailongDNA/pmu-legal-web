@@ -406,7 +406,7 @@ Hãy trả DUY NHẤT 1 JSON metadata + So sánh (KHÔNG cần chép lại các 
 
   async function autoResearchAndSync(question) {
     const st = await checkBuiltinApi();
-    if (st.hasGemini) {
+    if (st.hasGemini || st.hasGithub) {
       return await callBackend({ action: 'auto_fetch_and_push', query: question, prompt: pmuResearchPrompt(question) }, BUILTIN_API);
     }
     const workerUrl = getWorkerUrl();
@@ -566,6 +566,7 @@ Hãy trả DUY NHẤT 1 JSON metadata + So sánh (KHÔNG cần chép lại các 
                 van_ban_lien_quan: [],
                 muc_do: 'moi'
               };
+              let enrichedClient = false;
               const metaPrompt = buildMetaPrompt(file.name, headText, tailText, totalPages, parsedArticles.length);
               try {
                 let rMeta = null;
@@ -573,7 +574,7 @@ Hãy trả DUY NHẤT 1 JSON metadata + So sánh (KHÔNG cần chép lại các 
                 else if (getApiKey()) rMeta = await callGeminiDirect(metaPrompt, getApiKey(), null, false, true);
                 if (rMeta && rMeta.text) {
                   const mJson = extractJson(rMeta.text);
-                  if (mJson && typeof mJson === 'object') meta = { ...meta, ...mJson };
+                  if (mJson && typeof mJson === 'object') { meta = { ...meta, ...mJson }; enrichedClient = true; }
                 }
               } catch {}
 
@@ -603,6 +604,7 @@ Hãy trả DUY NHẤT 1 JSON metadata + So sánh (KHÔNG cần chép lại các 
                   van_ban_lien_quan: Array.isArray(meta.van_ban_lien_quan) ? meta.van_ban_lien_quan : [],
                   link_tham_khao: '',
                   muc_do: meta.muc_do || 'moi',
+                  needs_ai_enrich: !enrichedClient,
                   articles: parsedArticles
                 }]
               };
@@ -612,7 +614,7 @@ Hãy trả DUY NHẤT 1 JSON metadata + So sánh (KHÔNG cần chép lại các 
               if (file.size > 16 * 1024 * 1024) throw new Error('File PDF scan vượt quá 16MB.');
               box.innerHTML = `<span class="spinner-border spinner-border-sm me-2 text-info"></span>Phát hiện PDF dạng scan/mờ (${totalPages} trang) — Đang gửi AI nhận diện &amp; tự tra mạng lấy bản chuẩn...`;
               const b64 = await fileToBase64(file);
-              if (st.configured) {
+              if (st.hasGemini && st.hasGithub) {
                 const res = await callBackend({ action: 'process_pdf_and_push', fileName: file.name, pdfBase64: b64 }, BUILTIN_API);
                 const sec = ((Date.now() - t0) / 1000).toFixed(1);
                 box.className = 'p-3 rounded border border-success bg-white small';
@@ -621,16 +623,36 @@ Hãy trả DUY NHẤT 1 JSON metadata + So sánh (KHÔNG cần chép lại các 
                 setTimeout(() => loadSearchIndex(true), 45000);
                 return;
               }
-              const apiKey = getApiKey();
-              if (!apiKey) throw new Error('Máy chủ đang chờ kích hoạt khóa nền Cloudflare Pages để xử lý PDF scan tự động.');
-              const rScan = await callGeminiDirect(buildMetaPrompt(file.name, '(PDF scan ảnh)', '', totalPages, 0), apiKey, b64, false, true);
-              const mScan = extractJson(rScan.text);
-              const qWeb = `${mScan.so_hieu || ''} ${mScan.ten || file.name}`.trim();
-              const webPrompt = `Tra cứu web lấy bản chuẩn đầy đủ của "${qWeb}" và trả DUY NHẤT 1 JSON chuẩn PMU (đủ articles[] + SO-SANH): {"date":"${today}","items":[{"so_hieu":"${mScan.so_hieu || ''}","ten":"${mScan.ten || ''}","loai":"${mScan.loai || 'Văn bản'}","categoryId":"${mScan.categoryId || 'cap-nhat-moi'}","ngay_ban_hanh":"YYYY-MM-DD","ngay_hieu_luc":"YYYY-MM-DD","co_quan":"","linh_vuc":"xay-dung","tom_tat":"","diem_moi":[],"anh_huong_pmu":"","van_ban_lien_quan":[],"link_tham_khao":"","muc_do":"moi","articles":[{"number":"1","title":"Điều 1. ...","body":"..."},{"number":"SO-SANH","title":"Điều SO-SANH. So sánh & Chi tiết thay đổi","body":"..."}]}]}`;
-              const rWeb = await callGeminiDirect(webPrompt, apiKey, null, true, true);
-              jsonObj = extractJson(rWeb.text);
-              recoveredFromWeb = true;
-              targetName = `daily-${today}-pdf-${slug(jsonObj.items?.[0]?.so_hieu || file.name.replace(/\.pdf$/i, ''))}.json`;
+              if (st.hasGithub) {
+                // Không cần GEMINI_API_KEY phía client hay Cloudflare: gửi cờ is_blurry_scan để GitHub Actions tự dùng key sẵn trên GitHub tra mạng lấy bản chuẩn!
+                const cleanName = file.name.replace(/\.pdf$/i, '').replace(/[_-]+/g, ' ').trim();
+                jsonObj = {
+                  date: today,
+                  items: [{
+                    so_hieu: cleanName,
+                    ten: cleanName,
+                    loai: /qcvn/i.test(cleanName) ? 'QCVN' : (/tcvn/i.test(cleanName) ? 'TCVN' : 'Văn bản'),
+                    categoryId: 'cap-nhat-moi',
+                    tom_tat: 'Đang chờ GitHub Bot tra cứu bản chuẩn từ nguồn chính thống.',
+                    is_blurry_scan: true,
+                    needs_ai_enrich: true,
+                    articles: []
+                  }]
+                };
+                targetName = `daily-${today}-scan-${slug(cleanName)}.json`;
+                recoveredFromWeb = true;
+              } else {
+                const apiKey = getApiKey();
+                if (!apiKey) throw new Error('Cần bật 1 khóa GITHUB_TOKEN trên máy chủ Cloudflare Pages (1 lần duy nhất) để mọi người dùng gửi PDF không cần bất kỳ API key nào.');
+                const rScan = await callGeminiDirect(buildMetaPrompt(file.name, '(PDF scan ảnh)', '', totalPages, 0), apiKey, b64, false, true);
+                const mScan = extractJson(rScan.text);
+                const qWeb = `${mScan.so_hieu || ''} ${mScan.ten || file.name}`.trim();
+                const webPrompt = `Tra cứu web lấy bản chuẩn đầy đủ của "${qWeb}" và trả DUY NHẤT 1 JSON chuẩn PMU (đủ articles[] + SO-SANH): {"date":"${today}","items":[{"so_hieu":"${mScan.so_hieu || ''}","ten":"${mScan.ten || ''}","loai":"${mScan.loai || 'Văn bản'}","categoryId":"${mScan.categoryId || 'cap-nhat-moi'}","ngay_ban_hanh":"YYYY-MM-DD","ngay_hieu_luc":"YYYY-MM-DD","co_quan":"","linh_vuc":"xay-dung","tom_tat":"","diem_moi":[],"anh_huong_pmu":"","van_ban_lien_quan":[],"link_tham_khao":"","muc_do":"moi","articles":[{"number":"1","title":"Điều 1. ...","body":"..."},{"number":"SO-SANH","title":"Điều SO-SANH. So sánh & Chi tiết thay đổi","body":"..."}]}]}`;
+                const rWeb = await callGeminiDirect(webPrompt, apiKey, null, true, true);
+                jsonObj = extractJson(rWeb.text);
+                recoveredFromWeb = true;
+                targetName = `daily-${today}-pdf-${slug(jsonObj.items?.[0]?.so_hieu || file.name.replace(/\.pdf$/i, ''))}.json`;
+              }
             }
           } else {
             throw new Error('Chỉ hỗ trợ file .PDF hoặc .JSON.');
@@ -671,7 +693,7 @@ Hãy trả DUY NHẤT 1 JSON metadata + So sánh (KHÔNG cần chép lại các 
   }
 
   window.PMU_AI_UPGRADE = {
-    version: '6.0-fulltext-pdfjs-and-autosync',
+    version: '6.1-zero-apikey-github-enrich',
     ask: async function (question) {
       const r = await autoResearchAndSync(question);
       if (!r) throw new Error('Máy chủ AI đang cập nhật.');
