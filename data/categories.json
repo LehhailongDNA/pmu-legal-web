@@ -5684,6 +5684,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6610",
+              "docCode": "TCVN 6610-2:2014",
+              "title": "Cáp cách điện bằng polyvinyl clorua có điện áp danh định đến và bao gồm 450/750 V - Phần 2: Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7572_14",
+              "docCode": "TCVN 7572-14:2006",
+              "title": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 14: Xác định hàm lượng sét cục bộ và các hạt cục bộ dễ vỡ trong cốt liệu thô",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7452_3_2004",
+              "docCode": "TCVN 7452-3:2004",
+              "title": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 3: Thử nghiệm độ bền va đập con lắc",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6686,6 +6713,24 @@
               "id": "tcvn_4055_1985",
               "docCode": "TCVN 4055:1985",
               "title": "Tổ chức thi công",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_10899",
+              "docCode": "TCVN 10899:2015",
+              "title": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7899_2",
+              "docCode": "TCVN 7899-2:2008",
+              "title": "Cọc - Thí nghiệm nén tĩnh tải trọng dọc trục - Phần 2: Thí nghiệm chất tải",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -7836,6 +7881,42 @@
               "id": "tcvn_4605",
               "docCode": "TCVN 4605:1988",
               "title": "Kỹ thuật nhiệt - Công tác xây dựng - Tiêu chuẩn thiết kế phần bao che",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9615",
+              "docCode": "TCVN 9615:2013",
+              "title": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7447_4",
+              "docCode": "TCVN 7447-4:2010",
+              "title": "Hệ thống lắp đặt điện hạ áp - Phần 4-41: Bảo vệ an toàn - Bảo vệ chống điện giật",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8086",
+              "docCode": "TCVN 8086:2009",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7671_1",
+              "docCode": "TCVN 7671-1:2007",
+              "title": "Công nghệ thông tin - Định dạng tài liệu mở cho các ứng dụng văn phòng (OpenDocument) phần 1: Mệnh đề cơ bản",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

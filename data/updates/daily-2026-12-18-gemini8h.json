@@ -8453,6 +8453,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_10899",
+      "so_hieu": "TCVN 10899:2015",
+      "ten": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2016-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Quy định phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục đối với các loại cọc bê tông cốt thép, cọc thép, cọc gỗ nhằm xác định sức chịu tải của cọc theo kết quả nén tĩnh.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị thử tải bao gồm hệ thống kích, bơm, đồng hồ đo áp lực và hệ thống chuẩn.",
+        "Quy định quy trình gia tải, dỡ tải và các bước đọc số liệu lún theo thời gian.",
+        "Hướng dẫn phương pháp xử lý số liệu và lập biểu đồ quan hệ giữa tải trọng và độ lún (P-s, s-lgt)."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và Tư vấn giám sát cần bắt buộc nhà thầu thi công áp dụng đúng quy trình thí nghiệm nén tĩnh cọc theo TCVN 10899:2015 trong hồ sơ nghiệm thu móng cọc công trình; kiểm tra hiệu chuẩn đồng hồ, kích nén và độ ổn định của hệ mốc chuẩn trước khi tiến hành thí nghiệm.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012",
+        "TCVN 4453:1995"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_01_2015_bct",
       "so_hieu": "QCVN 01:2015/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác than hầm lò",
@@ -8964,6 +8992,33 @@
       ],
       "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm tra hồ sơ thiết kế kỹ thuật, giám sát chất lượng vật liệu đắp và nghiệm thu các hạng mục đập đất trong dự án thủy lợi.",
       "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6610",
+      "so_hieu": "TCVN 6610-2:2014",
+      "ten": "Cáp cách điện bằng polyvinyl clorua có điện áp danh định đến và bao gồm 450/750 V - Phần 2: Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2014-12-31",
+      "ngay_hieu_luc": "2014-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn này quy định các phương pháp thử nghiệm đối với cáp cách điện bằng polyvinyl clorua (PVC) có điện áp danh định đến và bao gồm 450/750 V, phục vụ công tác kiểm tra chất lượng vật liệu điện trong các dự án xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết các phương pháp thử nghiệm cơ lý",
+        "Quy định các phép thử điện áp và cách điện",
+        "Quy định các phép thử đặc biệt đối với cáp chịu nhiệt"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ xuất xứ và kết quả thử nghiệm theo đúng tiêu chuẩn này đối với các loại dây cáp điện sử dụng trong công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 6610-1:2014"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
@@ -9516,6 +9571,31 @@
         "TCVN 6305-1:2007",
         "TCVN 7336:2021"
       ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9615",
+      "so_hieu": "TCVN 9615:2013",
+      "ten": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2013-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật cơ bản trong thiết kế đập đất cho các công trình thủy lợi, bao gồm phân cấp đập, yêu cầu về địa chất, vật liệu, tính toán ổn định và thấm.",
+      "diem_moi": [
+        "Quy định phân cấp đập đất theo quy mô và tầm quan trọng",
+        "Yêu cầu chi tiết về khảo sát địa chất và tính toán thấm",
+        "Tiêu chuẩn về vật liệu đắp đập và kiểm soát chất lượng thi công"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng để kiểm soát hồ sơ thiết kế, đảm bảo các thông số kỹ thuật về ổn định mái đập và hệ thống thoát nước thân đập tuân thủ quy chuẩn hiện hành.",
+      "van_ban_lien_quan": [],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
@@ -11342,6 +11422,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7447_4",
+      "so_hieu": "TCVN 7447-4:2010",
+      "ten": "Hệ thống lắp đặt điện hạ áp - Phần 4-41: Bảo vệ an toàn - Bảo vệ chống điện giật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Quy định các yêu cầu cơ bản đối với việc bảo vệ chống điện giật, bao gồm bảo vệ cơ bản (bảo vệ trực tiếp) và bảo vệ sự cố (bảo vệ gián tiếp) áp dụng cho hệ thống lắp đặt điện hạ áp trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết các biện pháp bảo vệ chính như tự động ngắt nguồn điện",
+        "Quy định về cách điện kép hoặc cách điện tăng cường",
+        "Quy định về ngăn cách điện và cách ly điện an toàn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn thiết kế, nhà thầu thi công tuân thủ nghiêm ngặt các biện pháp bảo vệ chống điện giật trong hạng mục cơ điện (M&E) của dự án, đảm bảo nghiệm thu an toàn điện trước khi bàn giao.",
+      "van_ban_lien_quan": [
+        "TCVN 7447-1:2010",
+        "TCVN 7447-5-54:2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_28_2010_btnmt",
       "so_hieu": "QCVN 28:2010/BTNMT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về nước thải y tế",
@@ -12103,6 +12211,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8086",
+      "so_hieu": "TCVN 8086:2009",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2009-07-24",
+      "ngay_hieu_luc": "2009-07-24",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật cơ bản trong thiết kế đập đất cho các công trình thủy lợi, bao gồm phân cấp đập, yêu cầu về vật liệu, tính toán ổn định và thấm.",
+      "diem_moi": [
+        "Quy định phân cấp đập đất dựa trên quy mô và tầm quan trọng công trình",
+        "Yêu cầu chi tiết về khảo sát địa chất và vật liệu đắp đập",
+        "Tiêu chuẩn tính toán ổn định mái dốc và kiểm soát thấm qua thân đập"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng để kiểm soát hồ sơ thiết kế kỹ thuật, đảm bảo các thông số đầu vào về vật liệu và ổn định công trình đập đất tuân thủ đúng quy chuẩn kỹ thuật quốc gia.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_4255",
       "so_hieu": "TCVN 4255:2008",
       "ten": "Tài liệu thiết kế - Thuật ngữ và định nghĩa",
@@ -12263,6 +12396,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7899_2",
+      "so_hieu": "TCVN 7899-2:2008",
+      "ten": "Cọc - Thí nghiệm nén tĩnh tải trọng dọc trục - Phần 2: Thí nghiệm chất tải",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2008-12-18",
+      "ngay_hieu_luc": "2008-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử nghiệm hiện trường để xác định sức chịu tải của cọc theo phương pháp nén tĩnh dọc trục (cọc khoan nhồi, cọc đóng, cọc ép) nhằm kiểm tra chất lượng thi công cọc và đối chiếu với thiết kế.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị thí nghiệm gồm hệ thống kích, đồng hồ đo chuyển vị, hệ thống neo hoặc chất tải đối trọng.",
+        "Quy trình gia tải, duy trì tải trọng và dỡ tải theo các cấp tải trọng thiết kế.",
+        "Quy định các tiêu chuẩn dừng thí nghiệm và phương pháp xử lý số liệu, vẽ biểu đồ quan hệ lực - chuyển vị (P-s)."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu nhà thầu thi công và đơn vị tư vấn giám sát tuân thủ nghiêm ngặt quy trình nén tĩnh cọc theo TCVN 7899-2:2008 khi nghiệm thu móng cọc các công trình cầu, giao thông, dân dụng và công nghiệp thuộc dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 7899-1:2008",
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -12509,6 +12670,33 @@
       ],
       "link_tham_khao": "https://sokhoahoccongthuathienhue.gov.vn/",
       "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7671_1",
+      "so_hieu": "TCVN 7671-1:2007",
+      "ten": "Công nghệ thông tin - Định dạng tài liệu mở cho các ứng dụng văn phòng (OpenDocument) phần 1: Mệnh đề cơ bản",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2007-12-28",
+      "ngay_hieu_luc": "2008-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định định dạng tài liệu mở (OpenDocument) cho các ứng dụng văn phòng, bao gồm định nghĩa các phần tử XML, thuộc tính và ngữ nghĩa được sử dụng để lưu trữ tài liệu văn phòng.",
+      "diem_moi": [
+        "Quy định định dạng XML mở cho tài liệu văn bản, bảng tính và bản trình bày.",
+        "Đảm bảo khả năng tương tác dữ liệu giữa các phần mềm văn phòng khác nhau.",
+        "Hỗ trợ lưu trữ tài liệu lâu dài không phụ thuộc vào nhà cung cấp phần mềm độc quyền."
+      ],
+      "anh_huong_pmu": "Được áp dụng trong việc chuẩn hóa định dạng trao đổi tài liệu điện tử, báo cáo dự án tại PMU, đảm bảo tính minh bạch và khả năng lưu trữ, truy xuất lâu dài các hồ sơ số của Ban QLDA.",
+      "van_ban_lien_quan": [
+        "ISO/IEC 26300"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
@@ -12866,29 +13054,29 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_7572_14_2006",
+      "id": "tcvn_7572_14",
       "so_hieu": "TCVN 7572-14:2006",
-      "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 14: Xác định hàm lượng clorua",
+      "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 14: Xác định hàm lượng sét cục bộ và các hạt cục bộ dễ vỡ trong cốt liệu thô",
       "loai": "TCVN",
       "categoryId": "tcvn-vat-lieu",
       "ngay_ban_hanh": "2006-08-01",
       "ngay_hieu_luc": "2006-08-16",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định hàm lượng clorua trong cốt liệu mịn và cốt liệu thô dùng cho bê tông và vữa.",
+      "tom_tat": "TCVN 7572-14:2006 hiện vẫn CÒN HIỆU LỰC. Tiêu chuẩn này quy định phương pháp xác định hàm lượng sét cục bộ và các hạt cục bộ dễ vỡ bằng tay trong cốt liệu thô dùng cho bê tông và vữa.",
       "diem_moi": [
-        "Quy định nguyên tắc thử nghiệm bằng phương pháp chuẩn độ bạc nitrat ( Mohr hoặc Volhard)",
-        "Xác định chính xác hàm lượng ion clorua để kiểm soát nguy cơ ăn mòn cốt thép trong kết cấu bê tông",
-        "Quy định rõ cách lấy mẫu và chuẩn bị mẫu thử"
+        "Quy định rõ thiết bị, dụng cụ thử nghiệm (cân, sàng, chậu rửa, tủ sấy).",
+        "Quy trình lấy mẫu và chuẩn bị mẫu thử theo đúng tiêu chuẩn kỹ thuật.",
+        "Công thức tính toán hàm lượng sét cục bộ và hạt dễ vỡ."
       ],
-      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công và đơn vị tư vấn giám sát tuân thủ nghiêm ngặt việc thí nghiệm kiểm tra hàm lượng clorua trong cốt liệu (đặc biệt là cát nhiễm mặn) trước khi đưa vào trộn bê tông cho các hạng mục cầu, cảng và công trình giao thông trọng điểm.",
+      "anh_huong_pmu": "Ban QLDA (PMU) và tư vấn giám sát cần yêu cầu nhà thầu thi công, phòng thí nghiệm hiện trường thực hiện đúng quy trình thử nghiệm này khi kiểm tra chất lượng cốt liệu thô (đá dăm, sỏi) trước khi đưa vào trộn bê tông công trình.",
       "van_ban_lien_quan": [
         "TCVN 7572-1:2006 đến TCVN 7572-20:2006"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -13489,6 +13677,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7452_3_2004",
+      "so_hieu": "TCVN 7452-3:2004",
+      "ten": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 3: Thử nghiệm độ bền va đập con lắc",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2004-12-16",
+      "ngay_hieu_luc": "2004-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7452-3:2004 hiện vẫn còn hiệu lực (chưa có văn bản chính thức thay thế toàn diện). Tiêu chuẩn quy định phương pháp thử độ bền va đập con lắc đối với kính dán và kính dán an toàn dùng trong xây dựng.",
+      "diem_moi": [
+        "Quy định thiết bị thử nghiệm va đập con lắc (bao gồm kích thước, khối lượng bao đập)",
+        "Xác định quy trình chuẩn bị mẫu thử theo kích thước và nhiệt độ quy định",
+        "Đánh giá mức độ phá hủy và an toàn của mẫu kính sau khi chịu va đập ở các mức năng lượng khác nhau"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu nhà thầu thi công và đơn vị tư vấn giám sát kiểm tra các chứng chỉ thí nghiệm vật liệu kính dán an toàn sử dụng cho công trình phải tuân thủ đúng phương pháp thử quy định tại TCVN 7452-3:2004 (hoặc các tiêu chuẩn tương đương được chấp thuận) để đảm bảo chất lượng và an toàn công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 7452-1:2004",
+        "TCVN 7452-2:2004"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
