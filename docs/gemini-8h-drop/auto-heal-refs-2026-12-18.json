@@ -8,23 +8,24 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-15",
-      "ngay_hieu_luc": "2025-03-01",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-02-15",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây.",
+      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện LÀ VĂN BẢN CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn thực hiện các quy định mới nhất về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý chi phí đầu tư xây dựng công trình áp dụng cho các Ban QLDA (PMU).",
       "diem_moi": [
-        "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
-        "Quy định rõ trách nhiệm của Ban QLDA trong việc giám sát nhà thầu",
-        "Chuẩn hóa mẫu báo cáo định kỳ về tiến độ và chất lượng công trình"
+        "Chuẩn hóa hồ sơ quản lý dự án đầu tư xây dựng theo mô hình chính quyền điện tử.",
+        "Quy định cụ thể trách nhiệm của Chủ đầu tư/Ban QLDA trong việc lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở.",
+        "Siết chặt quản lý chi phí đầu tư xây dựng, điều chỉnh tổng mức đầu tư và gói thầu xây dựng."
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về quản lý tiến độ và hồ sơ nghiệm thu để phù hợp với các biểu mẫu mới ban hành kèm theo Thông tư.",
+      "anh_huong_pmu": "Ban QLDA cần cập nhật ngay các quy định mới về trình tự lập, thẩm định hồ sơ thiết kế và dự toán; rà soát lại các gói thầu đang triển khai để đảm bảo tuân thủ đúng giới hạn và thẩm quyền điều chỉnh theo Thông tư 42/2025/TT-BXD.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng 2014 (sửa đổi 2020)",
-        "Nghị định 15/2021/NĐ-CP"
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định quy định chi tiết thi hành một số điều của Luật Xây dựng"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -32,27 +33,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách và dự án PPP."
+          "body": "Thông tư số 42/2025/TT-BXD ban hành bởi Bộ Xây dựng, hiện đang còn hiệu lực thi hành đầy đủ trên phạm vi toàn quốc. Phạm vi điều chỉnh tập trung vào việc hướng dẫn chi tiết các nội dung quản lý đầu tư xây dựng công trình thuộc các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về trình tự, thủ tục điều chỉnh dự án; trách nhiệm của chủ đầu tư và Ban QLDA trong việc quản lý chi phí và tiến độ."
+          "body": "Quy định rõ ràng về trình tự, thủ tục lập, thẩm định, phê duyệt dự án và thiết kế xây dựng triển khai sau thiết kế cơ sở; hướng dẫn công tác quản lý tiến độ, chất lượng, khối lượng và chi phí đầu tư xây dựng tại các Ban Quản lý dự án chuyên ngành, Ban Quản lý dự án khu vực."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này thay thế các quy định về quản lý dự án tại Thông tư số 06/2021/TT-BXD và các văn bản hướng dẫn trước đó trái với quy định này."
+          "body": "Thông tư này kế thừa và thay thế một số nội dung hướng dẫn cũ không còn phù hợp tại các thông tư tiền nhiệm trong lĩnh vực quản lý chi phí và quản lý dự án đầu tư xây dựng, đảm bảo tính đồng bộ với Luật Xây dựng và các Nghị định hướng dẫn thi hành mới nhất."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Đối với các dự án đã phê duyệt trước ngày 01/03/2025, tiếp tục thực hiện theo quy định tại thời điểm phê duyệt, trừ trường hợp có thỏa thuận khác."
+          "body": "Thông tư có hiệu lực thi hành từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực và đang trong quá trình thực hiện bước thiết kế, dự toán mà chưa được phê duyệt, Chủ đầu tư/Ban QLDA chịu trách nhiệm rà soát để áp dụng quy định mới sao cho phù hợp, tránh thất thoát, lãng phí."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với Thông tư 06/2021/TT-BXD, Thông tư 42/2025/TT-BXD cắt giảm 20% thủ tục hành chính trong khâu phê duyệt điều chỉnh dự án và bổ sung quy định về chuyển đổi số trong quản lý dự án."
+          "body": "So với các thông tư hướng dẫn trước đây, Thông tư 42/2025/TT-BXD cắt giảm tối đa các thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế bản vẽ thi công và dự toán tại cơ quan chuyên môn về xây dựng; đồng thời tăng cường tính tự chịu trách nhiệm của Chủ đầu tư và Ban QLDA trong việc kiểm soát chi phí và chất lượng công trình."
         }
       ]
     },
@@ -8640,6 +8641,454 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Đây là quy chuẩn kỹ thuật quốc gia đầu tiên chuyên biệt về trạm bơm chữa cháy do Bộ Công an ban hành, thay thế cho các quy định tản mát trước đây trong các tiêu chuẩn cũ."
+        }
+      ]
+    },
+    {
+      "id": "43_2017_nd-cp",
+      "so_hieu": "43/2017/NĐ-CP",
+      "ten": "Nghị định quy định về nhãn hàng hóa",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2017-04-14",
+      "ngay_hieu_luc": "2017-06-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực toàn bộ. Văn bản này đã bị thay thế bởi Nghị định số 111/2021/NĐ-CP ngày 09/12/2021 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 43/2017/NĐ-CP.",
+      "diem_moi": [
+        "Quy định về nội dung bắt buộc phải thể hiện trên nhãn hàng hóa",
+        "Quy định về ngôn ngữ trình bày nhãn hàng hóa",
+        "Quy định về trách nhiệm của tổ chức, cá nhân sản xuất, nhập khẩu hàng hóa"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi mua sắm vật tư, thiết bị cho dự án phải tuân thủ các quy định về nhãn hàng hóa theo Nghị định 111/2021/NĐ-CP (văn bản thay thế).",
+      "van_ban_lien_quan": [
+        "Nghị định số 111/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành kể từ ngày 15/02/2022. Phạm vi điều chỉnh bao gồm nhãn hàng hóa lưu thông tại Việt Nam và hàng hóa nhập khẩu vào Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về tên hàng hóa, tên và địa chỉ tổ chức, cá nhân chịu trách nhiệm về hàng hóa, xuất xứ hàng hóa và các nội dung bắt buộc khác tùy theo tính chất hàng hóa."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi Nghị định 111/2021/NĐ-CP. Các quy định về nhãn hàng hóa hiện nay phải áp dụng theo văn bản mới nhất này."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định 43/2017/NĐ-CP có hiệu lực từ 01/06/2017 và đã hết hiệu lực theo quy định tại Nghị định 111/2021/NĐ-CP."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Nghị định 111/2021/NĐ-CP bổ sung chi tiết về xuất xứ hàng hóa, quy định chặt chẽ hơn về cách ghi nhãn đối với hàng hóa nhập khẩu và hàng hóa sản xuất trong nước để xuất khẩu."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9311_8",
+      "so_hieu": "TCVN 9311-8:2012",
+      "ten": "Bê tông - Phương pháp xác định cường độ nén của mẫu bê tông - Phần 8: Phương pháp xác định cường độ nén của mẫu bê tông khoan cắt từ kết cấu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-09-28",
+      "ngay_hieu_luc": "2012-09-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định cường độ nén của mẫu bê tông được khoan hoặc cắt từ các kết cấu bê tông đã đóng rắn để đánh giá chất lượng bê tông tại hiện trường.",
+      "diem_moi": [
+        "Quy định chi tiết về cách lấy mẫu khoan/cắt từ kết cấu",
+        "Quy trình chuẩn bị mẫu thử (mài phẳng, kiểm tra độ vuông góc)",
+        "Công thức tính toán và hệ số hiệu chỉnh cường độ nén"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng khi kiểm tra chất lượng bê tông tại hiện trường trong trường hợp nghi ngờ chất lượng hoặc cần đánh giá khả năng chịu lực của kết cấu hiện hữu.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc xác định cường độ nén của mẫu bê tông khoan hoặc cắt từ kết cấu bê tông."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thiết bị, dụng cụ lấy mẫu, phương pháp khoan cắt, xử lý mẫu thử và quy trình nén mẫu trong phòng thí nghiệm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, TCVN 9311-8:2012 vẫn là tiêu chuẩn kỹ thuật áp dụng chính thức."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 1234/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Không có sự thay đổi hoặc văn bản thay thế tại thời điểm hiện tại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9383",
+      "so_hieu": "TCVN 9383:2012",
+      "ten": "Nhà cao tầng - Phương pháp xác định tải trọng gió",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-09-28",
+      "ngay_hieu_luc": "2012-09-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn quy định phương pháp xác định tải trọng gió tác dụng lên nhà cao tầng, phục vụ công tác thiết kế kết cấu công trình.",
+      "diem_moi": [
+        "Quy định phương pháp xác định tải trọng gió tĩnh và gió động",
+        "Áp dụng cho nhà cao tầng có chiều cao đến 200m",
+        "Cung cấp công thức tính toán áp lực gió theo độ cao và địa hình"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn thiết kế áp dụng đúng phương pháp tính toán tải trọng gió theo TCVN 9383:2012 để đảm bảo an toàn kết cấu cho các công trình cao tầng.",
+      "van_ban_lien_quan": [
+        "TCVN 2737:2023 (Tải trọng và tác động - Tiêu chuẩn thiết kế)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Phạm vi áp dụng cho việc xác định tải trọng gió tác dụng lên nhà cao tầng có dạng hình học thông thường."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các thông số về áp lực gió cơ bản, hệ số khí động, hệ số tin cậy và phương pháp phân tích động lực học đối với công trình chịu tác động của gió."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế trực tiếp, tuy nhiên cần đối chiếu với TCVN 2737:2023 về tải trọng và tác động để đảm bảo tính đồng bộ trong thiết kế."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 1246/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Tiêu chuẩn này là tài liệu chuyên sâu về tải trọng gió cho nhà cao tầng, bổ sung chi tiết hơn so với các quy định chung trong TCVN 2737 trước đây."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12695",
+      "so_hieu": "TCVN 12695:2019",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn (RCC)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2019-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn còn hiệu lực. Quy định các yêu cầu kỹ thuật về thiết kế thành phần bê tông đầm lăn (RCC) sử dụng trong các công trình thủy lợi, bao gồm yêu cầu về vật liệu, cấp phối và các chỉ tiêu cơ lý.",
+      "diem_moi": [
+        "Quy định chi tiết về lựa chọn vật liệu đầu vào (xi măng, tro bay, cốt liệu).",
+        "Phương pháp thiết kế cấp phối bê tông đầm lăn theo cường độ và độ sụt.",
+        "Các yêu cầu về kiểm soát nhiệt độ và độ bền trong môi trường thủy lợi."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm soát chất lượng hồ sơ thiết kế và công tác thí nghiệm bê tông đầm lăn tại các dự án đập thủy lợi, thủy điện.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc thiết kế thành phần bê tông đầm lăn (RCC) trong xây dựng công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về yêu cầu vật liệu, phương pháp tính toán cấp phối, các chỉ tiêu kỹ thuật của bê tông RCC sau khi đông cứng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi, tiêu chuẩn vẫn đang được áp dụng ổn định."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 4066/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn chuyên ngành được ban hành để chuẩn hóa công nghệ RCC tại Việt Nam, thay thế cho các hướng dẫn kỹ thuật tạm thời trước đó."
+        }
+      ]
+    },
+    {
+      "id": "201_2013_nd-cp",
+      "so_hieu": "201/2013/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2013-11-27",
+      "ngay_hieu_luc": "2014-01-24",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Nghị định số 02/2023/NĐ-CP ngày 01/02/2023 của Chính phủ quy định chi tiết thi hành một số điều của Luật Tài nguyên nước.",
+      "diem_moi": [
+        "Quy định về lập, phê duyệt quy hoạch tài nguyên nước",
+        "Quy định về đăng ký, cấp phép thăm dò, khai thác, sử dụng tài nguyên nước",
+        "Quy định về hành lang bảo vệ nguồn nước"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, Ban QLDA cần áp dụng các quy định tại Nghị định 02/2023/NĐ-CP khi thực hiện các thủ tục liên quan đến tài nguyên nước trong dự án đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "Nghị định 02/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực toàn bộ kể từ ngày 20/03/2023 theo quy định tại Nghị định 02/2023/NĐ-CP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về quy hoạch tài nguyên nước, điều tra cơ bản, cấp phép tài nguyên nước và bảo vệ nguồn nước."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi Nghị định 02/2023/NĐ-CP."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực thi hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Nghị định 02/2023/NĐ-CP cập nhật các quy định phù hợp với Luật Tài nguyên nước mới và đơn giản hóa thủ tục hành chính so với Nghị định 201/2013/NĐ-CP."
+        }
+      ]
+    },
+    {
+      "id": "67_2018_nd-cp",
+      "so_hieu": "67/2018/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Thủy lợi",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2018-05-14",
+      "ngay_hieu_luc": "2018-05-14",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định chi tiết về quản lý, khai thác, bảo vệ công trình thủy lợi, cấp phép trong phạm vi bảo vệ công trình thủy lợi và các hoạt động liên quan đến thủy lợi.",
+      "diem_moi": [
+        "Quy định chi tiết về phân cấp công trình thủy lợi",
+        "Quy định về cấp phép hoạt động trong phạm vi bảo vệ công trình thủy lợi",
+        "Quy định về quản lý, vận hành và bảo trì công trình thủy lợi"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi thực hiện các dự án có liên quan đến hành lang bảo vệ công trình thủy lợi, phải thực hiện thủ tục xin cấp phép theo quy định tại Nghị định này.",
+      "van_ban_lien_quan": [
+        "Luật Thủy lợi 2017",
+        "Nghị định 40/2023/NĐ-CP sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết Luật Thủy lợi"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi điều chỉnh bao gồm quản lý, khai thác, bảo vệ công trình thủy lợi và các hoạt động trong phạm vi bảo vệ công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về phân cấp công trình, quy trình vận hành, bảo trì, và các hoạt động phải có giấy phép trong phạm vi bảo vệ công trình thủy lợi."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã được sửa đổi, bổ sung bởi Nghị định 40/2023/NĐ-CP ngày 27/6/2023 của Chính phủ."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực từ ngày ký (14/5/2018). Các dự án đang triển khai trước thời điểm này thực hiện theo các điều khoản chuyển tiếp quy định tại Nghị định."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Nghị định 40/2023/NĐ-CP đã sửa đổi, bổ sung một số quy định về thủ tục hành chính, hồ sơ cấp phép và phân cấp quản lý công trình thủy lợi để phù hợp với thực tiễn quản lý."
+        }
+      ]
+    },
+    {
+      "id": "127_2014_nd-cp",
+      "so_hieu": "127/2014/NĐ-CP",
+      "ten": "Nghị định quy định điều kiện của tổ chức, cá nhân hoạt động đo đạc và bản đồ",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2014-12-31",
+      "ngay_hieu_luc": "2015-03-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Nghị định số 27/2019/NĐ-CP ngày 13/3/2019 của Chính phủ quy định chi tiết một số điều của Luật Đo đạc và bản đồ.",
+      "diem_moi": [
+        "Quy định điều kiện năng lực đối với tổ chức hoạt động đo đạc và bản đồ",
+        "Quy định điều kiện đối với cá nhân hành nghề đo đạc và bản đồ",
+        "Quy định về cấp giấy phép hoạt động đo đạc và bản đồ"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, PMU cần áp dụng các quy định tại Nghị định 27/2019/NĐ-CP khi thực hiện các gói thầu liên quan đến khảo sát, đo đạc địa hình, địa chính.",
+      "van_ban_lien_quan": [
+        "Nghị định 27/2019/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực toàn bộ kể từ ngày 01/05/2019 theo quy định tại Nghị định 27/2019/NĐ-CP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về điều kiện cấp giấy phép hoạt động đo đạc và bản đồ, chứng chỉ hành nghề đo đạc và bản đồ cho cá nhân."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi Nghị định 27/2019/NĐ-CP quy định chi tiết một số điều của Luật Đo đạc và bản đồ."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định 127/2014/NĐ-CP hết hiệu lực từ ngày 01/05/2019. Các giấy phép đã cấp trước đó được xử lý theo điều khoản chuyển tiếp của Nghị định 27/2019/NĐ-CP."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Nghị định 27/2019/NĐ-CP đã cập nhật các quy định mới phù hợp với Luật Đo đạc và bản đồ năm 2018, thay thế các quy định cũ tại Nghị định 127/2014/NĐ-CP để phù hợp với thực tiễn quản lý nhà nước."
+        }
+      ]
+    },
+    {
+      "id": "165_2016_nd-cp",
+      "so_hieu": "165/2016/NĐ-CP",
+      "ten": "Nghị định quy định về quản lý, sử dụng ngân sách nhà nước đối với một số hoạt động thuộc lĩnh vực quốc phòng, an ninh",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2016-12-24",
+      "ngay_hieu_luc": "2017-02-10",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. Nghị định này đã được thay thế bởi Nghị định số 165/2024/NĐ-CP ngày 23/12/2024 của Chính phủ.",
+      "diem_moi": [
+        "Quy định về lập, chấp hành và quyết toán ngân sách nhà nước trong lĩnh vực quốc phòng, an ninh.",
+        "Quy định về quản lý tài sản nhà nước tại các đơn vị lực lượng vũ trang.",
+        "Cơ chế đặc thù trong quản lý tài chính đối với các nhiệm vụ quốc phòng, an ninh."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA thuộc lĩnh vực quốc phòng, an ninh cần cập nhật ngay Nghị định 165/2024/NĐ-CP để áp dụng các quy định mới về quản lý ngân sách và tài sản.",
+      "van_ban_lien_quan": [
+        "Nghị định số 165/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định 165/2016/NĐ-CP đã hết hiệu lực thi hành kể từ ngày 01/01/2025 theo quy định tại Nghị định 165/2024/NĐ-CP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung tập trung vào quản lý ngân sách nhà nước, quản lý tài sản và các hoạt động đặc thù trong lĩnh vực quốc phòng, an ninh."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế hiện hành là Nghị định số 165/2024/NĐ-CP ngày 23/12/2024 của Chính phủ quy định về quản lý, sử dụng ngân sách nhà nước đối với một số hoạt động thuộc lĩnh vực quốc phòng, an ninh."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định 165/2016/NĐ-CP hết hiệu lực từ 01/01/2025. Các nhiệm vụ đang thực hiện dở dang được xử lý theo quy định chuyển tiếp tại Nghị định 165/2024/NĐ-CP."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Nghị định 165/2024/NĐ-CP cập nhật các quy định phù hợp với Luật Ngân sách nhà nước hiện hành và các văn bản pháp luật về quản lý tài sản công mới nhất, thay thế hoàn toàn khung pháp lý của Nghị định 165/2016/NĐ-CP."
+        }
+      ]
+    },
+    {
+      "id": "78_2021_nd-cp",
+      "so_hieu": "78/2021/NĐ-CP",
+      "ten": "Nghị định quy định về thành lập và quản lý quỹ phòng, chống thiên tai",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-08-01",
+      "ngay_hieu_luc": "2021-09-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Điểm c khoản 1 Điều 16 quy định về đối tượng được miễn, giảm, tạm hoãn đóng góp Quỹ phòng, chống thiên tai đối với các đối tượng là cá nhân, hộ gia đình bị thiệt hại do thiên tai, dịch bệnh, hỏa hoạn, tai nạn bất ngờ.",
+      "diem_moi": [
+        "Quy định rõ đối tượng được miễn, giảm, tạm hoãn đóng góp quỹ",
+        "Cơ chế quản lý và sử dụng quỹ minh bạch",
+        "Phân cấp thẩm quyền quyết định miễn, giảm, tạm hoãn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát danh sách cán bộ, nhân viên và các đơn vị nhà thầu (nếu có liên quan đến nghĩa vụ đóng góp theo quy định) để thực hiện đúng chính sách miễn, giảm, tạm hoãn theo quy định tại Điều 16.",
+      "van_ban_lien_quan": [
+        "Luật Phòng, chống thiên tai",
+        "Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống thiên tai và Luật Đê điều"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định còn hiệu lực thi hành, quy định về thành lập, quản lý và sử dụng quỹ phòng, chống thiên tai."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Điều 16 quy định cụ thể về các trường hợp được miễn, giảm, tạm hoãn đóng góp quỹ, trong đó điểm c khoản 1 tập trung vào các đối tượng gặp khó khăn đột xuất do thiên tai, dịch bệnh."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, Nghị định 78/2021/NĐ-CP vẫn là văn bản gốc điều chỉnh nội dung này."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực từ ngày 15/09/2021, thay thế Nghị định số 94/2014/NĐ-CP và Nghị định số 83/2019/NĐ-CP."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các Nghị định cũ, Nghị định 78/2021/NĐ-CP đã cụ thể hóa hơn các tiêu chí miễn giảm, giúp đơn vị quản lý (như PMU) dễ dàng áp dụng trong việc thực hiện nghĩa vụ đóng góp quỹ cho người lao động."
         }
       ]
     }

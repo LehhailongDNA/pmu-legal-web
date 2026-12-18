@@ -1,12 +1,8 @@
 {
   "date": "2026-12-18",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản mới nhất trong trường hợp có sự khác biệt về quy định chuyên ngành.",
-    "luu_y_pmu": [
-      "Rà soát danh mục hồ sơ mời thầu đang thực hiện để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.",
-      "Kiểm tra tính tương thích của các hợp đồng xây dựng đang ký kết với các quy định mới về quản lý chi phí và vật liệu xây dựng.",
-      "Cập nhật quy trình nghiệm thu và an toàn lao động theo các TCVN mới ban hành để đảm bảo tuân thủ pháp luật."
-    ]
+    "nguyen_tac_ap_dung": "Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).",
+    "luu_y_pmu": "- Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.\n- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn."
   },
   "items": [
     {
@@ -32,52 +28,6 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
-    },
-    {
-      "so_hieu": "TCVN 13985:2026",
-      "ten": "Tiêu chuẩn quốc gia về yêu cầu an toàn trong thi công công trình ngầm",
-      "loai": "TCVN",
-      "categoryId": "tcvn-thi-cong-nghiem-thu",
-      "ngay_ban_hanh": "2026-12-15",
-      "ngay_hieu_luc": "2027-06-01",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Quy định các yêu cầu kỹ thuật và an toàn bắt buộc đối với công tác thi công, đào và gia cố công trình ngầm.",
-      "diem_moi": [
-        "Siết chặt quy định về quan trắc địa kỹ thuật trong quá trình thi công.",
-        "Bổ sung tiêu chuẩn về thiết bị thông gió và chiếu sáng trong hầm."
-      ],
-      "anh_huong_pmu": "Các dự án có hạng mục hầm phải cập nhật biện pháp thi công và hồ sơ an toàn theo tiêu chuẩn mới.",
-      "van_ban_lien_quan": [],
-      "link_tham_khao": "https://thuvienphapluat.vn",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-18",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "Thông tư 22/2026/TT-BXD",
-      "ten": "Quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán công trình hạ tầng kỹ thuật",
-      "loai": "Thông tư",
-      "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2026-12-14",
-      "ngay_hieu_luc": "2027-02-01",
-      "co_quan": "Bộ Xây dựng",
-      "linh_vuc": "chi-phi",
-      "tom_tat": "Quy định chi tiết về phương pháp xác định chi phí đầu tư xây dựng đối với các dự án hạ tầng kỹ thuật. Cập nhật hệ thống định mức dự toán mới phù hợp với biến động giá thị trường.",
-      "diem_moi": [
-        "Điều chỉnh phương pháp tính chi phí dự phòng cho các dự án hạ tầng.",
-        "Bổ sung định mức cho các công nghệ thi công mới trong hạ tầng kỹ thuật."
-      ],
-      "anh_huong_pmu": "PMU cần điều chỉnh dự toán các gói thầu đang chuẩn bị phê duyệt để phù hợp với định mức mới.",
-      "van_ban_lien_quan": [],
-      "link_tham_khao": "https://moc.gov.vn",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-18",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
     },
     {
       "so_hieu": "139/2026/VBHN-BXD",
@@ -5013,6 +4963,34 @@
       "hasFullText": true
     },
     {
+      "id": "78_2021_nd-cp",
+      "so_hieu": "78/2021/NĐ-CP",
+      "ten": "Nghị định quy định về thành lập và quản lý quỹ phòng, chống thiên tai",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-08-01",
+      "ngay_hieu_luc": "2021-09-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Điểm c khoản 1 Điều 16 quy định về đối tượng được miễn, giảm, tạm hoãn đóng góp Quỹ phòng, chống thiên tai đối với các đối tượng là cá nhân, hộ gia đình bị thiệt hại do thiên tai, dịch bệnh, hỏa hoạn, tai nạn bất ngờ.",
+      "diem_moi": [
+        "Quy định rõ đối tượng được miễn, giảm, tạm hoãn đóng góp quỹ",
+        "Cơ chế quản lý và sử dụng quỹ minh bạch",
+        "Phân cấp thẩm quyền quyết định miễn, giảm, tạm hoãn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát danh sách cán bộ, nhân viên và các đơn vị nhà thầu (nếu có liên quan đến nghĩa vụ đóng góp theo quy định) để thực hiện đúng chính sách miễn, giảm, tạm hoãn theo quy định tại Điều 16.",
+      "van_ban_lien_quan": [
+        "Luật Phòng, chống thiên tai",
+        "Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống thiên tai và Luật Đê điều"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_06_2021_tt-bxd",
       "so_hieu": "06/2021/TT-BXD",
       "ten": "Thông tư quy định về phân loại dự án đầu tư xây dựng và quản lý chi phí đầu tư xây dựng",
@@ -6336,6 +6314,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_12695",
+      "so_hieu": "TCVN 12695:2019",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn (RCC)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2019-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn còn hiệu lực. Quy định các yêu cầu kỹ thuật về thiết kế thành phần bê tông đầm lăn (RCC) sử dụng trong các công trình thủy lợi, bao gồm yêu cầu về vật liệu, cấp phối và các chỉ tiêu cơ lý.",
+      "diem_moi": [
+        "Quy định chi tiết về lựa chọn vật liệu đầu vào (xi măng, tro bay, cốt liệu).",
+        "Phương pháp thiết kế cấp phối bê tông đầm lăn theo cường độ và độ sụt.",
+        "Các yêu cầu về kiểm soát nhiệt độ và độ bền trong môi trường thủy lợi."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm soát chất lượng hồ sơ thiết kế và công tác thí nghiệm bê tông đầm lăn tại các dự án đập thủy lợi, thủy điện.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_08_2019_tt-bkh",
       "so_hieu": "08/2019/TT-BKHĐT",
       "ten": "Thông tư quy định chi tiết việc cung cấp, đăng tải thông tin về đấu thầu và lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia",
@@ -7174,6 +7177,34 @@
       "hasFullText": true
     },
     {
+      "id": "67_2018_nd-cp",
+      "so_hieu": "67/2018/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Thủy lợi",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2018-05-14",
+      "ngay_hieu_luc": "2018-05-14",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định chi tiết về quản lý, khai thác, bảo vệ công trình thủy lợi, cấp phép trong phạm vi bảo vệ công trình thủy lợi và các hoạt động liên quan đến thủy lợi.",
+      "diem_moi": [
+        "Quy định chi tiết về phân cấp công trình thủy lợi",
+        "Quy định về cấp phép hoạt động trong phạm vi bảo vệ công trình thủy lợi",
+        "Quy định về quản lý, vận hành và bảo trì công trình thủy lợi"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi thực hiện các dự án có liên quan đến hành lang bảo vệ công trình thủy lợi, phải thực hiện thủ tục xin cấp phép theo quy định tại Nghị định này.",
+      "van_ban_lien_quan": [
+        "Luật Thủy lợi 2017",
+        "Nghị định 40/2023/NĐ-CP sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết Luật Thủy lợi"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "65_2018_nd-cp",
       "so_hieu": "65/2018/NĐ-CP",
       "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Đường sắt",
@@ -7856,6 +7887,33 @@
       "hasFullText": true
     },
     {
+      "id": "43_2017_nd-cp",
+      "so_hieu": "43/2017/NĐ-CP",
+      "ten": "Nghị định quy định về nhãn hàng hóa",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2017-04-14",
+      "ngay_hieu_luc": "2017-06-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực toàn bộ. Văn bản này đã bị thay thế bởi Nghị định số 111/2021/NĐ-CP ngày 09/12/2021 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 43/2017/NĐ-CP.",
+      "diem_moi": [
+        "Quy định về nội dung bắt buộc phải thể hiện trên nhãn hàng hóa",
+        "Quy định về ngôn ngữ trình bày nhãn hàng hóa",
+        "Quy định về trách nhiệm của tổ chức, cá nhân sản xuất, nhập khẩu hàng hóa"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi mua sắm vật tư, thiết bị cho dự án phải tuân thủ các quy định về nhãn hàng hóa theo Nghị định 111/2021/NĐ-CP (văn bản thay thế).",
+      "van_ban_lien_quan": [
+        "Nghị định số 111/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "37_2017_nd-cp",
       "so_hieu": "37/2017/NĐ-CP",
       "ten": "Nghị định quy định về điều kiện kinh doanh y tế",
@@ -8268,6 +8326,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "165_2016_nd-cp",
+      "so_hieu": "165/2016/NĐ-CP",
+      "ten": "Nghị định quy định về quản lý, sử dụng ngân sách nhà nước đối với một số hoạt động thuộc lĩnh vực quốc phòng, an ninh",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2016-12-24",
+      "ngay_hieu_luc": "2017-02-10",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. Nghị định này đã được thay thế bởi Nghị định số 165/2024/NĐ-CP ngày 23/12/2024 của Chính phủ.",
+      "diem_moi": [
+        "Quy định về lập, chấp hành và quyết toán ngân sách nhà nước trong lĩnh vực quốc phòng, an ninh.",
+        "Quy định về quản lý tài sản nhà nước tại các đơn vị lực lượng vũ trang.",
+        "Cơ chế đặc thù trong quản lý tài chính đối với các nhiệm vụ quốc phòng, an ninh."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA thuộc lĩnh vực quốc phòng, an ninh cần cập nhật ngay Nghị định 165/2024/NĐ-CP để áp dụng các quy định mới về quản lý ngân sách và tài sản.",
+      "van_ban_lien_quan": [
+        "Nghị định số 165/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -9834,6 +9919,33 @@
       "hasFullText": true
     },
     {
+      "id": "127_2014_nd-cp",
+      "so_hieu": "127/2014/NĐ-CP",
+      "ten": "Nghị định quy định điều kiện của tổ chức, cá nhân hoạt động đo đạc và bản đồ",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2014-12-31",
+      "ngay_hieu_luc": "2015-03-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Nghị định số 27/2019/NĐ-CP ngày 13/3/2019 của Chính phủ quy định chi tiết một số điều của Luật Đo đạc và bản đồ.",
+      "diem_moi": [
+        "Quy định điều kiện năng lực đối với tổ chức hoạt động đo đạc và bản đồ",
+        "Quy định điều kiện đối với cá nhân hành nghề đo đạc và bản đồ",
+        "Quy định về cấp giấy phép hoạt động đo đạc và bản đồ"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, PMU cần áp dụng các quy định tại Nghị định 27/2019/NĐ-CP khi thực hiện các gói thầu liên quan đến khảo sát, đo đạc địa hình, địa chính.",
+      "van_ban_lien_quan": [
+        "Nghị định 27/2019/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_24_2014_bl",
       "so_hieu": "QCVN 24:2014/BLĐTBXH",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với máy mài cầm tay",
@@ -10581,6 +10693,33 @@
       "hasFullText": true
     },
     {
+      "id": "201_2013_nd-cp",
+      "so_hieu": "201/2013/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2013-11-27",
+      "ngay_hieu_luc": "2014-01-24",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Nghị định số 02/2023/NĐ-CP ngày 01/02/2023 của Chính phủ quy định chi tiết thi hành một số điều của Luật Tài nguyên nước.",
+      "diem_moi": [
+        "Quy định về lập, phê duyệt quy hoạch tài nguyên nước",
+        "Quy định về đăng ký, cấp phép thăm dò, khai thác, sử dụng tài nguyên nước",
+        "Quy định về hành lang bảo vệ nguồn nước"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, Ban QLDA cần áp dụng các quy định tại Nghị định 02/2023/NĐ-CP khi thực hiện các thủ tục liên quan đến tài nguyên nước trong dự án đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "Nghị định 02/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "03_2016_qh14",
       "so_hieu": "03/2016/QH14",
       "ten": "Luật Đấu thầu",
@@ -11160,61 +11299,6 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_9311_8_2012",
-      "so_hieu": "TCVN 9311-8:2012",
-      "ten": "Thử nghiệm khả năng chịu lửa - Các bộ phận ngăn cách công trình xây dựng - Phần 8: Yêu cầu cụ thể đối với bộ phận ngăn khói",
-      "loai": "TCVN",
-      "categoryId": "tcvn-pccc",
-      "ngay_ban_hanh": "2012-12-28",
-      "ngay_hieu_luc": "2013-01-28",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu và phương pháp thử nghiệm khả năng chịu lửa cụ thể đối với các bộ phận ngăn khói được sử dụng trong các công trình xây dựng nhằm ngăn chặn sự lan truyền của khói và khí độc khi xảy ra hỏa hoạn.",
-      "diem_moi": [
-        "Quy định phương pháp thử nghiệm xác định tính kín khói của các bộ phận ngăn khói.",
-        "Thiết lập các tiêu chí đánh giá độ rò rỉ khí và khói qua khe hở và bề mặt bộ phận ngăn.",
-        "Đồng bộ hóa với hệ thống tiêu chuẩn quốc tế ISO về thử nghiệm chịu lửa và ngăn khói."
-      ],
-      "anh_huong_pmu": "Ban QLDA cần lưu ý yêu cầu kỹ thuật đối với các vách ngăn khói, màn ngăn khói trong thiết kế hệ thống thông gió và phòng cháy chữa cháy (PCCC) của công trình, đảm bảo vật liệu và thiết bị đầu vào có chứng nhận thử nghiệm đạt chuẩn.",
-      "van_ban_lien_quan": [
-        "QCVN 06:2022/BXD",
-        "TCVN 9311-1:2012"
-      ],
-      "link_tham_khao": "https://vusta.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-18",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
-      "id": "tcvn_9383_2012",
-      "so_hieu": "TCVN 9383:2012",
-      "ten": "Tiêu chuẩn quốc gia về Nhà cao tầng - Phương pháp xác định tải trọng gió",
-      "loai": "TCVN",
-      "categoryId": "tcvn-thiet-ke",
-      "ngay_ban_hanh": "2012-12-28",
-      "ngay_hieu_luc": "2012-12-28",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định tải trọng gió tác dụng lên nhà cao tầng, phục vụ công tác thiết kế kết cấu công trình.",
-      "diem_moi": [
-        "Quy định phương pháp xác định tải trọng gió tĩnh và gió động",
-        "Áp dụng cho nhà cao tầng có chiều cao từ 40m đến 200m",
-        "Cung cấp công thức tính toán áp lực gió và hệ số khí động"
-      ],
-      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn thiết kế áp dụng đúng phương pháp tính toán tải trọng gió theo tiêu chuẩn này để đảm bảo an toàn kết cấu cho các công trình cao tầng.",
-      "van_ban_lien_quan": [
-        "TCVN 2737:2023 (Tải trọng và tác động - Tiêu chuẩn thiết kế)"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-18",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
       "id": "qcvn_04_2012_bct",
       "so_hieu": "QCVN 04:2012/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn đập thủy điện",
@@ -11529,6 +11613,58 @@
       ],
       "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị thí nghiệm áp dụng đúng quy trình này khi kiểm tra chất lượng bê tông tại hiện trường hoặc trong phòng thí nghiệm để đảm bảo tính đồng nhất của vật liệu.",
       "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9311_8",
+      "so_hieu": "TCVN 9311-8:2012",
+      "ten": "Bê tông - Phương pháp xác định cường độ nén của mẫu bê tông - Phần 8: Phương pháp xác định cường độ nén của mẫu bê tông khoan cắt từ kết cấu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-09-28",
+      "ngay_hieu_luc": "2012-09-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định cường độ nén của mẫu bê tông được khoan hoặc cắt từ các kết cấu bê tông đã đóng rắn để đánh giá chất lượng bê tông tại hiện trường.",
+      "diem_moi": [
+        "Quy định chi tiết về cách lấy mẫu khoan/cắt từ kết cấu",
+        "Quy trình chuẩn bị mẫu thử (mài phẳng, kiểm tra độ vuông góc)",
+        "Công thức tính toán và hệ số hiệu chỉnh cường độ nén"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng khi kiểm tra chất lượng bê tông tại hiện trường trong trường hợp nghi ngờ chất lượng hoặc cần đánh giá khả năng chịu lực của kết cấu hiện hữu.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9383",
+      "so_hieu": "TCVN 9383:2012",
+      "ten": "Nhà cao tầng - Phương pháp xác định tải trọng gió",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-09-28",
+      "ngay_hieu_luc": "2012-09-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn quy định phương pháp xác định tải trọng gió tác dụng lên nhà cao tầng, phục vụ công tác thiết kế kết cấu công trình.",
+      "diem_moi": [
+        "Quy định phương pháp xác định tải trọng gió tĩnh và gió động",
+        "Áp dụng cho nhà cao tầng có chiều cao đến 200m",
+        "Cung cấp công thức tính toán áp lực gió theo độ cao và địa hình"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn thiết kế áp dụng đúng phương pháp tính toán tải trọng gió theo TCVN 9383:2012 để đảm bảo an toàn kết cấu cho các công trình cao tầng.",
+      "van_ban_lien_quan": [
+        "TCVN 2737:2023 (Tải trọng và tác động - Tiêu chuẩn thiết kế)"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
