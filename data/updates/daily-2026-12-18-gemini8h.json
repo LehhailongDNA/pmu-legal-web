@@ -5940,6 +5940,33 @@
       "hasFullText": true
     },
     {
+      "id": "qcvn_17_2018_bxd",
+      "so_hieu": "QCVN 17:2018/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Xây dựng và lắp đặt phương tiện quảng cáo ngoài trời",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. Quy chuẩn này quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi thiết kế, xây dựng và lắp đặt các phương tiện quảng cáo ngoài trời trên lãnh thổ Việt Nam nhằm đảm bảo an toàn chịu lực, an toàn phòng cháy chữa cháy, mỹ quan đô thị và trật tự an toàn giao thông. Đã được thay thế bởi QCVN 17:2023/BXD.",
+      "diem_moi": [
+        "Quy định cụ thể khoảng cách an toàn đối với hành lang an toàn giao thông đường bộ, đường sắt.",
+        "Yêu cầu về kết cấu chịu lực của bảng quảng cáo độc lập, biển gắn vào công trình có sẵn.",
+        "Quy định về chiều cao, diện tích và vị trí lắp đặt biển quảng cáo ngoài trời tại các khu vực đô thị và ngoài đô thị."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) khi thực hiện các dự án có hạng mục liên quan đến di dời, hoàn trả hoặc lắp đặt mới biển quảng cáo ngoài trời cần lưu ý văn bản này đã hết hiệu lực. Phải cập nhật và áp dụng QCVN 17:2023/BXD mới nhất để đảm bảo tính pháp lý trong khâu thiết kế, thẩm định và nghiệm thu công trình.",
+      "van_ban_lien_quan": [
+        "QCVN 17:2023/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_34_2018_bl",
       "so_hieu": "QCVN 34:2018/BLĐTBXH",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thang máy điện",
@@ -8234,6 +8261,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7568_25",
+      "so_hieu": "TCVN 7568-25:2015",
+      "ten": "Hệ thống báo cháy - Phần 25: Hợp phần của hệ thống báo cháy sử dụng đường truyền vô tuyến",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2015-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí hoạt động đối với các hợp phần của hệ thống báo cháy sử dụng đường truyền vô tuyến để liên lạc giữa các thiết bị trong hệ thống.",
+      "diem_moi": [
+        "Quy định kỹ thuật cho các thiết bị báo cháy không dây",
+        "Yêu cầu về tính toàn vẹn của đường truyền vô tuyến",
+        "Phương pháp thử nghiệm khả năng chống nhiễu và độ tin cậy của tín hiệu"
+      ],
+      "anh_huong_pmu": "Khi thiết kế hệ thống PCCC cho các công trình có yêu cầu đặc thù hoặc khó đi dây, PMU cần yêu cầu đơn vị tư vấn thiết kế tuân thủ tiêu chuẩn này đối với các thiết bị báo cháy không dây để đảm bảo tính pháp lý và an toàn.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_01_2015_bct",
       "so_hieu": "QCVN 01:2015/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác than hầm lò",
@@ -9277,6 +9329,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6305_10_2013",
+      "so_hieu": "TCVN 6305-10:2013",
+      "ten": "Phòng cháy chữa cháy - Hệ thống phun nước tự động - Phần 10: Máy bơm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2013-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu đối với máy bơm sử dụng trong hệ thống phun nước tự động, bao gồm các yêu cầu về thiết kế, lắp đặt và thử nghiệm để đảm bảo khả năng cung cấp nước ổn định cho hệ thống chữa cháy.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật đối với máy bơm chữa cháy",
+        "Hướng dẫn các phương pháp thử nghiệm máy bơm",
+        "Yêu cầu về nguồn điện và hệ thống điều khiển cho máy bơm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra sự phù hợp của máy bơm trong hồ sơ thiết kế PCCC với các yêu cầu kỹ thuật tại tiêu chuẩn này khi nghiệm thu hệ thống.",
+      "van_ban_lien_quan": [
+        "TCVN 6305-1:2007",
+        "TCVN 7336:2021"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_03_2013_bct",
       "so_hieu": "QCVN 03:2013/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm",
@@ -10016,6 +10096,31 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9311_1",
+      "so_hieu": "TCVN 9311-1:2012",
+      "ten": "Bê tông - Phương pháp xác định cường độ chịu nén - Phần 1: Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-09-28",
+      "ngay_hieu_luc": "2012-09-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định phương pháp xác định cường độ chịu nén của mẫu bê tông thử nghiệm trong phòng thí nghiệm.",
+      "diem_moi": [
+        "Quy định kích thước, hình dạng và dung sai của mẫu thử",
+        "Quy định thiết bị thử nén và phương pháp gia tải",
+        "Quy định cách tính toán và báo cáo kết quả cường độ nén"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu và đơn vị tư vấn giám sát tuân thủ đúng quy trình lấy mẫu, bảo dưỡng và thử nén theo tiêu chuẩn này để nghiệm thu chất lượng bê tông công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -11577,6 +11682,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6305_5_2009",
+      "so_hieu": "TCVN 6305-5:2009",
+      "ten": "Phòng cháy, chữa cháy - Hệ thống sprinkler tự động - Phần 5: Yêu cầu và phương pháp thử đối với van báo động, van ngầm và van kiểm tra",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2009-12-25",
+      "ngay_hieu_luc": "2010-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Tiêu chuẩn này quy định các yêu cầu kỹ thuật và phương pháp thử đối với van báo động, van ngầm (van chặn) và van kiểm tra được sử dụng trong hệ thống chữa cháy sprinkler tự động.",
+      "diem_moi": [
+        "Quy định rõ yêu cầu về cấu trúc, vật liệu chế tạo cho van báo động, van ngầm và van kiểm tra.",
+        "Quy định chi tiết các phương pháp thử nghiệm áp suất, lưu lượng và độ bền cơ học.",
+        "Đảm bảo tính đồng bộ và an toàn cho hệ thống PCCC trong các công trình xây dựng."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công hệ thống PCCC kiểm tra chủng loại, nguồn gốc và chứng nhận hợp chuẩn của các loại van (van báo động, van ngầm, van kiểm tra) theo đúng TCVN 6305-5:2009 trước khi lắp đặt và nghiệm thu.",
+      "van_ban_lien_quan": [
+        "TCVN 6305-1:2007",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_07_2009_btnmt",
       "so_hieu": "QCVN 07:2009/BTNMT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại",
@@ -12066,6 +12199,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6305_2_2007",
+      "so_hieu": "TCVN 6305-2:2007",
+      "ten": "Phòng cháy, chữa cháy - Hệ thống sprinkler tự động - Phần 2: Yêu cầu thiết kế, lắp đặt và thử nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2007-11-26",
+      "ngay_hieu_luc": "2007-12-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này hiện đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 7336:2021. Tiêu chuẩn quy định các yêu cầu kỹ thuật và phương pháp thiết kế, lắp đặt, thử nghiệm cho hệ thống chữa cháy sprinkler tự động trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết về thiết kế mạng lưới đường ống cấp nước cho đầu phun sprinkler.",
+        "Xác định khoảng cách bố trí giữa các đầu phun và khoảng cách tới trần, tường.",
+        "Quy định về thử nghiệm áp lực và kiểm tra kỹ thuật trước khi đưa hệ thống vào vận hành."
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực. Ban QLDA (PMU) lưu ý các nhà thầu thiết kế và thi công không áp dụng văn bản này, phải tuân thủ TCVN 7336:2021 và QCVN 06:2022/BXD cùng các sửa đổi mới nhất trong công tác thẩm duyệt, nghiệm thu PCCC.",
+      "van_ban_lien_quan": [
+        "TCVN 7336:2021",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -12992,6 +13153,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcxdvn_313",
+      "so_hieu": "TCXDVN 313:2004",
+      "ten": "Lắp đặt trang thiết bị bên trong công trình - Phần 1: Quy phạm thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2004-01-01",
+      "ngay_hieu_luc": "2004-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật trong thi công và nghiệm thu lắp đặt trang thiết bị bên trong công trình. Hiện nay đã được thay thế bởi các tiêu chuẩn quốc gia (TCVN) mới hơn về lắp đặt thiết bị công trình.",
+      "diem_moi": [
+        "Quy định kỹ thuật lắp đặt thiết bị nội bộ",
+        "Yêu cầu về nghiệm thu lắp đặt",
+        "Tiêu chuẩn an toàn trong thi công lắp đặt"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Cần rà soát các tiêu chuẩn hiện hành thay thế tương ứng với từng loại thiết bị cụ thể (điện, nước, thông gió).",
+      "van_ban_lien_quan": [
+        "TCVN 9385:2012",
+        "TCVN 9358:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_4314",
       "so_hieu": "TCVN 4314:2003",
       "ten": "Vữa xây dựng - Yêu cầu kỹ thuật",
@@ -13231,6 +13420,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_225",
+      "so_hieu": "TCXD 225:1998",
+      "ten": "Đất xây dựng - Phương pháp xác định độ chặt bằng thiết bị rót cát tại hiện trường",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1998-01-01",
+      "ngay_hieu_luc": "1998-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn này quy định phương pháp xác định dung trọng khô của đất tại hiện trường bằng thiết bị rót cát để kiểm tra độ chặt của nền đường, móng công trình, các lớp đất đắp. Đã được thay thế hoàn toàn bởi TCVN 8861:2011.",
+      "diem_moi": [
+        "Quy định thiết bị thí nghiệm rót cát chuẩn tại hiện trường",
+        "Xác định dung trọng khô thực tế của lớp đất đắp",
+        "Làm cơ sở đánh giá hệ số đầm chặt K cho các công trình giao thông và xây dựng dân dụng"
+      ],
+      "anh_huong_pmu": "PMU và các đơn vị tư vấn giám sát, nhà thầu thi công tuyệt đối không áp dụng tiêu chuẩn TCXD 225:1998 này trong các hồ sơ nghiệm thu hiện tại. Phải sử dụng TCVN 8861:2011 hoặc các tiêu chuẩn thí nghiệm hiện hành tương đương.",
+      "van_ban_lien_quan": [
+        "TCVN 8861:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6288",
       "so_hieu": "TCVN 6288:1997",
       "ten": "Dây thép gai cường độ cao",
@@ -13358,6 +13574,33 @@
       "van_ban_lien_quan": [
         "TCVN 8864:2011",
         "TCVN 8865:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6100",
+      "so_hieu": "TCVN 6100:1996",
+      "ten": "Chất lượng nước - Thuật ngữ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1996-01-01",
+      "ngay_hieu_luc": "1996-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 6100:1996 đã bị thay thế bởi TCVN ISO 6107-1:2008 (ISO 6107-1:2004) và các phần liên quan trong bộ tiêu chuẩn ISO 6107 về thuật ngữ chất lượng nước.",
+      "diem_moi": [
+        "Định nghĩa các thuật ngữ cơ bản về chất lượng nước",
+        "Chuẩn hóa ngôn ngữ kỹ thuật trong lĩnh vực môi trường nước",
+        "Cung cấp cơ sở cho việc lập báo cáo đánh giá tác động môi trường"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật các thuật ngữ theo bộ tiêu chuẩn TCVN ISO 6107 hiện hành khi lập hồ sơ mời thầu hoặc báo cáo giám sát môi trường.",
+      "van_ban_lien_quan": [
+        "TCVN ISO 6107-1:2008"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",

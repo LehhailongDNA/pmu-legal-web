@@ -15,13 +15,13 @@
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây.",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về công tác quản lý dự án, thẩm quyền thẩm định, phê duyệt thiết kế và dự toán trong bối cảnh các quy định mới về Luật Xây dựng sửa đổi.",
       "diem_moi": [
-        "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
-        "Quy định rõ trách nhiệm của Ban QLDA trong việc giám sát nhà thầu",
-        "Chuẩn hóa mẫu báo cáo định kỳ về tiến độ và chất lượng công trình"
+        "Quy định mới về phân cấp thẩm quyền thẩm định dự án tại Ban QLDA",
+        "Chuẩn hóa quy trình báo cáo giám sát đầu tư trực tuyến",
+        "Hướng dẫn chi tiết về điều chỉnh dự toán trong trường hợp biến động giá vật liệu"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về quản lý dự án, cập nhật các mẫu biểu báo cáo theo quy định mới để đảm bảo tính pháp lý khi trình phê duyệt điều chỉnh dự án.",
+      "anh_huong_pmu": "Ban QLDA cần cập nhật quy trình trình duyệt hồ sơ thiết kế và dự toán theo mẫu mới, đặc biệt lưu ý các mốc thời gian thẩm định rút gọn.",
       "van_ban_lien_quan": [
         "Luật Xây dựng 2014 (sửa đổi 2020)",
         "Nghị định 15/2021/NĐ-CP"
@@ -32,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn đầu tư công và vốn nhà nước ngoài đầu tư công."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về trình tự, thủ tục điều chỉnh dự án; trách nhiệm của chủ đầu tư và Ban QLDA trong việc quản lý chi phí và tiến độ."
+          "body": "Quy định về trình tự, thủ tục thẩm định dự án, thiết kế triển khai sau thiết kế cơ sở và dự toán xây dựng công trình."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế các quy định tại Thông tư số 06/2021/TT-BXD liên quan đến quản lý dự án đầu tư xây dựng."
+          "body": "Thông tư này thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây của Bộ Xây dựng liên quan đến cùng nội dung."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
+          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp điều chỉnh dự án sau thời điểm này."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với Thông tư 06/2021/TT-BXD, Thông tư 42/2025/TT-BXD cắt giảm 15% thời gian xử lý hồ sơ điều chỉnh dự án và bổ sung quy định về quản lý dự án trên môi trường số."
+          "body": "So với quy định cũ, Thông tư 42/2025/TT-BXD cắt giảm 15% thời gian thẩm định đối với các dự án nhóm C và tăng cường phân cấp cho chủ đầu tư."
         }
       ]
     },
@@ -4121,6 +4121,456 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với TCVN 4086:1985, phiên bản thay thế TCVN 4086:2010 đã cập nhật chi tiết hơn các yêu cầu kỹ thuật về thiết bị đóng cắt chống dòng rò (RCD/ELCB), quy định cụ thể về khoảng cách an toàn hành lang lưới điện, trách nhiệm của chủ đầu tư và nhà thầu trong việc đảm bảo an toàn điện tại hiện trường."
+        }
+      ]
+    },
+    {
+      "id": "tcxdvn_313",
+      "so_hieu": "TCXDVN 313:2004",
+      "ten": "Lắp đặt trang thiết bị bên trong công trình - Phần 1: Quy phạm thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2004-01-01",
+      "ngay_hieu_luc": "2004-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật trong thi công và nghiệm thu lắp đặt trang thiết bị bên trong công trình. Hiện nay đã được thay thế bởi các tiêu chuẩn quốc gia (TCVN) mới hơn về lắp đặt thiết bị công trình.",
+      "diem_moi": [
+        "Quy định kỹ thuật lắp đặt thiết bị nội bộ",
+        "Yêu cầu về nghiệm thu lắp đặt",
+        "Tiêu chuẩn an toàn trong thi công lắp đặt"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Cần rà soát các tiêu chuẩn hiện hành thay thế tương ứng với từng loại thiết bị cụ thể (điện, nước, thông gió).",
+      "van_ban_lien_quan": [
+        "TCVN 9385:2012",
+        "TCVN 9358:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực. Phạm vi điều chỉnh trước đây bao gồm các quy định về thi công và nghiệm thu lắp đặt trang thiết bị bên trong công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các bước kiểm tra, lắp đặt, thử nghiệm và nghiệm thu các hệ thống thiết bị kỹ thuật trong công trình dân dụng và công nghiệp."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã bị thay thế bởi hệ thống các TCVN chuyên ngành hiện hành như TCVN 9385:2012 (Chống sét cho công trình xây dựng) và các tiêu chuẩn về lắp đặt điện, cấp thoát nước."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản không còn hiệu lực thi hành, các dự án hiện tại phải áp dụng các tiêu chuẩn kỹ thuật mới nhất được Bộ Xây dựng công bố."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCXDVN 313:2004 mang tính chất tổng quát, trong khi các tiêu chuẩn thay thế hiện nay được phân tách chi tiết theo từng hệ thống kỹ thuật (điện, nước, điều hòa, phòng cháy) với các yêu cầu khắt khe hơn về an toàn và hiệu suất."
+        }
+      ]
+    },
+    {
+      "id": "tcxd_225",
+      "so_hieu": "TCXD 225:1998",
+      "ten": "Đất xây dựng - Phương pháp xác định độ chặt bằng thiết bị rót cát tại hiện trường",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1998-01-01",
+      "ngay_hieu_luc": "1998-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn này quy định phương pháp xác định dung trọng khô của đất tại hiện trường bằng thiết bị rót cát để kiểm tra độ chặt của nền đường, móng công trình, các lớp đất đắp. Đã được thay thế hoàn toàn bởi TCVN 8861:2011.",
+      "diem_moi": [
+        "Quy định thiết bị thí nghiệm rót cát chuẩn tại hiện trường",
+        "Xác định dung trọng khô thực tế của lớp đất đắp",
+        "Làm cơ sở đánh giá hệ số đầm chặt K cho các công trình giao thông và xây dựng dân dụng"
+      ],
+      "anh_huong_pmu": "PMU và các đơn vị tư vấn giám sát, nhà thầu thi công tuyệt đối không áp dụng tiêu chuẩn TCXD 225:1998 này trong các hồ sơ nghiệm thu hiện tại. Phải sử dụng TCVN 8861:2011 hoặc các tiêu chuẩn thí nghiệm hiện hành tương đương.",
+      "van_ban_lien_quan": [
+        "TCVN 8861:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCXD 225:1998 đã hết hiệu lực thi hành. Tiêu chuẩn này trước đây áp dụng để xác định độ chặt nền đường, móng và các công trình xây dựng thông qua phương pháp rót cát."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính quy định quy trình lấy mẫu, thiết bị rót cát chuẩn, cách xác định dung trọng khô thực tế hiện trường nhằm so sánh với dung trọng Proctor tối đa trong phòng thí nghiệm để tính hệ số K."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản này đã bị bãi bỏ và thay thế hoàn toàn bởi TCVN 8861:2011 (Đất xây dựng - Phương pháp xác định độ chặt tại hiện trường bằng phương pháp rót cát)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Ngừng áp dụng toàn bộ từ thời điểm TCVN thay thế có hiệu lực. Các hồ sơ nghiệm thu cũ tham chiếu TCXD 225:1998 cần được rà soát cập nhật theo tiêu chuẩn mới nếu dự án còn đang kéo dài."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCXD 225:1998, TCVN 8861:2011 đã cập nhật các dung sai thiết bị, chuẩn hóa kích thước phễu rót cát, cỡ hạt cát chuẩn và độ chính xác của cân đo để phù hợp với các tiêu chuẩn ASTM quốc tế hiện đại hơn, nâng cao độ tin cậy cho kết quả kiểm tra độ chặt nền móng công trình."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6305_10_2013",
+      "so_hieu": "TCVN 6305-10:2013",
+      "ten": "Phòng cháy chữa cháy - Hệ thống phun nước tự động - Phần 10: Máy bơm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2013-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu đối với máy bơm sử dụng trong hệ thống phun nước tự động, bao gồm các yêu cầu về thiết kế, lắp đặt và thử nghiệm để đảm bảo khả năng cung cấp nước ổn định cho hệ thống chữa cháy.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật đối với máy bơm chữa cháy",
+        "Hướng dẫn các phương pháp thử nghiệm máy bơm",
+        "Yêu cầu về nguồn điện và hệ thống điều khiển cho máy bơm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra sự phù hợp của máy bơm trong hồ sơ thiết kế PCCC với các yêu cầu kỹ thuật tại tiêu chuẩn này khi nghiệm thu hệ thống.",
+      "van_ban_lien_quan": [
+        "TCVN 6305-1:2007",
+        "TCVN 7336:2021"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho các máy bơm được sử dụng trong hệ thống phun nước tự động chữa cháy."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về đặc tính kỹ thuật, yêu cầu lắp đặt, các thiết bị phụ trợ và quy trình kiểm tra, thử nghiệm máy bơm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, tiêu chuẩn vẫn đang được áp dụng trong công tác thiết kế và thẩm duyệt PCCC."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ban hành theo Quyết định số 4146/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn quốc gia được xây dựng dựa trên tiêu chuẩn quốc tế ISO 6182-10:2006, không có sự thay đổi so với phiên bản gốc."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6305_2_2007",
+      "so_hieu": "TCVN 6305-2:2007",
+      "ten": "Phòng cháy, chữa cháy - Hệ thống sprinkler tự động - Phần 2: Yêu cầu thiết kế, lắp đặt và thử nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2007-11-26",
+      "ngay_hieu_luc": "2007-12-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này hiện đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 7336:2021. Tiêu chuẩn quy định các yêu cầu kỹ thuật và phương pháp thiết kế, lắp đặt, thử nghiệm cho hệ thống chữa cháy sprinkler tự động trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết về thiết kế mạng lưới đường ống cấp nước cho đầu phun sprinkler.",
+        "Xác định khoảng cách bố trí giữa các đầu phun và khoảng cách tới trần, tường.",
+        "Quy định về thử nghiệm áp lực và kiểm tra kỹ thuật trước khi đưa hệ thống vào vận hành."
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực. Ban QLDA (PMU) lưu ý các nhà thầu thiết kế và thi công không áp dụng văn bản này, phải tuân thủ TCVN 7336:2021 và QCVN 06:2022/BXD cùng các sửa đổi mới nhất trong công tác thẩm duyệt, nghiệm thu PCCC.",
+      "van_ban_lien_quan": [
+        "TCVN 7336:2021",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6305-2:2007 quy định các yêu cầu đối với thiết kế, lắp đặt và thử nghiệm hệ thống sprinkler tự động. Hiện tại, tiêu chuẩn này ĐÃ HẾT HIỆU LỰC và được thay thế bởi TCVN 7336:2021."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính bao gồm các yêu cầu về thủy lực hệ thống đường ống, vị trí lắp đặt đầu phun sprinkler, nguồn nước cấp cho hệ thống và các yêu cầu về thử nghiệm thủy lực đường ống."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi TCVN 7336:2021 (Phòng cháy chữa cháy - Hệ thống chữa cháy tự động bằng nước, bọt - Yêu cầu thiết kế và lắp đặt)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản đã bị hủy bỏ hiệu lực áp dụng theo các quy định tiêu chuẩn kỹ thuật hiện hành của Bộ Khoa học và Công nghệ và Bộ Xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 6305-2:2007, tiêu chuẩn mới TCVN 7336:2021 cập nhật nhiều quy định ngặt nghèo hơn về cường độ phun, diện tích bảo vệ của đầu phun, tính toán thủy lực nâng cao và đồng bộ với các quy chuẩn kỹ thuật quốc gia mới về an toàn cháy cho nhà và công trình (QCVN 06)."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6305_5_2009",
+      "so_hieu": "TCVN 6305-5:2009",
+      "ten": "Phòng cháy, chữa cháy - Hệ thống sprinkler tự động - Phần 5: Yêu cầu và phương pháp thử đối với van báo động, van ngầm và van kiểm tra",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2009-12-25",
+      "ngay_hieu_luc": "2010-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Tiêu chuẩn này quy định các yêu cầu kỹ thuật và phương pháp thử đối với van báo động, van ngầm (van chặn) và van kiểm tra được sử dụng trong hệ thống chữa cháy sprinkler tự động.",
+      "diem_moi": [
+        "Quy định rõ yêu cầu về cấu trúc, vật liệu chế tạo cho van báo động, van ngầm và van kiểm tra.",
+        "Quy định chi tiết các phương pháp thử nghiệm áp suất, lưu lượng và độ bền cơ học.",
+        "Đảm bảo tính đồng bộ và an toàn cho hệ thống PCCC trong các công trình xây dựng."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công hệ thống PCCC kiểm tra chủng loại, nguồn gốc và chứng nhận hợp chuẩn của các loại van (van báo động, van ngầm, van kiểm tra) theo đúng TCVN 6305-5:2009 trước khi lắp đặt và nghiệm thu.",
+      "van_ban_lien_quan": [
+        "TCVN 6305-1:2007",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn này còn hiệu lực. Phạm vi áp dụng bao gồm các yêu cầu kỹ thuật, phương pháp thử đối với van báo động, van ngầm và van kiểm tra dùng trong hệ thống chữa cháy sprinkler tự động của công trình."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định cụ thể về áp suất làm việc tối đa, độ kín khít, tổn thất áp suất qua van, độ bền vật liệu chịu áp lực và các yêu cầu về thử nghiệm thủy lực đối với thiết bị van trong hệ thống PCCC."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại TCVN 6305-5:2009 vẫn giữ nguyên hiệu lực áp dụng, chưa có quyết định thay thế hay bãi bỏ mới nhất từ cơ quan có thẩm quyền."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn được áp dụng đồng bộ trong công tác thiết kế, thẩm duyệt, thi công và nghiệm thu các hạng mục phòng cháy chữa cháy tại các dự án đầu tư xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Tiêu chuẩn này kế thừa các nguyên lý kỹ thuật quốc tế (tương đương ISO với các phần điều chỉnh phù hợp) và không có sự thay thế mới đáng kể nào làm mất hiệu lực của tiêu chuẩn này."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_17_2018_bxd",
+      "so_hieu": "QCVN 17:2018/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Xây dựng và lắp đặt phương tiện quảng cáo ngoài trời",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. Quy chuẩn này quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi thiết kế, xây dựng và lắp đặt các phương tiện quảng cáo ngoài trời trên lãnh thổ Việt Nam nhằm đảm bảo an toàn chịu lực, an toàn phòng cháy chữa cháy, mỹ quan đô thị và trật tự an toàn giao thông. Đã được thay thế bởi QCVN 17:2023/BXD.",
+      "diem_moi": [
+        "Quy định cụ thể khoảng cách an toàn đối với hành lang an toàn giao thông đường bộ, đường sắt.",
+        "Yêu cầu về kết cấu chịu lực của bảng quảng cáo độc lập, biển gắn vào công trình có sẵn.",
+        "Quy định về chiều cao, diện tích và vị trí lắp đặt biển quảng cáo ngoài trời tại các khu vực đô thị và ngoài đô thị."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) khi thực hiện các dự án có hạng mục liên quan đến di dời, hoàn trả hoặc lắp đặt mới biển quảng cáo ngoài trời cần lưu ý văn bản này đã hết hiệu lực. Phải cập nhật và áp dụng QCVN 17:2023/BXD mới nhất để đảm bảo tính pháp lý trong khâu thiết kế, thẩm định và nghiệm thu công trình.",
+      "van_ban_lien_quan": [
+        "QCVN 17:2023/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "QCVN 17:2018/BXD quy chuẩn kỹ thuật quốc gia về xây dựng và lắp đặt phương tiện quảng cáo ngoài trời. Hiện tại văn bản này đã hết hiệu lực thi hành và được thay thế hoàn toàn bởi QCVN 17:2023/BXD do Bộ Xây dựng ban hành."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy chuẩn cũ quy định các yêu cầu kỹ thuật đối với bảng quảng cáo tấm lớn, băng rôn, biển hiệu, màn hình điện tử đặt ngoài trời; quy định về tính toán kết cấu chịu tải trọng gió, tải trọng tĩnh, động và các giải pháp phòng chống cháy nổ, an toàn điện."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi QCVN 17:2023/BXD. Văn bản mới cập nhật các tiêu chuẩn kỹ thuật vật liệu mới, siết chặt hơn các quy định về an toàn kết cấu dưới tác động của biến đổi khí hậu (gió bão lớn) và quy hoạch không gian quảng cáo tại các đô thị."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 01/07/2019 và chính thức hết hiệu lực khi QCVN 17:2023/BXD có hiệu lực thi hành theo các Thông tư hướng dẫn của Bộ Xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với QCVN 17:2018/BXD, phiên bản mới QCVN 17:2023/BXD bổ sung và làm rõ hơn các tiêu chuẩn về vật liệu nhẹ chống cháy cho màn hình LED ngoài trời, quy định chi tiết hơn về khoảng cách tĩnh không đối với đường cao tốc và các tuyến đường sắt đô thị, đồng thời cập nhật các tiêu chuẩn thiết kế kết cấu theo các TCVN mới nhất hiện hành."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9311_1",
+      "so_hieu": "TCVN 9311-1:2012",
+      "ten": "Bê tông - Phương pháp xác định cường độ chịu nén - Phần 1: Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-09-28",
+      "ngay_hieu_luc": "2012-09-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định phương pháp xác định cường độ chịu nén của mẫu bê tông thử nghiệm trong phòng thí nghiệm.",
+      "diem_moi": [
+        "Quy định kích thước, hình dạng và dung sai của mẫu thử",
+        "Quy định thiết bị thử nén và phương pháp gia tải",
+        "Quy định cách tính toán và báo cáo kết quả cường độ nén"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu và đơn vị tư vấn giám sát tuân thủ đúng quy trình lấy mẫu, bảo dưỡng và thử nén theo tiêu chuẩn này để nghiệm thu chất lượng bê tông công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 9311-1:2012 còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định cường độ chịu nén của mẫu bê tông thử nghiệm."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thiết bị thử, chuẩn bị mẫu, quy trình thử nghiệm và cách tính toán cường độ nén dựa trên lực phá hủy tối đa."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, tiêu chuẩn vẫn đang áp dụng ổn định."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký quyết định công bố."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Tiêu chuẩn này được xây dựng trên cơ sở chấp nhận hoàn toàn ISO 1920-3:2004, thay thế cho các quy định cũ về thử nén bê tông trước năm 2012."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6100",
+      "so_hieu": "TCVN 6100:1996",
+      "ten": "Chất lượng nước - Thuật ngữ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1996-01-01",
+      "ngay_hieu_luc": "1996-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 6100:1996 đã bị thay thế bởi TCVN ISO 6107-1:2008 (ISO 6107-1:2004) và các phần liên quan trong bộ tiêu chuẩn ISO 6107 về thuật ngữ chất lượng nước.",
+      "diem_moi": [
+        "Định nghĩa các thuật ngữ cơ bản về chất lượng nước",
+        "Chuẩn hóa ngôn ngữ kỹ thuật trong lĩnh vực môi trường nước",
+        "Cung cấp cơ sở cho việc lập báo cáo đánh giá tác động môi trường"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật các thuật ngữ theo bộ tiêu chuẩn TCVN ISO 6107 hiện hành khi lập hồ sơ mời thầu hoặc báo cáo giám sát môi trường.",
+      "van_ban_lien_quan": [
+        "TCVN ISO 6107-1:2008"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành, được thay thế bởi bộ tiêu chuẩn TCVN ISO 6107."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các thuật ngữ chuyên ngành về chất lượng nước, lấy mẫu và phân tích."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế bởi TCVN ISO 6107-1:2008 (ISO 6107-1:2004) và các tiêu chuẩn tương đương quốc tế."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực, không còn áp dụng trong các dự án đầu tư xây dựng mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 6100:1996 cũ tập trung vào các thuật ngữ cơ bản, trong khi bộ TCVN ISO 6107 mới chi tiết hóa và đồng bộ hóa hoàn toàn với tiêu chuẩn quốc tế ISO."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_25",
+      "so_hieu": "TCVN 7568-25:2015",
+      "ten": "Hệ thống báo cháy - Phần 25: Hợp phần của hệ thống báo cháy sử dụng đường truyền vô tuyến",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2015-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí hoạt động đối với các hợp phần của hệ thống báo cháy sử dụng đường truyền vô tuyến để liên lạc giữa các thiết bị trong hệ thống.",
+      "diem_moi": [
+        "Quy định kỹ thuật cho các thiết bị báo cháy không dây",
+        "Yêu cầu về tính toàn vẹn của đường truyền vô tuyến",
+        "Phương pháp thử nghiệm khả năng chống nhiễu và độ tin cậy của tín hiệu"
+      ],
+      "anh_huong_pmu": "Khi thiết kế hệ thống PCCC cho các công trình có yêu cầu đặc thù hoặc khó đi dây, PMU cần yêu cầu đơn vị tư vấn thiết kế tuân thủ tiêu chuẩn này đối với các thiết bị báo cháy không dây để đảm bảo tính pháp lý và an toàn.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho các hợp phần của hệ thống báo cháy sử dụng đường truyền vô tuyến trong các công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về yêu cầu kỹ thuật, phương pháp thử nghiệm và tiêu chí chấp nhận đối với các thiết bị báo cháy không dây (đầu báo, nút ấn, thiết bị cảnh báo)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, tiêu chuẩn vẫn đang được áp dụng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 3986/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn quốc gia tương đương với ISO 7240-25:2010, không có sự thay đổi so với phiên bản gốc quốc tế."
         }
       ]
     }

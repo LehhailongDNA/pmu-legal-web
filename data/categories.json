@@ -5522,6 +5522,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6100",
+              "docCode": "TCVN 6100:1996",
+              "title": "Chất lượng nước - Thuật ngữ",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6461,6 +6470,33 @@
               "id": "tcvn_4033",
               "docCode": "TCVN 4033:1985",
               "title": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9311_1",
+              "docCode": "TCVN 9311-1:2012",
+              "title": "Bê tông - Phương pháp xác định cường độ chịu nén - Phần 1: Phương pháp thử",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_313",
+              "docCode": "TCXDVN 313:2004",
+              "title": "Lắp đặt trang thiết bị bên trong công trình - Phần 1: Quy phạm thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_225",
+              "docCode": "TCXD 225:1998",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng thiết bị rót cát tại hiện trường",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -7561,6 +7597,15 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_17_2018_bxd",
+              "docCode": "QCVN 17:2018/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Xây dựng và lắp đặt phương tiện quảng cáo ngoài trời",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7919,6 +7964,42 @@
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "tcvn_7568_25",
+              "docCode": "TCVN 7568-25:2015",
+              "title": "Hệ thống báo cháy - Phần 25: Hợp phần của hệ thống báo cháy sử dụng đường truyền vô tuyến",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6305_10_2013",
+              "docCode": "TCVN 6305-10:2013",
+              "title": "Phòng cháy chữa cháy - Hệ thống phun nước tự động - Phần 10: Máy bơm",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6305_5_2009",
+              "docCode": "TCVN 6305-5:2009",
+              "title": "Phòng cháy, chữa cháy - Hệ thống sprinkler tự động - Phần 5: Yêu cầu và phương pháp thử đối với van báo động, van ngầm và van kiểm tra",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6305_2_2007",
+              "docCode": "TCVN 6305-2:2007",
+              "title": "Phòng cháy, chữa cháy - Hệ thống sprinkler tự động - Phần 2: Yêu cầu thiết kế, lắp đặt và thử nghiệm",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         }
