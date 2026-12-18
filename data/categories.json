@@ -8308,6 +8308,33 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_12653_1_2019",
+              "docCode": "TCVN 12653-1:2019",
+              "title": "Công trình hạ tầng kỹ thuật - Phần 1: Quy hoạch hạ tầng kỹ thuật - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12653_2_2019",
+              "docCode": "TCVN 12653-2:2019",
+              "title": "Công trình hạ tầng kỹ thuật - Phần 2: Hệ thống chiếu sáng công cộng - Yêu cầu thiết kế và nghiệm thu",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9383_2012",
+              "docCode": "TCVN 9383:2012",
+              "title": "Tiêu chuẩn quốc gia về Nhà cao tầng - Phương pháp xác định tải trọng gió",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8752,6 +8779,60 @@
               "id": "tcvn_7278_2_2003",
               "docCode": "TCVN 7278-2:2003",
               "title": "Chất chữa cháy - Chất tạo bọt chữa cháy - Phần 2: Yêu cầu kỹ thuật đối với chất tạo bọt độ nở thấp dùng để phun lên bề mặt nhiên liệu cháy không hòa tan trong nước",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_10_2015",
+              "docCode": "TCVN 7568-10:2015",
+              "title": "Hệ thống báo cháy - Phần 10: Thiết bị chỉ báo cháy bằng âm thanh",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7161_1_2009",
+              "docCode": "TCVN 7161-1:2009",
+              "title": "Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7161_13_2009",
+              "docCode": "TCVN 7161-13:2009",
+              "title": "Hệ thống chữa cháy bằng khí - Phần 13: Hệ thống chữa cháy bằng khí IG-100",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7161_9_2009",
+              "docCode": "TCVN 7161-9:2009",
+              "title": "Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 9: Hệ thống chữa cháy bằng khí HFC 227ea",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6305_7_2006",
+              "docCode": "TCVN 6305-7:2006",
+              "title": "Phòng cháy chữa cháy - Hệ thống phun nước tự động - Phần 7: Yêu cầu và phương pháp thử đối với các loại van báo động kiểu ướt, van báo động kiểu khô và van xả nước",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7336_2003",
+              "docCode": "TCVN 7336:2003",
+              "title": "Phòng cháy chữa cháy - Hệ thống sprinkler tự động - Yêu cầu thiết kế và lắp đặt",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,

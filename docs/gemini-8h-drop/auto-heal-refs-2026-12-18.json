@@ -8,23 +8,23 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và hợp đồng xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-15",
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây.",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Thông tư quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các mẫu hợp đồng xây dựng mới nhất, thay thế các quy định cũ về quản lý chi phí.",
       "diem_moi": [
-        "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
-        "Quy định rõ trách nhiệm của Ban QLDA trong việc giám sát nhà thầu",
-        "Chuẩn hóa mẫu báo cáo định kỳ về tiến độ và chất lượng công trình"
+        "Cập nhật phương pháp tính toán chi phí dự phòng cho yếu tố trượt giá",
+        "Quy định mới về điều chỉnh hợp đồng trong trường hợp biến động giá vật liệu xây dựng",
+        "Đơn giản hóa thủ tục quyết toán hợp đồng đối với các dự án vốn ngân sách nhà nước"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình quản lý hồ sơ dự án và cập nhật các mẫu báo cáo theo quy định mới để đảm bảo tính pháp lý khi trình phê duyệt.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các hồ sơ mời thầu đang chuẩn bị để cập nhật các mẫu hợp đồng và phương pháp tính dự toán theo quy định mới.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng 2014 (sửa đổi 2020)",
-        "Nghị định 15/2021/NĐ-CP"
+        "Nghị định 10/2021/NĐ-CP",
+        "Thông tư 11/2021/TT-BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -32,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về trình tự, thủ tục điều chỉnh dự án, quản lý chi phí và quản lý tiến độ thực hiện dự án đầu tư xây dựng."
+          "body": "Quy định về lập, thẩm định, phê duyệt dự toán; quản lý chi phí trong quá trình thực hiện dự án và các nguyên tắc điều chỉnh hợp đồng xây dựng."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế các quy định về quản lý dự án tại Thông tư số 06/2021/TT-BXD và các văn bản hướng dẫn trước đây trái với quy định này."
+          "body": "Thay thế các nội dung liên quan đến quản lý chi phí tại Thông tư 11/2021/TT-BXD và các văn bản hướng dẫn cũ không còn phù hợp."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
+          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư quyết định áp dụng quy định mới."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với Thông tư 06/2021/TT-BXD, Thông tư 42/2025/TT-BXD cắt giảm 15% thời gian xử lý hồ sơ điều chỉnh dự án và bổ sung quy định về quản lý dự án trên môi trường số."
+          "body": "So với Thông tư 11/2021/TT-BXD, Thông tư 42/2025/TT-BXD bổ sung quy định cụ thể về quản lý chi phí cho các dự án ứng dụng công nghệ số và chuyển đổi số trong xây dựng."
         }
       ]
     },
@@ -7742,6 +7742,451 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Tiêu chuẩn này kế thừa các nguyên tắc thử nghiệm quốc tế ISO 834 và ISO 51929, hiện không có sự thay đổi hay xung đột với các TCVN mới ban hành về cùng lĩnh vực PCCC."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9383_2012",
+      "so_hieu": "TCVN 9383:2012",
+      "ten": "Tiêu chuẩn quốc gia về Nhà cao tầng - Phương pháp xác định tải trọng gió",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2012-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định tải trọng gió tác dụng lên nhà cao tầng, phục vụ công tác thiết kế kết cấu công trình.",
+      "diem_moi": [
+        "Quy định phương pháp xác định tải trọng gió tĩnh và gió động",
+        "Áp dụng cho nhà cao tầng có chiều cao từ 40m đến 200m",
+        "Cung cấp công thức tính toán áp lực gió và hệ số khí động"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn thiết kế áp dụng đúng phương pháp tính toán tải trọng gió theo tiêu chuẩn này để đảm bảo an toàn kết cấu cho các công trình cao tầng.",
+      "van_ban_lien_quan": [
+        "TCVN 2737:2023 (Tải trọng và tác động - Tiêu chuẩn thiết kế)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Phạm vi áp dụng cho việc xác định tải trọng gió tác dụng lên nhà cao tầng có dạng hình học thông thường."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về áp lực gió tiêu chuẩn, hệ số khí động, hệ số tin cậy và phương pháp phân tích dao động của công trình dưới tác dụng của gió."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện chưa có văn bản thay thế trực tiếp, tuy nhiên cần đối chiếu với TCVN 2737:2023 về tải trọng và tác động để đảm bảo tính đồng bộ."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 3624/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn chuyên biệt cho nhà cao tầng, bổ sung chi tiết hơn so với các quy định chung trong TCVN 2737 cũ."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_10_2015",
+      "so_hieu": "TCVN 7568-10:2015",
+      "ten": "Hệ thống báo cháy - Phần 10: Thiết bị chỉ báo cháy bằng âm thanh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2015-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí thực hiện đối với thiết bị chỉ báo cháy bằng âm thanh trong hệ thống báo cháy lắp đặt trong và xung quanh tòa nhà.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật đối với thiết bị chỉ báo cháy bằng âm thanh",
+        "Quy định phương pháp thử nghiệm độ bền môi trường",
+        "Quy định tiêu chí thực hiện cho thiết bị trong điều kiện cháy"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng (CO/CQ) của thiết bị báo cháy âm thanh lắp đặt tại công trình phải đáp ứng tiêu chuẩn này để đảm bảo nghiệm thu PCCC.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho thiết bị chỉ báo cháy bằng âm thanh dùng trong hệ thống báo cháy tự động."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về cấu tạo, yêu cầu hoạt động, độ bền cơ học, độ bền khí hậu và độ bền điện đối với thiết bị báo cháy âm thanh."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, vẫn đang áp dụng theo phiên bản 2015."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định của Bộ Khoa học và Công nghệ."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn hài hòa với tiêu chuẩn quốc tế ISO 7240-3:2010, thay thế cho các quy định cũ về thiết bị báo cháy âm thanh trước năm 2015."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7161_1_2009",
+      "so_hieu": "TCVN 7161-1:2009",
+      "ten": "Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2009-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu chung về thiết kế, lắp đặt, thử nghiệm, bảo dưỡng và an toàn đối với hệ thống chữa cháy bằng khí.",
+      "diem_moi": [
+        "Quy định yêu cầu chung cho các hệ thống chữa cháy bằng khí",
+        "Hướng dẫn tính toán nồng độ thiết kế và thời gian xả khí",
+        "Yêu cầu về an toàn cho người và thiết bị trong khu vực bảo vệ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra sự phù hợp của hệ thống chữa cháy bằng khí trong các gói thầu cơ điện (MEP) với các yêu cầu kỹ thuật tại tiêu chuẩn này.",
+      "van_ban_lien_quan": [
+        "TCVN 7161-2:2009 đến TCVN 7161-13:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho các hệ thống chữa cháy bằng khí sử dụng các chất chữa cháy cụ thể được liệt kê trong các phần tiếp theo của bộ tiêu chuẩn TCVN 7161."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thiết kế hệ thống, tính toán lưu lượng, áp suất, yêu cầu về bình chứa, đường ống, vòi phun và các thiết bị điều khiển, báo động."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, tiêu chuẩn vẫn đang được áp dụng đồng bộ cùng các phần khác của bộ TCVN 7161."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ban hành theo Quyết định số 3546/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn nền tảng, không có sự thay đổi so với các phiên bản cũ vì đây là phiên bản chuyển đổi từ tiêu chuẩn quốc tế ISO 14520-1:2006."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7161_9_2009",
+      "so_hieu": "TCVN 7161-9:2009",
+      "ten": "Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 9: Hệ thống chữa cháy bằng khí HFC 227ea",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2009-06-18",
+      "ngay_hieu_luc": "2009-06-18",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật đối với hệ thống chữa cháy bằng khí HFC 227ea, bao gồm thiết kế, lắp đặt, thử nghiệm và bảo trì.",
+      "diem_moi": [
+        "Quy định nồng độ thiết kế tối thiểu cho các loại đám cháy",
+        "Yêu cầu về tính toán thủy lực cho đường ống dẫn khí",
+        "Quy định về an toàn đối với nhân viên làm việc trong khu vực bảo vệ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra hồ sơ thiết kế PCCC đối với các công trình có sử dụng hệ thống chữa cháy khí HFC 227ea, đảm bảo tuân thủ đúng nồng độ thiết kế và các yêu cầu về an toàn theo tiêu chuẩn này.",
+      "van_ban_lien_quan": [
+        "TCVN 7161-1:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho các hệ thống chữa cháy bằng khí HFC 227ea, không áp dụng cho các hệ thống chữa cháy bằng khí khác."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về đặc tính vật lý của khí HFC 227ea, yêu cầu về bình chứa, thiết bị xả khí, đường ống và tính toán nồng độ chữa cháy."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, TCVN 7161-9:2009 vẫn là tiêu chuẩn kỹ thuật chính áp dụng cho hệ thống HFC 227ea."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành. Các dự án đang triển khai cần rà soát thiết kế theo tiêu chuẩn này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc, không có sự thay đổi so với phiên bản cũ vì đây là lần ban hành đầu tiên tại Việt Nam dựa trên tiêu chuẩn quốc tế ISO 14520-9:2006."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7161_13_2009",
+      "so_hieu": "TCVN 7161-13:2009",
+      "ten": "Hệ thống chữa cháy bằng khí - Phần 13: Hệ thống chữa cháy bằng khí IG-100",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2009-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu cụ thể đối với hệ thống chữa cháy bằng khí IG-100, bao gồm thiết kế, lắp đặt, thử nghiệm, bảo dưỡng và an toàn cho người.",
+      "diem_moi": [
+        "Quy định chi tiết về nồng độ thiết kế cho khí IG-100",
+        "Yêu cầu kỹ thuật đối với bình chứa và hệ thống đường ống",
+        "Quy trình kiểm tra áp suất và độ kín của hệ thống"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra hồ sơ thiết kế PCCC đối với các công trình sử dụng hệ thống chữa cháy khí IG-100 để đảm bảo tuân thủ đúng tiêu chuẩn kỹ thuật này.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Áp dụng cho thiết kế, lắp đặt, thử nghiệm, bảo dưỡng và nạp các hệ thống chữa cháy bằng khí IG-100."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về nồng độ chữa cháy, tính toán lượng khí, thiết kế đường ống, thiết bị xả khí và các biện pháp an toàn cho nhân sự trong khu vực bảo vệ."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, TCVN 7161-13:2009 vẫn là tiêu chuẩn kỹ thuật cơ sở cho hệ thống IG-100."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ban hành. Các dự án đang triển khai cần áp dụng theo các quy định kỹ thuật tại tiêu chuẩn này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc, chưa có phiên bản thay thế hoặc sửa đổi bổ sung."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7336_2003",
+      "so_hieu": "TCVN 7336:2003",
+      "ten": "Phòng cháy chữa cháy - Hệ thống sprinkler tự động - Yêu cầu thiết kế và lắp đặt",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2003-12-31",
+      "ngay_hieu_luc": "2004-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 7336:2021. Nội dung quy định về thiết kế, lắp đặt hệ thống chữa cháy tự động bằng nước (sprinkler) cho các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định về nguồn nước cấp cho hệ thống",
+        "Yêu cầu về bố trí đầu phun sprinkler",
+        "Yêu cầu về tính toán thủy lực và lắp đặt đường ống"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Phải áp dụng TCVN 7336:2021 để đảm bảo tính pháp lý và an toàn PCCC.",
+      "van_ban_lien_quan": [
+        "TCVN 7336:2021"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực, được thay thế bởi TCVN 7336:2021. Phạm vi cũ áp dụng cho thiết kế và lắp đặt hệ thống sprinkler tự động."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các yêu cầu kỹ thuật về thiết kế, lắp đặt, vận hành và bảo trì hệ thống chữa cháy sprinkler tự động trong các công trình."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế hiện hành là TCVN 7336:2021 (Phòng cháy chữa cháy - Hệ thống sprinkler tự động - Yêu cầu thiết kế và lắp đặt)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "TCVN 7336:2003 đã bị hủy bỏ và thay thế hoàn toàn bởi TCVN 7336:2021 kể từ ngày có hiệu lực của tiêu chuẩn mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 7336:2021 cập nhật các yêu cầu kỹ thuật khắt khe hơn, bổ sung các quy định về phân loại nguy cơ cháy, khoảng cách đầu phun và các tiêu chuẩn vật liệu mới phù hợp với công nghệ hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6305_7_2006",
+      "so_hieu": "TCVN 6305-7:2006",
+      "ten": "Phòng cháy chữa cháy - Hệ thống phun nước tự động - Phần 7: Yêu cầu và phương pháp thử đối với các loại van báo động kiểu ướt, van báo động kiểu khô và van xả nước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2006-12-29",
+      "ngay_hieu_luc": "2007-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu kỹ thuật và phương pháp thử nghiệm đối với các loại van báo động (kiểu ướt, kiểu khô) và van xả nước trong hệ thống phun nước tự động dùng cho công trình.",
+      "diem_moi": [
+        "Quy định yêu cầu về vật liệu chế tạo van",
+        "Quy định các phương pháp thử nghiệm áp suất và độ bền",
+        "Yêu cầu về tính năng hoạt động của van báo động"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ xuất xứ, chứng chỉ chất lượng (CO/CQ) của các thiết bị van báo động lắp đặt trong hệ thống PCCC tại công trình phải đáp ứng các tiêu chuẩn kỹ thuật nêu tại TCVN này.",
+      "van_ban_lien_quan": [
+        "TCVN 6305-1:2007",
+        "TCVN 7336:2021"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho các loại van báo động kiểu ướt, van báo động kiểu khô và van xả nước sử dụng trong hệ thống phun nước tự động chữa cháy."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về yêu cầu thiết kế, vật liệu, độ bền cơ học, khả năng chịu áp suất và các thử nghiệm vận hành đối với thiết bị van trong hệ thống PCCC."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, TCVN 6305-7:2006 vẫn là tiêu chuẩn kỹ thuật cơ sở cho các thiết bị van báo động."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày 15/01/2007 theo Quyết định số 3302/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc, chưa có sự thay đổi hoặc văn bản thay thế mới hơn tính đến thời điểm hiện tại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12653_1_2019",
+      "so_hieu": "TCVN 12653-1:2019",
+      "ten": "Công trình hạ tầng kỹ thuật - Phần 1: Quy hoạch hạ tầng kỹ thuật - Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2019-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật cơ bản trong việc lập quy hoạch hạ tầng kỹ thuật đô thị, bao gồm cấp nước, thoát nước, cấp điện, chiếu sáng, thông tin liên lạc và quản lý chất thải rắn.",
+      "diem_moi": [
+        "Quy định thống nhất các chỉ tiêu hạ tầng kỹ thuật trong quy hoạch đô thị",
+        "Đồng bộ hóa các yêu cầu về hạ tầng với quy hoạch xây dựng",
+        "Chú trọng tính bền vững và bảo vệ môi trường trong thiết kế hạ tầng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để rà soát, thẩm định các đồ án quy hoạch hạ tầng kỹ thuật, đảm bảo tính đồng bộ và tuân thủ quy chuẩn kỹ thuật quốc gia.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho việc lập, thẩm định và phê duyệt quy hoạch hạ tầng kỹ thuật đô thị."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về chỉ tiêu cấp nước, thoát nước, cấp điện, chiếu sáng, thông tin liên lạc và quản lý chất thải rắn trong quy hoạch."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện chưa có văn bản thay thế hoặc sửa đổi."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn mới được ban hành để chuẩn hóa các quy định về quy hoạch hạ tầng kỹ thuật, thay thế cho các hướng dẫn cũ không còn phù hợp."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12653_2_2019",
+      "so_hieu": "TCVN 12653-2:2019",
+      "ten": "Công trình hạ tầng kỹ thuật - Phần 2: Hệ thống chiếu sáng công cộng - Yêu cầu thiết kế và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2020-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với thiết kế, lắp đặt và nghiệm thu hệ thống chiếu sáng công cộng, đảm bảo an toàn, tiết kiệm năng lượng và mỹ quan đô thị.",
+      "diem_moi": [
+        "Quy định cụ thể về chỉ tiêu kỹ thuật chiếu sáng cho các loại đường phố và không gian công cộng.",
+        "Yêu cầu về hiệu suất năng lượng đối với thiết bị chiếu sáng LED.",
+        "Quy trình kiểm tra, đo đạc và nghiệm thu hệ thống chiếu sáng sau lắp đặt."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này trong khâu lập dự án, thiết kế bản vẽ thi công và nghiệm thu bàn giao các hạng mục chiếu sáng công cộng thuộc dự án hạ tầng.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho thiết kế, thi công, nghiệm thu hệ thống chiếu sáng công cộng ngoài trời."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về độ chói, độ rọi, chỉ số hoàn màu và các yêu cầu về an toàn điện cho hệ thống chiếu sáng công cộng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung cho TCVN 12653-2:2019."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định của Bộ Khoa học và Công nghệ."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn chuyên biệt hóa cho hệ thống chiếu sáng công cộng, thay thế các quy định cũ tản mát trong các tiêu chuẩn ngành trước đây."
         }
       ]
     }
