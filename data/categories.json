@@ -5954,6 +5954,42 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9311_3_2012",
+              "docCode": "TCVN 9311-3:2012",
+              "title": "Bê tông - Phương pháp xác định cường độ nén - Phần 3: Đặc tính của máy nén dùng cho thử nghiệm bê tông",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9311_4_2012",
+              "docCode": "TCVN 9311-4:2012",
+              "title": "Bê tông - Phương pháp thử - Phần 4: Xác định cường độ chịu nén",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9311_6_2012",
+              "docCode": "TCVN 9311-6:2012",
+              "title": "Bê tông - Phương pháp thử - Phần 6: Xác định cường độ kéo khi bửa",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9311_7_2012",
+              "docCode": "TCVN 9311-7:2012",
+              "title": "Thử nghiệm bê tông - Phần 7: Phương pháp xác định độ hút nước",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8263,6 +8299,15 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_12314_1_2018",
+              "docCode": "TCVN 12314-1:2018",
+              "title": "Công trình hạ tầng kỹ thuật - Công trình chiếu sáng - Phần 1: Chiếu sáng đường phố, đường đi bộ và quảng trường",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8675,6 +8720,42 @@
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "tcvn_9311_5_2012",
+              "docCode": "TCVN 9311-5:2012",
+              "title": "Thử nghiệm khả năng chịu lửa - Các bộ phận công trình xây dựng - Phần 5: Yêu cầu riêng đối với ban công và lối đi",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9311_8_2012",
+              "docCode": "TCVN 9311-8:2012",
+              "title": "Thử nghiệm khả năng chịu lửa - Các bộ phận ngăn cách công trình xây dựng - Phần 8: Yêu cầu cụ thể đối với bộ phận ngăn khói",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7278_1_2003",
+              "docCode": "TCVN 7278-1:2003",
+              "title": "Chất chữa cháy - Chất tạo bọt chữa cháy - Phần 1: Quy định kỹ thuật đối với chất tạo bọt chữa cháy độ nở thấp dùng để phun lên bề mặt chất lỏng cháy không hòa tan được với nước",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7278_2_2003",
+              "docCode": "TCVN 7278-2:2003",
+              "title": "Chất chữa cháy - Chất tạo bọt chữa cháy - Phần 2: Yêu cầu kỹ thuật đối với chất tạo bọt độ nở thấp dùng để phun lên bề mặt nhiên liệu cháy không hòa tan trong nước",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         }
