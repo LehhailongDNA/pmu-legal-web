@@ -1,11 +1,10 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-18 17:26 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-18 17:49 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **591** (mới so với khung trước: **16**)
-- Tổng văn bản khung cập nhật: **611** | Tạo mới: **17** | Nâng cấp toàn văn: **573** (4901 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **596** (mới so với khung trước: **4**)
+- Tổng văn bản khung cập nhật: **615** | Tạo mới: **4** | Nâng cấp toàn văn: **591** (4916 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).
-> **Lưu ý PMU:** - Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.
-- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn.
+> **Nguyên tắc áp dụng:** Ưu tiên áp dụng văn bản có hiệu lực pháp lý cao hơn và các quy định chuyên ngành đặc thù cho dự án đầu tư công tại thời điểm ký kết hợp đồng.
+> **Lưu ý PMU:** Rà soát lại toàn bộ hồ sơ mời thầu đang phát hành để cập nhật các biểu mẫu mới theo quy định vừa ban hành.,Kiểm tra sự tương thích của dự toán chi phí xây dựng với các định mức vật liệu mới công bố.,Cập nhật phương án bồi thường giải phóng mặt bằng theo khung giá đất và nghị định hướng dẫn Luật Đất đai mới nhất.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

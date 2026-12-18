@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-18 17:26 VN (Gemini V5 Fulltext Auto)",
-  "total": 611,
+  "updated_vn": "2026-12-18 17:49 VN (Gemini V5 Fulltext Auto)",
+  "total": 615,
   "by_linh_vuc": {
     "xay-dung": [
       "N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -565,6 +565,7 @@
     "pccc": [
       "TCVN 13985:2026 — Tiêu chuẩn quốc gia về yêu cầu an toàn PCCC cho nhà cao tầng và công trình công cộng",
       "50/2024/NĐ-CP — Sửa đổi, bổ sung một số điều của Nghị định 136/2020/NĐ-CP về Luật Phòng cháy và chữa cháy",
+      "QCVN 06:2022/BXD (Sửa đổi 1:2023) — Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình",
       "2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia (15 TCVN lĩnh vực giống cây lâm nghiệp và công trình phòng cháy, chữa cháy rừng)"
     ],
     "vat-lieu": [
@@ -580,7 +581,9 @@
       "34/VBHN-BNNMT — Văn bản hợp nhất Thông tư 26/2024/TT-BTNMT quy định kỹ thuật về đo đạc lập bản đồ địa chính",
       "09/2024/TT-BTNMT — Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai",
       "Nghị định 102/2024/NĐ-CP — Quy định chi tiết thi hành một số điều của Luật Đất đai",
-      "Nghị định 71/2024/NĐ-CP — Quy định về giá đất"
+      "102/2024/NĐ-CP — Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai",
+      "Nghị định 71/2024/NĐ-CP — Quy định về giá đất",
+      "71/2024/NĐ-CP — Nghị định quy định về giá đất"
     ],
     "moi-truong": [
       "112/2026/VBHN-NĐ-BNNMT — Văn bản hợp nhất Nghị định quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn (hợp nhất NĐ 06/2022, 119/2025 và 396/2026/NĐ-CP)",
@@ -625,7 +628,8 @@
       "55/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu trong một số lĩnh vực đặc thù",
       "05/2024/TT-BKHĐT — Thông tư quy định danh mục các gói thầu thực hiện đấu thầu qua mạng và lộ trình áp dụng",
       "Thông tư 06/2024/TT-BKHĐT — Hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
-      "06/2024/TT-BKHĐT — Thông tư hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia"
+      "06/2024/TT-BKHĐT — Thông tư hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
+      "23/2024/NĐ-CP — Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án có sử dụng đất"
     ],
     "nha-o": [
       "08/2026/TT-BXD — Thông tư sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực nhà ở",
@@ -3807,6 +3811,32 @@
       "hasFullText": false
     },
     {
+      "so_hieu": "102/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-07-30",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Hướng dẫn chi tiết về thu hồi đất, trưng dụng đất, phát triển quỹ đất và đăng ký đất đai, cấp Giấy chứng nhận quyền sử dụng đất.",
+      "diem_moi": [
+        "Quy định chi tiết về quy trình thu hồi đất vì mục đích quốc phòng, an ninh, phát triển kinh tế - xã hội.",
+        "Cơ chế bồi thường bằng đất khác mục đích sử dụng hoặc bằng nhà ở."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại quy trình thực hiện bồi thường giải phóng mặt bằng đối với các dự án đang triển khai dở dang.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai 2024",
+        "Nghị định 71/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210854",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
       "id": "100_2024_nd-cp",
       "so_hieu": "100/2024/NĐ-CP",
       "ten": "Nghị định quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội",
@@ -4086,6 +4116,31 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "71/2024/NĐ-CP",
+      "ten": "Nghị định quy định về giá đất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-06-27",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Quy định chi tiết trình tự, phương pháp định giá đất bao gồm phương pháp so sánh, thu nhập, thặng dư và hệ số điều chỉnh giá đất. Đây là văn bản then chốt để tính tiền sử dụng đất và bồi thường dự án.",
+      "diem_moi": [
+        "Quy định cụ thể các nguồn thông tin đầu vào để định giá đất theo thị trường.",
+        "Nới lỏng điều kiện áp dụng phương pháp thặng dư cho các dự án đầu tư xây dựng."
+      ],
+      "anh_huong_pmu": "Ảnh hưởng trực tiếp đến công tác lập phương án bồi thường, hỗ trợ tái định cư và xác định chi phí đầu vào dự án có sử dụng đất.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai 2024"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210635",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "69_2024_nd-cp",
@@ -4449,25 +4504,24 @@
       "so_hieu": "06/2024/TT-BKHĐT",
       "ten": "Thông tư hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
       "loai": "Thông tư",
-      "categoryId": "phap-ly",
+      "categoryId": "thong-tu",
       "ngay_ban_hanh": "2024-04-26",
       "ngay_hieu_luc": "2024-04-26",
       "co_quan": "Bộ Kế hoạch và Đầu tư",
       "linh_vuc": "dau-thau",
-      "tom_tat": "Hướng dẫn chi tiết việc lập hồ sơ mời thầu qua mạng (E-HSMT) cho các gói thầu xây lắp, mua sắm hàng hóa, dịch vụ tư vấn theo quy định của Luật Đấu thầu 2023.",
+      "tom_tat": "Ban hành các mẫu hồ sơ mời thầu (E-HSMT) mới cho xây lắp, mua sắm hàng hóa, dịch vụ tư vấn và phi tư vấn qua mạng.",
       "diem_moi": [
-        "Cập nhật toàn bộ hệ thống biểu mẫu E-HSMT phù hợp với Luật Đấu thầu số 22/2023/QH15.",
-        "Quy định rõ cách thức đánh giá uy tín nhà thầu thông qua lịch sử thực hiện hợp đồng trên hệ thống.",
-        "Bổ sung các tiêu chí về ưu đãi đối với hàng hóa nội địa và các tiêu chí môi trường."
+        "Cập nhật các tiêu chí đánh giá về uy tín nhà thầu và sử dụng hàng hóa nội địa.",
+        "Số hóa toàn bộ quy trình xét thầu trên hệ thống mới."
       ],
-      "anh_huong_pmu": "Bắt buộc áp dụng mẫu E-HSMT mới cho tất cả các gói thầu đăng tải từ ngày Thông tư có hiệu lực. Cán bộ đấu thầu cần cập nhật tính năng mới trên Hệ thống mạng đấu thầu quốc gia.",
+      "anh_huong_pmu": "Bắt buộc áp dụng mẫu E-HSMT mới cho tất cả các gói thầu bắt đầu tổ chức lựa chọn nhà thầu từ ngày thông tư có hiệu lực.",
       "van_ban_lien_quan": [
-        "22/2023/QH15",
-        "24/2024/NĐ-CP"
+        "Luật Đấu thầu 2023",
+        "Nghị định 24/2024/NĐ-CP"
       ],
-      "link_tham_khao": "https://muasamcong.mpi.gov.vn/",
-      "muc_do": "huong_dan",
-      "ngay_cap_nhat": "2026-12-16",
+      "link_tham_khao": "https://thuvienphapluat.vn/van-ban/Dau-thau/Thong-tu-06-2024-TT-BKHDT-huong-dan-cung-cap-thong-tin-ve-lua-chon-nha-thau-608465.aspx",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-api-auto",
       "articleCount": 0,
       "hasFullText": false
@@ -4575,6 +4629,31 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "23/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án có sử dụng đất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-02-27",
+      "ngay_hieu_luc": "2024-02-27",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "dau-thau",
+      "tom_tat": "Quy định trình tự, thủ tục lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất, dự án phải tổ chức đấu thầu theo quy định của pháp luật chuyên ngành.",
+      "diem_moi": [
+        "Quy định rõ các trường hợp đấu thầu rộng rãi trong nước và quốc tế.",
+        "Phương pháp và tiêu chuẩn đánh giá hồ sơ dự thầu của nhà đầu tư."
+      ],
+      "anh_huong_pmu": "Áp dụng cho các dự án PMU được giao làm bên mời thầu để lựa chọn nhà đầu tư dự án PPP hoặc dự án có sử dụng đất.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu 2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=209635",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "10_2024_nd-cp",
@@ -5109,6 +5188,31 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "QCVN 06:2022/BXD (Sửa đổi 1:2023)",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình",
+      "loai": "QCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2023-10-16",
+      "ngay_hieu_luc": "2023-12-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "pccc",
+      "tom_tat": "Sửa đổi các quy định về ngăn cháy, lối thoát nạn và trang thiết bị PCCC cho công trình xây dựng.",
+      "diem_moi": [
+        "Phân cấp rõ hơn các loại hình công trình đặc thù.",
+        "Giảm bớt một số yêu cầu khắt khe về vật liệu chống cháy cho các công trình quy mô nhỏ."
+      ],
+      "anh_huong_pmu": "Cần yêu cầu đơn vị thiết kế cập nhật ngay các tiêu chuẩn sửa đổi để thẩm duyệt PCCC, tránh việc phải điều chỉnh thiết kế sau này.",
+      "van_ban_lien_quan": [
+        "Thông tư 09/2023/TT-BXD"
+      ],
+      "link_tham_khao": "https://moc.gov.vn/vn/tin-tuc/1173/78415/bo-xay-dung-ban-hanh-sua-doi-1-2023-qcvn-06-2022-bxd.aspx",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "74_2023_nd-cp",
