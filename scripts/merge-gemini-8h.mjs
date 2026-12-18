@@ -291,7 +291,56 @@ for (const d of drops) {
   }
 }
 
-const merged = [...seen.values()].sort((a, b) => String(b.ngay_ban_hanh || '').localeCompare(String(b.ngay_ban_hanh || '')));
+const merged = [...seen.values()].sort((a, b) => String(b.ngay_ban_hanh || '').localeCompare(String(a.ngay_ban_hanh || '')));
+
+// ---------- V5.3: Tự động làm giàu AI bằng GEMINI_API_KEY sẵn trên GitHub cho PDF người dùng gửi không cần API key ----------
+if (API_KEY) {
+  const toEnrich = merged.filter(it => it.needs_ai_enrich || it.is_blurry_scan);
+  if (toEnrich.length) {
+    const aliveEnrich = await listAliveModels();
+    const enrichModels = aliveEnrich.length ? aliveEnrich.slice(0, 4) : ['gemini-flash-lite-latest', 'gemini-flash-latest'];
+    for (const it of toEnrich.slice(0, 5)) {
+      try {
+        const sampleHead = (it.articles || []).slice(0, 2).map(a => `${a.title}\n${a.body || a.content || ''}`).join('\n').slice(0, 4500);
+        const promptEnrich = it.is_blurry_scan
+          ? `Văn bản "${it.so_hieu || it.ten}" được nạp từ PDF scan mờ. Hãy dùng tìm kiếm web (vanban.chinhphu.vn, thuvienphapluat.vn, moc.gov.vn) trả DUY NHẤT 1 JSON chuẩn PMU (đủ articles[] + SO-SANH): {"so_hieu":"","ten":"","loai":"Luật|Nghị định|Thông tư|Quyết định|VBHN|QCVN|TCVN","categoryId":"luat|nghi-dinh|thong-tu|quyet-dinh|tcvn-pccc|tcvn-thiet-ke|tcvn-thi-cong-nghiem-thu|tcvn-vat-lieu|tcvn-an-toan-bvmt|cap-nhat-moi","ngay_ban_hanh":"YYYY-MM-DD","ngay_hieu_luc":"YYYY-MM-DD","co_quan":"","linh_vuc":"xay-dung","tom_tat":"","diem_moi":[],"anh_huong_pmu":"","van_ban_lien_quan":[],"muc_do":"moi","articles":[{"number":"1","title":"Điều 1. ...","body":"..."},{"number":"SO-SANH","title":"Điều SO-SANH. So sánh & Chi tiết thay đổi","body":"..."}]}`
+          : `Hệ thống đã có toàn văn 100% của "${it.so_hieu || it.ten}". Đoạn mở đầu:\n${sampleHead}\nTrả DUY NHẤT 1 JSON metadata + so sánh (không chép lại các Điều): {"so_hieu":"","ten":"","loai":"Luật|Nghị định|Thông tư|Quyết định|VBHN|QCVN|TCVN","categoryId":"luat|nghi-dinh|thong-tu|quyet-dinh|tcvn-pccc|tcvn-thiet-ke|tcvn-thi-cong-nghiem-thu|tcvn-vat-lieu|tcvn-an-toan-bvmt|cap-nhat-moi","ngay_ban_hanh":"YYYY-MM-DD","ngay_hieu_luc":"YYYY-MM-DD","co_quan":"","linh_vuc":"xay-dung","tom_tat":"","diem_moi":[],"anh_huong_pmu":"","van_ban_lien_quan":[],"muc_do":"moi","so_sanh_chi_tiet":"Phân tích hiệu lực & so sánh chi tiết các mục thay đổi"}`;
+        for (const m of enrichModels) {
+          const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${API_KEY}`, {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ contents: [{ parts: [{ text: promptEnrich }] }], generationConfig: { temperature: 0.15, maxOutputTokens: 6000, responseMimeType: 'application/json' } })
+          });
+          if (!res.ok) continue;
+          const data = await res.json();
+          const txt = (data?.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
+          const ej = extractJsonObject(txt);
+          if (ej && typeof ej === 'object') {
+            if (ej.so_hieu) it.so_hieu = ej.so_hieu;
+            if (ej.ten) it.ten = ej.ten;
+            if (ej.loai) it.loai = ej.loai;
+            if (ej.categoryId) it.categoryId = ej.categoryId;
+            if (ej.ngay_ban_hanh) it.ngay_ban_hanh = ej.ngay_ban_hanh;
+            if (ej.ngay_hieu_luc) it.ngay_hieu_luc = ej.ngay_hieu_luc;
+            if (ej.co_quan) it.co_quan = ej.co_quan;
+            if (ej.tom_tat) it.tom_tat = ej.tom_tat;
+            if (Array.isArray(ej.diem_moi) && ej.diem_moi.length) it.diem_moi = ej.diem_moi;
+            if (ej.anh_huong_pmu) it.anh_huong_pmu = ej.anh_huong_pmu;
+            if (Array.isArray(ej.van_ban_lien_quan)) it.van_ban_lien_quan = ej.van_ban_lien_quan;
+            if (it.is_blurry_scan && Array.isArray(ej.articles) && ej.articles.length > (it.articles || []).length) {
+              it.articles = ej.articles;
+            } else if (ej.so_sanh_chi_tiet && !(it.articles || []).some(a => String(a.number).toUpperCase() === 'SO-SANH')) {
+              it.articles = [...(it.articles || []), { number: 'SO-SANH', title: `Điều SO-SANH. Đánh giá hiệu lực & So sánh thay đổi — ${it.so_hieu}`, body: ej.so_sanh_chi_tiet }];
+            }
+            delete it.needs_ai_enrich;
+            delete it.is_blurry_scan;
+            console.log(`✅ GitHub AI Enrich xong cho ${it.so_hieu} (${m})`);
+            break;
+          }
+        }
+      } catch (e) { console.log('⚠️ GitHub AI Enrich loi:', e.message); }
+    }
+  }
+}
 
 // Bản rút gọn metadata (không nhét hàng MB articles[] vào pmu-framework.json và updates/)
 function stripHeavy(it) {
