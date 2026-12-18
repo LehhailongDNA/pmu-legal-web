@@ -6377,6 +6377,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_4100_1985",
+              "docCode": "TCVN 4100:1985",
+              "title": "Đất xây dựng - Phương pháp xác định giới hạn chảy và giới hạn dẻo trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4101_1985",
+              "docCode": "TCVN 4101:1985",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt trong phòng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7604,6 +7622,33 @@
               "id": "tcvn_7163",
               "docCode": "TCVN 7163:2002",
               "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng phương pháp rót cát trong phòng thí nghiệm",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6735_2018",
+              "docCode": "TCVN 6735:2018",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng và độ ẩm của đất tại hiện trường bằng phương pháp rót cát",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7508_2005",
+              "docCode": "TCVN 7508:2005",
+              "title": "Hệ thống cấp thoát nước trong nhà và công trình - Quy phạm thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5400_1991",
+              "docCode": "TCVN 5400:1991",
+              "title": "Đánh giá chất lượng công trình xây dựng. Các nguyên tắc cơ bản",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -8988,6 +9033,42 @@
               "id": "tcvn_4449",
               "docCode": "TCVN 4449:1987",
               "title": "Quy hoạch xây dựng đô thị - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8265_2009",
+              "docCode": "TCVN 8265:2009",
+              "title": "Công trình thủy lợi - Máy trục - Yêu cầu kỹ thuật về thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2246_1",
+              "docCode": "TCVN 2246-1:2008",
+              "title": "TCVN 2246-1:2008 về hệ thống tài liệu thiết kế xây dựng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2247_1977",
+              "docCode": "TCVN 2247:1977",
+              "title": "Hệ thống tài liệu thiết kế xây dựng - Bản vẽ xây dựng - Khổ giấy",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2248_1977",
+              "docCode": "TCVN 2248:1977",
+              "title": "Bản vẽ xây dựng - Tỷ lệ",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
