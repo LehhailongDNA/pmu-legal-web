@@ -15527,6 +15527,34 @@
       "hasFullText": true
     },
     {
+      "so_hieu": "QCVN QTĐ-7:2009/BCT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về kỹ thuật điện - Tập 7: Thi công các công trình điện",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2008-12-30",
+      "ngay_hieu_luc": "2009-07-01",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Quy chuẩn kỹ thuật quốc gia quy định các yêu cầu bắt buộc trong quá trình thi công, lắp đặt các công trình điện (đường dây và trạm điện) trên lãnh thổ Việt Nam nhằm đảm bảo an toàn, ổn định hệ thống. Văn bản này được ban hành kèm theo Quyết định số 54/2008/QĐ-BCT và thay thế các quy phạm cũ kỹ lỗi thời. Hiện văn bản vẫn đang là cơ sở pháp lý kỹ thuật quan trọng trong ngành điện.",
+      "diem_moi": [
+        "Loại bỏ các quy định quá chi tiết mang tính công nghệ cũ, tập trung vào các quy chuẩn cơ bản phù hợp với thông lệ quốc tế và WTO.",
+        "Quy định cụ thể các yêu cầu kỹ thuật trong thi công đường dây và trạm điện từ khâu rải dây, lắp đặt đến chống gỉ.",
+        "Làm rõ trách nhiệm tuân thủ thiết kế và các mốc kiểm tra, nghiệm thu, bàn giao công trình."
+      ],
+      "anh_huong_pmu": "PMU phải yêu cầu đơn vị tư vấn giám sát và nhà thầu xây lắp cập nhật đầy đủ các điều kiện kỹ thuật thi công, đặc biệt là sai số chuỗi sứ, biện pháp bảo vệ dây dẫn, xử lý chống gỉ kết cấu thép trước và trong khi lắp ráp trên tuyến.",
+      "van_ban_lien_quan": [
+        "TCN-1-84",
+        "TCN-26-87",
+        "Quyết định số 54/2008/QĐ-BCT"
+      ],
+      "link_tham_khao": "",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:daily-2026-12-18-pdf-qcvn-qtd-7-2009-bct.json",
+      "articleCount": 45,
+      "hasFullText": true
+    },
+    {
       "so_hieu": "49/VBHN-BNNMT",
       "ten": "Văn bản hợp nhất Nghị định 08/2022/NĐ-CP quy định chi tiết một số điều của Luật Bảo vệ môi trường (hợp nhất NĐ 05/2025/NĐ-CP và NĐ 48/2026/NĐ-CP)",
       "loai": "Nghị định",
