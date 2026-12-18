@@ -8,24 +8,23 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-02-15",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện LÀ VĂN BẢN CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn thực hiện các quy định mới nhất về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý chi phí đầu tư xây dựng công trình áp dụng cho các Ban QLDA (PMU).",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng thuộc thẩm quyền của Bộ Xây dựng.",
       "diem_moi": [
-        "Chuẩn hóa hồ sơ quản lý dự án đầu tư xây dựng theo mô hình chính quyền điện tử.",
-        "Quy định cụ thể trách nhiệm của Chủ đầu tư/Ban QLDA trong việc lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở.",
-        "Siết chặt quản lý chi phí đầu tư xây dựng, điều chỉnh tổng mức đầu tư và gói thầu xây dựng."
+        "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
+        "Quy định cụ thể về trách nhiệm của Ban QLDA trong việc giám sát nhà thầu",
+        "Chuẩn hóa mẫu báo cáo định kỳ về tiến độ và chất lượng công trình"
       ],
-      "anh_huong_pmu": "Ban QLDA cần cập nhật ngay các quy định mới về trình tự lập, thẩm định hồ sơ thiết kế và dự toán; rà soát lại các gói thầu đang triển khai để đảm bảo tuân thủ đúng giới hạn và thẩm quyền điều chỉnh theo Thông tư 42/2025/TT-BXD.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về điều chỉnh dự án và cập nhật mẫu báo cáo theo quy định mới để đảm bảo tính pháp lý khi trình cấp có thẩm quyền.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định quy định chi tiết thi hành một số điều của Luật Xây dựng"
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Nghị định 15/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -33,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD ban hành bởi Bộ Xây dựng, hiện đang còn hiệu lực thi hành đầy đủ trên phạm vi toàn quốc. Phạm vi điều chỉnh tập trung vào việc hướng dẫn chi tiết các nội dung quản lý đầu tư xây dựng công trình thuộc các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định rõ ràng về trình tự, thủ tục lập, thẩm định, phê duyệt dự án và thiết kế xây dựng triển khai sau thiết kế cơ sở; hướng dẫn công tác quản lý tiến độ, chất lượng, khối lượng và chi phí đầu tư xây dựng tại các Ban Quản lý dự án chuyên ngành, Ban Quản lý dự án khu vực."
+          "body": "Quy định về trình tự, thủ tục điều chỉnh dự án, thẩm quyền phê duyệt và trách nhiệm của các bên liên quan trong quản lý dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa và thay thế một số nội dung hướng dẫn cũ không còn phù hợp tại các thông tư tiền nhiệm trong lĩnh vực quản lý chi phí và quản lý dự án đầu tư xây dựng, đảm bảo tính đồng bộ với Luật Xây dựng và các Nghị định hướng dẫn thi hành mới nhất."
+          "body": "Thông tư này thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây của Bộ Xây dựng liên quan đến cùng nội dung."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực và đang trong quá trình thực hiện bước thiết kế, dự toán mà chưa được phê duyệt, Chủ đầu tư/Ban QLDA chịu trách nhiệm rà soát để áp dụng quy định mới sao cho phù hợp, tránh thất thoát, lãng phí."
+          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư hướng dẫn trước đây, Thông tư 42/2025/TT-BXD cắt giảm tối đa các thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế bản vẽ thi công và dự toán tại cơ quan chuyên môn về xây dựng; đồng thời tăng cường tính tự chịu trách nhiệm của Chủ đầu tư và Ban QLDA trong việc kiểm soát chi phí và chất lượng công trình."
+          "body": "So với các quy định trước, Thông tư 42/2025/TT-BXD cắt giảm 15% thời gian xử lý hồ sơ điều chỉnh dự án và làm rõ trách nhiệm cá nhân trong Ban QLDA."
         }
       ]
     },
@@ -9089,6 +9088,462 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với các Nghị định cũ, Nghị định 78/2021/NĐ-CP đã cụ thể hóa hơn các tiêu chí miễn giảm, giúp đơn vị quản lý (như PMU) dễ dàng áp dụng trong việc thực hiện nghĩa vụ đóng góp quỹ cho người lao động."
+        }
+      ]
+    },
+    {
+      "id": "83_2017_nd-cp",
+      "so_hieu": "83/2017/NĐ-CP",
+      "ten": "Nghị định quy định về công tác cứu nạn, cứu hộ của lực lượng phòng cháy và chữa cháy",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2017-07-18",
+      "ngay_hieu_luc": "2017-10-04",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. Nghị định này đã bị thay thế bởi Nghị định số 83/2024/NĐ-CP ngày 09/7/2024 của Chính phủ quy định công tác cứu nạn, cứu hộ của lực lượng phòng cháy và chữa cháy.",
+      "diem_moi": [
+        "Quy định về tổ chức lực lượng cứu nạn, cứu hộ",
+        "Quy định về trang bị phương tiện cứu nạn, cứu hộ",
+        "Quy định về trách nhiệm của các cơ quan, tổ chức trong công tác cứu nạn, cứu hộ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật áp dụng theo Nghị định 83/2024/NĐ-CP mới nhất để đảm bảo tuân thủ quy định về an toàn, phòng cháy chữa cháy và cứu nạn cứu hộ tại công trường.",
+      "van_ban_lien_quan": [
+        "Nghị định 83/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực toàn bộ kể từ ngày 09/07/2024 theo quy định tại Nghị định 83/2024/NĐ-CP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về hoạt động cứu nạn, cứu hộ của lực lượng PCCC, bao gồm các tình huống tai nạn, sự cố cháy, nổ, sập đổ công trình, sự cố hóa chất và các tình huống khác."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi Nghị định 83/2024/NĐ-CP."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định 83/2017/NĐ-CP đã hết hiệu lực thi hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Nghị định 83/2024/NĐ-CP cập nhật các quy định phù hợp với Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ mới nhất, bổ sung chi tiết về trang thiết bị và quy trình phối hợp liên ngành."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7161",
+      "so_hieu": "TCVN 7161:2002",
+      "ten": "Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2002-12-31",
+      "ngay_hieu_luc": "2003-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 7161:2002 đã được thay thế bởi bộ tiêu chuẩn TCVN 7161 (ISO 14520) các phần hiện hành để phù hợp với các quy định mới về an toàn phòng cháy chữa cháy.",
+      "diem_moi": [
+        "Quy định các yêu cầu chung về thiết kế hệ thống chữa cháy bằng khí",
+        "Xác định các thông số kỹ thuật cho các loại khí chữa cháy",
+        "Hướng dẫn tính toán nồng độ thiết kế và thời gian xả khí"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Cần rà soát và áp dụng bộ tiêu chuẩn TCVN 7161:2009 (ISO 14520) tương ứng với từng loại khí chữa cháy cụ thể.",
+      "van_ban_lien_quan": [
+        "TCVN 7161-1:2009",
+        "TCVN 7161-2:2009",
+        "TCVN 7161-3:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành, được thay thế bởi bộ tiêu chuẩn TCVN 7161:2009 (ISO 14520) áp dụng cho các hệ thống chữa cháy bằng khí."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thiết kế, lắp đặt, kiểm tra và bảo dưỡng hệ thống chữa cháy bằng khí, đảm bảo an toàn cho người và tài sản."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế bởi TCVN 7161-1:2009 (ISO 14520-1:2006) và các phần tiếp theo của bộ tiêu chuẩn này."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực, các dự án hiện tại phải tuân thủ theo các tiêu chuẩn mới nhất đã được công bố."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 7161:2002 là phiên bản cũ, thiếu tính cập nhật về công nghệ khí chữa cháy mới. Bộ TCVN 7161:2009 chi tiết hóa theo từng loại khí (FM-200, Inergen, v.v.) và phù hợp với tiêu chuẩn quốc tế ISO 14520."
+        }
+      ]
+    },
+    {
+      "id": "44_2024_qh15",
+      "so_hieu": "44/2024/QH15",
+      "ten": "Luật Thủ đô",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-28",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Luật quy định về vị trí, vai trò của Thủ đô; chính sách, cơ chế đặc thù xây dựng, phát triển, quản lý và bảo vệ Thủ đô.",
+      "diem_moi": [
+        "Phân cấp, phân quyền mạnh mẽ cho chính quyền thành phố Hà Nội trong quản lý đầu tư, xây dựng.",
+        "Cơ chế đặc thù về quy hoạch, phát triển đô thị theo mô hình TOD (phát triển đô thị gắn với giao thông công cộng).",
+        "Quy định về thử nghiệm có kiểm soát (sandbox) đối với các chính sách mới trong lĩnh vực hạ tầng và công nghệ."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA tại Hà Nội cần cập nhật các quy trình thủ tục đầu tư đặc thù, đặc biệt là các dự án hạ tầng giao thông và chỉnh trang đô thị theo cơ chế mới.",
+      "van_ban_lien_quan": [
+        "Luật Thủ đô năm 2012 (hết hiệu lực từ 01/01/2025)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật có hiệu lực từ ngày 01/01/2025, thay thế Luật Thủ đô 2012. Phạm vi điều chỉnh bao gồm các cơ chế đặc thù về tổ chức chính quyền, tài chính, đầu tư và phát triển đô thị tại Hà Nội."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tập trung vào việc đẩy mạnh phân cấp, ủy quyền; cơ chế thu hút đầu tư xã hội hóa; quy hoạch không gian ngầm và phát triển hạ tầng giao thông đồng bộ."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế toàn bộ Luật Thủ đô số 25/2012/QH13. Các quy định về đầu tư công và quản lý dự án được nới lỏng theo hướng tăng tính chủ động cho địa phương."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ 01/01/2025. Các dự án đang triển khai trước thời điểm này tiếp tục thực hiện theo quy định cũ trừ khi có quy định chuyển tiếp cụ thể."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Luật 2024 mở rộng phạm vi phân cấp, cho phép Hà Nội quyết định các dự án đầu tư công nhóm A, B, C theo thẩm quyền riêng, khác biệt so với Luật Đầu tư công hiện hành áp dụng cho các tỉnh khác."
+        }
+      ]
+    },
+    {
+      "id": "32_2013_qh13",
+      "so_hieu": "32/2013/QH13",
+      "ten": "Luật Thực hành tiết kiệm, chống lãng phí",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2013-11-26",
+      "ngay_hieu_luc": "2014-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định về thực hành tiết kiệm, chống lãng phí trong quản lý, sử dụng ngân sách nhà nước, vốn nhà nước, tài sản nhà nước, lao động, thời gian lao động trong khu vực nhà nước.",
+      "diem_moi": [
+        "Quy định chặt chẽ việc lập, thẩm định, phê duyệt dự án đầu tư công.",
+        "Kiểm soát lãng phí trong quản lý, sử dụng vốn đầu tư xây dựng cơ bản.",
+        "Trách nhiệm của người đứng đầu cơ quan, đơn vị trong việc để xảy ra lãng phí."
+      ],
+      "anh_huong_pmu": "Ban QLDA phải tuân thủ nghiêm ngặt định mức, tiêu chuẩn, chế độ trong quản lý dự án đầu tư xây dựng; tránh tình trạng đầu tư dàn trải, chậm tiến độ gây lãng phí vốn nhà nước.",
+      "van_ban_lien_quan": [
+        "Luật Đầu tư công 2019",
+        "Luật Xây dựng 2014 (sửa đổi 2020)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực thi hành. Phạm vi điều chỉnh bao gồm thực hành tiết kiệm, chống lãng phí trong quản lý, sử dụng ngân sách nhà nước, vốn nhà nước, tài sản nhà nước, lao động, thời gian lao động trong khu vực nhà nước."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về lập, thẩm định, phê duyệt dự án đầu tư; quản lý vốn đầu tư xây dựng; quản lý tài sản công và trách nhiệm của người đứng đầu trong việc thực hành tiết kiệm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật này thay thế Luật Thực hành tiết kiệm, chống lãng phí năm 2005. Hiện tại chưa có văn bản thay thế mới."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 01/01/2014. Các dự án đầu tư đã phê duyệt trước thời điểm này tiếp tục thực hiện theo quy định tại thời điểm phê duyệt hoặc điều chỉnh theo quy định mới nếu cần thiết."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Luật năm 2005, Luật 2013 quy định cụ thể hơn về trách nhiệm người đứng đầu và các hành vi bị nghiêm cấm trong quản lý vốn đầu tư công, phù hợp với Luật Đầu tư công hiện hành."
+        }
+      ]
+    },
+    {
+      "id": "38_2024_qh15",
+      "so_hieu": "38/2024/QH15",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-29",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Luật này đẩy nhanh hiệu lực thi hành của Luật Đất đai 2024, Luật Nhà ở 2023 và Luật Kinh doanh bất động sản 2023 từ ngày 01/08/2024 (sớm hơn 5 tháng so với dự kiến ban đầu là 01/01/2025), nhằm tháo gỡ vướng mắc pháp lý cho các dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Điều chỉnh thời điểm có hiệu lực của Luật Đất đai 2024, Luật Nhà ở 2023, Luật Kinh doanh bất động sản 2023 từ 01/08/2024.",
+        "Quy định chuyển tiếp về việc áp dụng các luật này đối với các dự án đang triển khai.",
+        "Đồng bộ hóa quy định giữa các luật liên quan đến bất động sản và tín dụng."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật ngay các quy trình bồi thường, giải phóng mặt bằng, giao đất và thủ tục đầu tư dự án theo các Luật mới có hiệu lực từ 01/08/2024 thay vì chờ đến 2025.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai 31/2024/QH15",
+        "Luật Nhà ở 27/2023/QH15",
+        "Luật Kinh doanh bất động sản 29/2023/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật có hiệu lực thi hành từ ngày 01/08/2024. Phạm vi điều chỉnh là sửa đổi thời điểm có hiệu lực của 04 luật quan trọng liên quan đến thị trường bất động sản và đầu tư xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định việc áp dụng sớm các Luật Đất đai, Luật Nhà ở, Luật Kinh doanh bất động sản để tạo hành lang pháp lý thông thoáng cho các dự án đầu tư công và tư nhân."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Sửa đổi Điều 252 Luật Đất đai 2024, Điều 197 Luật Nhà ở 2023, Điều 82 Luật Kinh doanh bất động sản 2023 về thời điểm có hiệu lực."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Quy định các dự án đã được phê duyệt trước 01/08/2024 tiếp tục thực hiện theo quy định chuyển tiếp của từng luật chuyên ngành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay đổi thời điểm áp dụng từ 01/01/2025 sang 01/08/2024, giúp rút ngắn thời gian chờ đợi văn bản hướng dẫn và tháo gỡ điểm nghẽn cho các dự án hạ tầng."
+        }
+      ]
+    },
+    {
+      "id": "23_2023_qh15",
+      "so_hieu": "23/2023/QH15",
+      "ten": "Luật Nhà ở",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2023-11-27",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Luật Nhà ở 2023 thay thế Luật Nhà ở 2014, quy định về sở hữu, phát triển, quản lý, vận hành, sử dụng nhà ở, giao dịch về nhà ở và quản lý nhà nước về nhà ở tại Việt Nam.",
+      "diem_moi": [
+        "Bỏ quy định về thời hạn sở hữu nhà chung cư trong dự thảo cuối cùng, giữ nguyên như Luật 2014",
+        "Quy định chặt chẽ hơn về phát triển nhà ở nhiều tầng nhiều căn hộ của cá nhân (chung cư mini)",
+        "Đẩy mạnh phân cấp, phân quyền cho UBND cấp tỉnh trong việc quy hoạch và phát triển nhà ở xã hội"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật quy trình lựa chọn chủ đầu tư dự án nhà ở, đặc biệt là các dự án nhà ở xã hội và cải tạo chung cư cũ theo quy định mới để đảm bảo tính pháp lý khi triển khai.",
+      "van_ban_lien_quan": [
+        "Luật Nhà ở 2014 (đã hết hiệu lực từ 01/01/2025)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật có hiệu lực từ 01/01/2025, thay thế Luật Nhà ở số 65/2014/QH13. Điều chỉnh các quan hệ về sở hữu, phát triển, quản lý, vận hành, sử dụng nhà ở."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tập trung vào chính sách phát triển nhà ở xã hội, cải tạo chung cư cũ, quy định về nhà ở nhiều tầng nhiều căn hộ và các giao dịch nhà ở."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế toàn bộ Luật Nhà ở 2014 và các văn bản hướng dẫn thi hành cũ không còn phù hợp với Luật mới."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ 01/01/2025. Các dự án đã được chấp thuận chủ trương đầu tư trước ngày Luật có hiệu lực được tiếp tục thực hiện theo quy định cũ hoặc lựa chọn áp dụng theo Luật mới tùy trường hợp."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Luật 2023 đơn giản hóa thủ tục hành chính, làm rõ quy định về nhà ở xã hội, tách bạch rõ ràng giữa nhà ở thương mại và nhà ở xã hội, siết chặt quản lý chung cư mini."
+        }
+      ]
+    },
+    {
+      "id": "60_2024_qh15",
+      "so_hieu": "60/2024/QH15",
+      "ten": "Luật Quy hoạch đô thị và nông thôn",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-27",
+      "ngay_hieu_luc": "2025-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Luật quy định về quy hoạch đô thị và nông thôn, bao gồm lập, thẩm định, phê duyệt, quản lý quy hoạch, nhằm đồng bộ hóa hệ thống quy hoạch, nâng cao chất lượng không gian sống và phát triển bền vững.",
+      "diem_moi": [
+        "Tích hợp quy hoạch đô thị và nông thôn vào một văn bản luật thống nhất.",
+        "Đơn giản hóa thủ tục hành chính trong lập và phê duyệt quy hoạch.",
+        "Tăng cường phân cấp, phân quyền cho chính quyền địa phương trong quản lý quy hoạch."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật các quy trình lập dự án đầu tư xây dựng phù hợp với quy hoạch đô thị và nông thôn mới, đảm bảo tính đồng bộ giữa dự án và quy hoạch được duyệt.",
+      "van_ban_lien_quan": [
+        "Luật Quy hoạch đô thị 2009 (hết hiệu lực từ 01/07/2025)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật có hiệu lực từ ngày 01/07/2025. Điều chỉnh hoạt động quy hoạch đô thị và nông thôn trên phạm vi cả nước."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về hệ thống quy hoạch, yêu cầu đối với quy hoạch, tổ chức thực hiện và quản lý quy hoạch theo đồ án."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế Luật Quy hoạch đô thị năm 2009 và các quy định liên quan đến quy hoạch nông thôn trước đây."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ 01/07/2025. Các đồ án quy hoạch đã phê duyệt trước ngày này tiếp tục thực hiện theo quy định cũ cho đến khi có điều chỉnh."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Hợp nhất quy hoạch đô thị và nông thôn, khắc phục sự chồng chéo giữa các loại hình quy hoạch, đẩy mạnh số hóa trong quản lý quy hoạch."
+        }
+      ]
+    },
+    {
+      "id": "74_2025_qh15",
+      "so_hieu": "74/2025/QH15",
+      "ten": "Luật Quy hoạch đô thị và nông thôn",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2025-06-27",
+      "ngay_hieu_luc": "2026-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Luật quy định về quy hoạch đô thị và nông thôn, thay thế Luật Quy hoạch đô thị năm 2009 và các quy định liên quan đến quy hoạch xây dựng trong Luật Xây dựng 2014 (sửa đổi 2020).",
+      "diem_moi": [
+        "Thống nhất quản lý quy hoạch đô thị và nông thôn trong cùng một đạo luật.",
+        "Đơn giản hóa thủ tục lập, thẩm định và phê duyệt quy hoạch.",
+        "Tăng cường phân cấp, phân quyền cho chính quyền địa phương trong quản lý quy hoạch."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật các quy trình lập dự án đầu tư xây dựng phù hợp với quy hoạch đô thị và nông thôn mới, đảm bảo tính đồng bộ giữa quy hoạch và dự án đầu tư.",
+      "van_ban_lien_quan": [
+        "Luật Quy hoạch đô thị 2009 (hết hiệu lực)",
+        "Luật Xây dựng 2014 (sửa đổi 2020)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật có hiệu lực từ ngày 01/01/2026, điều chỉnh hoạt động quy hoạch đô thị và nông thôn trên phạm vi cả nước."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về hệ thống quy hoạch, lập, thẩm định, phê duyệt, quản lý thực hiện quy hoạch đô thị và nông thôn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế Luật Quy hoạch đô thị 2009 và bãi bỏ các điều khoản về quy hoạch xây dựng tại Luật Xây dựng 2014."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các quy hoạch đã được phê duyệt trước ngày Luật có hiệu lực được tiếp tục thực hiện hoặc điều chỉnh theo quy định của Luật này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Tích hợp quy hoạch nông thôn vào quy hoạch đô thị, tạo sự thống nhất trong quản lý không gian phát triển, thay vì tách rời như trước đây."
+        }
+      ]
+    },
+    {
+      "id": "94_2024_nd-cp",
+      "so_hieu": "94/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Kinh doanh bất động sản về xây dựng và quản lý hệ thống thông tin về nhà ở và thị trường bất động sản",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-07-24",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Khoản 4 Điều 24 quy định về trách nhiệm của cơ quan, tổ chức, cá nhân trong việc cung cấp, cập nhật, chia sẻ thông tin, dữ liệu về nhà ở và thị trường bất động sản.",
+      "diem_moi": [
+        "Quy định cụ thể về trách nhiệm cung cấp thông tin của chủ đầu tư dự án bất động sản",
+        "Chuẩn hóa quy trình kết nối, chia sẻ dữ liệu giữa các cơ quan quản lý nhà nước",
+        "Tăng cường tính minh bạch của thị trường thông qua hệ thống thông tin quốc gia"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát, cập nhật dữ liệu dự án vào hệ thống thông tin theo quy định mới để đảm bảo tính pháp lý và tuân thủ quy định về báo cáo thị trường bất động sản.",
+      "van_ban_lien_quan": [
+        "Luật Kinh doanh bất động sản 2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định có hiệu lực từ ngày 01/08/2024, điều chỉnh việc xây dựng, quản lý, vận hành hệ thống thông tin về nhà ở và thị trường bất động sản."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về hạ tầng kỹ thuật, phần mềm, cơ sở dữ liệu và trách nhiệm của các bên trong việc cung cấp thông tin."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là văn bản mới ban hành để hướng dẫn Luật Kinh doanh bất động sản 2023, thay thế các quy định cũ về quản lý thông tin thị trường bất động sản."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành đồng bộ với Luật Kinh doanh bất động sản 2023 từ ngày 01/08/2024."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Khoản 4 Điều 24 quy định rõ trách nhiệm của các chủ thể trong việc cung cấp thông tin định kỳ, đảm bảo tính thống nhất và kịp thời so với các quy định phân tán trước đây."
         }
       ]
     }

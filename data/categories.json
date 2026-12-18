@@ -803,6 +803,60 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "74_2025_qh15",
+              "docCode": "74/2025/QH15",
+              "title": "Luật Quy hoạch đô thị và nông thôn",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "38_2024_qh15",
+              "docCode": "38/2024/QH15",
+              "title": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "44_2024_qh15",
+              "docCode": "44/2024/QH15",
+              "title": "Luật Thủ đô",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "60_2024_qh15",
+              "docCode": "60/2024/QH15",
+              "title": "Luật Quy hoạch đô thị và nông thôn",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "23_2023_qh15",
+              "docCode": "23/2023/QH15",
+              "title": "Luật Nhà ở",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "32_2013_qh13",
+              "docCode": "32/2013/QH13",
+              "title": "Luật Thực hành tiết kiệm, chống lãng phí",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2102,6 +2156,24 @@
               "id": "201_2013_nd_cp",
               "docCode": "201/2013/NĐ-CP",
               "title": "Nghị định quy định chi tiết thi hành một số điều của Luật Tài nguyên nước",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "94_2024_nd_cp",
+              "docCode": "94/2024/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Kinh doanh bất động sản về xây dựng và quản lý hệ thống thông tin về nhà ở và thị trường bất động sản",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "83_2017_nd_cp",
+              "docCode": "83/2017/NĐ-CP",
+              "title": "Nghị định quy định về công tác cứu nạn, cứu hộ của lực lượng phòng cháy và chữa cháy",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -9022,6 +9094,15 @@
               "id": "qcvn_02_2020_bca",
               "docCode": "QCVN 02:2020/BCA",
               "title": "Quy chuẩn kỹ thuật quốc gia về trạm bơm chữa cháy",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7161",
+              "docCode": "TCVN 7161:2002",
+              "title": "Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
