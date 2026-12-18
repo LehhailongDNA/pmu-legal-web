@@ -875,6 +875,42 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "34_2024_qh15",
+              "docCode": "34/2024/QH15",
+              "title": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "10_2022_qh15",
+              "docCode": "10/2022/QH15",
+              "title": "Luật Thực hiện dân chủ ở cơ sở",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "47_2019_qh14",
+              "docCode": "47/2019/QH14",
+              "title": "Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "45_2019_qh14",
+              "docCode": "45/2019/QH14",
+              "title": "Bộ luật Lao động số 45/2019/QH14",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2246,6 +2282,15 @@
               "id": "110_2004_nd_cp",
               "docCode": "110/2004/NĐ-CP",
               "title": "Nghị định về công tác văn thư",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "136_2025_nd_cp",
+              "docCode": "136/2025/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy và Luật sửa đổi, bổ sung một số điều của Luật Phòng cháy và chữa cháy",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -6269,6 +6314,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7959_2017",
+              "docCode": "TCVN 7959:2017",
+              "title": "Bê tông nhẹ - Sản phẩm bê tông khí chưng áp (AAC) - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7575_1_2007",
+              "docCode": "TCVN 7575-1:2007",
+              "title": "Tấm tường rỗng bê tông đúc sẵn - Phần 1: Tấm tường bê tông thường",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7424,6 +7487,15 @@
               "id": "tcvn_8783_2015",
               "docCode": "TCVN 8783:2015",
               "title": "Tiêu chuẩn quốc gia về Cọc khoan nhồi - Phương pháp kiểm tra độ thẳng đứng bằng thiết bị siêu âm",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9029_2017",
+              "docCode": "TCVN 9029:2017",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thi công và nghiệm thu bê tông và bê tông cốt thép",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -8745,6 +8817,15 @@
               "id": "tcvn_13103_2020",
               "docCode": "TCVN 13103:2020",
               "title": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn (RCC)",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13470_1_2022",
+              "docCode": "TCVN 13470-1:2022",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 1: Đập đất đầm nén",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
