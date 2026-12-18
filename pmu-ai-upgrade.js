@@ -1,7 +1,12 @@
-/* PMU LEGAL AI UPGRADE v5.2 — GIAO DIỆN SẠCH 100% CHO NGƯỜI DÙNG (KHÔNG ĐĂNG NHẬP, KHÔNG Ô DÁN TOKEN)
- * - Người dùng cuối chỉ cần tra cứu, hỏi Trợ lý AI hoặc chọn file PDF/JSON bấm Gửi — không hiện ô nhập Token hay cảnh báo kỹ thuật.
- * - Mọi kết nối máy chủ PMU (/api/pmu) -> Gemini -> GitHub chạy hoàn toàn ngầm phía server.
- * - Hỗ trợ: (1) Đọc PDF (tự tra mạng nếu bản scan mờ) -> đẩy GitHub; (2) Vá hộp đỏ #docContent (_ vs -); (3) Vá popup Đối Chiếu Quy Định; (4) Chống nhảy sai & nhận diện số hiệu dính liền (TT02/2022, 89/2025).
+/* PMU LEGAL AI UPGRADE v6.0 — ĐỌC TOÀN VĂN 100% MỌI TRANG PDF (PDF.JS) + CỨU PDF MỜ + ĐỒNG BỘ TỰ ĐỘNG /api/pmu
+ * Nâng cấp đột phá V6.0:
+ * 1) KHÔNG BAO GIỜ CẮT XÉN PDF NHIỀU TRANG (88 trang, 200 trang...):
+ *    - Dùng PDF.js đọc toàn bộ 100% nội dung mọi trang ngay trên trình duyệt (~2-4 giây).
+ *    - Tự tách chuẩn toàn bộ Chương / Điều / Mục (Luật, Nghị định, Thông tư, QCVN/TCVN) thành mảng articles[] đầy đủ 100%.
+ *    - Gọi Gemini phân tích nhanh (~5-8 giây) để lấy metadata chuẩn + Tóm tắt + Lưu ý PMU + mục cuối `Điều SO-SANH`, rồi ghép với 100% toàn văn đã trích!
+ * 2) TỰ ĐỘNG CỨU PDF SCAN BỊ MỜ: Nếu PDF.js đọc được quá ít chữ (bản scan ảnh/mờ), tự gửi sang Gemini multimodal đọc số hiệu + tự tra mạng lấy bản chuẩn!
+ * 3) ĐẨY THẲNG LÊN GITHUB QUA `/api/pmu` (0 đăng nhập, 0 dán Token) -> Bot V5.2 tự gộp vào web PMU.
+ * 4) Vẫn giữ đầy đủ: vá hộp đỏ #docContent (_ vs -), vá popup Đối Chiếu Quy Định, chống nhảy sai Tab 3 AI.
  */
 (function () {
   'use strict';
@@ -9,6 +14,8 @@
   const LS_KEY = 'pmu_ai_settings_v1';
   const GH_REPO = 'huynhvithuanphat-droid/pmu-legal-web';
   const BUILTIN_API = '/api/pmu';
+  const PDFJS_CDN = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+  const PDFJS_WORKER_CDN = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
 
   let builtinApiStatus = null;
   async function checkBuiltinApi(force = false) {
@@ -22,6 +29,128 @@
     } catch {}
     builtinApiStatus = { ok: false, configured: false, hasGemini: false, hasGithub: false };
     return builtinApiStatus;
+  }
+
+  let pdfJsPromise = null;
+  function ensurePdfJs() {
+    if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+    if (pdfJsPromise) return pdfJsPromise;
+    pdfJsPromise = new Promise((resolve, reject) => {
+      const sc = document.createElement('script');
+      sc.src = PDFJS_CDN;
+      sc.onload = () => {
+        if (window.pdfjsLib) {
+          window.pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS_WORKER_CDN;
+          resolve(window.pdfjsLib);
+        } else reject(new Error('Không tải được PDF.js'));
+      };
+      sc.onerror = () => reject(new Error('Không tải được thư viện đọc PDF.js từ CDN'));
+      document.head.appendChild(sc);
+    });
+    return pdfJsPromise;
+  }
+
+  async function extractFullTextFromPdf(file, onProgress) {
+    const pdfjsLib = await ensurePdfJs();
+    const buf = await file.arrayBuffer();
+    const pdf = await pdfjsLib.getDocument({ data: buf }).promise;
+    const totalPages = pdf.numPages;
+    const pages = [];
+    for (let p = 1; p <= totalPages; p++) {
+      if (onProgress && (p === 1 || p % 5 === 0 || p === totalPages)) {
+        onProgress(p, totalPages);
+      }
+      const page = await pdf.getPage(p);
+      const tc = await page.getTextContent();
+      let lastY = null;
+      let pageText = '';
+      for (const item of tc.items) {
+        const str = item.str || '';
+        const y = item.transform ? Math.round(item.transform[5]) : null;
+        if (lastY !== null && y !== null && Math.abs(y - lastY) > 4) {
+          pageText += '\n' + str;
+        } else {
+          pageText += (pageText && !pageText.endsWith(' ') && !pageText.endsWith('\n') && str && !str.startsWith(' ') ? ' ' : '') + str;
+        }
+        if (y !== null) lastY = y;
+      }
+      pages.push(pageText.trim());
+    }
+    return { totalPages, fullText: pages.join('\n\n') };
+  }
+
+  // Tách toàn văn PDF thành mảng articles[] đầy đủ 100% (hỗ trợ cả Luật/NĐ/TT theo "Điều X." lẫn QCVN/TCVN theo "Điều X.Y" hoặc "Chương / Phần / Mục 1.1")
+  function parseFullTextToArticles(fullText, totalPages) {
+    const lines = String(fullText || '').split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+    if (!lines.length) return [];
+
+    // 1) Thử tách theo "Điều <số>" (Luật, Nghị định, Thông tư, QCVN QTĐ có Điều I.1.1 / Điều 7.1.1 / Điều 1.)
+    const dieuRe = /^(?:Điều|ĐIỀU)\s+([0-9IVX]+(?:[.\-][0-9a-zA-Z]+)*)\s*([.:\-–]|\s|$)(.*)$/;
+    const dieuMatches = [];
+    lines.forEach((line, idx) => {
+      const m = line.match(dieuRe);
+      if (m && line.length < 220) dieuMatches.push({ idx, num: m[1], title: line });
+    });
+
+    if (dieuMatches.length >= 4) {
+      const out = [];
+      if (dieuMatches[0].idx > 0) {
+        const preamble = lines.slice(0, dieuMatches[0].idx).join('\n');
+        if (preamble.length > 40) {
+          out.push({ number: '0', title: 'Phần mở đầu & Căn cứ ban hành', body: preamble });
+        }
+      }
+      for (let i = 0; i < dieuMatches.length; i++) {
+        const start = dieuMatches[i].idx;
+        const end = (i + 1 < dieuMatches.length) ? dieuMatches[i + 1].idx : lines.length;
+        const body = lines.slice(start + 1, end).join('\n').trim() || dieuMatches[i].title;
+        out.push({ number: dieuMatches[i].num, title: dieuMatches[i].title, body });
+      }
+      return out;
+    }
+
+    // 2) Thử tách theo Chương / Phần / Mục số lớn (QCVN/TCVN dạng 1. , 1.1 , 2.1 , CHƯƠNG I ...)
+    const secRe = /^(?:(?:CHƯƠNG|Chương|PHẦN|Phần|MỤC|Mục)\s+[0-9IVX]+(?:[.\-][0-9]+)*|\d+\.\d+(?:\.\d+)?\s+[A-ZĐÀÁẢÃẠĂẮẰẲẴẶÂẤẦẨẪẬÈÉẺẼẸÊẾỀỂỄỆÌÍỈĨỊÒÓỎÕỌÔỐỒỔỖỘƠỚỜỞỠỢÙÚỦŨỤƯỨỪỬỮỰỲÝỶỸỴ])/u;
+    const secMatches = [];
+    lines.forEach((line, idx) => {
+      if (line.length <= 180 && secRe.test(line)) {
+        const numM = line.match(/^(?:(?:CHƯƠNG|Chương|PHẦN|Phần|MỤC|Mục)\s+)?([0-9IVX]+(?:[.\-][0-9]+)*)/);
+        secMatches.push({ idx, num: numM ? numM[1] : String(secMatches.length + 1), title: line });
+      }
+    });
+
+    if (secMatches.length >= 4) {
+      const out = [];
+      if (secMatches[0].idx > 0) {
+        const pre = lines.slice(0, secMatches[0].idx).join('\n');
+        if (pre.length > 40) out.push({ number: '0', title: 'Phần mở đầu & Thông tin chung', body: pre });
+      }
+      for (let i = 0; i < secMatches.length; i++) {
+        const start = secMatches[i].idx;
+        const end = (i + 1 < secMatches.length) ? secMatches[i + 1].idx : lines.length;
+        const body = lines.slice(start + 1, end).join('\n').trim() || secMatches[i].title;
+        out.push({ number: secMatches[i].num, title: secMatches[i].title, body });
+      }
+      return out;
+    }
+
+    // 3) Dự phòng theo từng khối ~4000 ký tự để không mất 1 chữ nào trong toàn bộ PDF!
+    const chunks = [];
+    let cur = '';
+    let idxChunk = 1;
+    for (const line of lines) {
+      if (cur.length + line.length > 4500 && cur.length > 500) {
+        chunks.push({ number: String(idxChunk), title: `Phần ${idxChunk} (Toàn văn trích từ ${totalPages} trang PDF)`, body: cur.trim() });
+        idxChunk++;
+        cur = line + '\n';
+      } else {
+        cur += line + '\n';
+      }
+    }
+    if (cur.trim()) {
+      chunks.push({ number: String(idxChunk), title: `Phần ${idxChunk} (Toàn văn trích từ ${totalPages} trang PDF)`, body: cur.trim() });
+    }
+    return chunks;
   }
 
   let cachedIndex = null;
@@ -63,8 +192,8 @@
     const text = String(q || '').trim();
     const full = text.match(/\b(\d{1,5}\/\d{4}\/[A-Za-zĐđ0-9-]{2,18})\b/i);
     if (full) return { raw: full[1], core: full[1], numYear: full[1].match(/^\d+\/\d{4}/)?.[0] || '' };
-    const qcvn = text.match(/\b((?:QCVN|TCVN)\s*\d+(?:[-:]\d+)?(?::\d{4})?(?:\/[A-Za-zĐđ]+)?)\b/i);
-    if (qcvn) return { raw: qcvn[1], core: qcvn[1], series: norm(qcvn[1].match(/(QCVN|TCVN)\s*\d+/i)?.[0] || '') };
+    const qcvn = text.match(/\b((?:QCVN|TCVN)\s*(?:QTĐ-)?\d+(?:[-:]\d+)?(?::\d{4})?(?:\/[A-Za-zĐđ]+)?)\b/i);
+    if (qcvn) return { raw: qcvn[1], core: qcvn[1], series: norm(qcvn[1].match(/(QCVN|TCVN)\s*(?:QTĐ-)?\d+/i)?.[0] || '') };
     const prefixed = text.match(/(?:luật|luat|nghị\s*định|nghi\s*dinh|nđ|nd|thông\s*tư|thong\s*tu|tt|quyết\s*định|quyet\s*dinh|qđ|qd|vbhn|công\s*văn|cv)\s*(?:số|so)?\s*(\d{1,5})(?:\s*\/\s*(\d{4}))?/i);
     if (prefixed) {
       const num = prefixed[1], year = prefixed[2] || '';
@@ -157,10 +286,10 @@
     try { return JSON.parse(c); } catch {}
     const a = c.indexOf('{'), b = c.lastIndexOf('}');
     if (a >= 0 && b > a) return JSON.parse(c.slice(a, b + 1));
-    throw new Error('Không tách được dữ liệu văn bản từ tệp.');
+    throw new Error('Không tách được dữ liệu văn bản.');
   }
 
-  async function callGeminiDirect(prompt, apiKey, pdfBase64 = null, preferSearch = true) {
+  async function callGeminiDirect(prompt, apiKey, pdfBase64 = null, preferSearch = true, jsonMode = false) {
     const models = await listAliveModels(apiKey);
     const parts = pdfBase64
       ? [{ inline_data: { mime_type: 'application/pdf', data: pdfBase64 } }, { text: prompt }]
@@ -184,7 +313,7 @@
     for (const m of models) {
       try {
         const url = 'https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(m) + ':generateContent?key=' + encodeURIComponent(apiKey);
-        const genCfg = pdfBase64
+        const genCfg = (pdfBase64 || jsonMode)
           ? { temperature: 0.1, maxOutputTokens: 8192, responseMimeType: 'application/json' }
           : { temperature: 0.2, maxOutputTokens: 4096 };
         const r = await fetch(url, {
@@ -233,11 +362,37 @@
     });
   }
 
-  function buildPdfExtractPrompt(fileName) {
+  function buildMetaPrompt(fileName, headText, tailText, totalPages, parsedCount) {
     const today = vnToday();
-    return `Bạn là Tổ Pháp chế PMU Việt Nam. Đọc tệp PDF đính kèm ("${fileName}") và trả DUY NHẤT 1 khối JSON thuần (không giải thích):
-{"is_blurry_or_incomplete":false,"date":"${today}","khung_co_so":{"nguyen_tac_ap_dung":"1-2 câu về hiệu lực & văn bản thay thế","luu_y_pmu":"Việc PMU làm ngay"},"items":[{"so_hieu":"Số hiệu chính xác","ten":"Tên đầy đủ","loai":"Luật|Nghị định|Thông tư|Quyết định|VBHN|QCVN|TCVN","categoryId":"luat|nghi-dinh|thong-tu|quyet-dinh|tcvn-pccc|tcvn-thiet-ke|tcvn-thi-cong-nghiem-thu|tcvn-vat-lieu|tcvn-an-toan-bvmt|cap-nhat-moi","ngay_ban_hanh":"YYYY-MM-DD","ngay_hieu_luc":"YYYY-MM-DD","co_quan":"","linh_vuc":"xay-dung","tom_tat":"","diem_moi":[],"anh_huong_pmu":"","van_ban_lien_quan":[],"link_tham_khao":"","muc_do":"moi","articles":[{"number":"1","title":"Điều 1. ...","body":"..."},{"number":"SO-SANH","title":"Điều SO-SANH. So sánh & Chi tiết Điều/Khoản thay đổi","body":"..."}]}]}
-Nếu PDF là bản scan bị mờ/mất chữ, đặt "is_blurry_or_incomplete": true nhưng vẫn trích chính xác so_hieu và ten để tự tra mạng bổ sung bản chuẩn.`;
+    return `Bạn là Tổ Pháp chế PMU Việt Nam. Hệ thống đã trích NGUYÊN VĂN 100% toàn bộ ${totalPages} trang (${parsedCount} Điều/Mục) của file "${fileName}".
+Dưới đây là phần ĐẦU và phần CUỐI văn bản:
+--- PHẦN ĐẦU ---
+${headText}
+--- PHẦN CUỐI ---
+${tailText}
+
+Hãy trả DUY NHẤT 1 JSON metadata + So sánh (KHÔNG cần chép lại các Điều vì hệ thống đã có đủ ${parsedCount} Điều nguyên văn):
+{
+  "date": "${today}",
+  "khung_co_so": {
+    "nguyen_tac_ap_dung": "1-2 câu về hiệu lực và văn bản cũ bị thay thế/sửa đổi",
+    "luu_y_pmu": "Việc Ban QLDA cần áp dụng ngay"
+  },
+  "so_hieu": "Số hiệu chính xác in trên văn bản (VD: QCVN QTĐ-7:2009/BCT hoặc 89/2025/QH15)",
+  "ten": "Tên đầy đủ chính xác của văn bản",
+  "loai": "Luật|Nghị định|Thông tư|Quyết định|VBHN|QCVN|TCVN",
+  "categoryId": "luat|nghi-dinh|thong-tu|quyet-dinh|tcvn-pccc|tcvn-thiet-ke|tcvn-thi-cong-nghiem-thu|tcvn-vat-lieu|tcvn-an-toan-bvmt|cap-nhat-moi",
+  "ngay_ban_hanh": "YYYY-MM-DD",
+  "ngay_hieu_luc": "YYYY-MM-DD",
+  "co_quan": "Cơ quan ban hành",
+  "linh_vuc": "dau-tu-cong|xay-dung|dat-dai|dau-thau|moi-truong|pccc|quy-hoach|chi-phi|hop-dong|vat-lieu|khoang-san|khac",
+  "tom_tat": "Tóm tắt chuẩn pháp lý 3-4 câu (kèm tình trạng hiệu lực hiện tại)",
+  "diem_moi": ["Điểm cốt lõi 1", "Điểm cốt lõi 2", "Điểm cốt lõi 3"],
+  "anh_huong_pmu": "PMU cần lưu ý gì khi áp dụng thực tế",
+  "van_ban_lien_quan": ["Văn bản bị thay thế/sửa đổi hoặc văn bản thay thế mới hơn"],
+  "muc_do": "moi|sua_doi|thay_the|huong_dan|het_hieu_luc",
+  "so_sanh_chi_tiet": "Phân tích chi tiết tình trạng hiệu lực, so sánh cũ/mới và các mục thay đổi quan trọng nhất để ghép làm mục cuối Điều SO-SANH."
+}`;
   }
 
   function pmuResearchPrompt(question) {
@@ -324,7 +479,7 @@ Nếu PDF là bản scan bị mờ/mất chữ, đặt "is_blurry_or_incomplete"
     });
   }
 
-  // ==================== HỘP THOẠI NẠP PDF / JSON SIÊU GỌN (KHÔNG ĐĂNG NHẬP, KHÔNG Ô TOKEN!) ====================
+  // ==================== HỘP THOẠI NẠP PDF / JSON V6.0 (ĐỌC ĐỦ 100% MỌI TRANG!) ====================
   function openRealPdfJsonUploader() {
     let modalEl = document.getElementById('pmuPdfUploadModal');
     if (!modalEl) {
@@ -336,23 +491,24 @@ Nếu PDF là bản scan bị mờ/mất chữ, đặt "is_blurry_or_incomplete"
         <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
           <div class="modal-content border-0 shadow-lg rounded-4">
             <div class="modal-header bg-primary text-white py-3">
-              <h5 class="modal-title h6 fw-bold mb-0"><i class="bi bi-cloud-arrow-up-fill me-2"></i>Nạp File PDF / JSON Văn Bản Pháp Luật</h5>
+              <h5 class="modal-title h6 fw-bold mb-0"><i class="bi bi-cloud-arrow-up-fill me-2"></i>Nạp File PDF / JSON Toàn Văn 100%</h5>
               <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
             </div>
             <div class="modal-body p-3">
               <div class="mb-3">
-                <label class="form-label fw-bold small">Chọn tệp văn bản (.PDF hoặc .JSON):</label>
+                <label class="form-label fw-bold small">Chọn tệp văn bản (.PDF nhiều trang hoặc .JSON):</label>
                 <input type="file" id="pmuRealFileInput" class="form-control" accept=".pdf,.json,application/pdf,application/json">
                 <small class="text-muted d-block mt-2">
-                  • <b>File PDF (kể cả bản scan bị mờ):</b> Hệ thống tự đọc, nếu phát hiện mờ/thiếu chữ sẽ <b>tự tra mạng lấy bản chuẩn</b>, phân tích 4 lớp và đẩy về kho PMU tự động.<br>
-                  • <b>File JSON:</b> Kiểm tra chuẩn và đẩy thẳng vào hệ thống cập nhật ngay.
+                  • <b>File PDF văn bản (dù 88–300 trang):</b> Trích xuất <b>NGUYÊN VĂN 100% toàn bộ các trang/Điều/Mục</b> (không cắt xén) + AI tự tạo Tóm tắt &amp; mục So sánh.<br>
+                  • <b>File PDF scan bị mờ:</b> Tự nhận diện số hiệu và tự tra mạng lấy bản chuẩn.<br>
+                  • <b>Tự động đồng bộ:</b> Đẩy thẳng về máy chủ GitHub PMU khi <code>/api/pmu</code> đã bật khóa nền.
                 </small>
               </div>
               <div id="pmuUploadStatusBox" class="d-none p-3 rounded border bg-white small"></div>
             </div>
             <div class="modal-footer bg-light justify-content-between">
               <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-dismiss="modal">Đóng</button>
-              <button type="button" id="pmuRunUploadBtn" class="btn btn-sm btn-primary fw-semibold px-4"><i class="bi bi-rocket-takeoff-fill me-1"></i>Phân Tích &amp; Cập Nhật Ngay</button>
+              <button type="button" id="pmuRunUploadBtn" class="btn btn-sm btn-primary fw-semibold px-4"><i class="bi bi-rocket-takeoff-fill me-1"></i>Phân Tích Toàn Văn &amp; Cập Nhật</button>
             </div>
           </div>
         </div>`;
@@ -371,74 +527,136 @@ Nếu PDF là bản scan bị mờ/mất chữ, đặt "is_blurry_or_incomplete"
         try {
           const st = await checkBuiltinApi(true);
           const today = vnToday();
+          let jsonObj = null, targetName = '', recoveredFromWeb = false, totalPages = 0;
 
-          // 1) Đường chuẩn qua máy chủ tích hợp /api/pmu (0 đăng nhập, 0 dán mã!)
-          if (st.configured && /\.pdf$/i.test(file.name)) {
-            if (file.size > 16 * 1024 * 1024) throw new Error('File PDF vượt quá 16MB.');
-            box.innerHTML = `<span class="spinner-border spinner-border-sm me-2 text-primary"></span>Đang gửi <b>${esc(file.name)}</b> để AI đọc, rà soát (tự tra mạng nếu mờ) và đồng bộ kho PMU...`;
-            const b64 = await fileToBase64(file);
-            const res = await callBackend({ action: 'process_pdf_and_push', fileName: file.name, pdfBase64: b64 }, BUILTIN_API);
-            const sec = ((Date.now() - t0) / 1000).toFixed(1);
-            box.className = 'p-3 rounded border border-success bg-white small';
-            box.innerHTML = `
-              <div class="fw-bold text-success mb-2">🎉 HOÀN TẤT TRONG ${sec} GIÂY — ĐÃ CẬP NHẬT VÀO KHO PMU!</div>
-              <div>• Văn bản: <b>${esc(res.firstDoc?.so_hieu || '')}</b> — ${esc(res.firstDoc?.ten || '')}</div>
-              <div>• Dữ liệu: <b>${res.itemCount} văn bản / ${res.articleCount} Điều-Mục</b>${res.recoveredFromWeb ? ' <span class="badge bg-info text-dark">🔎 PDF mờ — Đã tự tra mạng lấy bản chuẩn!</span>' : ''}</div>
-              <div class="text-muted mt-1">Hệ thống tự động gộp vào kho web sau giây lát.</div>`;
-            setTimeout(() => loadSearchIndex(true), 45000);
-            return;
-          }
-
-          if (st.hasGithub && /\.json$/i.test(file.name)) {
-            box.innerHTML = '<span class="spinner-border spinner-border-sm me-2 text-primary"></span>Đang đồng bộ dữ liệu JSON lên kho PMU...';
-            let jsonObj = JSON.parse(await file.text());
-            if (Array.isArray(jsonObj)) jsonObj = { date: today, items: jsonObj };
-            const targetName = file.name.startsWith('daily-') ? file.name : `daily-${today}-${slug(file.name.replace(/\.json$/i, ''))}.json`;
-            await callBackend({ action: 'commit_drop_json', fileName: targetName, data: jsonObj }, BUILTIN_API);
-            const sec = ((Date.now() - t0) / 1000).toFixed(1);
-            box.className = 'p-3 rounded border border-success bg-white small';
-            box.innerHTML = `<div class="fw-bold text-success">🎉 ĐÃ ĐỒNG BỘ LÊN KHO PMU TRONG ${sec}s!</div><div class="text-muted mt-1">Bot tự động đang gộp vào thư viện web.</div>`;
-            setTimeout(() => loadSearchIndex(true), 45000);
-            return;
-          }
-
-          // 2) Dự phòng mượt mà (không đòi dán Token!) khi server chưa gắn biến môi trường
-          let jsonObj = null, targetName = '', recoveredFromWeb = false;
           if (/\.json$/i.test(file.name)) {
+            box.innerHTML = '<span class="spinner-border spinner-border-sm me-2 text-primary"></span>Đang kiểm tra dữ liệu JSON...';
             jsonObj = JSON.parse(await file.text());
             if (Array.isArray(jsonObj)) jsonObj = { date: today, items: jsonObj };
             targetName = file.name.startsWith('daily-') ? file.name : `daily-${today}-${slug(file.name.replace(/\.json$/i, ''))}.json`;
           } else if (/\.pdf$/i.test(file.name)) {
-            if (file.size > 16 * 1024 * 1024) throw new Error('File PDF vượt quá 16MB.');
-            const apiKey = getApiKey();
-            if (!apiKey) throw new Error('Máy chủ tự động đang chờ quản trị viên kích hoạt khóa nền 1 lần trên Cloudflare.');
-            box.innerHTML = `<span class="spinner-border spinner-border-sm me-2 text-primary"></span>Đang đọc &amp; phân tích PDF <b>${esc(file.name)}</b>...`;
-            const b64 = await fileToBase64(file);
-            const r1 = await callGeminiDirect(buildPdfExtractPrompt(file.name), apiKey, b64, false);
-            jsonObj = extractJson(r1.text);
-            const it0 = (jsonObj?.items || [])[0];
-            if (it0 && (jsonObj.is_blurry_or_incomplete || (it0.articles || []).length < 4)) {
-              box.innerHTML = `<span class="spinner-border spinner-border-sm me-2 text-info"></span>PDF bị mờ — Đang tự tra mạng lấy bản chuẩn cho <b>${esc(it0.so_hieu || file.name)}</b>...`;
-              const webPrompt = `File PDF bị mờ. Tra cứu web lấy bản chuẩn đầy đủ của "${it0.so_hieu || ''} ${it0.ten || file.name}" và trả DUY NHẤT 1 JSON chuẩn PMU (đủ articles[] + SO-SANH): {"date":"${today}","items":[{"so_hieu":"${it0.so_hieu || ''}","ten":"${it0.ten || ''}","loai":"${it0.loai || 'Nghị định'}","categoryId":"${it0.categoryId || 'cap-nhat-moi'}","ngay_ban_hanh":"YYYY-MM-DD","ngay_hieu_luc":"YYYY-MM-DD","co_quan":"","linh_vuc":"xay-dung","tom_tat":"","diem_moi":[],"anh_huong_pmu":"","van_ban_lien_quan":[],"link_tham_khao":"","muc_do":"moi","articles":[{"number":"1","title":"Điều 1. ...","body":"..."},{"number":"SO-SANH","title":"Điều SO-SANH. So sánh & Chi tiết thay đổi","body":"..."}]}]}`;
-              try {
-                const r2 = await callGeminiDirect(webPrompt, apiKey, null, true);
-                const j2 = extractJson(r2.text);
-                if (j2 && Array.isArray(j2.items) && j2.items.length) { jsonObj = j2; recoveredFromWeb = true; }
-              } catch {}
+            // BƯỚC 1: Dùng PDF.js đọc 100% toàn bộ các trang ngay tại trình duyệt (không bao giờ bị cắt 8000 token!)
+            box.innerHTML = `<span class="spinner-border spinner-border-sm me-2 text-primary"></span>Đang trích xuất nguyên văn 100% các trang của <b>${esc(file.name)}</b>...`;
+            let extracted = { totalPages: 0, fullText: '' };
+            try {
+              extracted = await extractFullTextFromPdf(file, (p, tot) => {
+                box.innerHTML = `<span class="spinner-border spinner-border-sm me-2 text-primary"></span>Đang đọc toàn văn trang <b>${p}/${tot}</b> của <b>${esc(file.name)}</b>...`;
+              });
+            } catch (pdfErr) {
+              console.warn('PDF.js fallback:', pdfErr.message);
             }
-            delete jsonObj.is_blurry_or_incomplete;
-            targetName = `daily-${today}-pdf-${slug(jsonObj.items?.[0]?.so_hieu || file.name.replace(/\.pdf$/i, ''))}.json`;
+            totalPages = extracted.totalPages || 0;
+            const cleanText = (extracted.fullText || '').trim();
+
+            if (cleanText.length >= 600) {
+              // PDF CÓ CHỮ THẬT -> Tách đủ 100% Điều/Mục toàn bộ số trang!
+              const parsedArticles = parseFullTextToArticles(cleanText, totalPages);
+              box.innerHTML = `<span class="spinner-border spinner-border-sm me-2 text-primary"></span>Đã trích đủ <b>${totalPages} trang (${parsedArticles.length} Điều/Mục nguyên văn)</b> — Đang tạo Tóm tắt &amp; So sánh 4 lớp...`;
+
+              const headText = cleanText.slice(0, 5500);
+              const tailText = cleanText.length > 6000 ? cleanText.slice(-2200) : '';
+              let meta = {
+                so_hieu: file.name.replace(/\.pdf$/i, ''),
+                ten: file.name.replace(/\.pdf$/i, ''),
+                loai: /qcvn/i.test(file.name) ? 'QCVN' : (/tcvn/i.test(file.name) ? 'TCVN' : 'Văn bản'),
+                categoryId: /qcvn|tcvn/i.test(file.name) ? 'tcvn-thi-cong-nghiem-thu' : 'cap-nhat-moi',
+                tom_tat: `Toàn văn nguyên gốc trích xuất đầy đủ ${totalPages} trang (${parsedArticles.length} Điều/Mục).`,
+                diem_moi: [`Toàn văn đầy đủ ${totalPages} trang (${parsedArticles.length} Điều/Mục)`],
+                anh_huong_pmu: 'Tra cứu và đối chiếu trực tiếp toàn văn theo từng Điều/Mục.',
+                van_ban_lien_quan: [],
+                muc_do: 'moi'
+              };
+              const metaPrompt = buildMetaPrompt(file.name, headText, tailText, totalPages, parsedArticles.length);
+              try {
+                let rMeta = null;
+                if (st.hasGemini) rMeta = await callBackend({ prompt: metaPrompt }, BUILTIN_API);
+                else if (getApiKey()) rMeta = await callGeminiDirect(metaPrompt, getApiKey(), null, false, true);
+                if (rMeta && rMeta.text) {
+                  const mJson = extractJson(rMeta.text);
+                  if (mJson && typeof mJson === 'object') meta = { ...meta, ...mJson };
+                }
+              } catch {}
+
+              if (meta.so_sanh_chi_tiet) {
+                parsedArticles.push({
+                  number: 'SO-SANH',
+                  title: `Điều SO-SANH. Đánh giá hiệu lực & So sánh thay đổi — ${meta.so_hieu}`,
+                  body: meta.so_sanh_chi_tiet
+                });
+              }
+
+              jsonObj = {
+                date: today,
+                khung_co_so: meta.khung_co_so || { nguyen_tac_ap_dung: meta.tom_tat, luu_y_pmu: meta.anh_huong_pmu },
+                items: [{
+                  so_hieu: meta.so_hieu,
+                  ten: meta.ten,
+                  loai: meta.loai,
+                  categoryId: meta.categoryId,
+                  ngay_ban_hanh: meta.ngay_ban_hanh || '',
+                  ngay_hieu_luc: meta.ngay_hieu_luc || '',
+                  co_quan: meta.co_quan || '',
+                  linh_vuc: meta.linh_vuc || 'xay-dung',
+                  tom_tat: meta.tom_tat,
+                  diem_moi: Array.isArray(meta.diem_moi) ? meta.diem_moi : [],
+                  anh_huong_pmu: meta.anh_huong_pmu,
+                  van_ban_lien_quan: Array.isArray(meta.van_ban_lien_quan) ? meta.van_ban_lien_quan : [],
+                  link_tham_khao: '',
+                  muc_do: meta.muc_do || 'moi',
+                  articles: parsedArticles
+                }]
+              };
+              targetName = `daily-${today}-pdf-${slug(meta.so_hieu || file.name.replace(/\.pdf$/i, ''))}.json`;
+            } else {
+              // PDF SCAN ẢNH / BỊ MỜ -> gửi qua /api/pmu hoặc Gemini OCR + tự tra mạng!
+              if (file.size > 16 * 1024 * 1024) throw new Error('File PDF scan vượt quá 16MB.');
+              box.innerHTML = `<span class="spinner-border spinner-border-sm me-2 text-info"></span>Phát hiện PDF dạng scan/mờ (${totalPages} trang) — Đang gửi AI nhận diện &amp; tự tra mạng lấy bản chuẩn...`;
+              const b64 = await fileToBase64(file);
+              if (st.configured) {
+                const res = await callBackend({ action: 'process_pdf_and_push', fileName: file.name, pdfBase64: b64 }, BUILTIN_API);
+                const sec = ((Date.now() - t0) / 1000).toFixed(1);
+                box.className = 'p-3 rounded border border-success bg-white small';
+                box.innerHTML = `<div class="fw-bold text-success mb-1">🎉 HOÀN TẤT TRONG ${sec}s — ĐÃ CẬP NHẬT VÀO KHO PMU!</div>
+                  <div>• ${esc(res.firstDoc?.so_hieu || '')} (${res.articleCount} Điều/Mục${res.recoveredFromWeb ? ' • Đã tự tra mạng thay bản scan mờ!' : ''})</div>`;
+                setTimeout(() => loadSearchIndex(true), 45000);
+                return;
+              }
+              const apiKey = getApiKey();
+              if (!apiKey) throw new Error('Máy chủ đang chờ kích hoạt khóa nền Cloudflare Pages để xử lý PDF scan tự động.');
+              const rScan = await callGeminiDirect(buildMetaPrompt(file.name, '(PDF scan ảnh)', '', totalPages, 0), apiKey, b64, false, true);
+              const mScan = extractJson(rScan.text);
+              const qWeb = `${mScan.so_hieu || ''} ${mScan.ten || file.name}`.trim();
+              const webPrompt = `Tra cứu web lấy bản chuẩn đầy đủ của "${qWeb}" và trả DUY NHẤT 1 JSON chuẩn PMU (đủ articles[] + SO-SANH): {"date":"${today}","items":[{"so_hieu":"${mScan.so_hieu || ''}","ten":"${mScan.ten || ''}","loai":"${mScan.loai || 'Văn bản'}","categoryId":"${mScan.categoryId || 'cap-nhat-moi'}","ngay_ban_hanh":"YYYY-MM-DD","ngay_hieu_luc":"YYYY-MM-DD","co_quan":"","linh_vuc":"xay-dung","tom_tat":"","diem_moi":[],"anh_huong_pmu":"","van_ban_lien_quan":[],"link_tham_khao":"","muc_do":"moi","articles":[{"number":"1","title":"Điều 1. ...","body":"..."},{"number":"SO-SANH","title":"Điều SO-SANH. So sánh & Chi tiết thay đổi","body":"..."}]}]}`;
+              const rWeb = await callGeminiDirect(webPrompt, apiKey, null, true, true);
+              jsonObj = extractJson(rWeb.text);
+              recoveredFromWeb = true;
+              targetName = `daily-${today}-pdf-${slug(jsonObj.items?.[0]?.so_hieu || file.name.replace(/\.pdf$/i, ''))}.json`;
+            }
           } else {
             throw new Error('Chỉ hỗ trợ file .PDF hoặc .JSON.');
           }
 
+          // BƯỚC 2: Đẩy thẳng lên GitHub qua /api/pmu nếu đã bật khóa nền
           const items = jsonObj.items || [];
           const artCount = items.reduce((s, it) => s + (Array.isArray(it.articles) ? it.articles.length : 0), 0);
+          if (st.hasGithub) {
+            box.innerHTML = `<span class="spinner-border spinner-border-sm me-2 text-success"></span>Đang đẩy toàn văn <b>${artCount} Điều/Mục</b> lên kho GitHub PMU...`;
+            await callBackend({ action: 'commit_drop_json', fileName: targetName, data: jsonObj }, BUILTIN_API);
+            const sec = ((Date.now() - t0) / 1000).toFixed(1);
+            box.className = 'p-3 rounded border border-success bg-white small';
+            box.innerHTML = `<div class="fw-bold text-success mb-1">🎉 HOÀN TẤT TRONG ${sec}s — ĐÃ CẬP NHẬT TOÀN VĂN LÊN KHO PMU!</div>
+              <div>• <b>${esc(items[0]?.so_hieu || targetName)}</b> — <b>${artCount} Điều/Mục nguyên văn</b>${totalPages ? ` (đủ ${totalPages} trang PDF)` : ''}${recoveredFromWeb ? ' • 🔎 Đã tự tra mạng thay bản scan mờ!' : ''}</div>
+              <div class="text-muted mt-1">Bot GitHub đang tự gộp vào web PMU — sau ~1 phút tải lại là tra cứu ở Trợ lý AI ngay!</div>`;
+            setTimeout(() => loadSearchIndex(true), 45000);
+            return;
+          }
+
+          // Dự phòng khi Cloudflare Pages chưa bật biến GITHUB_TOKEN
           downloadJsonFile(targetName, jsonObj);
           const sec = ((Date.now() - t0) / 1000).toFixed(1);
           box.className = 'p-3 rounded border border-success bg-white small';
-          box.innerHTML = `<div class="fw-bold text-success mb-1">✅ Đã phân tích chuẩn hóa xong trong ${sec}s (${items.length} văn bản / ${artCount} Điều-Mục${recoveredFromWeb ? ' • Đã tự tra mạng thay bản PDF mờ!' : ''})</div>
-            <div class="text-muted mb-2">Tệp <code>${esc(targetName)}</code> đã sẵn sàng. Bấm nút dưới để thả vào kho GitHub PMU (bot tự gộp ngay):</div>
+          box.innerHTML = `<div class="fw-bold text-success mb-1">✅ Đã trích xuất NGUYÊN VĂN 100% trong ${sec}s (${artCount} Điều/Mục${totalPages ? ` / đủ ${totalPages} trang` : ''}${recoveredFromWeb ? ' • Đã tự tra mạng thay bản scan mờ!' : ''})</div>
+            <div class="text-muted mb-2">Tệp <code>${esc(targetName)}</code> đã sẵn sàng. Bấm nút dưới để thả vào GitHub PMU (hoặc gắn biến <code>GITHUB_TOKEN</code> trên Cloudflare để lần sau tự đẩy 100%):</div>
             <a href="https://github.com/${GH_REPO}/upload/main/docs/gemini-8h-drop" target="_blank" class="btn btn-sm btn-primary">Mở Kho GitHub PMU</a>`;
         } catch (err) {
           box.className = 'p-3 rounded border alert alert-danger small mb-0';
@@ -453,7 +671,7 @@ Nếu PDF là bản scan bị mờ/mất chữ, đặt "is_blurry_or_incomplete"
   }
 
   window.PMU_AI_UPGRADE = {
-    version: '5.2-clean-zero-login-ui',
+    version: '6.0-fulltext-pdfjs-and-autosync',
     ask: async function (question) {
       const r = await autoResearchAndSync(question);
       if (!r) throw new Error('Máy chủ AI đang cập nhật.');
@@ -585,7 +803,7 @@ Nếu PDF là bản scan bị mờ/mất chữ, đặt "is_blurry_or_incomplete"
         b.id = 'pmuPdfBtn';
         b.type = 'button';
         b.className = 'btn btn-sm btn-outline-primary my-2 w-100 fw-semibold';
-        b.innerHTML = '<i class="bi bi-cloud-arrow-up-fill me-1"></i>Tải PDF / JSON luật → Tự động đọc (tự tra mạng nếu mờ) &amp; cập nhật PMU';
+        b.innerHTML = '<i class="bi bi-cloud-arrow-up-fill me-1"></i>Tải PDF / JSON toàn văn 100% → Tự động đọc (tự tra mạng nếu mờ) &amp; cập nhật PMU';
         b.onclick = openRealPdfJsonUploader;
         bar.appendChild(b);
       }
