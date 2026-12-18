@@ -3805,6 +3805,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6379_1998",
+              "docCode": "TCVN 6379:1998",
+              "title": "Thiết bị nâng - Kiểm tra kỹ thuật",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5738,6 +5747,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7026_2013",
+              "docCode": "TCVN 7026:2013",
+              "title": "Đường ống dẫn chính bằng nhựa nhiệt dẻo cho hệ thống cung cấp nhiên liệu khí - Ống bằng polyetylen (PE)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5740",
+              "docCode": "TCVN 5740:2009",
+              "title": "Tàu biển và phương tiện thủy - Cửa sổ loại chữ nhật chống thời tiết",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5739",
+              "docCode": "TCVN 5739:1993",
+              "title": "TCVN 5739:1993 - Khử trùng nước bằng clo",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6785,6 +6821,42 @@
               "id": "tcxd_16",
               "docCode": "TCXD 16:1986",
               "title": "Tiêu chuẩn xây dựng TCXD 16:1986 - Đất xây dựng - Phương pháp xác định độ lún theo tải trọng trong phòng thí nghiệm",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7027_2013",
+              "docCode": "TCVN 7027:2013",
+              "title": "Cọc khoan nhồi - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9222",
+              "docCode": "TCVN 9222:2012",
+              "title": "Đất xây dựng - Phương pháp thử nghiệm hiện trường - Thí nghiệm cắt cánh lớn (Vane Shear Test)",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8531",
+              "docCode": "TCVN 8531:2010",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế, thi công và nghiệm thu đập đất",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_191",
+              "docCode": "TCXD 191:1996",
+              "title": "Tiêu chuẩn xây dựng Việt Nam về thiết kế, thi công và nghiệm thu hệ thống cấp thoát nước trong nhà và công trình",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -7998,6 +8070,15 @@
               "id": "tcxd_45",
               "docCode": "TCXD 45:1978",
               "title": "Tiêu chuẩn thiết kế nền nhà và công trình",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4208",
+              "docCode": "TCVN 4208:2009",
+              "title": "Tiêu chuẩn quốc gia TCVN 4208:2009 về Tài nguyên nước - Thuỷ văn - Các thuật ngữ và định nghĩa",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

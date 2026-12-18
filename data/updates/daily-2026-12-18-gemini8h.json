@@ -9604,6 +9604,62 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7026_2013",
+      "so_hieu": "TCVN 7026:2013",
+      "ten": "Đường ống dẫn chính bằng nhựa nhiệt dẻo cho hệ thống cung cấp nhiên liệu khí - Ống bằng polyetylen (PE)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7026:2013 hiện TÌNH TRẠNG HIỆU LỰC: CÒN HIỆU LỰC (chưa có văn bản thay thế chính thức ghi nhận sự hủy bỏ). Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với ống làm bằng polyetylen (PE) dùng cho đường ống dẫn chính trong hệ thống cung cấp nhiên liệu khí.",
+      "diem_moi": [
+        "Quy định chi tiết về vật liệu polyetylen (PE 80 và PE 100) sử dụng cho ống dẫn khí.",
+        "Xác định các chỉ tiêu kỹ thuật về hình học, cơ tính và nhiệt tính của ống.",
+        "Quy định phương pháp thử nghiệm và yêu cầu ghi nhãn sản phẩm."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) khi triển khai các dự án hạ tầng kỹ thuật cấp gas, khí đốt phải yêu cầu nhà thầu tuân thủ nghiêm ngặt việc thí nghiệm kiểm tra chất lượng ống PE theo tiêu chuẩn này.",
+      "van_ban_lien_quan": [
+        "TCVN 7027:2013",
+        "QCVN 01:2021/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7027_2013",
+      "so_hieu": "TCVN 7027:2013",
+      "ten": "Cọc khoan nhồi - Thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (thay thế cho TCVN 7027:2002). Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với thi công và nghiệm thu cọc khoan nhồi trong công trình xây dựng.",
+      "diem_moi": [
+        "Quy định rõ ràng hơn về công tác khoan tạo lỗ, dung dịch khoan và làm sạch đáy hố khoan.",
+        "Cập nhật các phương pháp kiểm tra chất lượng cọc khoan nhồi (siêu âm, khoan lõi, thử tĩnh...).",
+        "Chuẩn hóa hồ sơ nghiệm thu kỹ thuật đối với hạng mục cọc khoan nhồi."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát phải tuân thủ chặt chẽ quy trình kiểm tra dung dịch khoan, quy trình đổ bê tông dưới nước (ống đổ tremie) và các phương pháp kiểm tra khuyết tật cọc (siêu âm, PIT) theo đúng điều kiện kỹ thuật của TCVN này để đảm bảo chất lượng nền móng công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 9395:2012",
+        "TCVN 7027:2002"
+      ],
+      "link_tham_khao": "https://vbn.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_03_2013_bct",
       "so_hieu": "QCVN 03:2013/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm",
@@ -10234,6 +10290,34 @@
         "TCVN 8819:2011"
       ],
       "link_tham_khao": "https://sokhcn.tuyenquang.gov.vnn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9222",
+      "so_hieu": "TCVN 9222:2012",
+      "ten": "Đất xây dựng - Phương pháp thử nghiệm hiện trường - Thí nghiệm cắt cánh lớn (Vane Shear Test)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia TCVN 9222:2012 quy định phương pháp xác định độ bền cắt không thoát nước của đất sét mềm yếu bão hòa nước ở hiện trường bằng thí nghiệm cắt cánh lớn.",
+      "diem_moi": [
+        "Quy định thiết bị thí nghiệm cắt cánh lớn bao gồm cần cắt, cánh cắt, hệ thống gia tải và đo momen xoắn.",
+        "Hướng dẫn chi tiết quy trình thực hiện thí nghiệm cắt cánh trong hố khoan hoặc ấn trực tiếp xuống đất.",
+        "Phương pháp tính toán và xử lý kết quả để xác định sức chống cắt không thoát nước của đất nền."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần yêu cầu đơn vị khảo sát địa chất tuân thủ quy chuẩn này khi khảo sát các nền đất yếu (đất sét mềm, bùn) cho các dự án giao thông, dân dụng và hạ tầng kỹ thuật.",
+      "van_ban_lien_quan": [
+        "TCVN 9153:2012",
+        "TCVN 9152:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
@@ -11367,6 +11451,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8531",
+      "so_hieu": "TCVN 8531:2010",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế, thi công và nghiệm thu đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2010-12-31",
+      "ngay_hieu_luc": "2011-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu kỹ thuật cơ bản về khảo sát, thiết kế, thi công và nghiệm thu đối với đập đất trong các công trình thủy lợi.",
+      "diem_moi": [
+        "Quy định chi tiết về vật liệu đắp đập",
+        "Yêu cầu về kiểm soát chất lượng đầm nén",
+        "Quy trình nghiệm thu các hạng mục đập đất"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để giám sát chất lượng thi công đập đất, kiểm tra hồ sơ nghiệm thu vật liệu và kết quả thí nghiệm đầm nén tại hiện trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8590_1_2010",
       "so_hieu": "TCVN 8590-1:2010",
       "ten": "Tiêu chuẩn quốc gia TCVN 8590-1:2010 (ISO 9906 : 1999) về Máy bơm động học - Thử nghiệm hiệu suất thủy lực - Cấp 1 và Cấp 2",
@@ -12100,6 +12209,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_5740",
+      "so_hieu": "TCVN 5740:2009",
+      "ten": "Tàu biển và phương tiện thủy - Cửa sổ loại chữ nhật chống thời tiết",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2010-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 5740:2009 quy định các yêu cầu kỹ thuật đối với cửa sổ loại chữ nhật chống thời tiết trên tàu biển và phương tiện thủy. Tình trạng hiệu lực: Còn hiệu lực (thay thế cho TCVN 5740-93).",
+      "diem_moi": [
+        "Quy định chi tiết về kích thước và dung sai của cửa sổ chữ nhật chống thời tiết.",
+        "Yêu cầu về vật liệu chế tạo khung, kính và các phụ kiện đi kèm đảm bảo độ bền trong môi trường biển.",
+        "Quy định phương pháp thử nghiệm khả năng chống chịu thời tiết và áp lực nước."
+      ],
+      "anh_huong_pmu": "Ban QLDA khi triển khai các gói thầu thi công, đóng mới hoặc cải tạo phương tiện thủy nội địa, tàu công trình phục vụ dự án cần yêu cầu nhà thầu tuân thủ tiêu chuẩn này đối với các hạng mục cửa sổ chống thời tiết.",
+      "van_ban_lien_quan": [
+        "TCVN 5740-93 (Đã bị thay thế)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7393_2",
       "so_hieu": "TCVN 7393-2:2009",
       "ten": "Đồ bảo vệ mắt - Kính bảo mắt kỹ thuật nghiệp vụ và kính chống laser - Phần 2: Kính chống laser",
@@ -12173,6 +12309,34 @@
       "van_ban_lien_quan": [
         "TCVN 6305-1:2007",
         "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4208",
+      "so_hieu": "TCVN 4208:2009",
+      "ten": "Tiêu chuẩn quốc gia TCVN 4208:2009 về Tài nguyên nước - Thuỷ văn - Các thuật ngữ và định nghĩa",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2009-12-25",
+      "ngay_hieu_luc": "2010-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định hệ thống thuật ngữ và định nghĩa chuẩn hóa liên quan đến lĩnh vực tài nguyên nước và thủy văn, phục vụ công tác thiết kế, khảo sát, lập dự án đầu tư xây dựng các công trình thủy lợi, thủy điện và hạ tầng kỹ thuật.",
+      "diem_moi": [
+        "Chuẩn hóa hệ thống thuật ngữ chuyên ngành thủy văn và tài nguyên nước.",
+        "Làm cơ sở pháp lý kỹ thuật cho việc lập hồ sơ thiết kế cơ sở, thiết kế bản vẽ thi công các công trình hạ tầng.",
+        "Thống nhất cách hiểu và áp dụng trong các báo cáo khảo sát địa chất, thủy văn của dự án."
+      ],
+      "anh_huong_pmu": "Phòng Tư vấn và Quản lý thiết kế của PMU cần lưu ý sử dụng chính xác các thuật ngữ chuyên môn này trong các điều khoản kỹ thuật của Hợp đồng tư vấn khảo sát, thiết kế cũng như khi thẩm định hồ sơ thiết kế kỹ thuật/thi công.",
+      "van_ban_lien_quan": [
+        "Luật Tài nguyên nước số 28/2023/QH15",
+        "TCVN tài nguyên nước liên quan"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -14217,6 +14381,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6379_1998",
+      "so_hieu": "TCVN 6379:1998",
+      "ten": "Thiết bị nâng - Kiểm tra kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "1998-01-01",
+      "ngay_hieu_luc": "1998-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật đối với việc kiểm tra thiết bị nâng. Hiện nay đã được thay thế bởi các quy định mới về kiểm định an toàn thiết bị nâng theo Luật An toàn, vệ sinh lao động và các Thông tư hướng dẫn của Bộ Lao động - Thương binh và Xã hội.",
+      "diem_moi": [
+        "Quy định quy trình kiểm tra kỹ thuật thiết bị nâng",
+        "Xác định các tiêu chí an toàn cho thiết bị nâng",
+        "Yêu cầu về hồ sơ kỹ thuật và kiểm định định kỳ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng các quy định hiện hành về kiểm định an toàn thiết bị nâng theo Thông tư của Bộ LĐ-TB&XH thay vì áp dụng tiêu chuẩn cũ này.",
+      "van_ban_lien_quan": [
+        "Luật An toàn, vệ sinh lao động 2015",
+        "Thông tư số 36/2019/TT-BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6288",
       "so_hieu": "TCVN 6288:1997",
       "ten": "Dây thép gai cường độ cao",
@@ -14371,6 +14563,33 @@
       "anh_huong_pmu": "Ban QLDA cần cập nhật các thuật ngữ theo bộ tiêu chuẩn TCVN ISO 6107 hiện hành khi lập hồ sơ mời thầu hoặc báo cáo giám sát môi trường.",
       "van_ban_lien_quan": [
         "TCVN ISO 6107-1:2008"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_191",
+      "so_hieu": "TCXD 191:1996",
+      "ten": "Tiêu chuẩn xây dựng Việt Nam về thiết kế, thi công và nghiệm thu hệ thống cấp thoát nước trong nhà và công trình",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1996-01-01",
+      "ngay_hieu_luc": "1996-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi TCVN 4513:2017 và các tiêu chuẩn liên quan về cấp thoát nước trong nhà.",
+      "diem_moi": [
+        "Quy định kỹ thuật về thiết kế hệ thống cấp nước trong nhà",
+        "Quy định kỹ thuật về thiết kế hệ thống thoát nước trong nhà",
+        "Yêu cầu về thi công và nghiệm thu lắp đặt thiết bị vệ sinh"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng cho các dự án mới. Ban QLDA cần yêu cầu tư vấn thiết kế và nhà thầu áp dụng TCVN 4513:2017 và các quy chuẩn kỹ thuật quốc gia hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 4513:2017"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -14808,6 +15027,31 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_5739",
+      "so_hieu": "TCVN 5739:1993",
+      "ten": "TCVN 5739:1993 - Khử trùng nước bằng clo",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn còn hiệu lực. Quy định các yêu cầu kỹ thuật, phương pháp và quy trình khử trùng nước bằng clo trong các hệ thống cấp nước.",
+      "diem_moi": [
+        "Quy định nồng độ clo dư trong nước sau khử trùng",
+        "Yêu cầu về thời gian tiếp xúc giữa clo và nước",
+        "Các biện pháp an toàn khi vận hành hệ thống khử trùng bằng clo"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra các dự án cấp thoát nước, đảm bảo thiết kế hệ thống khử trùng tuân thủ nồng độ và quy trình an toàn theo tiêu chuẩn này.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
