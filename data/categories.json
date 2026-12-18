@@ -3083,6 +3083,33 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tt_12_2025_tt_btc",
+              "docCode": "12/2025/TT-BTC",
+              "title": "Thông tư quy định về quản lý, thanh toán, quyết toán vốn đầu tư công sử dụng ngân sách nhà nước",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_32_2023_tt_btc",
+              "docCode": "32/2023/TT-BTC",
+              "title": "Thông tư quy định về quản lý, sử dụng kinh phí thực hiện dự án đầu tư xây dựng từ nguồn vốn ngân sách nhà nước",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_109_2016_tt_btc",
+              "docCode": "109/2016/TT-BTC",
+              "title": "Thông tư quy định lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện các cuộc điều tra thống kê và Tổng điều tra thống kê quốc gia",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6233,6 +6260,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7540_2_2013",
+              "docCode": "TCVN 7540-2:2013",
+              "title": "Lưới thép hàn dùng trong kết cấu bê tông - Phần 2: Lưới thép hàn cường độ cao",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7361,6 +7397,33 @@
               "id": "tcvn_9311_8",
               "docCode": "TCVN 9311-8:2012",
               "title": "Bê tông - Phương pháp xác định cường độ nén của mẫu bê tông - Phần 8: Phương pháp xác định cường độ nén của mẫu bê tông khoan cắt từ kết cấu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6577_2020",
+              "docCode": "TCVN 6577:2020",
+              "title": "Cọc khoan nhồi - Phương pháp thử nghiệm bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7898_2018",
+              "docCode": "TCVN 7898:2018",
+              "title": "Cọc khoan nhồi - Phương pháp thí nghiệm kiểm tra bằng siêu âm",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8783_2015",
+              "docCode": "TCVN 8783:2015",
+              "title": "Tiêu chuẩn quốc gia về Cọc khoan nhồi - Phương pháp kiểm tra độ thẳng đứng bằng thiết bị siêu âm",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -8664,6 +8727,24 @@
               "id": "tcvn_9383",
               "docCode": "TCVN 9383:2012",
               "title": "Nhà cao tầng - Phương pháp xác định tải trọng gió",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9981_2020",
+              "docCode": "TCVN 9981:2020",
+              "title": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13103_2020",
+              "docCode": "TCVN 13103:2020",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn (RCC)",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

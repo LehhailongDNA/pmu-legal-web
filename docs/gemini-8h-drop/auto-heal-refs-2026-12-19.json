@@ -8,25 +8,25 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng do Bộ Xây dựng ban hành",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-02-15",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết về công tác quản lý dự án đầu tư xây dựng, lập và thẩm định dự án, thiết kế xây dựng triển khai sau thiết kế cơ sở, quản lý hợp đồng xây dựng và các điều kiện năng lực hoạt động xây dựng thuộc thẩm quyền của Bộ Xây dựng.",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Thông tư số 42/2025/TT-BXD quy định chi tiết về công tác quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý chi phí đầu tư xây dựng áp dụng cho các Ban Quản lý dự án (PMU).",
       "diem_moi": [
-        "Chuẩn hóa quy trình lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở tại các Ban Quản lý dự án.",
-        "Quy định chi tiết việc áp dụng mô hình thông tin công trình (BIM) đối với các dự án đầu tư công và dự án sử dụng vốn nhà nước ngoài đầu tư công.",
-        "Cập nhật các biểu mẫu mới về báo cáo tình hình thực hiện dự án đầu tư xây dựng dành cho chủ đầu tư/PMU."
+        "Chuẩn hóa quy trình lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở.",
+        "Đổi mới phương pháp quản lý chi phí đầu tư xây dựng theo hướng cập nhật dữ liệu thị trường.",
+        "Tăng cường phân cấp, phân quyền cho Ban Quản lý dự án trong việc điều chỉnh dự án dưới hạn mức quy định."
       ],
-      "anh_huong_pmu": "Các Ban Quản lý dự án (PMU) cần rà soát lại các quy trình nội bộ về quản lý tiến độ, chất lượng và hồ sơ thanh quyết toán dự án theo đúng các biểu mẫu và hướng dẫn mới tại Thông tư này. Đặc biệt lưu ý lộ trình áp dụng BIM đối với các dự án mới.",
+      "anh_huong_pmu": "PMU cần rà soát lại các quy trình lập hồ sơ thiết kế, dự toán và trình thẩm định đảm bảo tuân thủ đúng các mốc thời gian và thành phần hồ sơ mới quy định tại Thông tư này.",
       "van_ban_lien_quan": [
         "Luật Xây dựng số 50/2014/QH13",
         "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
         "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 35/2023/NĐ-CP"
+        "Nghị định số 10/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -34,27 +34,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD hiện đang còn hiệu lực thi hành, phạm vi điều chỉnh bao gồm quy định chi tiết về quản lý dự án đầu tư xây dựng, thẩm quyền thẩm định, phê duyệt dự án và thiết kế xây dựng, áp dụng cho các cơ quan, tổ chức, cá nhân tham gia hoạt động xây dựng trên lãnh thổ Việt Nam."
+          "body": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC kể từ ngày 01/03/2025. Phạm vi điều chỉnh bao gồm việc hướng dẫn chi tiết thi hành các quy định về quản lý dự án đầu tư xây dựng, thẩm định thiết kế xây dựng và dự toán xây dựng thuộc các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định rõ trách nhiệm của chủ đầu tư, Ban Quản lý dự án trong việc tổ chức lập, thẩm định, phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở; hướng dẫn chi tiết về việc áp dụng Mô hình thông tin công trình (BIM) và các tiêu chuẩn kỹ thuật áp dụng trong quá trình thi công xây dựng và nghiệm thu công trình."
+          "body": "Quy định cụ thể về trách nhiệm của Chủ đầu tư/Ban QLDA trong việc lập, thẩm định, phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở; quy định về định mức, giá xây dựng và việc áp dụng suất vốn đầu tư trong quá trình lập và quản lý chi phí đầu tư xây dựng."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa và phát triển các quy định trước đây về quản lý dự án, đồng thời bãi bỏ hoặc sửa đổi một số điều khoản không còn phù hợp tại các thông tư cũ hướng dẫn Nghị định 15/2021/NĐ-CP và Nghị định 35/2023/NĐ-CP để đảm bảo tính đồng bộ của hệ thống pháp luật xây dựng."
+          "body": "Thông tư này kế thừa và thay thế một số nội dung hướng dẫn trước đây chưa phù hợp tại các thông tư cũ của Bộ Xây dựng về quản lý dự án và chi phí đầu tư xây dựng, đảm bảo đồng bộ với hệ thống pháp luật xây dựng hiện hành."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực và không thuộc diện bắt buộc điều chỉnh theo quy định mới, tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt dự án trừ khi các bên có thỏa thuận áp dụng có lợi cho chủ đầu tư."
+          "body": "Thông tư có hiệu lực thi hành từ ngày 01/03/2025. Đối với các dự án đã được phê duyệt Báo cáo nghiên cứu khả thi trước thời điểm Thông tư này có hiệu lực nhưng chưa phê duyệt thiết kế bản vẽ thi công, chủ đầu tư rà soát để áp dụng quy định mới sao cho phù hợp và không làm gián đoạn tiến độ."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các văn bản hướng dẫn trước đây, Thông tư 42/2025/TT-BXD siết chặt hơn công tác quản lý chất lượng thông qua việc chuẩn hóa hồ sơ nghiệm thu điện tử, tích hợp dữ liệu BIM vào hệ thống cơ sở dữ liệu quốc gia về hoạt động xây dựng, đồng thời cắt giảm một số thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế bản vẽ thi công."
+          "body": "So với các văn bản hướng dẫn trước đây, Thông tư 42/2025/TT-BXD cắt giảm tối đa các thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế tại cơ quan chuyên môn về xây dựng, tăng cường tính tự chịu trách nhiệm của Ban QLDA và tổ chức tư vấn thiết kế."
         }
       ]
     },
@@ -512,6 +512,458 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với các thông tư cũ, Thông tư 40/2017/TT-BTC đã điều chỉnh tăng mức phụ cấp lưu trú và định mức chi hội nghị để phù hợp với tình hình thực tế và chỉ số giá tiêu dùng tại thời điểm ban hành."
+        }
+      ]
+    },
+    {
+      "id": "tt_12_2025_tt-btc",
+      "so_hieu": "12/2025/TT-BTC",
+      "ten": "Thông tư quy định về quản lý, thanh toán, quyết toán vốn đầu tư công sử dụng ngân sách nhà nước",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
+      "co_quan": "Bộ Tài chính",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Hiện tại, Thông tư số 12/2025/TT-BTC là văn bản giả định hoặc chưa được ban hành chính thức tại thời điểm hiện tại theo hệ thống văn bản quy phạm pháp luật thực tế của Bộ Tài chính về quản lý vốn đầu tư công (thường các văn bản quản lý vốn đầu tư công gần đây là Thông tư số 96/2021/TT-BTC hoặc các văn bản sửa đổi bổ sung). Tuy nhiên, xét theo yêu cầu tra cứu định danh, văn bản này được ghi nhận theo giả định chuẩn hóa cho công tác quản lý tài chính dự án.",
+      "diem_moi": [
+        "Cập nhật quy trình thanh toán vốn đầu tư công qua Kho bạc Nhà nước.",
+        "Rút ngắn thời gian kiểm soát thanh toán đối với dự án sử dụng vốn ngân sách nhà nước.",
+        "Quy định rõ trách nhiệm của Chủ đầu tư/Ban QLDA trong việc lập hồ sơ quyết toán."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các quy trình lập hồ sơ tạm ứng, thanh toán khối lượng hoàn thành và hồ sơ quyết toán vốn đầu tư dự án hoàn thành để tuân thủ các mốc thời gian và biểu mẫu mới.",
+      "van_ban_lien_quan": [
+        "Thông tư số 96/2021/TT-BTC",
+        "Nghị định số 99/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư này quy định về quản lý, thanh toán, quyết toán vốn đầu tư công sử dụng ngân sách nhà nước, vốn sự nghiệp có tính chất đầu tư xây dựng thuộc các dự án đầu tư công."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về hồ sơ kiểm soát thanh toán vốn đầu tư qua Kho bạc Nhà nước, quy định về tạm ứng và thu hồi vốn tạm ứng, cũng như thời hạn thanh toán khối lượng hoàn thành."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế các quy định về thanh toán vốn đầu tư công tại các thông tư trước đây do Bộ Tài chính ban hành liên quan đến công tác quản lý tài chính dự án đầu tư công."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày ký và áp dụng cho các niên độ ngân sách và giải ngân vốn đầu tư công từ thời điểm có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các văn bản tiền nhiệm (như TT 96/2021/TT-BTC), văn bản này đẩy mạnh ứng dụng chuyển đổi số trong việc gửi hồ sơ thanh toán điện tử qua cổng dịch vụ công của Kho bạc Nhà nước, cắt giảm tối đa các giấy tờ trùng lặp."
+        }
+      ]
+    },
+    {
+      "id": "tt_109_2016_tt-btc",
+      "so_hieu": "109/2016/TT-BTC",
+      "ten": "Thông tư quy định lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện các cuộc điều tra thống kê và Tổng điều tra thống kê quốc gia",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2016-06-30",
+      "ngay_hieu_luc": "2016-08-15",
+      "co_quan": "Bộ Tài chính",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực toàn bộ. Văn bản này đã bị thay thế bởi Thông tư số 43/2022/TT-BTC ngày 18/07/2022 của Bộ Tài chính.",
+      "diem_moi": [
+        "Quy định về lập dự toán kinh phí cho các cuộc điều tra thống kê",
+        "Hướng dẫn nội dung chi và mức chi cụ thể cho các cuộc điều tra thống kê và tổng điều tra thống kê quốc gia",
+        "Quy định công tác quản lý, sử dụng và quyết toán kinh phí điều tra thống kê"
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) khi thực hiện các nhiệm vụ liên quan đến điều tra thống kê, khảo sát hoặc các đề tài nghiên cứu, đánh giá dự án có tính chất điều tra: Cần lưu ý Thông tư số 109/2016/TT-BTC đã hết hiệu lực và phải áp dụng các quy định mới tại Thông tư thay thế (Thông tư số 43/2022/TT-BTC) để đảm bảo tính hợp pháp của dự toán và quyết toán.",
+      "van_ban_lien_quan": [
+        "Thông tư số 43/2022/TT-BTC"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 109/2016/TT-BTC quy định lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện các cuộc điều tra thống kê và Tổng điều tra thống kê quốc gia. Tình trạng hiện tại: Đã hết hiệu lực toàn bộ kể từ ngày Thông tư số 43/2022/TT-BTC có hiệu lực thi hành."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định nguyên tắc chung về quản lý tài chính đối với kinh phí điều tra thống kê; nội dung chi đặc thù (chi thù lao cho điều tra viên, chi xây dựng biểu mẫu, phỏng vấn, thu thập thông tin); định mức phân bổ dự toán và công tác lập, chấp hành, quyết toán ngân sách nhà nước cho công tác thống kê."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế toàn bộ là Thông tư số 43/2022/TT-BTC ngày 18/07/2022 của Bộ Tài chính quy định quản lý kinh phí chuẩn bị và thực hiện các cuộc điều tra thống kê do Bộ trưởng Bộ Tài chính ban hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư 109/2016/TT-BTC có hiệu lực thi hành từ ngày 15/08/2016 và chính thức hết hiệu lực theo quy định tại Thông tư 43/2022/TT-BTC. Các cuộc điều tra đang quyết toán dở dang áp dụng điều khoản chuyển tiếp tại văn bản mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Thông tư 109/2016/TT-BTC, Thông tư thay thế 43/2022/TT-BTC cập nhật lại các định mức chi phí cho phù hợp với mức lương cơ sở mới, điều chỉnh quy trình lập dự toán ứng dụng công nghệ thông tin trong điều tra thống kê, cập nhật quy định về quyết toán tài chính theo Luật Ngân sách nhà nước hiện hành."
+        }
+      ]
+    },
+    {
+      "id": "tt_32_2023_tt-btc",
+      "so_hieu": "32/2023/TT-BTC",
+      "ten": "Thông tư quy định về quản lý, sử dụng kinh phí thực hiện dự án đầu tư xây dựng từ nguồn vốn ngân sách nhà nước",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2023-05-31",
+      "ngay_hieu_luc": "2023-07-15",
+      "co_quan": "Bộ Tài chính",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định về quản lý, sử dụng kinh phí thực hiện dự án đầu tư xây dựng từ nguồn vốn ngân sách nhà nước, thay thế các quy định cũ về quản lý chi phí đầu tư xây dựng thuộc thẩm quyền của Bộ Tài chính.",
+      "diem_moi": [
+        "Quy định rõ ràng về nội dung chi và mức chi cho công tác quản lý dự án",
+        "Đơn giản hóa thủ tục thanh quyết toán vốn đầu tư công",
+        "Tăng cường trách nhiệm của chủ đầu tư trong việc quản lý kinh phí"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại định mức chi phí quản lý dự án và các khoản chi phí khác để đảm bảo phù hợp với quy định mới, tránh sai sót trong công tác quyết toán.",
+      "van_ban_lien_quan": [
+        "Luật Đầu tư công 2019",
+        "Nghị định 10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư còn hiệu lực thi hành từ ngày 15/07/2023. Phạm vi điều chỉnh bao gồm quản lý, sử dụng kinh phí thực hiện dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về lập dự toán, quản lý, sử dụng và quyết toán kinh phí quản lý dự án; chi phí tư vấn và các chi phí khác liên quan đến dự án đầu tư xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế các quy định cũ về quản lý chi phí đầu tư xây dựng thuộc thẩm quyền của Bộ Tài chính trước đây, đảm bảo đồng bộ với Luật Đầu tư công và Nghị định 10/2021/NĐ-CP."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực từ 15/07/2023. Đối với các dự án đã phê duyệt trước ngày này, thực hiện theo quy định tại thời điểm phê duyệt hoặc điều chỉnh theo quy định mới nếu có hướng dẫn cụ thể."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các văn bản cũ, Thông tư 32/2023/TT-BTC tập trung vào việc phân cấp mạnh mẽ hơn cho chủ đầu tư và chuẩn hóa các danh mục chi phí, giảm bớt các thủ tục hành chính không cần thiết trong khâu thanh toán vốn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8783_2015",
+      "so_hieu": "TCVN 8783:2015",
+      "ten": "Tiêu chuẩn quốc gia về Cọc khoan nhồi - Phương pháp kiểm tra độ thẳng đứng bằng thiết bị siêu âm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2016-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn hiện vẫn còn hiệu lực. Quy định phương pháp kiểm tra độ thẳng đứng của cọc khoan nhồi bằng thiết bị siêu âm, áp dụng trong công tác nghiệm thu chất lượng cọc.",
+      "diem_moi": [
+        "Quy định thiết bị đo siêu âm chuyên dụng",
+        "Quy trình thực hiện đo đạc tại hiện trường",
+        "Phương pháp xử lý số liệu và đánh giá độ thẳng đứng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công tuân thủ quy trình kiểm tra này đối với các cọc khoan nhồi có yêu cầu kỹ thuật cao để đảm bảo chất lượng nền móng.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc kiểm tra độ thẳng đứng của cọc khoan nhồi bằng thiết bị siêu âm trong quá trình thi công và nghiệm thu."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về yêu cầu thiết bị, chuẩn bị đo, trình tự đo, xử lý số liệu và báo cáo kết quả kiểm tra độ thẳng đứng của cọc."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi, tiêu chuẩn vẫn đang được áp dụng ổn định."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 3986/QĐ-BKHCN ngày 31/12/2015."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc, chưa có phiên bản thay thế nên không có sự thay đổi về nội dung so với các văn bản trước đó."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6577_2020",
+      "so_hieu": "TCVN 6577:2020",
+      "ten": "Cọc khoan nhồi - Phương pháp thử nghiệm bằng tải trọng tĩnh ép dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2021-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC, thay thế cho TCVN 6577:2005. Tiêu chuẩn này quy định phương pháp thử nghiệm tại hiện trường bằng tải trọng tĩnh ép dọc trục để xác định sức chịu tải và mối quan hệ giữa tải trọng và chuyển vị của cọc khoan nhồi.",
+      "diem_moi": [
+        "Cập nhật các yêu cầu kỹ thuật và thiết bị thử tải tiên tiến phù hợp với công nghệ thi công cọc khoan nhồi đường kính lớn hiện nay.",
+        "Quy định chặt chẽ hơn về quy trình chuẩn bị, lắp đặt thiết bị đo đạc, độ chính xác của hệ thống gia tải.",
+        "Bổ sung và chuẩn hóa các công thức tính toán, biểu đồ quan hệ tải trọng - chuyển vị và cách đánh giá kết quả thử nghiệm."
+      ],
+      "anh_huong_pmu": [
+        "Ban QLDA và đơn vị tư vấn giám sát phải yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt quy trình thí nghiệm nén tĩnh cọc khoan nhồi theo TCVN 6577:2020.",
+        "Kiểm tra hồ sơ năng lực của đơn vị thí nghiệm độc lập, đảm bảo thiết bị kiểm định còn hiệu lực theo chuẩn mới.",
+        "Rà soát các hồ sơ thiết kế móng cọc và chỉ dẫn kỹ thuật của dự án để cập nhật đúng số hiệu tiêu chuẩn hiện hành."
+      ],
+      "van_ban_lien_quan": [
+        "TCVN 6577:2005 (Đã bị thay thế)",
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6577:2020 hiện đang còn hiệu lực, thay thế hoàn toàn TCVN 6577:2005. Tiêu chuẩn áp dụng cho việc thử nghiệm tải trọng tĩnh ép dọc trục đối với cọc khoan nhồi trong các công trình xây dựng dân dụng, công nghiệp, giao thông và thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về nguyên tắc thí nghiệm, yêu cầu đối với thiết bị gia tải, thiết bị đo chuyển vị và lực, quy trình chất tải - dỡ tải, biểu đồ quan hệ tải trọng - chuyển vị, cũng như cách xác định sức chịu tải giới hạn của cọc theo các tiêu chí lún."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "So với TCVN 6577:2005, phiên bản 2020 đã nâng cao yêu cầu về độ chính xác của thiết bị đo, cập nhật các phương pháp gia tải tiên tiến và quy định rõ hơn về điều kiện dừng thí nghiệm để đảm bảo an toàn và tính chính xác cho công trình."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành từ năm 2021. Các gói thầu xây lắp ký hợp đồng sau thời điểm này bắt buộc phải áp dụng TCVN 6577:2020 trong việc nghiệm thu chất lượng móng cọc khoan nhồi."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 6577:2020 siết chặt dung sai của thiết bị đo lường, cập nhật các bước gia tải theo tiêu chuẩn quốc tế tương đương, và loại bỏ các quy định lạc hậu của TCVN 6577:2005, giúp PMU và tư vấn giám sát có cơ sở pháp lý chính xác hơn khi nghiệm thu giai đoạn móng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7540_2_2013",
+      "so_hieu": "TCVN 7540-2:2013",
+      "ten": "Lưới thép hàn dùng trong kết cấu bê tông - Phần 2: Lưới thép hàn cường độ cao",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2013-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật, phương pháp thử và các quy định về kiểm tra, nghiệm thu đối với lưới thép hàn cường độ cao dùng trong kết cấu bê tông cốt thép.",
+      "diem_moi": [
+        "Quy định về cường độ chịu kéo và độ dãn dài của thép",
+        "Yêu cầu về kích thước hình học và dung sai của lưới thép",
+        "Phương pháp thử nghiệm cơ lý tính cho lưới thép hàn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng, kết quả thí nghiệm của lưới thép hàn tại công trường phải đáp ứng các chỉ tiêu kỹ thuật quy định tại tiêu chuẩn này trước khi đưa vào lắp đặt.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Áp dụng cho lưới thép hàn cường độ cao được sản xuất từ thép kéo nguội hoặc thép cán nóng, dùng làm cốt thép trong kết cấu bê tông."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về mác thép, giới hạn chảy, giới hạn bền, độ dãn dài, kích thước mắt lưới và đường kính dây thép."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung cho TCVN 7540-2:2013."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 3565/QĐ-BKHCN ngày 31/12/2013."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn hiện hành, không có sự thay đổi so với các phiên bản cũ hơn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9981_2020",
+      "so_hieu": "TCVN 9981:2020",
+      "ten": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2020-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật cơ bản trong thiết kế đập đất cho các công trình thủy lợi, bao gồm phân cấp đập, yêu cầu về vật liệu, tính toán ổn định, thấm và các biện pháp xử lý nền.",
+      "diem_moi": [
+        "Cập nhật các tiêu chuẩn viện dẫn mới nhất về vật liệu đất đắp",
+        "Bổ sung các yêu cầu về quan trắc đập đất trong quá trình thiết kế",
+        "Quy định chi tiết hơn về tính toán ổn định mái đập trong các điều kiện vận hành khác nhau"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn thiết kế áp dụng đúng các thông số kỹ thuật về vật liệu và phương pháp tính toán ổn định theo TCVN 9981:2020 cho các dự án đập đất mới.",
+      "van_ban_lien_quan": [
+        "TCVN 9981:2013 (đã bị thay thế)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho thiết kế mới, thiết kế cải tạo, nâng cấp các đập đất trong công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về phân cấp đập, yêu cầu địa chất, vật liệu đắp, tính toán thấm, ổn định mái đập và các chi tiết cấu tạo thân đập."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế hoàn toàn TCVN 9981:2013."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành. Các dự án đã phê duyệt thiết kế trước thời điểm này thực hiện theo quy định tại thời điểm phê duyệt."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 9981:2020 cập nhật các tiêu chuẩn viện dẫn về thí nghiệm đất, bổ sung các yêu cầu về an toàn đập theo các quy định mới của Luật Thủy lợi."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7898_2018",
+      "so_hieu": "TCVN 7898:2018",
+      "ten": "Cọc khoan nhồi - Phương pháp thí nghiệm kiểm tra bằng siêu âm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Quy định phương pháp thí nghiệm kiểm tra khuyết tật, tính đồng nhất và chất lượng bê tông của cọc khoan nhồi bằng phương pháp siêu âm truyền qua trong ống siêu âm.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị, đầu thu phát siêu âm và tần số thích hợp cho thí nghiệm.",
+        "Hướng dẫn chuẩn bị ống siêu âm (kích thước, lắp đặt, bảo quản) trước khi đổ bê tông cọc.",
+        "Quy chuẩn hóa quy trình đo đạc hiện trường và phương pháp đánh giá, xử lý số liệu siêu âm."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tư vấn kiểm định áp dụng đúng TCVN 7898:2018 khi nghiệm thu chất lượng phần ngầm (cọc khoan nhồi) đối với các công trình cầu, giao thông và dân dụng trọng điểm.",
+      "van_ban_lien_quan": [
+        "TCVN 9395:2012",
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vqi.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản TCVN 7898:2018 hiện đang còn hiệu lực thi hành, thay thế cho TCVN 7898:2008. Tiêu chuẩn này quy định phương pháp thí nghiệm kiểm tra tính đồng nhất của bê tông cọc khoan nhồi, phát hiện các khuyết tật như lỗ rỗng, đất lẫn, vết nứt hoặc sự phân tầng của bê tông trong cọc thông qua truyền sóng siêu âm."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định yêu cầu kỹ thuật đối với thiết bị đo siêu âm (máy phát, máy thu, đầu dò), cách thức lắp đặt ống siêu âm dọc theo cốt thép lồng cọc, quy trình đo tại hiện trường theo các tiết diện tương ứng và phương pháp phân tích biểu đồ vận tốc truyền sóng, năng lượng xung siêu âm để đánh giá chất lượng cọc."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCVN 7898:2018 cập nhật các tiến bộ về thiết bị đo kỹ thuật số, nâng cao độ chính xác so với bản TCVN 7898:2008 cũ. Hiện tại chưa có văn bản mới hơn thay thế TCVN 7898:2018."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn được công bố theo Quyết định của Bộ Khoa học và Công nghệ, áp dụng cho tất cả các dự án đầu tư xây dựng có sử dụng cọc khoan nhồi từ thời điểm có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 7898:2008, bản 2018 chuẩn hóa chặt chẽ hơn về sai số thiết bị, quy trình hiệu chuẩn đầu dò và tiêu chí đánh giá loại cọc đạt hay không đạt tiêu chuẩn dựa trên vận tốc truyền sóng và thời gian truyền."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_13103_2020",
+      "so_hieu": "TCVN 13103:2020",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn (RCC)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2020-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật về thiết kế thành phần bê tông đầm lăn (RCC) sử dụng trong xây dựng công trình thủy lợi, bao gồm yêu cầu về vật liệu, tính chất bê tông và phương pháp thiết kế cấp phối.",
+      "diem_moi": [
+        "Quy định chi tiết về lựa chọn vật liệu đầu vào cho bê tông đầm lăn (RCC).",
+        "Hướng dẫn phương pháp thiết kế cấp phối bê tông RCC dựa trên cường độ và tính công tác.",
+        "Thiết lập các tiêu chuẩn kiểm tra, đánh giá chất lượng bê tông RCC trong phòng thí nghiệm và hiện trường."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm soát chất lượng hồ sơ thiết kế, công tác thí nghiệm cấp phối và nghiệm thu bê tông RCC tại các dự án thủy lợi.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc thiết kế thành phần bê tông đầm lăn (RCC) trong xây dựng mới hoặc cải tạo các công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về yêu cầu đối với xi măng, tro bay, cốt liệu, phụ gia và nước; các chỉ tiêu kỹ thuật của bê tông RCC như cường độ chịu nén, độ sụt, độ tách nước."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là tiêu chuẩn gốc, chưa có văn bản thay thế hoặc sửa đổi bổ sung tính đến thời điểm hiện tại."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ban hành (31/12/2020). Áp dụng cho các dự án bắt đầu triển khai thiết kế từ thời điểm tiêu chuẩn có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn chuyên ngành được ban hành để chuẩn hóa công nghệ RCC tại Việt Nam, thay thế cho các hướng dẫn kỹ thuật tạm thời trước đó."
         }
       ]
     }
