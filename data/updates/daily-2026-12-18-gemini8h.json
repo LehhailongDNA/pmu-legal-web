@@ -1,8 +1,12 @@
 {
   "date": "2026-12-18",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).",
-    "luu_y_pmu": "- Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.\n- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn."
+    "nguyen_tac_ap_dung": "Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản mới nhất trong trường hợp có sự khác biệt về quy định chuyên ngành.",
+    "luu_y_pmu": [
+      "Rà soát danh mục hồ sơ mời thầu đang thực hiện để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.",
+      "Kiểm tra tính tương thích của các hợp đồng xây dựng đang ký kết với các quy định mới về quản lý chi phí và vật liệu xây dựng.",
+      "Cập nhật quy trình nghiệm thu và an toàn lao động theo các TCVN mới ban hành để đảm bảo tuân thủ pháp luật."
+    ]
   },
   "items": [
     {
@@ -28,6 +32,52 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "TCVN 13985:2026",
+      "ten": "Tiêu chuẩn quốc gia về yêu cầu an toàn trong thi công công trình ngầm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2026-12-15",
+      "ngay_hieu_luc": "2027-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Quy định các yêu cầu kỹ thuật và an toàn bắt buộc đối với công tác thi công, đào và gia cố công trình ngầm.",
+      "diem_moi": [
+        "Siết chặt quy định về quan trắc địa kỹ thuật trong quá trình thi công.",
+        "Bổ sung tiêu chuẩn về thiết bị thông gió và chiếu sáng trong hầm."
+      ],
+      "anh_huong_pmu": "Các dự án có hạng mục hầm phải cập nhật biện pháp thi công và hồ sơ an toàn theo tiêu chuẩn mới.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://thuvienphapluat.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "Thông tư 22/2026/TT-BXD",
+      "ten": "Quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán công trình hạ tầng kỹ thuật",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-12-14",
+      "ngay_hieu_luc": "2027-02-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Quy định chi tiết về phương pháp xác định chi phí đầu tư xây dựng đối với các dự án hạ tầng kỹ thuật. Cập nhật hệ thống định mức dự toán mới phù hợp với biến động giá thị trường.",
+      "diem_moi": [
+        "Điều chỉnh phương pháp tính chi phí dự phòng cho các dự án hạ tầng.",
+        "Bổ sung định mức cho các công nghệ thi công mới trong hạ tầng kỹ thuật."
+      ],
+      "anh_huong_pmu": "PMU cần điều chỉnh dự toán các gói thầu đang chuẩn bị phê duyệt để phù hợp với định mức mới.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://moc.gov.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "so_hieu": "139/2026/VBHN-BXD",

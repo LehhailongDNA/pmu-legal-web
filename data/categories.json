@@ -2871,7 +2871,7 @@
             {
               "id": "thong_tu_22_2026_tt_bxd",
               "docCode": "Thông tư 22/2026/TT-BXD",
-              "title": "Quy định về quản lý chi phí đầu tư xây dựng công trình hạ tầng kỹ thuật",
+              "title": "Quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán công trình hạ tầng kỹ thuật",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
@@ -7140,6 +7140,15 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_13985_2026",
+              "docCode": "TCVN 13985:2026",
+              "title": "Tiêu chuẩn quốc gia về yêu cầu an toàn trong thi công công trình ngầm",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         },

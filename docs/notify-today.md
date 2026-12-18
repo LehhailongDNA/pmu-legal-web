@@ -1,10 +1,10 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-18 21:52 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-18 22:43 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **612** (mới so với khung trước: **2**)
-- Tổng văn bản khung cập nhật: **636** | Tạo mới: **2** | Nâng cấp toàn văn: **608** (5038 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **621** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **645** | Tạo mới: **0** | Nâng cấp toàn văn: **619** (5083 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản chuyên ngành mới nhất theo nguyên tắc luật chuyên ngành.
-> **Lưu ý PMU:** - Rà soát các dự án đang triển khai để cập nhật các quy định mới về định mức và thủ tục nghiệm thu.,- Cập nhật danh mục tiêu chuẩn kỹ thuật cho hồ sơ mời thầu các gói thầu mới phát sinh trong quý I/2027.,- Tổ chức phổ biến nội dung thay đổi về quy trình PCCC cho các đơn vị tư vấn và nhà thầu thi công.
+> **Nguyên tắc áp dụng:** Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản mới nhất trong trường hợp có sự khác biệt về quy định chuyên ngành.
+> **Lưu ý PMU:** Rà soát danh mục hồ sơ mời thầu đang thực hiện để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.,Kiểm tra tính tương thích của các hợp đồng xây dựng đang ký kết với các quy định mới về quản lý chi phí và vật liệu xây dựng.,Cập nhật quy trình nghiệm thu và an toàn lao động theo các TCVN mới ban hành để đảm bảo tuân thủ pháp luật.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
@@ -14,15 +14,15 @@
 - Tóm tắt: Hiện tại không có văn bản nào mang số hiệu 104/2026/NĐ-CP. Năm 2026 chưa diễn ra, do đó văn bản này không tồn tại hoặc thông tin tra cứu bị sai lệch.
 - PMU làm gì: Vui lòng kiểm tra lại số hiệu văn bản. PMU không áp dụng các văn bản chưa được ban hành hoặc không có thực.
 
-### 2. TCVN 13980:2026 — Công trình xây dựng - Yêu cầu an toàn trong thi công và nghiệm thu
-- Loại: TCVN | Trạng thái: 📝 Tóm tắt | Hiệu lực: 2027-06-15
-- Tóm tắt: Tiêu chuẩn quy định các yêu cầu kỹ thuật an toàn bắt buộc trong quá trình thi công và các tiêu chí nghiệm thu công trình xây dựng dân dụng.
-- PMU làm gì: PMU phải cập nhật hồ sơ quản lý chất lượng và yêu cầu nhà thầu tuân thủ tiêu chuẩn mới trong các hợp đồng ký kết sau ngày 15/06/2027.
+### 2. TCVN 13985:2026 — Tiêu chuẩn quốc gia về yêu cầu an toàn trong thi công công trình ngầm
+- Loại: TCVN | Trạng thái: 📝 Tóm tắt | Hiệu lực: 2027-06-01
+- Tóm tắt: Quy định các yêu cầu kỹ thuật và an toàn bắt buộc đối với công tác thi công, đào và gia cố công trình ngầm.
+- PMU làm gì: Các dự án có hạng mục hầm phải cập nhật biện pháp thi công và hồ sơ an toàn theo tiêu chuẩn mới.
 
-### 3. Thông tư 22/2026/TT-BXD — Quy định về quản lý chi phí đầu tư xây dựng công trình hạ tầng kỹ thuật
+### 3. Thông tư 22/2026/TT-BXD — Quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán công trình hạ tầng kỹ thuật
 - Loại: Thông tư | Trạng thái: 📝 Tóm tắt | Hiệu lực: 2027-02-01
-- Tóm tắt: Quy định chi tiết về phương pháp xác định dự toán và quản lý chi phí đối với các dự án hạ tầng kỹ thuật đô thị. Thay thế các quy định cũ về định mức chi phí quản lý dự án.
-- PMU làm gì: PMU cần điều chỉnh dự toán các gói thầu chưa phê duyệt để phù hợp với định mức mới.
+- Tóm tắt: Quy định chi tiết về phương pháp xác định chi phí đầu tư xây dựng đối với các dự án hạ tầng kỹ thuật. Cập nhật hệ thống định mức dự toán mới phù hợp với biến động giá thị trường.
+- PMU làm gì: PMU cần điều chỉnh dự toán các gói thầu đang chuẩn bị phê duyệt để phù hợp với định mức mới.
 
 ### 4. 139/2026/VBHN-BXD — Văn bản hợp nhất Thông tư 45/2025/TT-BXD hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (11 Điều/Mục) | Hiệu lực: 2026-12-09
