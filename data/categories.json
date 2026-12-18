@@ -5576,6 +5576,78 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6882_2016",
+              "docCode": "TCVN 6882:2016",
+              "title": "Xi măng poóc lăng bền sun phát - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8817",
+              "docCode": "TCVN 8817-1:2011",
+              "title": "Nhũ tương nhựa đường axit - Phần 1: Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8860",
+              "docCode": "TCVN 8860:2011",
+              "title": "Bê tông nhựa - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8860_2",
+              "docCode": "TCVN 8860-2:2011",
+              "title": "Bê tông nhựa - Phương pháp thử - Phần 2: Xác định độ ổn định, độ dẻo Marshall",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3106_1993",
+              "docCode": "TCVN 3106:1993",
+              "title": "Đất xây dựng - Phương pháp xác định độ lún trong thiết bị nén lún một trục",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3107",
+              "docCode": "TCVN 3107:1993",
+              "title": "Bê tông nặng - Phương pháp xác định cường độ chịu nén",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3108",
+              "docCode": "TCVN 3108:1993",
+              "title": "Hỗn hợp bê tông nặng - Phương pháp xác định khối lượng thể tích",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3109",
+              "docCode": "TCVN 3109:1993",
+              "title": "Hỗn hợp bê tông nặng và bê tông cốt thép - Phương pháp xác định lượng bọt khí",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7674,6 +7746,15 @@
               "id": "tcvn_14135_5",
               "docCode": "TCVN 14135-5:2023",
               "title": "Công trình ngầm đô thị - Phần 5: Khảo sát địa kỹ thuật",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7447_5",
+              "docCode": "TCVN 7447-5:2010",
+              "title": "Hệ thống lắp đặt điện hạ áp - Phần 5-54: Lựa chọn và lắp đặt thiết bị điện - Bố trí nối đất và dây bảo vệ",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

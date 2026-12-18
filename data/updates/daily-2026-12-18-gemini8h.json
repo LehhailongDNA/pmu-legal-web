@@ -7438,6 +7438,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6882_2016",
+      "so_hieu": "TCVN 6882:2016",
+      "ten": "Xi măng poóc lăng bền sun phát - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2016-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với xi măng poóc lăng bền sun phát, bao gồm các loại xi măng có khả năng chịu tác động của môi trường xâm thực sun phát cao.",
+      "diem_moi": [
+        "Quy định phân loại xi măng bền sun phát theo các mác (MS, HS).",
+        "Quy định chi tiết về thành phần hóa học và các chỉ tiêu cơ lý.",
+        "Quy định phương pháp thử nghiệm và yêu cầu về bao gói, ghi nhãn, vận chuyển, bảo quản."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng vật liệu đầu vào tại công trường phải đáp ứng đúng mác xi măng bền sun phát theo thiết kế đối với các hạng mục công trình tiếp xúc với môi trường xâm thực.",
+      "van_ban_lien_quan": [
+        "TCVN 6882:2001 (đã bị thay thế)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_09_2016_btttt",
       "so_hieu": "QCVN 09:2016/BTTTT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về hạ tầng kỹ thuật viễn thông - Công trình trạm thu, phát sóng thông tin di động",
@@ -10582,7 +10609,7 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_8817_1",
+      "id": "tcvn_8817",
       "so_hieu": "TCVN 8817-1:2011",
       "ten": "Nhũ tương nhựa đường axit - Phần 1: Yêu cầu kỹ thuật",
       "loai": "TCVN",
@@ -10591,18 +10618,22 @@
       "ngay_hieu_luc": "2011-12-29",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu kỹ thuật đối với nhũ tương nhựa đường axit dùng trong xây dựng và bảo trì công trình giao thông.",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật đối với nhũ tương nhựa đường axit dùng trong xây dựng công trình giao thông.",
       "diem_moi": [
-        "Quy định phân loại nhũ tương nhựa đường axit theo tốc độ phân tách",
-        "Quy định các chỉ tiêu kỹ thuật về độ nhớt, hàm lượng nhựa, độ ổn định",
-        "Quy định phương pháp thử nghiệm đi kèm"
+        "Quy định chỉ tiêu kỹ thuật cho các loại nhũ tương nhựa đường axit (phân tách nhanh, trung bình, chậm)",
+        "Quy định phương pháp thử nghiệm các chỉ tiêu cơ lý",
+        "Quy định về bao gói, ghi nhãn, vận chuyển và bảo quản"
       ],
-      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu kiểm tra chứng chỉ chất lượng vật liệu đầu vào phải đáp ứng các chỉ tiêu kỹ thuật quy định tại TCVN 8817-1:2011 trước khi đưa vào thi công.",
-      "van_ban_lien_quan": [],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu kiểm tra chứng chỉ chất lượng vật liệu đầu vào phải tuân thủ đúng các chỉ tiêu kỹ thuật quy định tại TCVN 8817-1:2011 trước khi đưa vào thi công.",
+      "van_ban_lien_quan": [
+        "TCVN 8817-2:2011",
+        "TCVN 8817-3:2011",
+        "TCVN 8817-4:2011"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -10956,6 +10987,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8860",
+      "so_hieu": "TCVN 8860:2011",
+      "ten": "Bê tông nhựa - Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 8860:2011 hiện vẫn còn hiệu lực, quy định các phương pháp thử nghiệm phòng thí nghiệm đối với bê tông nhựa dùng trong xây dựng công trình giao thông (đường bộ).",
+      "diem_moi": [
+        "Quy định các chỉ tiêu cơ lý của bê tông nhựa như độ ổn định, độ dẻo Marshall, khối lượng riêng, độ rỗng dư, độ rỗng cốt liệu,...",
+        "Chuẩn hóa quy trình lấy mẫu và chuẩn bị mẫu thử trong phòng thí nghiệm.",
+        "Làm căn cứ kỹ thuật bắt buộc để nghiệm thu vật liệu bê tông nhựa tại các dự án giao thông."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và tư vấn giám sát phải yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt các phương pháp thử nghiệm này khi kiểm tra chất lượng đầu vào của bê tông nhựa trước và trong quá trình thi công thảm mặt đường.",
+      "van_ban_lien_quan": [
+        "TCVN 8819:2011",
+        "TCVN 9199:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8866",
       "so_hieu": "TCVN 8866:2011",
       "ten": "Công trình giao thông - Áo đường mềm - Phương pháp đo độ bằng phẳng bằng thước 3 mét",
@@ -11066,6 +11125,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8860_2",
+      "so_hieu": "TCVN 8860-2:2011",
+      "ten": "Bê tông nhựa - Phương pháp thử - Phần 2: Xác định độ ổn định, độ dẻo Marshall",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-03-28",
+      "ngay_hieu_luc": "2011-04-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ ổn định Marshall và độ dẻo Marshall của bê tông nhựa đầm nén (nóng) sử dụng cốt liệu đặc chắc.",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ thử nghiệm Marshall bao gồm khuôn nén, búa đầm, đầu gá ép và máy nén",
+        "Quy định quy trình chuẩn bị mẫu thử và điều kiện ngâm mẫu trong nước ổn định nhiệt độ",
+        "Công thức tính toán độ ổn định Marshall (kN) và độ dẻo Marshall (mm)"
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát bắt buộc áp dụng khi kiểm tra chất lượng vật liệu bê tông nhựa tại hiện trường và phòng thí nghiệm LAS-XD trước khi chấp thuận thi công lớp mặt đường các dự án giao thông.",
+      "van_ban_lien_quan": [
+        "TCVN 8819:2011",
+        "TCVN 8860-1:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8594_2011",
       "so_hieu": "TCVN 8594:2011",
       "ten": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế cửa van phẳng",
@@ -11168,6 +11255,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7447_5",
+      "so_hieu": "TCVN 7447-5:2010",
+      "ten": "Hệ thống lắp đặt điện hạ áp - Phần 5-54: Lựa chọn và lắp đặt thiết bị điện - Bố trí nối đất và dây bảo vệ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang Còn hiệu lực. Quy định các yêu cầu chung về bố trí nối đất và dây bảo vệ bao gồm cả dây liên kết bảo vệ nhằm đảm bảo an toàn điện cho các công trình xây dựng và hạ tầng kỹ thuật.",
+      "diem_moi": [
+        "Quy định chi tiết về hệ thống nối đất, điện cực đất và thanh cái chính nối đất.",
+        "Yêu cầu kỹ thuật đối với dây bảo vệ (PE), dây trung tính kết hợp bảo vệ (PEN) và dây liên kết bảo vệ phụ.",
+        "Đảm bảo tính liên tục về điện và khả năng chịu dòng điện ngắn mạch của hệ thống nối đất."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công, đơn vị tư vấn thiết kế phải tuân thủ nghiêm ngặt các tiêu chuẩn về nối đất và dây bảo vệ trong hệ thống điện công trình, đảm bảo an toàn phòng chống cháy nổ và điện giật trước khi nghiệm thu đưa vào sử dụng.",
+      "van_ban_lien_quan": [
+        "TCVN 7447-1:2010",
+        "TCVN 7447-4-41:2010"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -14123,6 +14238,114 @@
       "van_ban_lien_quan": [
         "TCVN 8868:2011",
         "TCVN 9198:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_3106_1993",
+      "so_hieu": "TCVN 3106:1993",
+      "ten": "Đất xây dựng - Phương pháp xác định độ lún trong thiết bị nén lún một trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và bị thay thế hoàn toàn bởi TCVN 8862:2011 (hoặc các tiêu chuẩn thí nghiệm cơ học đất cập nhật mới hơn). Văn bản quy định phương pháp xác định độ lún của đất xây dựng trong thiết bị nén lún một trục.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thí nghiệm nén lún một trục",
+        "Trình tự chuẩn bị mẫu đất và tiến hành thử nghiệm",
+        "Phương pháp tính toán và biểu diễn kết quả hệ số nén lún, mô đun biến dạng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ khảo sát địa chất các dự án cũ có sử dụng TCVN 3106:1993. Đối với các dự án đang triển khai, tư vấn khảo sát phải tuân thủ các TCVN hiện hành (như TCVN 8862:2011 hoặc các tiêu chuẩn mới hơn) để đảm bảo độ chính xác của số liệu tính toán nền móng.",
+      "van_ban_lien_quan": [
+        "TCVN 8862:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_3107",
+      "so_hieu": "TCVN 3107:1993",
+      "ten": "Bê tông nặng - Phương pháp xác định cường độ chịu nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định phương pháp xác định cường độ chịu nén của bê tông nặng. Hiện nay đã được thay thế bởi TCVN 3118:2022.",
+      "diem_moi": [
+        "Quy định về mẫu thử hình lập phương",
+        "Quy định về thiết bị nén và tốc độ gia tải",
+        "Quy định về cách tính toán kết quả cường độ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu và đơn vị tư vấn giám sát áp dụng TCVN 3118:2022 cho các công tác thí nghiệm bê tông hiện nay, không sử dụng TCVN 3107:1993.",
+      "van_ban_lien_quan": [
+        "TCVN 3118:2022"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_3108",
+      "so_hieu": "TCVN 3108:1993",
+      "ten": "Hỗn hợp bê tông nặng - Phương pháp xác định khối lượng thể tích",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 3108:1993 đã bị thay thế bởi TCVN 3108:2007. Tiêu chuẩn quy định phương pháp xác định khối lượng thể tích của hỗn hợp bê tông nặng.",
+      "diem_moi": [
+        "Quy định phương pháp lấy mẫu hỗn hợp bê tông",
+        "Quy định thiết bị đo và cách thức xác định khối lượng thể tích",
+        "Công thức tính toán kết quả khối lượng thể tích"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu áp dụng tiêu chuẩn hiện hành là TCVN 3108:2007 trong công tác thí nghiệm kiểm tra chất lượng bê tông tại hiện trường.",
+      "van_ban_lien_quan": [
+        "TCVN 3108:2007"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_3109",
+      "so_hieu": "TCVN 3109:1993",
+      "ten": "Hỗn hợp bê tông nặng và bê tông cốt thép - Phương pháp xác định lượng bọt khí",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "UB Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 3109:1993 quy định phương pháp xác định lượng bọt khí trong hỗn hợp bê tông nặng và bê tông cốt thép. Tiêu chuẩn này hiện đã bị thay thế bởi các tiêu chuẩn quốc gia mới hơn về phương pháp thử hỗn hợp bê tông.",
+      "diem_moi": [
+        "Quy định thiết bị đo hàm lượng bọt khí trong hỗn hợp bê tông",
+        "Quy trình lấy mẫu và chuẩn bị mẫu thử nghiệm",
+        "Công thức tính toán xác định lượng bọt khí trong hỗn hợp"
+      ],
+      "anh_huong_pmu": "Không còn hiệu lực áp dụng. Các Ban QLDA (PMU) và đơn vị tư vấn giám sát phải yêu cầu nhà thầu thi công tuân thủ các TCVN hiện hành về thí nghiệm kiểm tra chất lượng bê tông.",
+      "van_ban_lien_quan": [
+        "TCVN hiện hành thay thế (ví dụ các tiêu chuẩn thử nghiệm bê tông mới)"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
