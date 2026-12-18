@@ -289,7 +289,7 @@
               "categoryId": "luat",
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 87
             },
             {
               "id": "29_2023_qh15",
@@ -298,7 +298,7 @@
               "categoryId": "luat",
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 84
             },
             {
               "id": "08_2017_qh14",
@@ -1228,11 +1228,11 @@
             {
               "id": "175_2024_nd_cp",
               "docCode": "175/2024/NĐ-CP",
-              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng (hoặc văn bản giả định theo yêu cầu)",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý hoạt động xây dựng",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 125
             },
             {
               "id": "52_2022_nd_cp",
@@ -2016,6 +2016,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "261_2025_nd_cp",
+              "docCode": "261/2025/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 100/2024/NĐ-CP ngày 26 tháng 7 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội và Nghị định số 192/2025/NĐ-CP",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 6
             }
           ]
         },
@@ -2687,6 +2696,150 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "85_2026_tt_bxd",
+              "docCode": "85/2026/TT-BXD",
+              "title": "Thông tư sửa đổi, bổ sung một số định mức ban hành kèm theo Thông tư số 38/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng ban hành định mức xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 8
+            },
+            {
+              "id": "83_2026_tt_bxd",
+              "docCode": "83/2026/TT-BXD",
+              "title": "Thông tư quy định tiêu chí chất lượng, công tác kiểm tra, giám sát, đánh giá, nghiệm thu chất lượng dịch vụ sự nghiệp công quản lý, bảo trì kết cấu hạ tầng đường sắt quốc gia",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 10
+            },
+            {
+              "id": "51_2026_tt_bnnmt",
+              "docCode": "51/2026/TT-BNNMT",
+              "title": "Thông tư quy định phân cấp thẩm quyền của Bộ trưởng Bộ Nông nghiệp và Môi trường trong lĩnh vực quản lý, sử dụng tài sản công",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 8
+            },
+            {
+              "id": "47_2026_tt_bnnmt",
+              "docCode": "47/2026/TT-BNNMT",
+              "title": "Thông tư quy định chi tiết một số điều của pháp luật về đa dạng sinh học và pháp luật về bảo vệ môi trường",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 16
+            },
+            {
+              "id": "87_2026_vbhn_tt_bxd",
+              "docCode": "87/2026/VBHN-TT-BXD",
+              "title": "Văn bản hợp nhất Thông tư hướng dẫn phương pháp xác định chi phí lập và tổ chức thực hiện quy chế quản lý kiến trúc",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 8
+            },
+            {
+              "id": "70_2026_tt_bxd",
+              "docCode": "70/2026/TT-BXD",
+              "title": "Thông tư hướng dẫn một số nội dung xác định và quản lý chi phí dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 13
+            },
+            {
+              "id": "69_2026_tt_bxd",
+              "docCode": "69/2026/TT-BXD",
+              "title": "Thông tư quy định về Hệ thống thông tin, Cơ sở dữ liệu cấp nước sạch và thoát nước đô thị",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 30
+            },
+            {
+              "id": "38_2026_tt_bxd",
+              "docCode": "38/2026/TT-BXD",
+              "title": "Thông tư ban hành định mức xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 3
+            },
+            {
+              "id": "33_2026_tt_bxd",
+              "docCode": "33/2026/TT-BXD",
+              "title": "Thông tư quy định chi tiết một số nội dung về đánh giá an toàn công trình trong quá trình khai thác, sử dụng đối với các công trình thuộc thẩm quyền quản lý của Bộ Xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 13
+            },
+            {
+              "id": "24_2026_tt_bxd",
+              "docCode": "24/2026/TT-BXD",
+              "title": "Thông tư sửa đổi, bổ sung một số điều của các Thông tư để phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính trong lĩnh vực đăng kiểm, đường bộ, đường sắt, quy hoạch đô thị và nông thôn thuộc phạm vi quản lý của Bộ Xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 28
+            },
+            {
+              "id": "20_2026_tt_bxd",
+              "docCode": "20/2026/TT-BXD",
+              "title": "Thông tư quy định về quản lý nhà nước chuyên ngành tại cảng thủy nội địa, bến thủy nội địa, khu neo đậu và quản lý hoạt động hoa tiêu đường thủy nội địa",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 21
+            },
+            {
+              "id": "15_2026_tt_bxd",
+              "docCode": "15/2026/TT-BXD",
+              "title": "Thông tư quy định về giám định tư pháp trong lĩnh vực chuyên môn thuộc thẩm quyền quản lý của Bộ Xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 15
+            },
+            {
+              "id": "08_2026_tt_bxd",
+              "docCode": "08/2026/TT-BXD",
+              "title": "Thông tư sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực nhà ở",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 4
+            },
+            {
+              "id": "04_2026_tt_bxd",
+              "docCode": "04/2026/TT-BXD",
+              "title": "Thông tư ban hành Định mức kinh tế - kỹ thuật bảo dưỡng kết cấu hạ tầng đường sắt quốc gia",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "03_2026_tt_bxd",
+              "docCode": "03/2026/TT-BXD",
+              "title": "Thông tư hướng dẫn một số điều của Nghị định về phát triển đô thị thông minh",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 7
+            },
+            {
+              "id": "06_2026_tt_bnnmt",
+              "docCode": "06/2026/TT-BNNMT",
+              "title": "Thông tư sửa đổi, bổ sung một số điều của các thông tư trong lĩnh vực tài nguyên nước",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 31
             }
           ]
         },
