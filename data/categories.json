@@ -5999,6 +5999,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7651_2007",
+              "docCode": "TCVN 7651:2007",
+              "title": "Đường sắt - Ray - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7652_2007",
+              "docCode": "TCVN 7652:2007",
+              "title": "Cọc bê tông cốt thép ly tâm ứng lực trước",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7205_2002",
+              "docCode": "TCVN 7205:2002",
+              "title": "Tiêu chuẩn Việt Nam về Hệ thống quản lý chất lượng - Hướng dẫn áp dụng TCVN ISO 9001:2000 trong giáo dục và đào tạo",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7095,6 +7122,24 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "tcvn_12366_3_2018",
+              "docCode": "TCVN 12366-3:2018",
+              "title": "Tiêu chuẩn quốc gia TCVN 12366-3:2018 về Công trình ngầm đô thị - Mạng lưới đường ống kỹ thuật hạ tầng - Phần 3: Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12367_2018",
+              "docCode": "TCVN 12367:2018",
+              "title": "Tiêu chuẩn quốc gia TCVN 12367:2018 về Công trình giao thông - Khảo sát địa kỹ thuật - Phương pháp thử nghiệm xuyên tĩnh (CPT)",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8353,6 +8398,33 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_12366_5_2019",
+              "docCode": "TCVN 12366-5:2019",
+              "title": "Công trình hạ tầng kỹ thuật - Đô thị thông minh - Phần 5: Chiếu sáng thông minh",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12366_2018",
+              "docCode": "TCVN 12366:2018",
+              "title": "Tiêu chuẩn quốc gia TCVN 12366:2018 về Nhà ga hành khách - Yêu cầu chung về thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7206_2002",
+              "docCode": "TCVN 7206:2002",
+              "title": "TCVN 7206:2002 - Hệ thống đường ống dẫn khí đốt - Yêu cầu chung",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8851,6 +8923,15 @@
               "id": "tcvn_7336_2003",
               "docCode": "TCVN 7336:2003",
               "title": "Phòng cháy chữa cháy - Hệ thống sprinkler tự động - Yêu cầu thiết kế và lắp đặt",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_02_2020_bca",
+              "docCode": "QCVN 02:2020/BCA",
+              "title": "Quy chuẩn kỹ thuật quốc gia về trạm bơm chữa cháy",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,

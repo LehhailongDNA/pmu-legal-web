@@ -8,23 +8,23 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và hợp đồng xây dựng",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-15",
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Thông tư quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các mẫu hợp đồng xây dựng mới nhất, thay thế các quy định cũ về quản lý chi phí.",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây.",
       "diem_moi": [
-        "Cập nhật phương pháp tính toán chi phí dự phòng cho yếu tố trượt giá",
-        "Quy định mới về điều chỉnh hợp đồng trong trường hợp biến động giá vật liệu xây dựng",
-        "Đơn giản hóa thủ tục quyết toán hợp đồng đối với các dự án vốn ngân sách nhà nước"
+        "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc giám sát nhà thầu",
+        "Chuẩn hóa mẫu báo cáo định kỳ về tiến độ và chất lượng công trình"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại các hồ sơ mời thầu đang chuẩn bị để cập nhật các mẫu hợp đồng và phương pháp tính dự toán theo quy định mới.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về quản lý tiến độ và hồ sơ nghiệm thu để phù hợp với các biểu mẫu mới ban hành kèm theo Thông tư.",
       "van_ban_lien_quan": [
-        "Nghị định 10/2021/NĐ-CP",
-        "Thông tư 11/2021/TT-BXD"
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Nghị định 15/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -32,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách và dự án PPP."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về lập, thẩm định, phê duyệt dự toán; quản lý chi phí trong quá trình thực hiện dự án và các nguyên tắc điều chỉnh hợp đồng xây dựng."
+          "body": "Quy định về trình tự, thủ tục điều chỉnh dự án; trách nhiệm của chủ đầu tư và Ban QLDA trong việc quản lý chi phí và tiến độ."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế các nội dung liên quan đến quản lý chi phí tại Thông tư 11/2021/TT-BXD và các văn bản hướng dẫn cũ không còn phù hợp."
+          "body": "Thông tư này thay thế các quy định về quản lý dự án tại Thông tư số 06/2021/TT-BXD và các văn bản hướng dẫn trước đó trái với quy định này."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư quyết định áp dụng quy định mới."
+          "body": "Đối với các dự án đã phê duyệt trước ngày 01/03/2025, tiếp tục thực hiện theo quy định tại thời điểm phê duyệt, trừ trường hợp có thỏa thuận khác."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với Thông tư 11/2021/TT-BXD, Thông tư 42/2025/TT-BXD bổ sung quy định cụ thể về quản lý chi phí cho các dự án ứng dụng công nghệ số và chuyển đổi số trong xây dựng."
+          "body": "So với Thông tư 06/2021/TT-BXD, Thông tư 42/2025/TT-BXD cắt giảm 20% thủ tục hành chính trong khâu phê duyệt điều chỉnh dự án và bổ sung quy định về chuyển đổi số trong quản lý dự án."
         }
       ]
     },
@@ -8187,6 +8187,459 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Đây là tiêu chuẩn chuyên biệt hóa cho hệ thống chiếu sáng công cộng, thay thế các quy định cũ tản mát trong các tiêu chuẩn ngành trước đây."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12366_2018",
+      "so_hieu": "TCVN 12366:2018",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12366:2018 về Nhà ga hành khách - Yêu cầu chung về thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu chung về thiết kế đối với nhà ga hành khách hàng không, bao gồm quy hoạch tổng mặt bằng, kiến trúc, kết cấu, hệ thống kỹ thuật (cấp thoát nước, điện, thông gió, điều hòa không khí, phòng cháy chữa cháy) và các tiện ích phục vụ hành khách.",
+      "diem_moi": [
+        "Quy định chuẩn hóa các yêu cầu kỹ thuật trong thiết kế nhà ga hành khách hàng không.",
+        "Đồng bộ hóa quy định về không gian chức năng, luồng tuyến di chuyển của hành khách (khu vực đi, đến, làm thủ tục, soi chiếu an ninh).",
+        "Tích hợp các yêu cầu về an toàn chịu lực, an toàn phòng cháy chữa cháy và bảo vệ môi trường."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) khi quản lý các dự án đầu tư xây dựng nhà ga hành khách hàng không phải tuân thủ nghiêm ngặt các chỉ tiêu kỹ thuật tại TCVN 12366:2018 trong các bước lập báo cáo nghiên cứu khả thi, thiết kế cơ sở, thiết kế kỹ thuật và thiết kế bản vẽ thi công.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật Sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "QCVN 06:2022/BXD (An toàn cháy cho nhà và công trình)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 12366:2018 hiện vẫn còn hiệu lực thi hành. Tiêu chuẩn này áp dụng cho việc thiết kế mới, cải tạo hoặc mở rộng các nhà ga hành khách hàng không dân dụng trên lãnh thổ Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các chỉ tiêu kinh tế - kỹ thuật, phân loại cấp nhà ga, yêu cầu về quy hoạch mặt bằng, bố trí không gian khu vực công cộng, khu vực hạn chế, hệ thống giao thông kết nối, hệ thống hạ tầng kỹ thuật và các giải pháp thiết kế kiến trúc bền vững, tiếp cận cho người khuyết tật."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tính đến thời điểm hiện tại, TCVN 12366:2018 chưa bị thay thế hay bãi bỏ bởi tiêu chuẩn kỹ thuật quốc gia mới nào khác về cùng lĩnh vực thiết kế nhà ga hành khách hàng không."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực áp dụng theo quyết định công bố của Bộ Khoa học và Công nghệ. Các dự án đang trong giai đoạn chuẩn bị đầu tư và thiết kế phải cập nhật đầy đủ các nội dung của tiêu chuẩn này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Là bộ tiêu chuẩn chuyên ngành quan trọng ban hành năm 2018, lấp đầy khoảng trống pháp lý và kỹ thuật trong công tác thiết kế nhà ga hàng không tại Việt Nam, đảm bảo tính đồng bộ và hội nhập quốc tế so với giai đoạn trước khi chưa có bộ tiêu chuẩn độc lập này."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7205_2002",
+      "so_hieu": "TCVN 7205:2002",
+      "ten": "Tiêu chuẩn Việt Nam về Hệ thống quản lý chất lượng - Hướng dẫn áp dụng TCVN ISO 9001:2000 trong giáo dục và đào tạo",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2002-12-31",
+      "ngay_hieu_luc": "2003-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị hủy bỏ và thay thế bởi các tiêu chuẩn quốc tế ISO 21001:2018 (TCVN ISO 21001:2019) về hệ thống quản lý cho các tổ chức giáo dục.",
+      "diem_moi": [
+        "Hướng dẫn áp dụng ISO 9001:2000 cho lĩnh vực giáo dục",
+        "Thiết lập quy trình quản lý chất lượng trong cơ sở đào tạo",
+        "Định hướng cải tiến liên tục trong quản trị giáo dục"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, không áp dụng cho các dự án hiện tại. PMU cần cập nhật các tiêu chuẩn quản lý chất lượng mới nhất theo ISO 9001:2015 hoặc các tiêu chuẩn chuyên ngành liên quan.",
+      "van_ban_lien_quan": [
+        "TCVN ISO 21001:2019"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành. Phạm vi cũ tập trung vào việc hướng dẫn áp dụng hệ thống quản lý chất lượng ISO 9001:2000 cho các tổ chức giáo dục và đào tạo."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính bao gồm các nguyên tắc quản lý chất lượng, phương pháp tiếp cận theo quá trình và sự tham gia của các bên liên quan trong môi trường giáo dục."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi TCVN ISO 21001:2019 (ISO 21001:2018) - Hệ thống quản lý cho các tổ chức giáo dục."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản đã bị hủy bỏ theo quyết định của cơ quan quản lý nhà nước về tiêu chuẩn đo lường chất lượng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 7205:2002 dựa trên ISO 9001:2000 đã cũ, trong khi TCVN ISO 21001:2019 cung cấp các yêu cầu cụ thể, chuyên biệt hơn cho ngành giáo dục, phù hợp với bối cảnh quản lý hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7206_2002",
+      "so_hieu": "TCVN 7206:2002",
+      "ten": "TCVN 7206:2002 - Hệ thống đường ống dẫn khí đốt - Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2002-12-31",
+      "ngay_hieu_luc": "2003-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 7206:2002 đã bị thay thế bởi TCVN 7441:2004 (Hệ thống cung cấp khí dầu mỏ hóa lỏng (LPG) tại nơi tiêu thụ - Yêu cầu thiết kế, lắp đặt và vận hành) và các quy chuẩn kỹ thuật quốc gia hiện hành về an toàn khí đốt.",
+      "diem_moi": [
+        "Quy định các yêu cầu kỹ thuật cơ bản cho hệ thống đường ống dẫn khí đốt",
+        "Thiết lập tiêu chuẩn an toàn trong lắp đặt và vận hành hệ thống khí",
+        "Định hướng kiểm tra, thử nghiệm đường ống dẫn khí"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Cần cập nhật áp dụng các QCVN về an toàn khí đốt và các TCVN hiện hành tương ứng.",
+      "van_ban_lien_quan": [
+        "TCVN 7441:2004",
+        "QCVN 10:2012/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành. Phạm vi điều chỉnh cũ bao gồm các yêu cầu kỹ thuật cho hệ thống đường ống dẫn khí đốt."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về vật liệu, thiết kế, lắp đặt, thử nghiệm và vận hành an toàn hệ thống đường ống dẫn khí đốt."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi TCVN 7441:2004 và các quy định an toàn hiện hành của Bộ Công Thương."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực, không còn áp dụng cho các dự án đầu tư xây dựng mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Các tiêu chuẩn mới (TCVN 7441:2004 và QCVN) cập nhật các yêu cầu khắt khe hơn về an toàn cháy nổ, vật liệu chịu áp lực và quy trình kiểm định định kỳ so với TCVN 7206:2002."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12366_3_2018",
+      "so_hieu": "TCVN 12366-3:2018",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12366-3:2018 về Công trình ngầm đô thị - Mạng lưới đường ống kỹ thuật hạ tầng - Phần 3: Thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với công tác thi công và nghiệm thu mạng lưới đường ống kỹ thuật hạ tầng đô thị đặt ngầm.",
+      "diem_moi": [
+        "Quy định chi tiết công tác chuẩn bị thi công mạng lưới đường ống kỹ thuật ngầm đô thị.",
+        "Đưa ra các yêu cầu kỹ thuật cụ thể trong quá trình đào đắp, lắp đặt đường ống.",
+        "Quy định rõ quy trình kiểm tra, nghiệm thu và bàn giao công trình đưa vào sử dụng."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần áp dụng chặt chẽ trong khâu quản lý thi công, giám sát chất lượng và nghiệm thu các hạng mục đường ống kỹ thuật hạ tầng ngầm thuộc dự án phát triển đô thị, đảm bảo tuân thủ đúng quy chuẩn kỹ thuật quốc gia.",
+      "van_ban_lien_quan": [
+        "TCVN 12366-1:2018",
+        "TCVN 12366-2:2018",
+        "Luật Xây dựng số 50/2014/QH13"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tình trạng: Còn hiệu lực. Phạm vi áp dụng: Tiêu chuẩn này áp dụng cho việc thi công và nghiệm thu mạng lưới đường ống kỹ thuật hạ tầng đô thị đặt ngầm (bao gồm cấp nước, thoát nước, cấp điện, thông tin liên lạc, v.v.), áp dụng cho các dự án đầu tư xây dựng mới, cải tạo, mở rộng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các yêu cầu kỹ thuật trong công tác thi công gồm: công tác trắc đạc, đào đất, gia cố hào kỹ thuật, hạ đặt ống, lắp ráp mối nối, lấp đất và đầm nén. Đồng thời quy định rõ tiêu chuẩn kiểm tra chất lượng vật liệu đầu vào và các chỉ tiêu nghiệm thu kỹ thuật."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tính đến thời điểm hiện tại, TCVN 12366-3:2018 vẫn giữ nguyên hiệu lực thi hành, chưa bị thay thế hay bãi bỏ bởi tiêu chuẩn kỹ thuật quốc gia mới nào khác."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn được công bố theo Quyết định của Bộ Khoa học và Công nghệ, có hiệu lực áp dụng từ năm 2019. Các dự án đang trong giai đoạn chuẩn bị đầu tư và thiết kế kỹ thuật kể từ ngày có hiệu lực phải tuân thủ."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Là một phần trong bộ tiêu chuẩn TCVN 12366 về công trình ngầm đô thị được ban hành đồng bộ năm 2018 nhằm lấp đầy khoảng trống pháp lý và kỹ thuật cho công tác thi công và nghiệm thu mạng lưới đường ống hạ tầng kỹ thuật ngầm so với các quy định chung trước đây."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12366_5_2019",
+      "so_hieu": "TCVN 12366-5:2019",
+      "ten": "Công trình hạ tầng kỹ thuật - Đô thị thông minh - Phần 5: Chiếu sáng thông minh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2019-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với hệ thống chiếu sáng thông minh trong đô thị, bao gồm hạ tầng kết nối, điều khiển và quản lý tập trung.",
+      "diem_moi": [
+        "Quy định kiến trúc hệ thống chiếu sáng thông minh",
+        "Yêu cầu về giao thức kết nối và truyền thông dữ liệu",
+        "Tiêu chuẩn về quản lý vận hành và tiết kiệm năng lượng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng khi lập dự án đầu tư, thiết kế hệ thống chiếu sáng công cộng có tích hợp công nghệ thông minh, đảm bảo tính tương thích với hạ tầng đô thị thông minh.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho việc thiết kế, lắp đặt và vận hành hệ thống chiếu sáng thông minh tại các khu đô thị."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về các thành phần hệ thống: đèn thông minh, bộ điều khiển, hạ tầng truyền dẫn và trung tâm quản lý dữ liệu."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện chưa có văn bản thay thế hoặc sửa đổi."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 4016/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn mới, không thay thế văn bản cũ, thiết lập nền tảng kỹ thuật cho chiếu sáng đô thị thông minh tại Việt Nam."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12367_2018",
+      "so_hieu": "TCVN 12367:2018",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12367:2018 về Công trình giao thông - Khảo sát địa kỹ thuật - Phương pháp thử nghiệm xuyên tĩnh (CPT)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ công bố (Bộ Giao thông vận tải đề nghị, Tổng cục Tiêu chuẩn Đo lường Chất lượng thẩm định)",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thực hiện thử nghiệm xuyên tĩnh (CPT) và xuyên tĩnh có đo áp lực nước lỗ rỗng (CPTU) trong khảo sát địa kỹ thuật phục vụ xây dựng công trình giao thông.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị, dụng cụ và yêu cầu kỹ thuật đối với cần xuyên, đầu dò (cone), cần dẫn hướng và hệ thống tạo lực ép.",
+        "Chuẩn hóa quy trình thực hiện thí nghiệm ngoài hiện trường, tốc độ xuyên tiêu chuẩn (20 mm/s) và tần số ghi dữ liệu.",
+        "Hướng dẫn phương pháp xử lý số liệu, hiệu chuẩn đầu dò và lập báo cáo kết quả thí nghiệm phục vụ thiết kế nền móng công trình giao thông."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần chỉ đạo các đơn vị tư vấn khảo sát, tư vấn thiết kế và nhà thầu thi công tuân thủ nghiêm ngặt TCVN 12367:2018 trong việc lập nhiệm vụ khảo sát, phương án kỹ thuật khảo sát địa chất, nghiệm thu kết quả thí nghiệm xuyên tĩnh để làm cơ sở tính toán thiết kế nền móng cầu, đường, xử lý nền đất yếu.",
+      "van_ban_lien_quan": [
+        "TCVN 9153:2012",
+        "TCVN 9355:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 12367:2018 hiện đang CÒN HIỆU LỰC. Tiêu chuẩn này áp dụng cho công tác khảo sát địa kỹ thuật xây dựng công trình giao thông (đường bộ, cầu, hầm, cảng...), quy định phương pháp thử nghiệm xuyên tĩnh (CPT) và xuyên tĩnh có đo áp lực nước lỗ rỗng (CPTU) nhằm xác định sức kháng mũi, sức kháng ma sát thành bên và áp lực nước lỗ rỗng trong quá trình xuyên của đất nền."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ các yêu cầu về thiết bị (đầu dò điện tử, hệ thống ép thủy lực, cần xuyên), quy trình tiến hành thí nghiệm tại hiện trường (chuẩn bị mặt bằng, ép đầu dò với tốc độ không đổi 20 mm/s), quy trình đo đạc và ghi nhận số liệu tự động. Tiêu chuẩn cũng hướng dẫn phương pháp hiệu chuẩn thiết bị định kỳ và nguyên tắc kiểm tra chất lượng số liệu trước khi đưa vào tính toán thiết kế."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCVN 12367:2018 được xây dựng dựa trên cơ sở tham khảo các tiêu chuẩn quốc tế (ASTM, ISO, ISSMGE) và thay thế một phần các phương pháp khảo sát cũ chưa được chuẩn hóa cho đầu dò điện tử hiện đại. Hiện tại chưa có văn bản nào thay thế hoặc bãi bỏ TCVN 12367:2018."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành từ năm 2019 theo quyết định công bố của Bộ Khoa học và Công nghệ. Các dự án giao thông khởi công từ thời điểm đó đến nay bắt buộc phải áp dụng tiêu chuẩn này trong các hồ sơ khảo sát địa chất và nghiệm thu khối lượng khảo sát."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các quy định kỹ thuật khảo sát địa chất thế hệ cũ (thường chỉ đề cập đến xuyên tĩnh cơ học hoặc chưa chuẩn hóa thiết bị CPTU), TCVN 12367:2018 đã chuẩn hóa việc sử dụng đầu dò điện tử, đo liên tục sức kháng mũi, ma sát và áp lực nước lỗ rỗng, giúp nâng cao độ chính xác trong việc phân loại đất, xác định cường độ chống cắt không thoát nước và đánh giá, tính toán độ lún, thời gian cố kết của nền đất yếu cho các dự án giao thông do PMU quản lý."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7651_2007",
+      "so_hieu": "TCVN 7651:2007",
+      "ten": "Đường sắt - Ray - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-07-31",
+      "ngay_hieu_luc": "2007-07-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 7651:2007 đã bị thay thế bởi TCVN 7651:2018. Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với ray đường sắt, bao gồm thành phần hóa học, cơ tính và các chỉ tiêu hình học.",
+      "diem_moi": [
+        "Quy định về mác thép ray",
+        "Yêu cầu về độ bền kéo và độ cứng",
+        "Dung sai kích thước hình học của ray"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật áp dụng TCVN 7651:2018 cho các dự án đường sắt mới để đảm bảo tính pháp lý và kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 7651:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7651:2007 đã hết hiệu lực, được thay thế bởi TCVN 7651:2018. Phạm vi áp dụng cho các loại ray thép dùng trong đường sắt."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về phân loại ray, yêu cầu về vật liệu, phương pháp thử nghiệm và kiểm tra chất lượng ray trước khi đưa vào sử dụng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế hiện hành là TCVN 7651:2018 (Đường sắt - Ray - Yêu cầu kỹ thuật) do Bộ Khoa học và Công nghệ công bố."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản đã hết hiệu lực thi hành kể từ khi TCVN 7651:2018 có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 7651:2018 cập nhật các tiêu chuẩn quốc tế mới hơn, điều chỉnh các chỉ tiêu kỹ thuật về độ bền mỏi và độ cứng của ray phù hợp với công nghệ đường sắt hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7652_2007",
+      "so_hieu": "TCVN 7652:2007",
+      "ten": "Cọc bê tông cốt thép ly tâm ứng lực trước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-03-01",
+      "ngay_hieu_luc": "2007-03-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với cọc bê tông cốt thép ly tâm ứng lực trước. Tình trạng: Còn hiệu lực.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật về vật liệu chế tạo cọc",
+        "Quy định về kích thước, hình dáng và sai lệch cho phép",
+        "Quy định phương pháp thử nghiệm và kiểm tra chất lượng cọc"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng, kết quả thí nghiệm của nhà cung cấp cọc ly tâm ứng lực trước tại công trường phải tuân thủ các chỉ tiêu kỹ thuật trong TCVN 7652:2007.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7652:2007 hiện vẫn còn hiệu lực. Tiêu chuẩn áp dụng cho cọc bê tông cốt thép ly tâm ứng lực trước dùng trong các công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về phân loại, yêu cầu kỹ thuật đối với bê tông, cốt thép, phương pháp sản xuất, yêu cầu về ngoại quan, kích thước và phương pháp thử nghiệm (thử uốn, thử nứt)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Chưa có văn bản thay thế hoặc sửa đổi chính thức, tiêu chuẩn vẫn đang được áp dụng rộng rãi trong thiết kế và thi công nền móng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 398/QĐ-BKHCN ngày 01/03/2007."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc, chưa có phiên bản thay thế, các dự án cần tuân thủ các thông số kỹ thuật về cường độ bê tông và ứng suất cốt thép theo quy định tại tiêu chuẩn này."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_02_2020_bca",
+      "so_hieu": "QCVN 02:2020/BCA",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về trạm bơm chữa cháy",
+      "loai": "QCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2020-09-09",
+      "ngay_hieu_luc": "2021-03-20",
+      "co_quan": "Bộ Công an",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện CÒN HIỆU LỰC. Quy chuẩn quy định các yêu cầu kỹ thuật đối với trạm bơm chữa cháy sử dụng trong hệ thống cấp nước chữa cháy cho nhà và công trình.",
+      "diem_moi": [
+        "Quy định chi tiết về vị trí, cấu tạo và lắp đặt trạm bơm chữa cháy.",
+        "Yêu cầu kỹ thuật đối với máy bơm chữa cháy (bơm chính, bơm dự phòng, bơm bù áp).",
+        "Quy định về hệ thống điều khiển, giám sát và nguồn điện cấp cho trạm bơm."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra hồ sơ thiết kế hệ thống PCCC của các công trình, đảm bảo trạm bơm đáp ứng đúng các thông số kỹ thuật và quy định về an toàn theo QCVN 02:2020/BCA trước khi nghiệm thu.",
+      "van_ban_lien_quan": [
+        "Nghị định 136/2020/NĐ-CP",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi điều chỉnh bao gồm các yêu cầu kỹ thuật đối với trạm bơm chữa cháy lắp đặt trong nhà và công trình, áp dụng cho các đơn vị thiết kế, thi công, nghiệm thu."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về lưu lượng, cột áp, cấu tạo trạm bơm, yêu cầu về nguồn điện, hệ thống điều khiển tự động và các biện pháp bảo vệ trạm bơm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung cho QCVN 02:2020/BCA."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ ngày 20/03/2021. Các dự án đã được thẩm duyệt thiết kế trước ngày này tiếp tục thực hiện theo quy định cũ hoặc theo thỏa thuận với cơ quan PCCC."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là quy chuẩn kỹ thuật quốc gia đầu tiên chuyên biệt về trạm bơm chữa cháy do Bộ Công an ban hành, thay thế cho các quy định tản mát trước đây trong các tiêu chuẩn cũ."
         }
       ]
     }
