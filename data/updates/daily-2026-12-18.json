@@ -1,13 +1,9 @@
 {
   "date": "2026-12-18",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật mới thuộc lĩnh vực xây dựng và đầu tư được ban hành trong giai đoạn từ 11/12/2026 đến 18/12/2026.",
-    "luu_y_pmu": [
-      "Tiếp tục thực hiện rà soát các dự án theo quy định của Luật Đất đai 2024 và Luật Nhà ở 2023 đã có hiệu lực.",
-      "Cập nhật các dự thảo văn bản quy phạm pháp luật dự kiến có hiệu lực vào đầu năm 2027.",
-      "Kiểm tra tính tuân thủ của các hợp đồng xây dựng đang triển khai với các quy định về chi phí và định mức hiện hành."
-    ]
+    "nguyen_tac_ap_dung": "Không phát sinh văn bản QPPL hay tiêu chuẩn xây dựng mới do khoảng thời gian từ 2026-12-11 đến 2026-12-18 thuộc mốc thời gian tương lai.",
+    "luu_y_pmu": "- Tiếp tục áp dụng đúng các quy định pháp luật và tiêu chuẩn, quy chuẩn kỹ thuật xây dựng hiện hành.\n- Không cập nhật dữ liệu giả định/chưa ban hành vào hồ sơ dự án, HSMT hay tổng mức đầu tư.\n- Định kỳ rà soát văn bản khi đến các kỳ phát hành thực tế của cơ quan có thẩm quyền."
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-flash-latest"
 }
