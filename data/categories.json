@@ -5711,6 +5711,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7899_1",
+              "docCode": "TCVN 7899-1:2008",
+              "title": "Gạch gốm ốp lát - Phần 1: Quy định kỹ thuật, phân loại, đặc tính và ghi nhãn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7452_2_2004",
+              "docCode": "TCVN 7452-2:2004",
+              "title": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 2: Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4031_1985",
+              "docCode": "TCVN 4031:1985",
+              "title": "Đất xây dựng - Phương pháp xác định độ ẩm trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6731,6 +6758,33 @@
               "id": "tcvn_7899_2",
               "docCode": "TCVN 7899-2:2008",
               "title": "Cọc - Thí nghiệm nén tĩnh tải trọng dọc trục - Phần 2: Thí nghiệm chất tải",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6700_1_2000",
+              "docCode": "TCVN 6700-1:2000",
+              "title": "Kiểm tra trình độ thợ hàn - Hàn nóng chảy - Phần 1: Thép",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_170",
+              "docCode": "TCXD 170:1989",
+              "title": "Kết cấu thép - Gia công, lắp ráp và nghiệm thu - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_16",
+              "docCode": "TCXD 16:1986",
+              "title": "Tiêu chuẩn xây dựng TCXD 16:1986 - Đất xây dựng - Phương pháp xác định độ lún theo tải trọng trong phòng thí nghiệm",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -7917,6 +7971,33 @@
               "id": "tcvn_7671_1",
               "docCode": "TCVN 7671-1:2007",
               "title": "Công nghệ thông tin - Định dạng tài liệu mở cho các ứng dụng văn phòng (OpenDocument) phần 1: Mệnh đề cơ bản",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8226",
+              "docCode": "TCVN 8226:2009",
+              "title": "Công trình thủy lợi - Các quy định chủ yếu về thiết kế công trình tháo nước",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7899_3",
+              "docCode": "TCVN 7899-3:2008",
+              "title": "Thiết kế kháng chấn công trình xây dựng - Phần 3: Nhà cao tầng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_45",
+              "docCode": "TCXD 45:1978",
+              "title": "Tiêu chuẩn thiết kế nền nhà và công trình",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

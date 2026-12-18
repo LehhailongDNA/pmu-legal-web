@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-18 15:58 VN (Gemini V5 Fulltext Auto)",
-  "total": 577,
+  "updated_vn": "2026-12-18 16:14 VN (Gemini V5 Fulltext Auto)",
+  "total": 586,
   "by_linh_vuc": {
     "xay-dung": [
       "N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -413,6 +413,7 @@
       "TCVN 5709:2009 — Thép cốt bê tông - Thép thanh cán nóng",
       "TCVN 8267:2009 — Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
       "TCVN 4878:2009 — Phòng cháy và chữa cháy - Phân loại cháy",
+      "TCVN 8226:2009 — Công trình thủy lợi - Các quy định chủ yếu về thiết kế công trình tháo nước",
       "TCVN 7393-2:2009 — Đồ bảo vệ mắt - Kính bảo mắt kỹ thuật nghiệp vụ và kính chống laser - Phần 2: Kính chống laser",
       "TCVN 6780-3:2009 — Máy biến đổi điện bán dẫn - An toàn - Phần 3: Máy biến áp và bộ nguồn kết hợp với máy biến đổi điện",
       "TCVN 6305-5:2009 — Phòng cháy, chữa cháy - Hệ thống sprinkler tự động - Phần 5: Yêu cầu và phương pháp thử đối với van báo động, van ngầm và van kiểm tra",
@@ -423,6 +424,8 @@
       "QCVN 14:2008/BTNMT — Quy chuẩn kỹ thuật quốc gia về nước thải sinh hoạt",
       "TCVN 7915-2:2008 — Thiết bị áp lực - Phần 2: Vật liệu",
       "TCVN 4399:2008 — Tiêu chuẩn quốc gia TCVN 4399:2008 về Cần trục - Biểu đồ và ký hiệu",
+      "TCVN 7899-1:2008 — Gạch gốm ốp lát - Phần 1: Quy định kỹ thuật, phân loại, đặc tính và ghi nhãn",
+      "TCVN 7899-3:2008 — Thiết kế kháng chấn công trình xây dựng - Phần 3: Nhà cao tầng",
       "QCVN QTĐ-7: 2009/BCT — Quy chuẩn kỹ thuật quốc gia về kỹ thuật điện - Tập 7: Thi công các công trình điện",
       "QCVN 01:2008/BXD — Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng",
       "TCVN 7899-2:2008 — Cọc - Thí nghiệm nén tĩnh tải trọng dọc trục - Phần 2: Thí nghiệm chất tải",
@@ -472,6 +475,7 @@
       "TCVN 7495:2005 — Đường ống dẫn chính khí đốt và dầu mỏ - Hệ thống đường ống vận chuyển",
       "TCVN 6415-7:2005 — Gạch gốm ốp lát - Phần 7: Phương pháp xác định độ bền chống va đập",
       "TCVN 6415-10:2005 — Gạch gốm ốp lát - Phương pháp thử - Phần 10: Xác định độ bền mài mòn sâu cho gạch không phủ men",
+      "TCVN 7452-2:2004 — Kính xây dựng - Kính dán và kính dán an toàn - Phần 2: Phương pháp thử",
       "TCVN 7452-3:2004 — Kính xây dựng - Kính dán và kính dán an toàn - Phần 3: Thử nghiệm độ bền va đập con lắc",
       "TCVN 7456:2004 — Tiêu chuẩn quốc gia TCVN 7456:2004 về Phòng cháy chữa cháy - Hệ thống phun nước tự động - Yêu cầu thiết kế và lắp đặt",
       "TCXDVN 313:2004 — Lắp đặt trang thiết bị bên trong công trình - Phần 1: Quy phạm thi công và nghiệm thu",
@@ -481,6 +485,7 @@
       "TCVN 3121-3:2003 — Vữa xây dựng - Phương pháp thử - Phần 3: Xác định độ đặc của vữa tươi (bằng phương pháp bàn dẩy)",
       "TCVN 6834-2:2001 — ISO 10012-2:1997 (TCVN 6834-2:2001) Quản lý chất lượng trang thiết bị đo - Phần 2: Hướng dẫn kiểm soát đo lường các quá trình",
       "TCVN 6834:2001 — Đường ống dẫn chính bằng thép - Hệ thống bảo vệ catốt",
+      "TCVN 6700-1:2000 — Kiểm tra trình độ thợ hàn - Hàn nóng chảy - Phần 1: Thép",
       "TCVN 3223:2000 — Cốt thép bê tông cốt thép - Hàn và nghiệm thu mối nối hàn",
       "TCVN 6639:2000 — TCVN 6639:2000 về Thiết bị nâng - Phân loại",
       "TCVN 1451:1998 — Gạch xây",
@@ -514,20 +519,24 @@
       "TCVN 5584:1991 — Đất xây dựng - Phân loại theo đặc trưng độ lún",
       "TCVN 5401:1991 — Đất xây dựng - Phương pháp xác định độ lún theo bàn nén hiện trường",
       "TCVN 2231:1989 — Cần trục. Phương pháp thử",
+      "TCXD 170:1989 — Kết cấu thép - Gia công, lắp ráp và nghiệm thu - Yêu cầu kỹ thuật",
       "TCVN 4605:1988 — Kỹ thuật nhiệt - Công tác xây dựng - Tiêu chuẩn thiết kế phần bao che",
       "TCVN 4459:1987 — Thiết bị nâng - Thang máy chở hàng - Yêu cầu an toàn trong lắp đặt và sử dụng",
       "TCVN 4452:1987 — Kết cấu bê tông và bê tông cốt thép lắp ghép - Quy phạm thi công và nghiệm thu",
       "TCVN 1771:1986 — Đá dăm, sỏi và sỏi dăm dùng trong xây dựng - Phương pháp thử",
       "TCVN 4316:1986 — Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
       "TCVN 4244:1986 — Thiết bị nâng - Yêu cầu kỹ thuật an toàn",
+      "TCXD 16:1986 — Tiêu chuẩn xây dựng TCXD 16:1986 - Đất xây dựng - Phương pháp xác định độ lún theo tải trọng trong phòng thí nghiệm",
       "TCVN 197:1985 — Kim loại - Phương pháp thử kéo",
       "TCVN 4091:1985 — Tiêu chuẩn quốc gia TCVN 4091:1985 về Nghiệm thu các công trình thi công",
       "TCVN 4086:1985 — An toàn điện trong xây dựng - Yêu cầu chung",
       "TCVN 4033:1985 — Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
       "TCVN 198:1985 — Nhà cao tầng - Tiêu chuẩn thiết kế",
       "TCVN 4055:1985 — Tổ chức thi công",
+      "TCVN 4031:1985 — Đất xây dựng - Phương pháp xác định độ ẩm trong phòng thí nghiệm",
       "TCVN 3121:1979 — Vữa xây dựng - Phương pháp thử",
       "TCVN 3104:1979 — Hỗn hợp bê tông nặng - Phương pháp xác định độ sụt",
+      "TCXD 45:1978 — Tiêu chuẩn thiết kế nền nhà và công trình",
       "TCVN 1770 : 1975 — Cát xây dựng - Yêu cầu kỹ thuật",
       "TCVN 1691-1975 — Mối hàn kết cấu thép - Tiêu chuẩn chung về thiết kế và thi công kiểm tra",
       "TCVN 1765:1975 — Thép cốt bê tông. Phân loại và tiêu chuẩn kỹ thuật chung",
@@ -13183,6 +13192,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8226",
+      "so_hieu": "TCVN 8226:2009",
+      "ten": "Công trình thủy lợi - Các quy định chủ yếu về thiết kế công trình tháo nước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2009-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật chủ yếu về thiết kế công trình tháo nước trong hệ thống công trình thủy lợi, bao gồm các loại tràn xả lũ, cống xả, và các công trình tháo nước khác.",
+      "diem_moi": [
+        "Quy định về phân cấp công trình tháo nước",
+        "Yêu cầu về tính toán thủy lực và thủy văn cho công trình tháo nước",
+        "Quy định về kết cấu, vật liệu và các biện pháp chống xói lở hạ lưu"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm tra, rà soát hồ sơ thiết kế kỹ thuật và thiết kế bản vẽ thi công đối với các hạng mục công trình thủy lợi có chức năng tháo nước, đảm bảo an toàn công trình trong mùa lũ.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7393_2",
       "so_hieu": "TCVN 7393-2:2009",
       "ten": "Đồ bảo vệ mắt - Kính bảo mắt kỹ thuật nghiệp vụ và kính chống laser - Phần 2: Kính chống laser",
@@ -13449,6 +13483,60 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7899_1",
+      "so_hieu": "TCVN 7899-1:2008",
+      "ten": "Gạch gốm ốp lát - Phần 1: Quy định kỹ thuật, phân loại, đặc tính và ghi nhãn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2008-12-31",
+      "ngay_hieu_luc": "2008-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 6415-1:2016 (ISO 13006:2012). Nội dung quy định các yêu cầu kỹ thuật, phân loại và phương pháp ghi nhãn cho các loại gạch gốm ốp lát.",
+      "diem_moi": [
+        "Phân loại gạch gốm theo nhóm độ hút nước và phương pháp tạo hình",
+        "Quy định các yêu cầu về kích thước và sai lệch cho phép",
+        "Quy định các đặc tính cơ lý và hóa học của gạch"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này trong công tác nghiệm thu vật liệu đầu vào cho các dự án hiện tại. Phải áp dụng TCVN 6415-1:2016 (ISO 13006:2012) để đảm bảo tính pháp lý và chất lượng công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 6415-1:2016"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7899_3",
+      "so_hieu": "TCVN 7899-3:2008",
+      "ten": "Thiết kế kháng chấn công trình xây dựng - Phần 3: Nhà cao tầng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2008-12-31",
+      "ngay_hieu_luc": "2009-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 7899-3:2008 hiện ĐÃ HẾT HIỆU LỰC và được thay thế hoàn toàn bởi TCVN 9386:2012 (Thiết kế công trình chịu động đất). Tiêu chuẩn này quy định các nguyên tắc cơ bản cho thiết kế kháng chấn đối với nhà cao tầng.",
+      "diem_moi": [
+        "Quy định phân loại nhà cao tầng theo mức độ quan trọng để tính toán kháng chấn.",
+        "Xác định tải trọng động đất tác dụng lên công trình dựa trên vùng động đất và dạng nền đất.",
+        "Yêu cầu về cấu tạo chi tiết cốt thép và kết cấu chịu lực nhằm đảm bảo tính dẻo của nhà cao tầng khi xảy động đất."
+      ],
+      "anh_huong_pmu": "PMU và các đơn vị tư vấn thiết kế, thẩm tra KHÔNG ĐƯỢC áp dụng TCVN 7899-3:2008 vào các dự án hiện hành do đã hết hiệu lực. Cần yêu cầu tư vấn áp dụng TCVN 9386:2012 và các tiêu chuẩn thiết kế kết cấu mới nhất.",
+      "van_ban_lien_quan": [
+        "TCVN 9386:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -14789,6 +14877,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7452_2_2004",
+      "so_hieu": "TCVN 7452-2:2004",
+      "ten": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 2: Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2004-12-23",
+      "ngay_hieu_luc": "2005-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 7452-2:2004 hiện ĐÃ HẾT HIỆU LỰC và được thay thế toàn bộ bởi TCVN 7452-2:2016. Tiêu chuẩn này quy định các phương pháp thử để xác định các đặc tính kỹ thuật của kính dán và kính dán an toàn dùng trong ngành xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết các phương pháp thử cơ lý đối với kính dán và kính dán an toàn",
+        "Xác định độ bền va đập, độ bền nhiệt và độ bền bức xạ của kính",
+        "Làm căn cứ để kiểm tra chất lượng vật liệu kính trước khi đưa vào công trình xây dựng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý kiểm tra các gói thầu vật liệu kính xây dựng theo phiên bản tiêu chuẩn hiện hành là TCVN 7452-2:2016, không áp dụng tiêu chuẩn cũ năm 2004 này trong nghiệm thu và kiểm định.",
+      "van_ban_lien_quan": [
+        "TCVN 7452-2:2016"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7452_3_2004",
       "so_hieu": "TCVN 7452-3:2004",
       "ten": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 3: Thử nghiệm độ bền va đập con lắc",
@@ -15050,6 +15165,33 @@
       "anh_huong_pmu": "Ban QLDA cần lưu ý TCVN 6834:2001 đã hết hiệu lực. Đối với các dự án có hạng mục đường ống dẫn thép, phải áp dụng phiên bản hiện hành là TCVN 6834:2009 để đảm bảo tính pháp lý trong thiết kế, thi công và nghiệm thu.",
       "van_ban_lien_quan": [
         "TCVN 6834:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6700_1_2000",
+      "so_hieu": "TCVN 6700-1:2000",
+      "ten": "Kiểm tra trình độ thợ hàn - Hàn nóng chảy - Phần 1: Thép",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2000-08-10",
+      "ngay_hieu_luc": "2000-08-10",
+      "co_quan": "Bộ Khoa học Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Được thay thế bởi TCVN 6700-1:2017 (ISO 9606-1:2012). Tiêu chuẩn quy định các yêu cầu cơ bản, phạm vi kiểm tra, điều kiện kiểm tra, tiêu chuẩn chấp nhận và chứng chỉ cho thợ hàn thép.",
+      "diem_moi": [
+        "Quy định các nguyên tắc kiểm tra trình độ thợ hàn",
+        "Xác định phạm vi áp dụng cho các phương pháp hàn nóng chảy",
+        "Thiết lập các tiêu chí đánh giá kỹ năng tay nghề thợ hàn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cập nhật áp dụng TCVN 6700-1:2017 thay cho bản 2000 trong công tác quản lý chất lượng mối hàn tại công trường.",
+      "van_ban_lien_quan": [
+        "TCVN 6700-1:2017"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -15955,6 +16097,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_170",
+      "so_hieu": "TCXD 170:1989",
+      "ten": "Kết cấu thép - Gia công, lắp ráp và nghiệm thu - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1989-01-01",
+      "ngay_hieu_luc": "1989-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi TCVN 170:2007 (Kết cấu thép - Gia công, lắp ráp và nghiệm thu - Yêu cầu kỹ thuật).",
+      "diem_moi": [
+        "Quy định về gia công kết cấu thép",
+        "Quy định về lắp ráp kết cấu thép",
+        "Quy định về nghiệm thu kết cấu thép"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng cho các dự án mới. Ban QLDA cần yêu cầu nhà thầu áp dụng TCVN 170:2007 hoặc các tiêu chuẩn hiện hành liên quan đến kết cấu thép.",
+      "van_ban_lien_quan": [
+        "TCVN 170:2007"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_4605",
       "so_hieu": "TCVN 4605:1988",
       "ten": "Kỹ thuật nhiệt - Công tác xây dựng - Tiêu chuẩn thiết kế phần bao che",
@@ -16111,6 +16280,33 @@
       "van_ban_lien_quan": [
         "TCVN 4244:2005",
         "TCVN 4244:2005/SĐ 1:2010"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_16",
+      "so_hieu": "TCXD 16:1986",
+      "ten": "Tiêu chuẩn xây dựng TCXD 16:1986 - Đất xây dựng - Phương pháp xác định độ lún theo tải trọng trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1986-01-01",
+      "ngay_hieu_luc": "1986-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCXD 16:1986 quy định phương pháp xác định độ lún của đất xây dựng theo tải trọng trong phòng thí nghiệm. Hiện tại, tiêu chuẩn này đã HẾT HIỆU LỰC và được thay thế hoàn toàn bởi TCVN 8724:2012.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thí nghiệm nén lún mẫu đất không nở hông.",
+        "Trình tự tiến hành thí nghiệm xác định hệ số nén lún, mô đun biến dạng.",
+        "Phương pháp xử lý kết quả và lập biểu đồ nén lún trong phòng thí nghiệm."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) và đơn vị tư vấn thiết kế, khảo sát địa chất tuyệt đối không áp dụng TCXD 16:1986 cho các dự án hiện nay. Phải yêu cầu nhà thầu khảo sát sử dụng TCVN mới thay thế.",
+      "van_ban_lien_quan": [
+        "TCVN 8724:2012"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -16286,6 +16482,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_4031_1985",
+      "so_hieu": "TCVN 4031:1985",
+      "ten": "Đất xây dựng - Phương pháp xác định độ ẩm trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Uỷ ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 4031:1985 quy định phương pháp xác định độ ẩm của đất xây dựng trong phòng thí nghiệm. Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế bởi TCVN 4196:2012.",
+      "diem_moi": [
+        "Quy định phương pháp sấy khô để xác định độ ẩm của đất.",
+        "Áp dụng cho các loại đất xây dựng trong phòng thí nghiệm địa kỹ thuật.",
+        "Quy định các thiết bị, dụng cụ và quy trình tính toán kết quả độ ẩm."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý các phòng thí nghiệm LAS-XD khi thực hiện thí nghiệm cơ lý đất phải áp dụng tiêu chuẩn hiện hành thay thế (TCVN 4196:2012), không được sử dụng TCVN 4031:1985 trong các hồ sơ nghiệm thu hiện nay.",
+      "van_ban_lien_quan": [
+        "TCVN 4196:2012"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_3121",
       "so_hieu": "TCVN 3121:1979",
       "ten": "Vữa xây dựng - Phương pháp thử",
@@ -16331,6 +16554,33 @@
       "anh_huong_pmu": "Không còn áp dụng trong công tác nghiệm thu vật liệu bê tông tại các dự án. Cần yêu cầu nhà thầu tuân thủ TCVN 3106:2007 hiện hành.",
       "van_ban_lien_quan": [
         "TCVN 3106:2007"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-18",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_45",
+      "so_hieu": "TCXD 45:1978",
+      "ten": "Tiêu chuẩn thiết kế nền nhà và công trình",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1978-01-01",
+      "ngay_hieu_luc": "1978-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật trong thiết kế nền nhà và công trình. Hiện nay đã được thay thế bởi TCVN 10304:2014 (Móng cọc - Tiêu chuẩn thiết kế) và các tiêu chuẩn liên quan đến nền móng hiện hành.",
+      "diem_moi": [
+        "Quy định về khảo sát địa chất công trình",
+        "Phương pháp tính toán sức chịu tải của nền đất",
+        "Các yêu cầu về cấu tạo móng cho công trình dân dụng và công nghiệp"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này trong công tác thiết kế và thẩm định dự án hiện nay. Cần yêu cầu tư vấn thiết kế áp dụng các tiêu chuẩn mới nhất như TCVN 10304:2014.",
+      "van_ban_lien_quan": [
+        "TCVN 10304:2014"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
