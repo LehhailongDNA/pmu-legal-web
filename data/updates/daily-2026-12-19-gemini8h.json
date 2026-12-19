@@ -10173,6 +10173,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7568_17_2016",
+      "so_hieu": "TCVN 7568-17:2016",
+      "ten": "Hệ thống báo cháy - Phần 17: Thiết bị cách ly đường truyền",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-29",
+      "ngay_hieu_luc": "2017-01-18",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí tính năng đối với thiết bị cách ly đường truyền được sử dụng trong hệ thống báo cháy lắp đặt trong và xung quanh các tòa nhà.",
+      "diem_moi": [
+        "Quy định rõ yêu cầu kỹ thuật đối với thiết bị cách ly đường truyền trong hệ thống báo cháy.",
+        "Đưa ra các phương pháp thử nghiệm tiêu chuẩn để đánh giá tính năng của thiết bị.",
+        "Đảm bảo khả năng cô lập sự cố ngắn mạch trên đường truyền tín hiệu báo cháy."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi lập thiết kế, thẩm duyệt và nghiệm thu hệ thống PCCC, yêu cầu nhà thầu cung cấp thiết bị cách ly đường truyền phải đáp ứng TCVN 7568-17:2016 nhằm đảm bảo an toàn và tính đồng bộ cho hệ thống báo cháy tự động của công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 7568 (ISO 7240)",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6415_2",
       "so_hieu": "TCVN 6415-2:2016",
       "ten": "Gạch gốm ốp lát - Phần 2: Phương pháp thử",
@@ -10390,6 +10418,116 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7568_16_2016",
+      "so_hieu": "TCVN 7568-16:2016",
+      "ten": "Hệ thống báo cháy - Phần 16: Thiết bị truyền tin báo cháy và lỗi",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-18",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí hiệu năng đối với thiết bị truyền tin báo cháy và lỗi được sử dụng trong hệ thống phát hiện cháy và báo cháy lắp đặt trong và xung quanh các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định kỹ thuật đối với thiết bị truyền tin báo cháy và lỗi (ATD)",
+        "Định rõ các yêu cầu về chức năng, độ tin cậy và khả năng chống chịu môi trường",
+        "Quy định phương pháp thử nghiệm để đánh giá sự phù hợp của thiết bị truyền tin"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi lập thiết kế bản vẽ thi công và dự toán hệ thống PCCC, đảm bảo các thiết bị truyền tin báo cháy kết nối về trung tâm hoặc cơ quan chức năng phải đạt quy chuẩn kỹ thuật theo TCVN 7568-16:2016.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2013",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7568_18_2016",
+      "so_hieu": "TCVN 7568-18:2016",
+      "ten": "Hệ thống báo cháy - Phần 18: Thiết bị báo động âm thanh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-18",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí tính năng đối với thiết bị báo động âm thanh trong các hệ thống báo cháy được lắp đặt trong và xung quanh các công trình xây dựng, sử dụng tín hiệu âm thanh để cảnh báo cho những người có mặt tại hiện trường.",
+      "diem_moi": [
+        "Quy định chi tiết các yêu cầu kỹ thuật đối với thiết bị báo động âm thanh.",
+        "Xác định rõ phương pháp thử nghiệm để đánh giá tính năng của thiết bị.",
+        "Đảm bảo khả năng tương thích với toàn bộ hệ thống báo cháy tự động của công trình."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu đơn vị tư vấn thiết kế, nhà thầu thi công tuân thủ nghiêm ngặt khi lựa chọn và lắp đặt thiết bị báo động âm thanh thuộc hệ thống PCCC, đảm bảo chủng loại vật tư đạt chuẩn khi nghiệm thu với cơ quan chức năng.",
+      "van_ban_lien_quan": [
+        "TCVN 7568 (Bộ tiêu chuẩn về Hệ thống báo cháy)",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7568_19_2016",
+      "so_hieu": "TCVN 7568-19:2016",
+      "ten": "Hệ thống báo cháy - Phần 19: Thiết kế, lắp đặt, vận hành và bảo trì hệ thống báo cháy cố định trong nhà và xung quanh tòa nhà",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-12",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Tiêu chuẩn này quy định các yêu cầu đối với việc thiết kế, lắp đặt, vận hành và bảo trì hệ thống báo cháy cố định trong các công trình nhà và xung quanh công trình. Tiêu chuẩn áp dụng cho các hệ thống báo cháy tự động, hệ thống báo cháy bằng tay và các thiết bị liên quan đến truyền tín hiệu báo cháy.",
+      "diem_moi": [
+        "Quy định chi tiết các bước thiết kế hệ thống báo cháy cố định cho công trình từ khâu khảo sát đến lập bản vẽ thi công.",
+        "Xác định rõ các vị trí lắp đặt đầu báo khói, đầu báo nhiệt, nút ấn báo cháy đảm bảo diện tích bảo vệ và khoảng cách tối ưu.",
+        "Đưa ra các yêu cầu kỹ thuật đối với cáp tín hiệu, nguồn điện dự phòng và phương thức kết nối với trung tâm báo cháy."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu đơn vị tư vấn thiết kế và nhà thầu thi công áp dụng nghiêm ngặt các điều kiện về khoảng cách lắp đặt đầu báo, độ cao đặt thiết bị, phương án đi dây và nguồn điện dự phòng theo TCVN 7568-19:2016. Đây là cơ sở pháp lý quan trọng khi nghiệm thu hệ thống PCCC trước khi bàn giao công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 7568 (các phần khác)",
+        "QCVN 06:2022/BXD",
+        "Luật Phòng cháy và Chữa cháy"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7568_20_2016",
+      "so_hieu": "TCVN 7568-20:2016",
+      "ten": "Hệ thống báo cháy - Phần 20: Thiết bị hút khói",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2016-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn CÒN HIỆU LỰC. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí hoạt động đối với thiết bị hút khói được sử dụng trong hệ thống báo cháy lắp đặt trong các tòa nhà.",
+      "diem_moi": [
+        "Quy định chi tiết về yêu cầu kỹ thuật đối với thiết bị hút khói",
+        "Phương pháp thử nghiệm độ nhạy và độ tin cậy của thiết bị",
+        "Tiêu chí đánh giá sự phù hợp của thiết bị trong hệ thống báo cháy"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ kiểm định thiết bị hút khói phù hợp với tiêu chuẩn này trong hồ sơ nghiệm thu hệ thống PCCC.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -11648,6 +11786,62 @@
         "TCVN 7568 (Các phần liên quan đến hệ thống báo cháy)",
         "QCVN 06:2022/BXD",
         "Luật Phòng cháy và Chữa cháy"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7568_9_2015",
+      "so_hieu": "TCVN 7568-9:2015",
+      "ten": "Hệ thống báo cháy - Phần 9: Hướng dẫn thiết kế, lắp đặt, vận hành và bảo dưỡng hệ thống báo cháy trong và xung quanh tòa nhà",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2016-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC, quy định các yêu cầu kỹ thuật đối với việc thiết kế, lắp đặt, vận hành và bảo dưỡng hệ thống báo cháy tự động và bằng tay trong và xung quanh công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết việc bố trí đầu báo cháy, nút ấn báo cháy và thiết bị âm thanh cảnh báo.",
+        "Hướng dẫn các bước kiểm tra, bảo dưỡng định kỳ hệ thống báo cháy.",
+        "Đưa ra các tiêu chí về khoảng cách, độ cao và diện tích bảo vệ cho từng loại thiết bị phát hiện cháy."
+      ],
+      "anh_huong_pmu": "PMU phải tuân thủ nghiêm ngặt khi thẩm định thiết kế bản vẽ thi công và dự toán hạng mục PCCC, đảm bảo hệ thống báo cháy đạt chuẩn trước khi nghiệm thu đưa vào sử dụng.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2022/BXD",
+        "TCVN 3890:2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7568_13_2015",
+      "so_hieu": "TCVN 7568-13:2015",
+      "ten": "Hệ thống báo cháy - Phần 13: Thiết bị chỉ báo và điều khiển",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2015-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí thực hiện đối với thiết bị chỉ báo và điều khiển (CIE) dùng trong hệ thống báo cháy lắp đặt trong các tòa nhà.",
+      "diem_moi": [
+        "Quy định chi tiết về cấu trúc và chức năng của thiết bị chỉ báo và điều khiển",
+        "Thiết lập các yêu cầu về độ tin cậy và khả năng chống chịu môi trường",
+        "Hướng dẫn phương pháp thử nghiệm cho các chức năng báo cháy và điều khiển thiết bị ngoại vi"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra thiết bị báo cháy lắp đặt tại dự án phải đáp ứng tiêu chuẩn này để đảm bảo nghiệm thu PCCC.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2015",
+        "TCVN 7568-2:2013"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -13306,6 +13500,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7568_4_2013",
+      "so_hieu": "TCVN 7568-4:2013",
+      "ten": "Hệ thống báo cháy - Phần 4: Thiết bị báo cháy và báo hiệu bằng âm thanh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2013-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí thực hiện đối với thiết bị báo cháy và báo hiệu bằng âm thanh trong hệ thống báo cháy lắp đặt trong và xung quanh các tòa nhà.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật đối với thiết bị báo cháy bằng âm thanh",
+        "Quy định phương pháp thử nghiệm độ bền, độ tin cậy của thiết bị",
+        "Quy định các tiêu chí thực hiện đối với thiết bị báo hiệu bằng âm thanh"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra sự phù hợp của các thiết bị báo cháy bằng âm thanh trong hồ sơ thiết kế và nghiệm thu công trình theo đúng tiêu chuẩn này để đảm bảo an toàn PCCC.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2010",
+        "TCVN 7568-2:2013"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_03_2013_bct",
       "so_hieu": "QCVN 03:2013/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm",
@@ -13387,6 +13609,35 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7568_6_2013",
+      "so_hieu": "TCVN 7568-6:2013",
+      "ten": "Tiêu chuẩn quốc gia TCVN 7568-6:2013 (ISO 7240-6:2007) Hệ thống báo cháy - Phần 6: Thiết bị báo cháy nổ khí - Thiết bị đo điểm cháy tập trung cho khí dễ cháy",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2013-12-25",
+      "ngay_hieu_luc": "2014-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí tính năng cho các thiết bị báo cháy nổ khí dạng đo điểm cháy tập trung, sử dụng trong hệ thống báo cháy và phát hiện cháy lắp đặt trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định kỹ thuật đối với thiết bị đo điểm cháy tập trung dùng để phát hiện khí dễ cháy.",
+        "Xác định rõ các phương pháp thử nghiệm tính năng hoạt động, độ bền cơ học và môi trường.",
+        "Đảm bảo tính đồng bộ với hệ thống tiêu chuẩn ISO 7240 quốc tế về PCCC."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý khi thiết kế, thẩm duyệt và nghiệm thu hệ thống PCCC tại các hạng mục công trình có nguy cơ cháy nổ cao (khu vực sử dụng khí gas, kho hóa chất, tầng hầm), yêu cầu nhà thầu thi công phải sử dụng các thiết bị đạt chuẩn TCVN 7568-6:2013 hoặc tiêu chuẩn quốc tế tương đương được chấp thuận.",
+      "van_ban_lien_quan": [
+        "TCVN 7568 (ISO 7240) các phần khác",
+        "QCVN 06:2022/BXD",
+        "Luật Phòng cháy và Chữa cháy"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },

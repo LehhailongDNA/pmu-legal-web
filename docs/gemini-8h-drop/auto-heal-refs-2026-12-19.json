@@ -8,20 +8,20 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-01",
       "ngay_hieu_luc": "2025-02-15",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn thi hành các quy định mới về quản lý dự án đầu tư xây dựng, lập, thẩm định, phê duyệt dự án, thiết kế xây dựng triển khai sau thiết kế cơ sở, lựa chọn nhà thầu và quản lý hợp đồng trong hoạt động xây dựng thuộc thẩm quyền của Ban QLDA.",
+      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết về các nội dung quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý chi phí đầu tư xây dựng áp dụng cho các Ban Quản lý dự án (PMU).",
       "diem_moi": [
-        "Chuẩn hóa quy trình lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở tại các Ban Quản lý dự án chuyên ngành, khu vực.",
-        "Quy định chi tiết việc áp dụng mô hình thông tin công trình (BIM) bắt buộc đối với các dự án đầu tư công nhóm A và dự án sử dụng vốn nhà nước ngoài đầu tư công theo lộ trình mới.",
-        "Siết chặt công tác quản lý tiến độ, chất lượng, khối lượng và chi phí tại hiện trường, tăng cường trách nhiệm giải trình của Chủ đầu tư/PMU."
+        "Chuẩn hóa quy trình thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở.",
+        "Quy định rõ trách nhiệm của Chủ đầu tư/PMU trong việc lập và trình phê duyệt quyết toán dự án hoàn thành.",
+        "Cập nhật các biểu mẫu báo cáo giám sát, đánh giá đầu tư và quản lý hợp đồng xây dựng."
       ],
-      "anh_huong_pmu": "PMU cần rà soát lại các quy trình nội bộ về quản lý dự án, đặc biệt là công tác thẩm định thiết kế bản vẽ thi công, dự toán và áp dụng BIM; cập nhật các biểu mẫu hồ sơ nghiệm thu, thanh quyết toán theo đúng chuẩn mới của Thông tư để tránh rủi ro pháp lý khi thanh tra, kiểm toán.",
+      "anh_huong_pmu": "PMU cần rà soát lại các mốc thời gian trình thẩm định thiết kế, dự toán và hồ sơ nghiệm thu thanh toán theo đúng biểu mẫu mới ban hành kèm theo Thông tư này.",
       "van_ban_lien_quan": [
         "Luật Xây dựng số 50/2014/QH13",
         "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
@@ -34,27 +34,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD do Bộ Xây dựng ban hành hiện đang còn hiệu lực toàn bộ. Phạm vi điều chỉnh quy định chi tiết về quản lý dự án đầu tư xây dựng, lập, thẩm định, phê duyệt thiết kế xây dựng, dự toán xây dựng và quản lý thực hiện hợp đồng xây dựng áp dụng cho các cơ quan, tổ chức, cá nhân quản lý dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
+          "body": "Thông tư số 42/2025/TT-BXD hiện đang còn hiệu lực toàn bộ, áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động đầu tư xây dựng sử dụng vốn nhà nước, vốn đầu tư công và các nguồn vốn khác theo quy định pháp luật."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định cụ thể trách nhiệm và quyền hạn của Chủ đầu tư, Ban Quản lý dự án (PMU) trong việc lập kế hoạch lựa chọn nhà thầu, quản lý chất lượng thi công xây dựng công trình, kiểm tra vật liệu đầu vào, nghiệm thu hạng mục công trình và bàn giao đưa vào sử dụng, đồng thời chuẩn hóa các bước kiểm tra công tác nghiệm thu theo quy định pháp luật xây dựng hiện hành."
+          "body": "Quy định chi tiết về hồ sơ trình thẩm định báo cáo nghiên cứu khả thi, thiết kế xây dựng triển khai sau thiết kế cơ sở; quy định về quản lý chi phí, định mức và giá xây dựng công trình làm cơ sở cho PMU lập và quản lý chi phí dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa và phát triển các quy định trước đây về quản lý dự án, đồng thời bãi bỏ hoặc sửa đổi các nội dung không còn phù hợp tại các thông tư hướng dẫn trước đó về quản lý chi phí, định mức và hợp đồng xây dựng, tạo hành lang pháp lý đồng bộ cho các PMU triển khai nhiệm vụ."
+          "body": "Thông tư này thay thế hoặc chuẩn hóa các nội dung hướng dẫn trước đây chưa đồng bộ tại các thông tư cũ về quản lý dự án, đảm bảo tính thống nhất với hệ thống Nghị định hướng dẫn Luật Xây dựng hiện hành."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt trước thời điểm Thông tư này có hiệu lực nhưng chưa phê duyệt thiết kế bản vẽ thi công và dự toán, tiếp tục thực hiện theo các quy định mới hoặc áp dụng điều khoản chuyển tiếp được quy định cụ thể tại Thông tư để đảm bảo không làm gián đoạn tiến độ dự án."
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt chủ trương đầu tư hoặc đã nộp hồ sơ thẩm định trước ngày Thông tư có hiệu lực nhưng chưa được phê duyệt, chủ đầu tư rà soát để áp dụng quy định thuận lợi hoặc chuyển tiếp theo hướng dẫn cụ thể của Bộ Xây dựng."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư tiền nhiệm, Thông tư số 42/2025/TT-BXD bổ sung các chế tài và yêu cầu chi tiết hơn về ứng dụng công nghệ thông tin, quản lý rủi ro trong dự án đầu tư xây dựng, phân định rõ ràng hơn trách nhiệm giữa chủ đầu tư và tư vấn giám sát, tư vấn thiết kế, đồng thời tinh giản một số thủ tục hành chính trong công tác thẩm định thiết kế, dự toán tại các cơ quan chuyên môn về xây dựng."
+          "body": "So với các thông tư tiền nhiệm, Thông tư 42/2025/TT-BXD cắt giảm tối đa các thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế bản vẽ thi công tại cơ quan chuyên môn về xây dựng đối với các công trình cấp nhỏ và vừa, đồng thời tăng cường tính tự chủ và chịu trách nhiệm của Ban QLDA."
         }
       ]
     },
@@ -9611,6 +9611,464 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với các quy định cũ trước năm 2016, TCVN 7568-14:2015 cập nhật theo tiêu chuẩn ISO hiện đại, đưa ra các phương pháp luận rõ ràng hơn trong việc đánh giá rủi ro cháy, phân chia vùng báo cháy (zone) và yêu cầu khắt khe về độ tin cậy của đường truyền tín hiệu nhằm giảm thiểu tối đa tình trạng báo giả tại các công trình lớn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_4_2013",
+      "so_hieu": "TCVN 7568-4:2013",
+      "ten": "Hệ thống báo cháy - Phần 4: Thiết bị báo cháy và báo hiệu bằng âm thanh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2013-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí thực hiện đối với thiết bị báo cháy và báo hiệu bằng âm thanh trong hệ thống báo cháy lắp đặt trong và xung quanh các tòa nhà.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật đối với thiết bị báo cháy bằng âm thanh",
+        "Quy định phương pháp thử nghiệm độ bền, độ tin cậy của thiết bị",
+        "Quy định các tiêu chí thực hiện đối với thiết bị báo hiệu bằng âm thanh"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra sự phù hợp của các thiết bị báo cháy bằng âm thanh trong hồ sơ thiết kế và nghiệm thu công trình theo đúng tiêu chuẩn này để đảm bảo an toàn PCCC.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2010",
+        "TCVN 7568-2:2013"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Phạm vi áp dụng cho thiết bị báo cháy và báo hiệu bằng âm thanh dùng trong hệ thống báo cháy của tòa nhà."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về yêu cầu kỹ thuật, phương pháp thử và tiêu chí thực hiện cho thiết bị báo cháy bằng âm thanh."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, tiêu chuẩn vẫn đang được áp dụng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định của Bộ Khoa học và Công nghệ."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn quốc gia tương đương với ISO 7240-3:2010, không có sự thay đổi so với các phiên bản trước đó."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_6_2013",
+      "so_hieu": "TCVN 7568-6:2013",
+      "ten": "Tiêu chuẩn quốc gia TCVN 7568-6:2013 (ISO 7240-6:2007) Hệ thống báo cháy - Phần 6: Thiết bị báo cháy nổ khí - Thiết bị đo điểm cháy tập trung cho khí dễ cháy",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2013-12-25",
+      "ngay_hieu_luc": "2014-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí tính năng cho các thiết bị báo cháy nổ khí dạng đo điểm cháy tập trung, sử dụng trong hệ thống báo cháy và phát hiện cháy lắp đặt trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định kỹ thuật đối với thiết bị đo điểm cháy tập trung dùng để phát hiện khí dễ cháy.",
+        "Xác định rõ các phương pháp thử nghiệm tính năng hoạt động, độ bền cơ học và môi trường.",
+        "Đảm bảo tính đồng bộ với hệ thống tiêu chuẩn ISO 7240 quốc tế về PCCC."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý khi thiết kế, thẩm duyệt và nghiệm thu hệ thống PCCC tại các hạng mục công trình có nguy cơ cháy nổ cao (khu vực sử dụng khí gas, kho hóa chất, tầng hầm), yêu cầu nhà thầu thi công phải sử dụng các thiết bị đạt chuẩn TCVN 7568-6:2013 hoặc tiêu chuẩn quốc tế tương đương được chấp thuận.",
+      "van_ban_lien_quan": [
+        "TCVN 7568 (ISO 7240) các phần khác",
+        "QCVN 06:2022/BXD",
+        "Luật Phòng cháy và Chữa cháy"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7568-6:2013 hiện đang còn hiệu lực thi hành. Tiêu chuẩn này áp dụng cho các thiết bị báo cháy nổ khí sử dụng nguyên lý đo điểm cháy tập trung đối với khí dễ cháy trong các hệ thống báo cháy lắp đặt trong và xung quanh các công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định cụ thể về yêu cầu kỹ thuật đối với cảm biến khí, mạch xử lý tín hiệu, khả năng chống nhiễu điện từ, độ bền với điều kiện môi trường (nhiệt độ, độ ẩm, rung động) và các phương pháp thử nghiệm tiêu chuẩn để đánh giá chất lượng thiết bị trước khi đưa vào lắp đặt công trình."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tính đến thời điểm hiện tại, TCVN 7568-6:2013 chưa bị thay thế hay bãi bỏ bởi tiêu chuẩn mới nào khác trong cùng lĩnh vực thiết bị báo cháy nổ khí dạng điểm."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn được công bố theo Quyết định của Bộ Khoa học và Công nghệ, là căn cứ pháp lý kỹ thuật bắt buộc áp dụng trong công tác thiết kế, thẩm định, thi công và nghiệm thu hệ thống PCCC tại các dự án đầu tư xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Tiêu chuẩn này kế thừa các nguyên tắc kỹ thuật của ISO 7240-6:2007, nâng cao yêu cầu về độ chính xác và độ tin cậy của thiết bị phát hiện khí dễ cháy so với các quy định cũ trước đó, đảm bảo sự tương thích với hệ thống tiêu chuẩn quốc gia đồng bộ về PCCC."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_9_2015",
+      "so_hieu": "TCVN 7568-9:2015",
+      "ten": "Hệ thống báo cháy - Phần 9: Hướng dẫn thiết kế, lắp đặt, vận hành và bảo dưỡng hệ thống báo cháy trong và xung quanh tòa nhà",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2016-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC, quy định các yêu cầu kỹ thuật đối với việc thiết kế, lắp đặt, vận hành và bảo dưỡng hệ thống báo cháy tự động và bằng tay trong và xung quanh công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết việc bố trí đầu báo cháy, nút ấn báo cháy và thiết bị âm thanh cảnh báo.",
+        "Hướng dẫn các bước kiểm tra, bảo dưỡng định kỳ hệ thống báo cháy.",
+        "Đưa ra các tiêu chí về khoảng cách, độ cao và diện tích bảo vệ cho từng loại thiết bị phát hiện cháy."
+      ],
+      "anh_huong_pmu": "PMU phải tuân thủ nghiêm ngặt khi thẩm định thiết kế bản vẽ thi công và dự toán hạng mục PCCC, đảm bảo hệ thống báo cháy đạt chuẩn trước khi nghiệm thu đưa vào sử dụng.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2022/BXD",
+        "TCVN 3890:2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7568-9:2015 hiện vẫn đang còn hiệu lực thi hành, áp dụng cho việc thiết kế, lắp đặt, vận hành và bảo dưỡng hệ thống báo cháy tự động và hệ thống báo cháy bằng tay tại các công trình xây dựng dân dụng và công nghiệp."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định cụ thể các yêu cầu kỹ thuật về vị trí lắp đặt đầu báo khói, báo nhiệt, nút ấn, chuông/còi báo động; yêu cầu về đường dây tín hiệu, nguồn điện dự phòng và quy trình kiểm tra, bảo trì hệ thống định kỳ."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này tương đương hoàn toàn với ISO 7240-14:2013 và được áp dụng đồng bộ cùng TCVN 3890:2023 (phương tiện phòng cháy và chữa cháy cho nhà và công trình - trang bị, bố trí)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực theo quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng cho tất cả các dự án đầu tư xây dựng mới, cải tạo có hạng mục hệ thống báo cháy."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Kế thừa và chuẩn hóa các quy định kỹ thuật từ các phiên bản tiêu chuẩn trước đây, đồng bộ hóa với hệ thống tiêu chuẩn ISO quốc tế về thiết bị báo cháy."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_13_2015",
+      "so_hieu": "TCVN 7568-13:2015",
+      "ten": "Hệ thống báo cháy - Phần 13: Thiết bị chỉ báo và điều khiển",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2015-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí thực hiện đối với thiết bị chỉ báo và điều khiển (CIE) dùng trong hệ thống báo cháy lắp đặt trong các tòa nhà.",
+      "diem_moi": [
+        "Quy định chi tiết về cấu trúc và chức năng của thiết bị chỉ báo và điều khiển",
+        "Thiết lập các yêu cầu về độ tin cậy và khả năng chống chịu môi trường",
+        "Hướng dẫn phương pháp thử nghiệm cho các chức năng báo cháy và điều khiển thiết bị ngoại vi"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra thiết bị báo cháy lắp đặt tại dự án phải đáp ứng tiêu chuẩn này để đảm bảo nghiệm thu PCCC.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2015",
+        "TCVN 7568-2:2013"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Áp dụng cho thiết bị chỉ báo và điều khiển (CIE) trong hệ thống báo cháy tự động."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về yêu cầu kỹ thuật, chức năng chỉ báo, chức năng điều khiển, các trạng thái hoạt động và yêu cầu về nguồn điện."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, vẫn đang áp dụng phiên bản 2015."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 3959/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn quốc gia tương đương với ISO 7240-2:2003, thay thế cho các quy định cũ về thiết bị điều khiển báo cháy trước năm 2015."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_16_2016",
+      "so_hieu": "TCVN 7568-16:2016",
+      "ten": "Hệ thống báo cháy - Phần 16: Thiết bị truyền tin báo cháy và lỗi",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-18",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí hiệu năng đối với thiết bị truyền tin báo cháy và lỗi được sử dụng trong hệ thống phát hiện cháy và báo cháy lắp đặt trong và xung quanh các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định kỹ thuật đối với thiết bị truyền tin báo cháy và lỗi (ATD)",
+        "Định rõ các yêu cầu về chức năng, độ tin cậy và khả năng chống chịu môi trường",
+        "Quy định phương pháp thử nghiệm để đánh giá sự phù hợp của thiết bị truyền tin"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi lập thiết kế bản vẽ thi công và dự toán hệ thống PCCC, đảm bảo các thiết bị truyền tin báo cháy kết nối về trung tâm hoặc cơ quan chức năng phải đạt quy chuẩn kỹ thuật theo TCVN 7568-16:2016.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2013",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản hiện đang Còn hiệu lực. Tiêu chuẩn này áp dụng cho thiết bị truyền tin báo cháy và lỗi làm giao diện giữa hệ thống báo cháy tại công trình và trung tâm nhận tin báo cháy (như cơ quan Cảnh sát PCCC hoặc phòng trực điều khiển trung tâm)."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về cấu trúc, nguồn điện dự phòng, tính toàn vẹn của đường truyền tín hiệu cảnh báo cháy và lỗi, đảm bảo tín hiệu không bị gián đoạn hoặc thất lạc khi xảy ra sự cố cháy nổ."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này tương đương hoàn toàn với ISO 7240-16:2007 và hiện chưa có văn bản nào thay thế hay bãi bỏ."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực theo Quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng bắt buộc trong công tác thiết kế, thẩm duyệt và nghiệm thu hệ thống PCCC tại các dự án đầu tư xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn quốc gia chuẩn hóa kỹ thuật cho thiết bị truyền tin báo cháy, đồng bộ hóa với hệ thống tiêu chuẩn ISO/IEC quốc tế, nâng cao độ tin cậy so với các thiết bị tự chế hoặc không đạt chuẩn trước đây."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_17_2016",
+      "so_hieu": "TCVN 7568-17:2016",
+      "ten": "Hệ thống báo cháy - Phần 17: Thiết bị cách ly đường truyền",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-29",
+      "ngay_hieu_luc": "2017-01-18",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí tính năng đối với thiết bị cách ly đường truyền được sử dụng trong hệ thống báo cháy lắp đặt trong và xung quanh các tòa nhà.",
+      "diem_moi": [
+        "Quy định rõ yêu cầu kỹ thuật đối với thiết bị cách ly đường truyền trong hệ thống báo cháy.",
+        "Đưa ra các phương pháp thử nghiệm tiêu chuẩn để đánh giá tính năng của thiết bị.",
+        "Đảm bảo khả năng cô lập sự cố ngắn mạch trên đường truyền tín hiệu báo cháy."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi lập thiết kế, thẩm duyệt và nghiệm thu hệ thống PCCC, yêu cầu nhà thầu cung cấp thiết bị cách ly đường truyền phải đáp ứng TCVN 7568-17:2016 nhằm đảm bảo an toàn và tính đồng bộ cho hệ thống báo cháy tự động của công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 7568 (ISO 7240)",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7568-17:2016 hiện đang còn hiệu lực. Tiêu chuẩn này áp dụng cho thiết bị cách ly đường truyền được sử dụng trong các hệ thống phát hiện cháy và báo cháy tự động lắp đặt trong và xung quanh các công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các yêu cầu kỹ thuật đối với thiết bị cách ly đường truyền nhằm đảm bảo khi xảy ra ngắn mạch trên một điểm của mạch tín hiệu, thiết bị cách ly sẽ cô lập phần bị sự cố, giữ cho phần còn lại của hệ thống báo cháy tiếp tục hoạt động bình thường."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này tương đương với tiêu chuẩn quốc tế ISO 7240-17:2009. Tính đến thời điểm hiện tại, TCVN 7568-17:2016 chưa bị thay thế hay bãi bỏ bởi tiêu chuẩn mới nào khác."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn được công bố theo Quyết định số 4174/QĐ-BKHCN ngày 29/12/2016 của Bộ Khoa học và Công nghệ và có hiệu lực thi hành từ năm 2017."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn quốc gia đầu tiên quy định chuyên biệt cho thiết bị cách ly đường truyền trong hệ thống báo cháy tại Việt Nam, chuẩn hóa các chỉ tiêu kỹ thuật theo tiêu chuẩn ISO, thay thế cho việc áp dụng các tiêu chuẩn cơ sở hoặc tiêu chuẩn nước ngoài trước đây."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_18_2016",
+      "so_hieu": "TCVN 7568-18:2016",
+      "ten": "Hệ thống báo cháy - Phần 18: Thiết bị báo động âm thanh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-18",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí tính năng đối với thiết bị báo động âm thanh trong các hệ thống báo cháy được lắp đặt trong và xung quanh các công trình xây dựng, sử dụng tín hiệu âm thanh để cảnh báo cho những người có mặt tại hiện trường.",
+      "diem_moi": [
+        "Quy định chi tiết các yêu cầu kỹ thuật đối với thiết bị báo động âm thanh.",
+        "Xác định rõ phương pháp thử nghiệm để đánh giá tính năng của thiết bị.",
+        "Đảm bảo khả năng tương thích với toàn bộ hệ thống báo cháy tự động của công trình."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu đơn vị tư vấn thiết kế, nhà thầu thi công tuân thủ nghiêm ngặt khi lựa chọn và lắp đặt thiết bị báo động âm thanh thuộc hệ thống PCCC, đảm bảo chủng loại vật tư đạt chuẩn khi nghiệm thu với cơ quan chức năng.",
+      "van_ban_lien_quan": [
+        "TCVN 7568 (Bộ tiêu chuẩn về Hệ thống báo cháy)",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn này hiện đang còn hiệu lực, áp dụng đối với các thiết bị báo động âm thanh sử dụng trong hệ thống báo cháy tự động lắp đặt tại các công trình xây dựng dân dụng và công nghiệp."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ các thông số kỹ thuật tối thiểu về cường độ âm thanh, tần số phát, độ bền cơ học, khả năng chống chịu điều kiện môi trường (nhiệt độ, độ ẩm, rung động) của thiết bị báo động âm thanh."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tính đến thời điểm hiện tại, TCVN 7568-18:2016 chưa có văn bản thay thế hoặc sửa đổi bổ sung chính thức nào làm mất hiệu lực."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành theo Quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng cho các dự án đầu tư xây dựng mới, cải tạo có hạng mục phòng cháy chữa cháy."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Tiêu chuẩn này được xây dựng dựa trên ISO 7243 và các tiêu chuẩn quốc tế tương đương, cập nhật các yêu cầu kỹ thuật tiên tiến hơn so với các quy định cũ về thiết bị báo động trong hệ thống PCCC trước đó."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_19_2016",
+      "so_hieu": "TCVN 7568-19:2016",
+      "ten": "Hệ thống báo cháy - Phần 19: Thiết kế, lắp đặt, vận hành và bảo trì hệ thống báo cháy cố định trong nhà và xung quanh tòa nhà",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-12",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Tiêu chuẩn này quy định các yêu cầu đối với việc thiết kế, lắp đặt, vận hành và bảo trì hệ thống báo cháy cố định trong các công trình nhà và xung quanh công trình. Tiêu chuẩn áp dụng cho các hệ thống báo cháy tự động, hệ thống báo cháy bằng tay và các thiết bị liên quan đến truyền tín hiệu báo cháy.",
+      "diem_moi": [
+        "Quy định chi tiết các bước thiết kế hệ thống báo cháy cố định cho công trình từ khâu khảo sát đến lập bản vẽ thi công.",
+        "Xác định rõ các vị trí lắp đặt đầu báo khói, đầu báo nhiệt, nút ấn báo cháy đảm bảo diện tích bảo vệ và khoảng cách tối ưu.",
+        "Đưa ra các yêu cầu kỹ thuật đối với cáp tín hiệu, nguồn điện dự phòng và phương thức kết nối với trung tâm báo cháy."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu đơn vị tư vấn thiết kế và nhà thầu thi công áp dụng nghiêm ngặt các điều kiện về khoảng cách lắp đặt đầu báo, độ cao đặt thiết bị, phương án đi dây và nguồn điện dự phòng theo TCVN 7568-19:2016. Đây là cơ sở pháp lý quan trọng khi nghiệm thu hệ thống PCCC trước khi bàn giao công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 7568 (các phần khác)",
+        "QCVN 06:2022/BXD",
+        "Luật Phòng cháy và Chữa cháy"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn TCVN 7568-19:2016 hiện đang CÒN HIỆU LỰC. Phạm vi điều chỉnh bao gồm các yêu cầu về thiết kế, lắp đặt, vận hành và bảo trì hệ thống báo cháy cố định lắp đặt trong và xung quanh các tòa nhà, công trình xây dựng nhằm bảo vệ con người và tài sản."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về việc lựa chọn thiết bị báo cháy (đầu báo khói, đầu báo nhiệt, nút ấn, chuông/còi báo động); quy tắc bố trí vị trí lắp đặt không bị che khuất; yêu cầu về khả năng truyền tin hiệu chuẩn xác đến trung tâm điều khiển; yêu cầu về nguồn điện chính và nguồn điện dự phòng đảm bảo hoạt động liên tục khi mất điện."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCVN 7568-19:2016 tương đương với tiêu chuẩn quốc tế ISO 7240-19 và hiện tại chưa có văn bản nào thay thế. Các dự án xây dựng khi thiết kế hệ thống báo cháy phải tuân thủ đồng bộ tiêu chuẩn này cùng với các quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình (QCVN 06)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực theo Quyết định công bố của Bộ Khoa học và Công nghệ. Áp dụng cho các dự án đầu tư xây dựng mới, cải tạo hoặc thay thế hệ thống báo cháy trong các công trình dân dụng và công nghiệp."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 7568-19:2016 là tiêu chuẩn nền tảng chuẩn hóa các quy định kỹ thuật về thiết kế và lắp đặt hệ thống báo cháy theo tiêu chuẩn ISO, khắc phục các khoảng trống kỹ thuật của các quy định cũ trước đây, giúp nâng cao tính đồng bộ và độ tin cậy của hệ thống báo cháy tại Việt Nam."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_20_2016",
+      "so_hieu": "TCVN 7568-20:2016",
+      "ten": "Hệ thống báo cháy - Phần 20: Thiết bị hút khói",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2016-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn CÒN HIỆU LỰC. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí hoạt động đối với thiết bị hút khói được sử dụng trong hệ thống báo cháy lắp đặt trong các tòa nhà.",
+      "diem_moi": [
+        "Quy định chi tiết về yêu cầu kỹ thuật đối với thiết bị hút khói",
+        "Phương pháp thử nghiệm độ nhạy và độ tin cậy của thiết bị",
+        "Tiêu chí đánh giá sự phù hợp của thiết bị trong hệ thống báo cháy"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ kiểm định thiết bị hút khói phù hợp với tiêu chuẩn này trong hồ sơ nghiệm thu hệ thống PCCC.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho các thiết bị hút khói dùng trong hệ thống báo cháy tự động tại các công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về cấu tạo, yêu cầu kỹ thuật, phương pháp thử nghiệm và các tiêu chí đánh giá hoạt động của thiết bị hút khói."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi, tiêu chuẩn vẫn đang áp dụng theo nội dung ban hành năm 2016."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành (28/12/2016)."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn kỹ thuật chuyên ngành, không có sự thay đổi so với các phiên bản trước đó vì đây là lần ban hành đầu tiên cho nội dung này."
         }
       ]
     }
