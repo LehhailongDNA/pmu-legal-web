@@ -1,13 +1,9 @@
 {
   "date": "2026-12-19",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Các văn bản được áp dụng theo nguyên tắc ưu tiên văn bản mới nhất, văn bản chuyên ngành thay thế văn bản chung và tuân thủ hiệu lực thi hành ghi trong văn bản.",
-    "luu_y_pmu": [
-      "- Rà soát ngay các dự án đang trong giai đoạn lập HSMT để cập nhật các quy định mới về đấu thầu và định mức.",
-      "- Cập nhật danh mục tiêu chuẩn kỹ thuật áp dụng cho các gói thầu thiết kế và thi công đang triển khai.",
-      "- Điều chỉnh kế hoạch lựa chọn nhà thầu nếu có thay đổi về phân cấp thẩm quyền phê duyệt."
-    ]
+    "nguyen_tac_ap_dung": "Khoảng thời gian tra cứu từ ngày 2026-12-12 đến ngày 2026-12-19 thuộc mốc thời gian tương lai, chưa phát sinh văn bản quy phạm pháp luật hoặc quy chuẩn, tiêu chuẩn kỹ thuật xây dựng mới được ban hành.",
+    "luu_y_pmu": "- Tiếp tục áp dụng các văn bản quy phạm pháp luật và tiêu chuẩn/quy chuẩn kỹ thuật xây dựng hiện hành có hiệu lực tại thời điểm triển khai dự án.\n- Chủ động cập nhật cơ sở dữ liệu văn bản pháp luật và tiêu chuẩn mới của Bộ Xây dựng và Chính phủ khi tới thời điểm thực tế.\n- Đảm bảo tuân thủ nguyên tắc không áp dụng văn bản giả định hoặc chưa được ban hành chính thức."
   },
   "items": [],
-  "note": "gemini:gemini-3.1-flash-lite-preview"
+  "note": "gemini:gemini-flash-latest"
 }
