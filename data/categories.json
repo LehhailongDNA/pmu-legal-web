@@ -7250,6 +7250,42 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6415_14_2016",
+              "docCode": "TCVN 6415-14:2016",
+              "title": "Gạch gốm ốp lát - Phần 14: Xác định độ chống mài mòn sâu cho gạch không men",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6415_16_2016",
+              "docCode": "TCVN 6415-16:2016",
+              "title": "Gạch gốm ốp lát - Phương pháp thử - Phần 16: Xác định hệ số giãn nở nhiệt ẩm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6415_17_2016",
+              "docCode": "TCVN 6415-17:2016",
+              "title": "Gạch gốm ốp lát - Phương pháp thử - Phần 17: Xác định độ bền va đập bằng cách đo hệ số hồi phục",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3992",
+              "docCode": "TCVN 3992:1985",
+              "title": "Đất xây dựng - Phân loại",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8837,6 +8873,33 @@
               "id": "tcvn_10324",
               "docCode": "TCVN 10324:2014",
               "title": "Công trình thủy lợi - Yêu cầu kỹ thuật khoan phun xi măng và vữa gốc xi măng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_10884_4",
+              "docCode": "TCVN 10884-4:2015",
+              "title": "Cần trục - An toàn - Phần 4: Cần trục jib",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_52",
+              "docCode": "TCVN 52",
+              "title": "Tiêu chuẩn Việt Nam TCVN 52 (hoặc hệ thống TCVN liên quan đến quản lý dự án, vật liệu, thi công nghiệm thu tại các PMU)",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6482",
+              "docCode": "TCVN 6482:1999",
+              "title": "Cọc - Phương pháp thí nghiệm hiện nén tĩnh cọc khoan nhồi",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -10680,6 +10743,24 @@
               "id": "tcvn_7447_1",
               "docCode": "TCVN 7447-1:2010",
               "title": "Hệ thống lắp đặt điện hạ áp - Phần 1: Nguyên tắc cơ bản, đánh giá các đặc tính chung, định nghĩa",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8781",
+              "docCode": "TCVN 8781:2015",
+              "title": "Thiết bị chiếu sáng - Bóng đèn LED dùng cho chiếu sáng chung dân dụng và các mục đích chiếu sáng tương tự - Yêu cầu an toàn",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6481",
+              "docCode": "TCVN 6481:1999",
+              "title": "Đường ống chính dẫn khí đốt và dầu mỏ - Hệ thống đường ống vận chuyển",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
