@@ -911,6 +911,15 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "144_2021_nd_cp",
+              "docCode": "144/2021/NĐ-CP",
+              "title": "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự, an toàn xã hội; phòng, chống tệ nạn xã hội; phòng cháy, chữa cháy; cứu nạn, cứu hộ; phòng, chống bạo lực gia đình",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3209,6 +3218,15 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "tt_36_2025_tt_bca",
+              "docCode": "36/2025/TT-BCA",
+              "title": "Thông tư quy định về công tác phòng cháy, chữa cháy và cứu nạn, cứu hộ đối với cơ sở, công trình xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4413,6 +4431,15 @@
               "id": "tcvn_4756",
               "docCode": "TCVN 4756:1989",
               "title": "Quy chuẩn kỹ thuật nối đất và không điện thiết bị điện (hoặc Tiêu chuẩn Việt Nam TCVN 4756:1989 - Quy phạm nối đất và không điện các thiết bị điện)",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6379",
+              "docCode": "TCVN 6379:1998",
+              "title": "Thiết bị nâng - Kiểm tra kỹ thuật - Yêu cầu chung",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
@@ -6710,6 +6737,42 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_2007",
+              "docCode": "TCVN 2007:2007",
+              "title": "Tiêu chuẩn quốc gia về Sơn - Phương pháp xác định độ bền mài mòn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6284",
+              "docCode": "TCVN 6284",
+              "title": "Thép cốt bê tông ứng lực trước (Bộ tiêu chuẩn gồm nhiều phần tương đương ISO 6934)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6101",
+              "docCode": "TCVN 6101:1996",
+              "title": "Chất lượng nước - Xác định nitơ - Phương pháp Kjeldahl",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5709",
+              "docCode": "TCVN 5709:1993",
+              "title": "Thép cốt bê tông cán nóng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8144,6 +8207,15 @@
               "id": "tcxd_230_1998",
               "docCode": "TCXD 230:1998",
               "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7027",
+              "docCode": "TCVN 7027:2002",
+              "title": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -9834,6 +9906,15 @@
               "id": "tcvn_4088_1985",
               "docCode": "TCVN 4088-1985",
               "title": "Số liệu khí hậu dùng cho thiết kế xây dựng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7026",
+              "docCode": "TCVN 7026:2002",
+              "title": "Đường ống chính cấp nước - Yêu cầu kỹ thuật",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

@@ -2146,6 +2146,34 @@
       "hasFullText": true
     },
     {
+      "id": "tt_36_2025_tt-bca",
+      "so_hieu": "36/2025/TT-BCA",
+      "ten": "Thông tư quy định về công tác phòng cháy, chữa cháy và cứu nạn, cứu hộ đối với cơ sở, công trình xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-05-15",
+      "ngay_hieu_luc": "2025-07-01",
+      "co_quan": "Bộ Công an",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định chi tiết về quy trình thẩm duyệt thiết kế, nghiệm thu về PCCC đối với các dự án đầu tư xây dựng, thay thế các quy định cũ về thủ tục hành chính trong lĩnh vực PCCC.",
+      "diem_moi": [
+        "Đơn giản hóa thủ tục hành chính trong thẩm duyệt thiết kế PCCC",
+        "Quy định rõ trách nhiệm của chủ đầu tư và đơn vị tư vấn trong việc đảm bảo an toàn PCCC",
+        "Áp dụng chuyển đổi số trong việc nộp hồ sơ và trả kết quả trực tuyến"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại hồ sơ thiết kế PCCC theo quy trình mới, đảm bảo tính đồng bộ với các quy chuẩn kỹ thuật hiện hành trước khi trình thẩm duyệt.",
+      "van_ban_lien_quan": [
+        "Luật Phòng cháy và chữa cháy",
+        "Nghị định 136/2020/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "34_2025_nd-cp",
       "so_hieu": "34/2025/NĐ-CP",
       "ten": "Nghị định quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu",
@@ -5543,6 +5571,38 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "144_2021_nd-cp",
+      "so_hieu": "144/2021/NĐ-CP",
+      "ten": "Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự, an toàn xã hội; phòng, chống tệ nạn xã hội; phòng cháy, chữa cháy; cứu nạn, cứu hộ; phòng, chống bạo lực gia đình",
+      "loai": "Nghị định",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2021-12-31",
+      "ngay_hieu_luc": "2022-01-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Chương II của Nghị định quy định cụ thể về hành vi vi phạm hành chính, hình thức xử phạt, mức phạt và biện pháp khắc phục hậu quả đối với các hành vi vi phạm quy định về phòng cháy, chữa cháy (PCCC) và cứu nạn, cứu hộ (CNCH).",
+      "diem_moi": [
+        "Quy định rõ các mức xử phạt vi phạm hành chính đối với các vi phạm quy định an toàn PCCC trong đầu tư xây dựng.",
+        "Xử phạt hành vi đưa công trình vào sử dụng khi chưa có văn bản chấp thuận kết quả nghiệm thu về PCCC.",
+        "Quy định mức phạt tăng nặng đối với cá nhân, tổ chức tái phạm hoặc vi phạm nghiêm trọng gây mất an toàn PCCC tại công trường."
+      ],
+      "anh_huong_pmu": [
+        "Ban QLDA (PMU) cần đặc biệt lưu ý tuân thủ tuyệt đối các quy định về PCCC trong quá trình thi công và nghiệm thu công trình.",
+        "Tuyệt đối không cho phép đưa hạng mục công trình hoặc công trình vào vận hành, sử dụng khi chưa hoàn thành thủ tục nghiệm thu về PCCC để tránh bị xử phạt vi phạm hành chính và đình chỉ hoạt động theo Chương II của Nghị định này."
+      ],
+      "van_ban_lien_quan": [
+        "Luật Phòng cháy và chữa cháy",
+        "Luật Xây dựng",
+        "Nghị định số 136/2020/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -17020,6 +17080,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_2007",
+      "so_hieu": "TCVN 2007:2007",
+      "ten": "Tiêu chuẩn quốc gia về Sơn - Phương pháp xác định độ bền mài mòn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-07-31",
+      "ngay_hieu_luc": "2007-07-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quy định phương pháp xác định độ bền mài mòn của màng sơn, vecni hoặc các sản phẩm liên quan bằng cách sử dụng thiết bị mài mòn.",
+      "diem_moi": [
+        "Quy định thiết bị thử nghiệm mài mòn chuyên dụng",
+        "Quy trình chuẩn bị mẫu thử nghiệm trên bề mặt vật liệu",
+        "Phương pháp tính toán và đánh giá kết quả độ bền mài mòn"
+      ],
+      "anh_huong_pmu": "Áp dụng trong công tác nghiệm thu vật liệu sơn phủ, lớp bảo vệ bề mặt kết cấu thép hoặc bê tông tại các dự án xây dựng.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "117_2007_nd-cp",
       "so_hieu": "117/2007/NĐ-CP",
       "ten": "Nghị định về sản xuất, cung cấp và tiêu thụ nước sạch",
@@ -18647,6 +18732,62 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7026",
+      "so_hieu": "TCVN 7026:2002",
+      "ten": "Đường ống chính cấp nước - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2002-06-25",
+      "ngay_hieu_luc": "2002-07-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (hoặc cần đối chiếu với các TCVN mới hơn về cấp nước như TCVN 33:2006). Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với đường ống chính cấp nước.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật đối với vật liệu đường ống chính cấp nước.",
+        "Quy định về thiết kế, lắp đặt và thử nghiệm áp lực.",
+        "Tiêu chuẩn kỹ thuật cho công tác nghiệm thu hệ thống ống cấp nước."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý áp dụng khi lập thiết kế bản vẽ thi công và nghiệm thu các gói thầu cấp nước thuộc dự án hạ tầng kỹ thuật.",
+      "van_ban_lien_quan": [
+        "TCVN 33:2006",
+        "QCVN 07:2016/BXD"
+      ],
+      "link_tham_khao": "https://sokhcn.namdinh.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7027",
+      "so_hieu": "TCVN 7027:2002",
+      "ten": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2002-06-21",
+      "ngay_hieu_luc": "2002-07-06",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (hoặc cần đối chiếu các TCVN khảo sát thí nghiệm nền móng cập nhật mới). Tiêu chuẩn này quy định phương pháp xác định độ lún của đất xây dựng theo tải trọng tĩnh trong phòng thí nghiệm, áp dụng cho các loại đất dính lấy nguyên mẫu từ công trình.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thí nghiệm nén lún một phương (hộp nén, bàn nén).",
+        "Quy trình chuẩn bị mẫu đất thí nghiệm đảm bảo giữ nguyên trạng thái tự nhiên hoặc trạng thái đầm chặt theo yêu cầu thiết kế.",
+        "Trình tự tiến hành gia tải từng cấp và đo độ biến dạng ứng với từng cấp tải trọng."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý đơn vị tư vấn khảo sát địa chất và phòng thí nghiệm LAS-XD phải tuân thủ đúng quy trình xác định các chỉ tiêu nén lún (hệ số nén lún, mô đun biến dạng) để tính toán độ lún công trình chính xác.",
+      "van_ban_lien_quan": [
+        "TCVN 4197:2012",
+        "TCVN 9153:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7079",
       "so_hieu": "TCVN 7079:2002",
       "ten": "Thiết bị điện dùng trong môi trường khí cháy nổ - Phần 0: Yêu cầu chung",
@@ -19024,30 +19165,29 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_6379_1998",
+      "id": "tcvn_6379",
       "so_hieu": "TCVN 6379:1998",
-      "ten": "Thiết bị nâng - Kiểm tra kỹ thuật",
+      "ten": "Thiết bị nâng - Kiểm tra kỹ thuật - Yêu cầu chung",
       "loai": "TCVN",
       "categoryId": "tcvn-an-toan-bvmt",
       "ngay_ban_hanh": "1998-01-01",
       "ngay_hieu_luc": "1998-01-01",
-      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật đối với việc kiểm tra thiết bị nâng. Hiện nay đã được thay thế bởi các quy định mới về kiểm định an toàn thiết bị nâng theo Luật An toàn, vệ sinh lao động và các Thông tư hướng dẫn của Bộ Lao động - Thương binh và Xã hội.",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 6379:1998 quy định các yêu cầu kỹ thuật đối với việc kiểm tra thiết bị nâng. Hiện nay đã được thay thế bởi các quy định mới trong hệ thống quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thiết bị nâng.",
       "diem_moi": [
         "Quy định quy trình kiểm tra kỹ thuật thiết bị nâng",
-        "Xác định các tiêu chí an toàn cho thiết bị nâng",
-        "Yêu cầu về hồ sơ kỹ thuật và kiểm định định kỳ"
+        "Yêu cầu về hồ sơ kỹ thuật và kiểm định định kỳ",
+        "Tiêu chuẩn an toàn vận hành thiết bị nâng"
       ],
-      "anh_huong_pmu": "Ban QLDA cần áp dụng các quy định hiện hành về kiểm định an toàn thiết bị nâng theo Thông tư của Bộ LĐ-TB&XH thay vì áp dụng tiêu chuẩn cũ này.",
+      "anh_huong_pmu": "Ban QLDA cần áp dụng các quy chuẩn kỹ thuật quốc gia hiện hành (như QCVN 7:2012/BLĐTBXH) thay vì tiêu chuẩn cũ này khi thực hiện công tác quản lý an toàn thiết bị nâng tại công trường.",
       "van_ban_lien_quan": [
-        "Luật An toàn, vệ sinh lao động 2015",
-        "Thông tư số 36/2019/TT-BLĐTBXH"
+        "QCVN 7:2012/BLĐTBXH"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-19",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -19269,6 +19409,35 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6284",
+      "so_hieu": "TCVN 6284",
+      "ten": "Thép cốt bê tông ứng lực trước (Bộ tiêu chuẩn gồm nhiều phần tương đương ISO 6934)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1997-01-01",
+      "ngay_hieu_luc": "1997-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đang còn hiệu lực áp dụng trong thiết kế và thi công kết cấu bê tông ứng lực trước. TCVN 6284 (phù hợp với ISO 6934) quy định các yêu cầu kỹ thuật đối với thép cốt bê tông ứng lực trước dạng dây, thanh và cáp. Đây là tiêu chuẩn kỹ thuật quan trọng cho các công trình cầu, hầm, kết cấu nhịp lớn tại các dự án do PMU quản lý.",
+      "diem_moi": [
+        "Quy định kỹ thuật đối với dây thép, thanh thép và cáp thép dùng cho bê tông ứng lực trước.",
+        "Quy định các chỉ tiêu cơ lý: giới hạn chảy, độ bền kéo, độ giãn dài và tính chất uốn.",
+        "Quy định phương pháp thử nghiệm và kiểm tra chất lượng thép cốt bê tông ứng lực trước."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và đơn vị tư vấn thiết kế, nhà thầu thi công phải tuân thủ nghiêm ngặt TCVN 6284 khi lập hồ sơ thiết kế bản vẽ thi công, chỉ dẫn kỹ thuật và nghiệm thu vật liệu thép ứng lực trước đầu vào cho các cấu kiện dầm cầu, sàn nhịp lớn.",
+      "van_ban_lien_quan": [
+        "TCVN 4453:1995",
+        "TCVN 9115:2012",
+        "BS 5896"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6102",
       "so_hieu": "TCVN 6102:1996",
       "ten": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng",
@@ -19347,6 +19516,31 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6101",
+      "so_hieu": "TCVN 6101:1996",
+      "ten": "Chất lượng nước - Xác định nitơ - Phương pháp Kjeldahl",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1996-01-01",
+      "ngay_hieu_luc": "1996-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định phương pháp xác định hàm lượng nitơ trong nước bằng phương pháp Kjeldahl, áp dụng trong kiểm soát chất lượng nước tại các dự án hạ tầng kỹ thuật.",
+      "diem_moi": [
+        "Quy định quy trình phân hủy mẫu",
+        "Quy định quy trình chưng cất và chuẩn độ",
+        "Yêu cầu về độ chính xác và giới hạn phát hiện"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này khi thực hiện quan trắc chất lượng nước thải, nước mặt tại các công trình xử lý nước thải hoặc dự án cấp thoát nước.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -19885,6 +20079,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_5709",
+      "so_hieu": "TCVN 5709:1993",
+      "ten": "Thép cốt bê tông cán nóng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định về yêu cầu kỹ thuật đối với thép cốt bê tông cán nóng. Hiện nay đã được thay thế bởi các tiêu chuẩn mới hơn như TCVN 1651-1:2018 và TCVN 1651-2:2018.",
+      "diem_moi": [
+        "Quy định phân loại thép cốt bê tông cán nóng",
+        "Yêu cầu về cơ lý tính và thành phần hóa học",
+        "Phương pháp thử nghiệm và kiểm tra chất lượng"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này trong hồ sơ mời thầu hoặc nghiệm thu vật liệu. Phải sử dụng TCVN 1651-1:2018 và TCVN 1651-2:2018 để đảm bảo tính pháp lý và chất lượng công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 1651-1:2018",
+        "TCVN 1651-2:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
