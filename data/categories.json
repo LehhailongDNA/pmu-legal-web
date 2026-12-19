@@ -6440,6 +6440,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_3117",
+              "docCode": "TCVN 3117:2022",
+              "title": "Bê tông nặng - Phương pháp xác định độ mài mòn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4316_2007",
+              "docCode": "TCVN 4316:2007",
+              "title": "Bê tông thủy công - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6069_2007",
+              "docCode": "TCVN 6069:2007",
+              "title": "Xi măng - Phương pháp thử - Xác định độ mịn bằng phương pháp lọt sàng không khí (phương pháp Blaine)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7748,6 +7775,33 @@
               "id": "tcvn_7498",
               "docCode": "TCVN 7498:2005",
               "title": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7712_2013",
+              "docCode": "TCVN 7712:2013",
+              "title": "Cần cẩu - Thử quá tải - Phương pháp thử",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9334",
+              "docCode": "TCVN 9334:2012",
+              "title": "Tiêu chuẩn quốc gia TCVN 9334:2012 về Nhà ở và công trình công cộng - Hướng dẫn đánh giá mức độ nguy hiểm của kết cấu nhà",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_305_2004",
+              "docCode": "TCXDVN 305:2004",
+              "title": "Bê tông khối lớn - Thi công và nghiệm thu",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -9249,6 +9303,33 @@
               "id": "tcvn_4513",
               "docCode": "TCVN 4513:1988",
               "title": "Cấp nước nội thất - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13506",
+              "docCode": "TCVN 13506:2022",
+              "title": "Tiêu chuẩn quốc gia TCVN 13506:2022 về Công trình đường sắt - Hầm đường sắt - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13536",
+              "docCode": "TCVN 13536:2022",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế hệ thống quan trắc công trình",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12252",
+              "docCode": "TCVN 12252:2018",
+              "title": "Tiêu chuẩn quốc gia TCVN 12252:2018 về Công trình giao thông - Tiêu chuẩn thiết kế chiếu sáng đường bộ, đường cao tốc",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

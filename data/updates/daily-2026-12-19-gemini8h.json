@@ -4957,6 +4957,87 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_13506",
+      "so_hieu": "TCVN 13506:2022",
+      "ten": "Tiêu chuẩn quốc gia TCVN 13506:2022 về Công trình đường sắt - Hầm đường sắt - Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2022-12-30",
+      "ngay_hieu_luc": "2023-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ (Công bố theo Quyết định số 3986/QĐ-BKHCN)",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC. TCVN 13506:2022 quy định các yêu cầu kỹ thuật chính về thiết kế xây dựng mới hoặc cải tạo nâng cấp hầm đường sắt quốc gia, đường sắt đô thị và đường sắt chuyên dùng, đảm bảo an toàn, ổn định và khai thác hiệu quả.",
+      "diem_moi": [
+        "Quy định chi tiết về các yêu cầu hình học không gian hầm, kích thước khổ giới hạn và khoảng sáng kỹ thuật trong hầm đường sắt.",
+        "Đưa ra tiêu chuẩn kỹ thuật thiết kế kết cấu vỏ hầm (bê tông cốt thép, phun bê tông, kết cấu thép) chịu tải trọng địa chất và đoàn tàu.",
+        "Yêu cầu thiết kế hệ thống thông gió, chiếu sáng, thoát nước và phòng cháy chữa cháy trong hầm đường sắt."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án giao thông có hạng mục hầm đường sắt phải tuân thủ nghiêm ngặt các thông số về khổ giới hạn, kết cấu chống đỡ và hệ thống an toàn trong hầm để làm căn cứ phê duyệt thiết kế bản vẽ thi công và dự toán.",
+      "van_ban_lien_quan": [
+        "Luật Đường sắt số 13/2017/QH14",
+        "TCVN 4453:1995",
+        "QCVN 08:2018/BGTVT"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_3117",
+      "so_hieu": "TCVN 3117:2022",
+      "ten": "Bê tông nặng - Phương pháp xác định độ mài mòn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2022-12-30",
+      "ngay_hieu_luc": "2023-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực, thay thế cho TCVN 3117:1993. Tiêu chuẩn này quy định phương pháp xác định độ mài mòn của bê tông nặng sử dụng trong các công trình xây dựng, đặc biệt là các kết cấu mặt đường, sàn nhà xưởng, bến bãi chịu tải trọng và ma sát lớn.",
+      "diem_moi": [
+        "Cập nhật các thiết bị thử nghiệm hiện đại phù hợp với tiêu chuẩn quốc tế.",
+        "Chuẩn hóa quy trình chuẩn bị mẫu thử và điều kiện môi trường trong quá trình thí nghiệm.",
+        "Nâng cao độ chính xác và khả năng lặp lại của kết quả thử nghiệm so với phiên bản năm 1993."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công và các phòng thí nghiệm LAS-XD áp dụng TCVN 3117:2022 để kiểm tra chất lượng cấu kiện bê tông chịu mài mòn trước khi nghiệm thu đưa vào sử dụng.",
+      "van_ban_lien_quan": [
+        "TCVN 3117:1993"
+      ],
+      "link_tham_khao": "https://vbn.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_13536",
+      "so_hieu": "TCVN 13536:2022",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế hệ thống quan trắc công trình",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2022-12-30",
+      "ngay_hieu_luc": "2022-12-30",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với việc thiết kế hệ thống quan trắc công trình thủy lợi, bao gồm các loại công trình đập, hồ chứa, cống và các công trình thủy lợi khác.",
+      "diem_moi": [
+        "Quy định chi tiết về các thông số cần quan trắc cho từng loại công trình thủy lợi.",
+        "Hướng dẫn lựa chọn thiết bị quan trắc phù hợp với điều kiện địa chất và thủy văn.",
+        "Yêu cầu về hệ thống thu thập, truyền tin và xử lý dữ liệu quan trắc tự động."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này trong giai đoạn thiết kế kỹ thuật và thi công để đảm bảo hệ thống quan trắc đáp ứng yêu cầu an toàn đập, hồ chứa theo quy định hiện hành.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "11_2022_qh15",
       "so_hieu": "11/2022/QH15",
       "ten": "Luật Phòng, chống bạo lực gia đình",
@@ -7898,6 +7979,34 @@
       ],
       "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm soát chất lượng thiết kế và phê duyệt cấp phối bê tông đầm lăn trong các dự án thủy lợi, đảm bảo tính đồng nhất và độ bền công trình.",
       "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_12252",
+      "so_hieu": "TCVN 12252:2018",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12252:2018 về Công trình giao thông - Tiêu chuẩn thiết kế chiếu sáng đường bộ, đường cao tốc",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-09-28",
+      "ngay_hieu_luc": "2018-10-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật chính trong thiết kế hệ thống chiếu sáng nhân tạo cho đường bộ và đường cao tốc, nhằm đảm bảo an toàn giao thông ban đêm, tiết kiệm năng lượng và bảo vệ môi trường.",
+      "diem_moi": [
+        "Quy định mức độ chiếu sáng phù hợp cho từng cấp hạng đường và đường cao tốc theo tiêu chuẩn quốc tế.",
+        "Đưa ra các chỉ tiêu kỹ thuật về độ chói, độ rọi, tính đồng đều của ánh sáng trên mặt đường.",
+        "Khuyến khích sử dụng các thiết bị chiếu sáng hiệu suất cao, công nghệ LED và hệ thống điều khiển thông minh."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn thiết kế áp dụng chính xác các chỉ tiêu về độ rọi, độ chói và đồng đều ánh sáng đối với các gói thầu xây dựng đường giao thông, đường cao tốc. Đồng thời, chú trọng việc lựa chọn thiết bị đèn LED tiết kiệm điện năng đáp ứng quy chuẩn.",
+      "van_ban_lien_quan": [
+        "TCVN 259:2001",
+        "QCVN 07:2016/BXD"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
@@ -11907,6 +12016,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7712_2013",
+      "so_hieu": "TCVN 7712:2013",
+      "ten": "Cần cẩu - Thử quá tải - Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử quá tải tĩnh và thử quá tải động đối với các loại cần cẩu nhằm đánh giá độ bền cơ học, độ ổn định và khả năng làm việc an toàn của thiết bị nâng trước khi đưa vào vận hành tại các công trường xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết các điều kiện chuẩn bị trước khi tiến hành thử quá tải cho cần cẩu.",
+        "Xác định rõ hệ số tải trọng thử quá tải tĩnh (thường lớn hơn tải trọng định mức theo quy định cụ thể của từng loại cẩu).",
+        "Quy định phương pháp đo đạc độ võng, độ biến dạng của kết cấu kim loại và độ ổn định chống lật."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và đơn vị tư vấn giám sát cần yêu cầu nhà thầu thi công thực hiện kiểm định, thử quá tải cần cẩu (cẩu tháp, cẩu bánh xích, cẩu tự hành) theo đúng TCVN 7712:2013 trước khi cho phép lắp đặt và vận hành tại công trường nhằm đảm bảo an toàn lao động.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2022/BLĐTBXH",
+        "Thông tư số 42/2016/TT-BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_03_2013_bct",
       "so_hieu": "QCVN 03:2013/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm",
@@ -13347,6 +13484,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9334",
+      "so_hieu": "TCVN 9334:2012",
+      "ten": "Tiêu chuẩn quốc gia TCVN 9334:2012 về Nhà ở và công trình công cộng - Hướng dẫn đánh giá mức độ nguy hiểm của kết cấu nhà",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-03-28",
+      "ngay_hieu_luc": "2012-04-12",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện VẪN CÒN HIỆU LỰC. TCVN 9334:2012 quy định các nguyên tắc, phương pháp và tiêu chí để đánh giá mức độ nguy hiểm của kết cấu nhà (bê tông cốt thép, gạch đá, thép, gỗ) phục vụ cho công tác kiểm định chất lượng công trình, cải tạo, sửa chữa hoặc phá dỡ.",
+      "diem_moi": [
+        "Quy định 4 mức độ đánh giá nguy hiểm của kết cấu nhà từ Loại A đến Loại D.",
+        "Hướng dẫn phương pháp khảo sát hiện trạng, đo đạc biến dạng, lún, nghiêng và xác định khả năng chịu lực còn lại của cấu kiện.",
+        "Làm căn cứ pháp lý để Ban QLDA xử lý các công trình hiện hữu nằm trong phạm vi giải phóng mặt bằng hoặc sử dụng lại trong dự án."
+      ],
+      "anh_huong_pmu": "PMU cần áp dụng tiêu chuẩn này khi thực hiện công tác kiểm định chất lượng các công trình cũ, nhà ở tái định cư, hoặc các công trình hiện hữu nằm trong ranh giới dự án cần đánh giá mức độ an toàn trước khi phá dỡ hoặc cải tạo.",
+      "van_ban_lien_quan": [
+        "TCVN 9362:2012",
+        "Nghị định 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -15948,6 +16113,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_4316_2007",
+      "so_hieu": "TCVN 4316:2007",
+      "ten": "Bê tông thủy công - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-12-18",
+      "ngay_hieu_luc": "2008-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 4316:2007 quy định các yêu cầu kỹ thuật đối với bê tông thủy công trong các công trình thủy lợi, thủy điện và hạ tầng kỹ thuật thủy công. Tình trạng hiệu lực: Còn hiệu lực.",
+      "diem_moi": [
+        "Quy định chi tiết các chỉ tiêu kỹ thuật của bê tông thủy công bao gồm độ chống thấm, độ bền sunfat và mác bê tông.",
+        "Quy định về vật liệu chế tạo bê tông thủy công (xi măng, cốt liệu, nước, phụ gia).",
+        "Quy định về phương pháp kiểm tra, nghiệm thu chất lượng bê tông thủy công tại hiện trường và phòng thí nghiệm."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng chuẩn xác trong việc lập chỉ dẫn kỹ thuật, kiểm soát chất lượng vật liệu đầu vào và nghiệm thu các hạng mục kết cấu bê tông thủy công (đập, cống, kênh mương, kè) thuộc các dự án do PMU quản lý.",
+      "van_ban_lien_quan": [
+        "TCVN 4453:1995",
+        "TCVN 9133:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6305_2_2007",
       "so_hieu": "TCVN 6305-2:2007",
       "ten": "Phòng cháy, chữa cháy - Hệ thống sprinkler tự động - Phần 2: Yêu cầu thiết kế, lắp đặt và thử nghiệm",
@@ -16183,6 +16376,31 @@
       "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng vật liệu đầu vào của nhà thầu phải đáp ứng các tiêu chuẩn kỹ thuật quy định tại TCVN 7575-1:2007 khi sử dụng tấm tường rỗng bê tông.",
       "van_ban_lien_quan": [],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6069_2007",
+      "so_hieu": "TCVN 6069:2007",
+      "ten": "Xi măng - Phương pháp thử - Xác định độ mịn bằng phương pháp lọt sàng không khí (phương pháp Blaine)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-00-00",
+      "ngay_hieu_luc": "2007-00-00",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ mịn của xi măng bằng thiết bị lọt sàng không khí (phương pháp Blaine) dựa trên cơ sở đo độ thoáng khí của một lớp bột xi măng có độ rỗng nhất định.",
+      "diem_moi": [
+        "Quy định chi tiết về thiết bị và dụng cụ đo độ mịn Blaine",
+        "Quy định quy trình chuẩn bị mẫu thử và tiến hành phép đo độ mịn xi măng",
+        "Công thức tính toán kết quả và quy tắc làm tròn số liệu"
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần yêu cầu nhà thầu thí nghiệm kiểm tra độ mịn của xi măng sử dụng cho dự án theo đúng phương pháp Blaine quy định tại TCVN 6069:2007 để đảm bảo chất lượng vật liệu đầu vào cho bê tông và vữa.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vusta.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
@@ -17246,6 +17464,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxdvn_305_2004",
+      "so_hieu": "TCXDVN 305:2004",
+      "ten": "Bê tông khối lớn - Thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2004-01-01",
+      "ngay_hieu_luc": "2004-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn hiện ĐÃ HẾT HIỆU LỰC và được thay thế hoàn toàn bởi TCVN 305:2020. Tiêu chuẩn quy định các yêu cầu kỹ thuật về vật liệu, thiết kế thành phần bê tông, thi công đổ bê tông khối lớn (kiểm soát nhiệt độ, nứt nhiệt) và công tác nghiệm thu nhằm đảm bảo chất lượng công trình xây dựng.",
+      "diem_moi": [
+        "Quy định rõ các yêu cầu kỹ thuật đối với vật liệu làm bê tông khối lớn (xi măng, cốt liệu, phụ gia)",
+        "Hướng dẫn biện pháp thi công nhằm khống chế nhiệt độ của bê tông khối lớn để tránh nứt do nhiệt",
+        "Quy định chi tiết về công tác kiểm tra, giám sát và nghiệm thu bê tông khối lớn"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn TCXDVN 305:2004 đã hết hiệu lực. PMU và các nhà thầu thi công, tư vấn giám sát phải áp dụng TCVN 305:2020 cho các dự án xây dựng hiện hành có hạng mục bê tông khối lớn.",
+      "van_ban_lien_quan": [
+        "TCVN 305:2020"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
