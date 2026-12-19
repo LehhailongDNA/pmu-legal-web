@@ -6404,6 +6404,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_197_1",
+              "docCode": "TCVN 197-1:2014",
+              "title": "Vật liệu kim loại - Thử kéo - Phần 1: Phương pháp thử ở nhiệt độ phòng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7667,6 +7676,51 @@
               "id": "tcvn_5402_2010",
               "docCode": "TCVN 5402:2010",
               "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng khô tại hiện trường",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_10599",
+              "docCode": "TCVN 10599:2015",
+              "title": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_10601",
+              "docCode": "TCVN 10601:2014",
+              "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8163_2009",
+              "docCode": "TCVN 8163:2009",
+              "title": "Thép cốt bê tông - Hàn hồ quang mối nối",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7501",
+              "docCode": "TCVN 7501:2005",
+              "title": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7498",
+              "docCode": "TCVN 7498:2005",
+              "title": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -9150,6 +9204,24 @@
               "id": "tcvn_9404_2012",
               "docCode": "TCVN 9404:2012",
               "title": "Tiêu chuẩn quốc gia TCVN 9404:2012 (ISO 10816-3:1998) về Cơ học kết cấu và độ rung - Đánh giá độ rung của máy thông qua đo đạc trên các bộ phận không quay - Phần 3: Máy công nghiệp công suất danh định trên 15 kW và tốc độ danh định từ 120 vòng/phút đến 15000 vòng/phút khi đo tại chỗ",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11808",
+              "docCode": "TCVN 11808:2017",
+              "title": "Tiêu chuẩn quốc gia TCVN 11808:2017 về Công trình giao thông - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4513",
+              "docCode": "TCVN 4513:1988",
+              "title": "Cấp nước nội thất - Tiêu chuẩn thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

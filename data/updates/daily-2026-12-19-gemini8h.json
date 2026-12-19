@@ -8460,6 +8460,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_11808",
+      "so_hieu": "TCVN 11808:2017",
+      "ten": "Tiêu chuẩn quốc gia TCVN 11808:2017 về Công trình giao thông - Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2017-12-28",
+      "ngay_hieu_luc": "2018-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ (Công bố theo Tiêu chuẩn quốc gia)",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 11808:2017 hiện vẫn còn hiệu lực (chưa có văn bản chính thức thay thế), quy định các yêu cầu kỹ thuật cơ bản trong thiết kế công trình giao thông, đảm bảo đồng bộ, an toàn và hiệu quả kinh tế - kỹ thuật trong quá trình chuẩn bị đầu tư và thực hiện dự án.",
+      "diem_moi": [
+        "Quy định chuẩn hóa các yêu cầu kỹ thuật thiết kế công trình giao thông đường bộ",
+        "Đồng bộ hóa với hệ thống tiêu chuẩn kỹ thuật hiện hành của ngành giao thông vận tải",
+        "Làm căn cứ pháp lý kỹ thuật cho các Ban QLDA (PMU) trong công tác thẩm định thiết kế bản vẽ thi công và dự toán"
+      ],
+      "anh_huong_pmu": "PMU cần rà soát các hồ sơ thiết kế kỹ thuật, thiết kế bản vẽ thi công của dự án giao thông để đảm bảo tuân thủ đầy đủ các thông số và tiêu chuẩn kỹ thuật được quy định tại TCVN 11808:2017.",
+      "van_ban_lien_quan": [
+        "Các TCVN liên quan đến thiết kế đường bộ và công trình giao thông"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "16_2017_qh14",
       "so_hieu": "16/2017/QH14",
       "ten": "Luật Quy hoạch",
@@ -10853,6 +10880,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_10599",
+      "so_hieu": "TCVN 10599:2015",
+      "ten": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2015-02-13",
+      "ngay_hieu_luc": "2015-03-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục để xác định sức chịu tải của cọc đơn (cọc đóng, cọc ép, cọc khoan nhồi) dưới tác dụng của lực tĩnh ép dọc trục trong công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị thử tải bao gồm hệ thống kích, bơm thủy lực, thiết bị đo lực và thiết bị đo chuyển vị.",
+        "Quy định quy trình chất tải, dỡ tải và các cấp tải trọng trong quá trình thử nghiệm tĩnh cọc.",
+        "Xác định các tiêu chí dừng thử tải và phương pháp tính toán sức chịu tải của cọc từ số liệu đo đạc thực tế."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt quy trình thí nghiệm nén tĩnh cọc theo TCVN 10599:2015 trước khi nghiệm thu đại trà móng cọc công trình, đặc biệt lưu ý về độ chính xác của thiết bị đo và biểu đồ tải trọng - chuyển vị.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012",
+        "TCVN 205:1998"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_20_2015_bl",
       "so_hieu": "QCVN 20:2015/BL",
       "ten": "Quy chuẩn kỹ thuật quốc gia về Bếp ăn tập thể",
@@ -11037,6 +11092,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_10601",
+      "so_hieu": "TCVN 10601:2014",
+      "ten": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2014-12-29",
+      "ngay_hieu_luc": "2015-06-16",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thí nghiệm hiện trường xác định sức chịu tải và độ lún của cọc (cọc đóng, cọc ép, cọc khoan nhồi) bằng tải trọng tĩnh ép dọc trục theo phương thẳng đứng tại hiện trường, áp dụng cho các công trình xây dựng dân dụng, công nghiệp, giao thông.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị ép cọc, hệ thống neo hoặc dầm đối trọng để tạo tải trọng tĩnh.",
+        "Quy định rõ quy trình chất tải, dỡ tải và các bước tăng tải trọng trong quá trình thí nghiệm.",
+        "Hướng dẫn phương pháp xác định sức chịu tải của cọc theo điều kiện cho phép và lập biểu đồ tải trọng - độ lún."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt quy trình thí nghiệm nén tĩnh cọc theo TCVN 10601:2014 làm cơ sở nghiệm thu chất lượng nền móng trước khi chuyển bước thi công phần thân.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012",
+        "TCVN 205:1998"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_78_2014_btttt",
       "so_hieu": "QCVN 78:2014/BTTTT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về thiết bị đầu cuối thông tin di động mặt đất công cộng",
@@ -11117,6 +11200,35 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_197_1",
+      "so_hieu": "TCVN 197-1:2014",
+      "ten": "Vật liệu kim loại - Thử kéo - Phần 1: Phương pháp thử ở nhiệt độ phòng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2014-12-19",
+      "ngay_hieu_luc": "2015-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử kéo vật liệu kim loại và xác định các đặc tính cơ học ở nhiệt độ phòng (giới hạn chảy, giới hạn bền, độ giãn dài khi đứt, độ thắt)...",
+      "diem_moi": [
+        "Quy định phương pháp thử kéo vật liệu kim loại ở nhiệt độ phòng",
+        "Xác định các thông số cơ học: giới hạn chảy, giới hạn chảy quy ước, giới hạn bền kéo, độ giãn dài và độ thắt diện tích",
+        "Áp dụng chuẩn hóa cho công tác thí nghiệm kiểm định vật liệu thép xây dựng tại các dự án PMU"
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt việc thí nghiệm kéo thép cốt bê tông theo đúng TCVN 197-1:2014 trước khi nghiệm thu đưa vào công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 197-2:2014",
+        "TCVN 1651-1:2018",
+        "TCVN 1651-2:2018"
+      ],
+      "link_tham_khao": "https://vqi.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -14842,6 +14954,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8163_2009",
+      "so_hieu": "TCVN 8163:2009",
+      "ten": "Thép cốt bê tông - Hàn hồ quang mối nối",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2010-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia TCVN 8163:2009 quy định các yêu cầu kỹ thuật đối với việc hàn hồ quang các mối nối cốt thép bê tông trong xây dựng công trình, bao gồm yêu cầu về vật liệu hàn, thiết bị, quy trình công nghệ hàn, kiểm tra chất lượng mối hàn và an toàn lao động.",
+      "diem_moi": [
+        "Quy định chi tiết các dạng liên kết hàn cốt thép (hàn đối đầu, hàn chồng, hàn bản ốp...).",
+        "Quy định cụ thể các yêu cầu về cơ tính của mối hàn cốt thép chịu lực.",
+        "Quy định phương pháp kiểm tra không phá hủy và phá hủy mẫu thử cơ tính mối hàn."
+      ],
+      "anh_huong_pmu": "Ban QLDA và đơn vị tư vấn giám sát cần áp dụng nghiêm ngặt tiêu chuẩn này để nghiệm thu các mối nối cốt thép hàn tại công trường, kiểm tra chứng chỉ thí nghiệm mối nối hàn trước khi đổ bê tông các kết cấu chịu lực chính.",
+      "van_ban_lien_quan": [
+        "TCVN 4453:1995",
+        "TCVN 9346:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7393_2",
       "so_hieu": "TCVN 7393-2:2009",
       "ten": "Đồ bảo vệ mắt - Kính bảo mắt kỹ thuật nghiệp vụ và kính chống laser - Phần 2: Kính chống laser",
@@ -16548,6 +16688,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7501",
+      "so_hieu": "TCVN 7501:2005",
+      "ten": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2005-11-28",
+      "ngay_hieu_luc": "2005-12-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục để xác định sức chịu tải của cọc đơn (cọc đóng, cọc ép, cọc khoan nhồi) dưới tác dụng của tải trọng tĩnh dọc trục.",
+      "diem_moi": [
+        "Quy định thiết bị thử tải bao gồm hệ thống kích, bơm thủy lực, đồng hồ đo áp lực và hệ thống đo chuyển dịch.",
+        "Quy định quy trình gia tải, giữ tải và dỡ tải trong quá trình thí nghiệm nén tĩnh cọc.",
+        "Phương pháp xác định sức chịu tải của cọc theo biểu đồ quan hệ giữa tải trọng và chuyển dịch (P-S) và chuyển dịch theo thời gian."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công, tư vấn giám sát bắt buộc phải tuân thủ khi lập đề cương thí nghiệm nén tĩnh cọc móng công trình, nghiệm thu chất lượng nền móng trước khi chuyển bước thi công phần thân.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012",
+        "TCVN 205:1998"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcxdvn_356",
       "so_hieu": "TCXDVN 356:2005",
       "ten": "Tiêu chuẩn xây dựng Việt Nam TCXDVN 356:2005: Kết cấu bê tông và bê tông cốt thép - Tiêu chuẩn thiết kế",
@@ -16627,6 +16795,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7498",
+      "so_hieu": "TCVN 7498:2005",
+      "ten": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2005-08-16",
+      "ngay_hieu_luc": "2005-09-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC. Văn bản này đã bị thay thế hoàn toàn bởi TCVN 9393:2012 'Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục'. Tiêu chuẩn quy định phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục để xác định sức chịu tải của cọc theo đất nền.",
+      "diem_moi": [
+        "Quy định trình tự, thiết bị và phương pháp thử tải tĩnh cọc đơn ngoài hiện trường.",
+        "Xác định quan hệ giữa tải trọng và chuyển vị (độ lún) của cọc dưới tác dụng của lực dọc trục.",
+        "Làm cơ sở để đánh giá sức chịu tải của cọc so với thiết kế."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ thiết kế kỹ thuật và chỉ dẫn kỹ thuật của dự án. Không áp dụng TCVN 7498:2005 cho các dự án mới mà phải áp dụng tiêu chuẩn thay thế hiện hành là TCVN 9393:2012 để đảm bảo tính pháp lý trong nghiệm thu chất lượng nền móng.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -18530,6 +18725,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4513",
+      "so_hieu": "TCVN 4513:1988",
+      "ten": "Cấp nước nội thất - Tiêu chuẩn thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1988-01-01",
+      "ngay_hieu_luc": "1988-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC và bị thay thế toàn bộ bởi TCVN 4513:2024. Tiêu chuẩn này quy định các yêu cầu kỹ thuật khi thiết kế hệ thống cấp nước bên trong nhà cho các công trình dân dụng và công nghiệp.",
+      "diem_moi": [
+        "Quy định tiêu chuẩn thiết kế hệ thống cấp nước lạnh và nước nóng bên trong nhà.",
+        "Xác định nhu cầu dùng nước và lưu lượng tính toán cho các công trình.",
+        "Quy định về mạng lưới đường ống, thiết bị vệ sinh và trạm bơm áp lực trong công trình."
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn TCVN 4513:1988 đã hết hiệu lực. Ban QLDA (PMU) cần lưu ý chỉ đạo đơn vị tư vấn thiết kế, nhà thầu áp dụng phiên bản mới nhất là TCVN 4513:2024 để đảm bảo tính pháp lý và kỹ thuật cho các dự án đang triển khai.",
+      "van_ban_lien_quan": [
+        "TCVN 4513:2024"
+      ],
+      "link_tham_khao": "https://suckhoedoisong.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
