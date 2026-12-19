@@ -4408,6 +4408,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_4756",
+              "docCode": "TCVN 4756:1989",
+              "title": "Quy chuẩn kỹ thuật nối đất và không điện thiết bị điện (hoặc Tiêu chuẩn Việt Nam TCVN 4756:1989 - Quy phạm nối đất và không điện các thiết bị điện)",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6683,6 +6692,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6414",
+              "docCode": "TCVN 6414:1998",
+              "title": "TCVN 6414:1998 về Hệ thống đường ống cấp nước - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4732_1989",
+              "docCode": "TCVN 4732:1989",
+              "title": "Vải địa kỹ thuật - Phương pháp thử nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8090,6 +8117,33 @@
               "id": "tcvn_6074_1995",
               "docCode": "TCVN 6074:1995",
               "title": "Thiết bị nâng. Cáp thép. Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9396_2012",
+              "docCode": "TCVN 9396:2012",
+              "title": "Cọc khoan nhồi - Kiểm tra tính toàn vẹn của bê tông - Phương pháp ứng suất biến dạng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9397_2012",
+              "docCode": "TCVN 9397:2012",
+              "title": "Tiêu chuẩn quốc gia TCVN 9397:2012 về Nhà cao tầng - Công tác khảo sát địa kỹ thuật",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_230_1998",
+              "docCode": "TCXD 230:1998",
+              "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -9753,6 +9807,33 @@
               "id": "tcvn_6414_1998",
               "docCode": "TCVN 6414:1998",
               "title": "Nhà ở và công trình công cộng - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5687_1992",
+              "docCode": "TCVN 5687-1992",
+              "title": "Thông gió, điều hòa không khí - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4474_1987",
+              "docCode": "TCVN 4474:1987",
+              "title": "Thoát nước bên trong - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4088_1985",
+              "docCode": "TCVN 4088-1985",
+              "title": "Số liệu khí hậu dùng cho thiết kế xây dựng",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
