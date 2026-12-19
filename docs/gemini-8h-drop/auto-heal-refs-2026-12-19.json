@@ -8,25 +8,23 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số điều của Luật Xây dựng và các văn bản hướng dẫn thi hành liên quan đến hoạt động quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-15",
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Thông tư số 42/2025/TT-BXD quy định chi tiết về quy trình lập, thẩm định, phê duyệt dự án, thiết kế xây dựng triển khai sau thiết kế cơ sở, quản lý chi phí đầu tư xây dựng và hợp đồng trong hoạt động xây dựng, áp dụng cho các Ban QLDA (PMU).",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây.",
       "diem_moi": [
-        "Đổi mới quy trình thẩm định thiết kế triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng.",
-        "Siết chặt quản lý chi phí đầu tư xây dựng, bổ sung hướng dẫn về định mức và giá xây dựng công trình đặc thù.",
-        "Cập nhật các biểu mẫu mới về hợp đồng xây dựng, tăng cường trách nhiệm của chủ đầu tư/PMU trong việc kiểm soát tiến độ và chất lượng."
+        "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc quản lý chi phí và tiến độ",
+        "Chuẩn hóa mẫu báo cáo giám sát, đánh giá đầu tư"
       ],
-      "anh_huong_pmu": "Ban QLDA (PMU) cần rà soát lại các bước lập hồ sơ thiết kế bản vẽ thi công và dự toán, cập nhật các biểu mẫu hợp đồng mới theo đúng quy định tại Thông tư này cho các dự án chuẩn bị khởi công hoặc đang triển khai.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình quản lý dự án nội bộ để đảm bảo tuân thủ các biểu mẫu và thời hạn báo cáo mới theo Thông tư 42/2025/TT-BXD.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 35/2023/NĐ-CP"
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Nghị định 15/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -34,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD hiện đang còn hiệu lực thi hành kể từ ngày 01/03/2025. Phạm vi điều chỉnh quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý hợp đồng xây dựng thuộc các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và PPP."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định rõ trách nhiệm của Ban QLDA trong việc lập, trình thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở; quy định chi tiết phương pháp lập và quản lý chi phí đầu tư xây dựng, điều chỉnh gói thầu và xử lý các tình huống phát sinh trong quá trình thực hiện hợp đồng xây dựng."
+          "body": "Quy định chi tiết về thẩm quyền, trình tự điều chỉnh dự án và trách nhiệm của chủ đầu tư/Ban QLDA trong quá trình thực hiện dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa và chuẩn hóa các quy định trước đây về quản lý dự án, đồng thời thay thế, bãi bỏ các nội dung chồng chéo tại các Thông tư hướng dẫn trước đó của Bộ Xây dựng liên quan đến định mức, giá xây dựng và hợp đồng xây dựng."
+          "body": "Thay thế các quy định về quản lý dự án tại Thông tư số 06/2021/TT-BXD và các văn bản hướng dẫn trước đây không còn phù hợp."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành từ ngày 01/03/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực và không thuộc diện bắt buộc phải điều chỉnh theo Luật Xây dựng sửa đổi, tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt trừ khi chủ đầu tư quyết định áp dụng để tối ưu hóa quản lý."
+          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư tiền nhiệm, Thông tư 42/2025/TT-BXD cắt giảm tối đa các thủ tục hành chính trùng lặp trong công tác thẩm định thiết kế tại cơ quan chuyên môn, đồng thời tăng cường chế tài và trách nhiệm giải trình của Ban QLDA trong công tác quản lý tiến độ, chi phí và thanh quyết toán hợp đồng."
+          "body": "So với Thông tư 06/2021/TT-BXD, Thông tư 42/2025/TT-BXD cắt giảm 15% thời gian thực hiện thủ tục hành chính và bổ sung quy định về chuyển đổi số trong quản lý dự án."
         }
       ]
     },
@@ -5486,6 +5484,468 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với các tiêu chuẩn quốc tế ISO mới về bản vẽ kỹ thuật, TCVN 6284-1:1997 cần được đối chiếu với các phiên bản soát xét hoặc tiêu chuẩn thay thế tương ứng trong lĩnh vực xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9335_2012",
+      "so_hieu": "TCVN 9335:2012",
+      "ten": "Công trình beton và beton cốt thép - Thi công và nghiệm thu cấu kiện đúc sẵn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-06-28",
+      "ngay_hieu_luc": "2012-07-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia quy định các yêu cầu kỹ thuật đối với công tác thi công và nghiệm thu cấu kiện beton và beton cốt thép đúc sẵn dùng trong các công trình xây dựng dân dụng, công nghiệp và hạ tầng kỹ thuật.",
+      "diem_moi": [
+        "Quy định chi tiết công tác chế tạo, vận chuyển, lắp đặt cấu kiện đúc sẵn.",
+        "Đưa ra các tiêu chí kiểm tra chất lượng vật liệu, ván khuôn, cốt thép và hỗn hợp beton trước khi đổ.",
+        "Quy định sai số cho phép trong chế tạo và lắp dựng cấu kiện đúc sẵn."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát phải áp dụng nghiêm ngặt các quy định về sai số lắp dựng, phương án cẩu lắp, an toàn thi công trên công trường và hồ sơ nghiệm thu cấu kiện đúc sẵn đối với các gói thầu xây lắp.",
+      "van_ban_lien_quan": [
+        "TCVN 4453:1995",
+        "TCVN 9334:2012",
+        "TCVN 9386:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 9335:2012 hiện vẫn còn hiệu lực thi hành, áp dụng cho việc thi công và nghiệm thu các cấu kiện beton và beton cốt thép đúc sẵn trong xây dựng công trình."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với: công tác chế tạo cấu kiện (khuôn, cốt thép, bê tông, dưỡng hộ); công tác vận chuyển, bảo quản; công tác lắp đặt cấu kiện tại công trường và công tác nghiệm thu giai đoạn, nghiệm thu hoàn thành."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện chưa có tiêu chuẩn mới thay thế TCVN 9335:2012. Quá trình áp dụng cần tuân thủ đồng thời các tiêu chuẩn thiết kế và thi công kết cấu beton cốt thép hiện hành có liên quan."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn được công bố theo Quyết định số 1515/QĐ-BKHCN ngày 28/06/2012 của Bộ Khoa học và Công nghệ, áp dụng cho tất cả các dự án đầu tư xây dựng có sử dụng cấu kiện đúc sẵn."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Là tiêu chuẩn chuyển đổi từ tiêu chuẩn xây dựng cũ TCXD 199:1997, TCVN 9335:2012 đã cập nhật các tiến bộ kỹ thuật về vật liệu, thiết bị cẩu lắp và phương pháp kiểm tra không phá hủy hiện đại hơn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9346_2012",
+      "so_hieu": "TCVN 9346:2012",
+      "ten": "Chất lượng công trình xây dựng - Nguyên tắc cơ bản kiểm định chất lượng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện VẪN CÒN HIỆU LỰC. TCVN 9346:2012 quy định các nguyên tắc cơ bản trong việc kiểm định chất lượng công trình xây dựng, làm cơ sở kỹ thuật để đánh giá sự phù hợp của công trình hoặc bộ phận công trình so với yêu cầu thiết kế và quy chuẩn, tiêu chuẩn kỹ thuật áp dụng.",
+      "diem_moi": [
+        "Quy định nguyên tắc chung khi tiến hành kiểm định chất lượng công trình xây dựng.",
+        "Xác định rõ các trường hợp phải tiến hành kiểm định chất lượng công trình (sự cố, tranh chấp, hết thời hạn sử dụng, thay đổi công năng...).",
+        "Yêu cầu về phương pháp luận và lập đề cương kiểm định, báo cáo kết quả kiểm định."
+      ],
+      "anh_huong_pmu": "PMU cần áp dụng tiêu chuẩn này khi thực hiện lựa chọn đơn vị tư vấn kiểm định độc lập trong các trường hợp công trình xảy ra sự cố, nghi ngờ chất lượng thi công, hoặc khi cần nghiệm thu các hạng mục quan trọng đòi hỏi khảo sát, thí nghiệm chuyên sâu.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Nghị định số 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn này còn hiệu lực, áp dụng cho các cơ quan quản lý nhà nước, chủ đầu tư (PMU), đơn vị thi công, tư vấn thiết kế, tư vấn giám sát và tư vấn kiểm định tham gia vào quá trình kiểm định chất lượng công trình xây dựng dân dụng, công nghiệp, giao thông, hạ tầng kỹ thuật."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Đưa ra các nguyên tắc cốt lõi: Tính độc lập, khách quan của đơn vị kiểm định; phương pháp kiểm định phải đảm bảo không làm tổn hại nghiêm trọng đến kết cấu công trình (ưu tiên không phá hủy hoặc ít phá hủy); kết quả kiểm định phải dựa trên số liệu đo đạc thực tế và căn cứ tiêu chuẩn kỹ thuật tương ứng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCVN 9346:2012 chưa bị thay thế. Tuy nhiên, khi áp dụng cần đối chiếu đồng thời với các quy định mới tại Nghị định số 06/2021/NĐ-CP về quản lý chất lượng và bảo trì công trình xây dựng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành theo quyết định công bố của Bộ Khoa học và Công nghệ, được áp dụng rộng rãi trong các gói thầu xây dựng sử dụng vốn nhà nước và ngoài nhà nước."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc định hình phương pháp kiểm định chất lượng công trình từ năm 2012 đến nay. Các văn bản pháp luật về sau (như Nghị định 06/2021/NĐ-CP) đã cụ thể hóa thêm trách nhiệm pháp lý của các bên khi trưng cầu giám định, nhưng về mặt kỹ thuật chuyên ngành, TCVN 9346:2012 vẫn giữ nguyên giá trị tham chiếu."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9347_2012",
+      "so_hieu": "TCVN 9347:2012",
+      "ten": "Quy phạm thi công và nghiệm thu - Nhà và công trình - Công tác khảo sát địa chất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Quy định các yêu cầu kỹ thuật trong việc thi công và nghiệm thu công tác khảo sát địa chất cho nhà và công trình, làm cơ sở pháp lý cho công tác quản lý chất lượng khảo sát xây dựng tại các dự án.",
+      "diem_moi": [
+        "Quy định chi tiết trình tự, nội dung công tác khảo sát địa chất công trình.",
+        "Xác định rõ các yêu cầu kỹ thuật đối với khoan khảo sát, lấy mẫu đất đá và thí nghiệm hiện trường.",
+        "Chuẩn hóa công tác nghiệm thu kết quả khảo sát phục vụ thiết kế và thi công."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu tư vấn thiết kế, nhà thầu khảo sát tuân thủ nghiêm ngặt các quy định về lấy mẫu, thí nghiệm và lập báo cáo khảo sát địa chất theo TCVN 9347:2012 làm cơ sở tính toán thiết kế móng và nền công trình.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Nghị định số 15/2021/NĐ-CP",
+        "TCVN 9363:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 9347:2012 hiện đang còn hiệu lực thi hành. Tiêu chuẩn này áp dụng cho công tác thi công và nghiệm thu các công tác khảo sát địa chất phục vụ thiết kế và xây dựng mới, cải tạo nhà và công trình."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các yêu cầu kỹ thuật đối với công tác khoan, đào hố thăm dò, xuyên tĩnh, xuyên động, lấy mẫu đất đá ở độ sâu khác nhau, bảo quản mẫu và thực hiện thí nghiệm trong phòng cũng như thí nghiệm hiện trường nhằm đảm bảo độ chính xác của số liệu địa chất."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại TCVN 9347:2012 chưa bị thay thế hay bãi bỏ, vẫn được áp dụng đồng bộ trong hệ thống tiêu chuẩn khảo sát xây dựng của Việt Nam."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực theo Quyết định công bố của Bộ Khoa học và Công nghệ, được áp dụng cho tất cả các dự án đầu tư xây dựng có hạng mục khảo sát địa chất kể từ ngày có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Tiêu chuẩn này kế thừa và thay thế các quy phạm cũ trước đây về khảo sát địa chất công trình, chuẩn hóa các phương pháp thí nghiệm hiện trường hiện đại hơn phù hợp với sự phát triển của công nghệ xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9357_2012",
+      "so_hieu": "TCVN 9357:2012",
+      "ten": "Gia cố nền đất yếu - Phương pháp thí nghiệm hiện trường - Thí nghiệm cánh cắt (Vane Shear Test)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ bền cắt không thoát nước và lực dính không thoát nước của đất sét bão hòa mềm đến cứng trung bình ở hiện trường bằng thiết bị cánh cắt.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị cánh cắt hiện trường bao gồm đầu cánh, cần khoan và bộ phận đo momen xoắn.",
+        "Quy trình thực hiện thí nghiệm từ khâu hạ cánh cắt, tốc độ quay tiêu chuẩn (6°/phút) đến việc đọc số liệu.",
+        "Công thức tính toán sức kháng cắt không thoát nước và hiệu chỉnh kết quả theo độ dẻo của đất."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và tư vấn giám sát cần áp dụng tiêu chuẩn này khi kiểm tra, nghiệm thu chất lượng nền đất yếu tại hiện trường đối với các gói thầu giao thông, san nền công trình công nghiệp.",
+      "van_ban_lien_quan": [
+        "TCVN 9354:2012",
+        "TCVN 9355:2012",
+        "TCVN 9356:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn TCVN 9357:2012 hiện vẫn còn hiệu lực thi hành. Tiêu chuẩn áp dụng để xác định sức chống cắt không thoát nước của đất sét mềm yếu bão hòa nước ở hiện trường bằng phương pháp thí nghiệm cánh cắt."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ các yêu cầu về thiết bị (cánh cắt hình chữ thập, dung sai kích thước), quy trình chuẩn bị hố khoan, phương pháp ép cánh cắt xuống độ sâu cần thử nghiệm, tốc độ quay đều tay và ghi nhận giá trị momen xoắn cực đại để tính toán."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCVN 9357:2012 chuyển đổi từ TCXD 207:1998 sang, hiện chưa có văn bản nào thay thế hay bãi bỏ, giữ nguyên hiệu lực pháp lý trong hệ thống tiêu chuẩn kỹ thuật xây dựng Việt Nam."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực theo quyết định công bố của Bộ Khoa học và Công nghệ. Các hồ sơ khảo sát địa chất công trình và thiết kế xử lý nền đất yếu áp dụng tiêu chuẩn này làm căn cứ pháp lý kỹ thuật."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCXD 207:1998 (tiêu chuẩn cũ), TCVN 9357:2012 được soát xét, biên soạn lại phù hợp với các tiêu chuẩn quốc tế (ASTM, ISO) về độ chính xác của thiết bị đo momen xoắn và hệ số hiệu chỉnh độ dẻo của đất."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12041_2017",
+      "so_hieu": "TCVN 12041:2017",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12041:2017 về Cầu đường sắt đô thị - Yêu cầu thiết kế kết cấu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2017-12-29",
+      "ngay_hieu_luc": "2018-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật chính trong thiết kế kết cấu cầu đường sắt đô thị, bao gồm tải trọng, hệ số an toàn, tính toán độ bền và các cấu kiện kết cấu liên quan nhằm đảm bảo an toàn kỹ thuật cho các dự án giao thông đô thị.",
+      "diem_moi": [
+        "Quy định chi tiết về hệ thống tải trọng tác dụng lên cầu đường sắt đô thị (tải trọng đoàn tàu, tải trọng động, lực li tâm, lực hãm).",
+        "Yêu cầu về phương pháp tính toán trạng thái giới hạn cực hạn và trạng thái giới hạn sử dụng.",
+        "Quy định đặc thù đối với kết cấu nhịp bằng bêtông cốt thép, bêtông dự ứng lực và kết cấu thép cho đường sắt đô thị."
+      ],
+      "anh_huong_pmu": "PMU và các Tư vấn thiết kế phải tuân thủ nghiêm ngặt các hệ số tải trọng và yêu cầu cấu tạo kết cấu trong TCVN 12041:2017 khi triển khai lập Báo cáo nghiên cứu khả thi, thiết kế kỹ thuật và thiết kế bản vẽ thi công các gói thầu cầu thuộc tuyến đường sắt đô thị.",
+      "van_ban_lien_quan": [
+        "TCVN 11823:2017",
+        "QCVN 08:2009/BGTVT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn này hiện đang còn hiệu lực, áp dụng cho việc thiết kế mới kết cấu cầu đường sắt đô thị (bao gồm cầu cạn, cầu vượt sông, cầu vượt nút giao) trên các tuyến đường sắt đô thị chạy tàu điện."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định cụ thể về mô hình đoàn tàu thiết kế, các hệ số xung kích, lực lắc ngang, lực dọc do hãm và khởi động, tác động của động đất, cũng như các yêu cầu về giới hạn ứng suất và độ võng cho phép của kết cấu nhịp."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tính đến thời điểm hiện tại, TCVN 12041:2017 chưa bị thay thế hay bãi bỏ, tiếp tục là tiêu chuẩn kỹ thuật quốc gia chuyên ngành bắt buộc hoặc khuyến khích áp dụng tùy theo yêu cầu của dự án đường sắt đô thị."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ năm 2018 theo Quyết định công bố của Bộ Khoa học và Công nghệ. Các dự án đang triển khai thiết kế từ thời điểm ban hành phải cập nhật các chỉ tiêu kỹ thuật này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Là bộ tiêu chuẩn chuyên ngành tiên phong được xây dựng riêng cho kết cấu cầu đường sắt đô thị tại Việt Nam, khắc phục khoảng trống khi trước đây phải vận dụng tiêu chuẩn đường sắt quốc gia hoặc tiêu chuẩn đường bộ."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12301_2018",
+      "so_hieu": "TCVN 12301:2018",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12301:2018 về Nhà văn hóa - Thể thao - Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-04-16",
+      "ngay_hieu_luc": "2018-05-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu thiết kế kiến trúc và kỹ thuật đối với công trình nhà văn hóa, thể thao cấp xã, huyện, tỉnh và các trung tâm văn hóa thể thao phức hợp, đảm bảo phục vụ nhu cầu sinh hoạt văn hóa, thể dục thể thao của nhân dân.",
+      "diem_moi": [
+        "Quy định cụ thể diện tích đất tối thiểu cho các công trình nhà văn hóa - thể thao theo từng cấp đơn vị hành chính.",
+        "Đưa ra các yêu cầu về quy hoạch tổng mặt bằng, bố trí khối chức năng (khu văn hóa, khu thể thao ngoài trời, khu thể thao trong nhà).",
+        "Quy định tiêu chuẩn kỹ thuật về chiếu sáng, âm thanh, thông gió và khả năng tiếp cận cho người khuyết tật."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án đầu tư xây dựng thiết chế văn hóa, thể thao cơ sở (nhà văn hóa xã, huyện, trung tâm văn hóa thể thao) phải tuân thủ nghiêm ngặt các chỉ tiêu về diện tích đất, khoảng cách ly chống ồn, giải pháp phòng cháy chữa cháy và thiết kế không gian tiếp cận người khuyết tật theo tiêu chuẩn này.",
+      "van_ban_lien_quan": [
+        "TCVN 4601:2012",
+        "QCXDVN 01:2008/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 12301:2018 hiện vẫn còn hiệu lực thi hành. Tiêu chuẩn này áp dụng cho việc thiết kế mới, thiết kế cải tạo các công trình nhà văn hóa, thể thao trên phạm vi toàn quốc."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ chỉ tiêu diện tích đất, mật độ xây dựng, chiều cao công trình, giải pháp tổ chức không gian kiến trúc cho hội trường, phòng sinh hoạt cộng đồng, khu thể thao trong nhà và ngoài trời, cùng hệ thống hạ tầng kỹ thuật đi kèm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tính đến thời điểm hiện tại, TCVN 12301:2018 chưa bị thay thế hay bãi bỏ bởi tiêu chuẩn mới nào khác, giữ nguyên hiệu lực áp dụng trong lĩnh vực thiết kế hạ tầng văn hóa - xã hội."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực từ năm 2018. Các dự án đang lập thiết kế cơ sở và thiết kế bản vẽ thi công tại thời điểm ban hành phải rà soát, cập nhật các chỉ tiêu kỹ thuật phù hợp với tiêu chuẩn này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 12301:2018 được xây dựng để chuẩn hóa và thay thế các quy định tản mạn trước đây về thiết kế nhà văn hóa - thể thao, cập nhật thêm các yêu cầu khắt khe hơn về phòng cháy chữa cháy, an toàn sinh mạng và tiếp cận cho người khuyết tật."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_3146_1986",
+      "so_hieu": "TCVN 3146:1986",
+      "ten": "Công tác hàn điện - Yêu cầu chung về an toàn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "1986-01-01",
+      "ngay_hieu_luc": "1986-01-01",
+      "co_quan": "UB Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này quy định các yêu cầu chung về an toàn đối với công tác hàn điện trong xây dựng và công nghiệp. Hiện tại, TCVN 3146:1986 đã hết hiệu lực và được thay thế bởi QCVN 18:2021/BXD và các tiêu chuẩn an toàn lao động hiện hành khác.",
+      "diem_moi": [
+        "Quy định chung về an toàn khi hàn điện",
+        "Yêu cầu đối với thiết bị hàn điện và dụng cụ đi kèm",
+        "Yêu cầu về an toàn điện, phòng chống cháy nổ trong quá trình hàn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát các nhà thầu thi công tuân thủ nghiêm ngặt các quy định về an toàn hàn điện theo quy chuẩn kỹ thuật quốc gia mới nhất (QCVN 18:2021/BXD) thay vì áp dụng tiêu chuẩn cũ đã hết hiệu lực này.",
+      "van_ban_lien_quan": [
+        "QCVN 18:2021/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 3146:1986 áp dụng cho công tác hàn điện nhưng hiện nay đã hết hiệu lực, được thay thế bởi hệ thống QCVN về an toàn trong xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các nguyên tắc an toàn khi vận hành máy hàn, bố trí thiết bị, cách điện và bảo vệ thợ hàn khỏi các nguy cơ điện giật, cháy nổ, độc hại."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế toàn bộ bởi QCVN 18:2021/BXD (Quy chuẩn kỹ thuật quốc gia về An toàn trong xây dựng) và các quy chuẩn về thiết bị điện."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn cũ không còn hiệu lực pháp lý để áp dụng nghiệm thu và đánh giá an toàn lao động tại công trường."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 3146:1986, QCVN 18:2021/BXD cập nhật đầy đủ hơn các quy định hiện đại về quản lý an toàn, thiết bị điện tử công suất lớn và phù hợp với Luật An toàn, vệ sinh lao động."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_4244_2005",
+      "so_hieu": "TCVN 4244:2005",
+      "ten": "Thiết bị nâng - Thiết kế, chế tạo và kiểm tra kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2005-12-19",
+      "ngay_hieu_luc": "2006-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 4244:2005 ĐÃ HẾT HIỆU LỰC và bị thay thế toàn bộ bởi TCVN 4244:2024. Tiêu chuẩn này quy định các yêu cầu kỹ thuật về thiết kế, chế tạo và kiểm tra kỹ thuật đối với các loại thiết bị nâng.",
+      "diem_moi": [
+        "Quy định chung về thiết kế và tính toán cơ cấu, kết cấu thép của thiết bị nâng",
+        "Yêu cầu kỹ thuật đối với các bộ phận mang tải, cáp, xích, ròng rọc và tang quấn",
+        "Quy định về thiết bị an toàn, hệ thống điện và phanh hãm",
+        "Quy trình kiểm tra kỹ thuật và thử nghiệm thiết bị nâng trước khi đưa vào vận hành"
+      ],
+      "anh_huong_pmu": "TCVN 4244:2005 đã hết hiệu lực. PMU và các nhà thầu thi công, tư vấn giám sát tuyệt đối không áp dụng tiêu chuẩn này cho các gói thầu mới. Phải cập nhật và áp dụng phiên bản thay thế mới nhất là TCVN 4244:2024 để đảm bảo tuân thủ pháp luật và an toàn lao động.",
+      "van_ban_lien_quan": [
+        "TCVN 4244:2024"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 4244:2005 đã hết hiệu lực thi hành và được thay thế bởi TCVN 4244:2024. Tiêu chuẩn cũ áp dụng cho việc thiết kế, chế tạo, lắp đặt và kiểm tra kỹ thuật các loại thiết bị nâng hạ sử dụng tại các công trình xây dựng và công nghiệp."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Bao gồm các yêu cầu về an toàn cơ khí, điện, hệ thống điều khiển, tính toán độ bền kết cấu thép, hệ số an toàn của cáp thép, tang trống, bánh xe và các thiết bị hạn chế tải trọng, hành trình của thiết bị nâng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã bị thay thế hoàn toàn bởi TCVN 4244:2024. Phiên bản mới cập nhật các tiến bộ kỹ thuật, tiêu chuẩn quốc tế ISO/EN tương đương và siết chặt hơn các yêu cầu kiểm định an toàn thiết bị nâng tại công trường."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Hết hiệu lực theo quy định ban hành tiêu chuẩn quốc gia mới. Các hợp đồng thi công xây dựng đang thực hiện cần rà soát để chuyển đổi áp dụng tiêu chuẩn mới theo quy định của pháp luật về chất lượng công trình."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 4244:2005, tiêu chuẩn thay thế TCVN 4244:2024 cập nhật các phương pháp tính toán hiện đại hơn, bổ sung yêu cầu chi tiết đối với cần trục tháp, vận thăng lồng và các thiết bị nâng chuyên dụng trong thi công xây dựng hiện đại, đồng thời nâng cao mức độ an toàn phòng ngừa sự cố."
+        }
+      ]
+    },
+    {
+      "id": "tcxd_25_1991",
+      "so_hieu": "TCXD 25:1991",
+      "ten": "Đặt đường ống dẫn nước và thoát nước trong nhà - Tiêu chuẩn thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1991-01-01",
+      "ngay_hieu_luc": "1991-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCXD 25:1991 đã hết hiệu lực và bị thay thế. Tiêu chuẩn này quy định các yêu cầu kỹ thuật khi thiết kế lắp đặt đường ống dẫn nước và thoát nước bên trong nhà ở và công trình dân dụng/công nghiệp.",
+      "diem_moi": [
+        "Quy định nguyên tắc thiết kế hệ thống cấp thoát nước trong nhà.",
+        "Hướng dẫn tính toán lưu kính, đường kính ống và áp lực nước.",
+        "Quy định vật liệu và cấu tạo mạng lưới đường ống."
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực, Ban QLDA (PMU) lưu ý tuyệt đối không áp dụng cho các dự án đầu tư xây dựng mới hiện nay để tránh vi phạm quy chuẩn kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 4513:1988",
+        "TCVN 4474:1987",
+        "QCVN 01:2021/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCXD 25:1991 áp dụng cho việc thiết kế hệ thống cấp nước sinh hoạt, sản xuất và thoát nước trong các công trình nhà ở, công trình công cộng và công nghiệp. Hiện tại, tiêu chuẩn này đã hết hiệu lực pháp lý và được thay thế bởi các TCVN và QCVN hiện hành."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cũ tập trung vào việc bố trí đường ống cấp nước, thoát nước thải, nước mưa trong công trình, tính toán thủy lực đường ống và các yêu cầu về mối nối, độ dốc, khoảng cách an toàn giữa các tuyến ống."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCXD 25:1991 không còn phù hợp với sự phát triển của công nghệ vật liệu xây dựng và tiêu chuẩn thiết kế hiện đại. Các kỹ sư thiết kế và Ban QLDA phải áp dụng hệ thống TCVN về cấp thoát nước trong nhà mới hơn như TCVN 4513:1988, TCVN 4474:1987 và các QCVN liên quan."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn này đã bị bãi bỏ theo các quy định rà soát hệ thống tiêu chuẩn xây dựng của Bộ Xây dựng. Không áp dụng cho các hồ sơ thiết kế lập mới hoặc thẩm định sau thời điểm các tiêu chuẩn thay thế có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCXD 25:1991, các tiêu chuẩn thay thế cập nhật các vật liệu ống hiện đại (như HDPE, PPR, uPVC), quy định khắt khe hơn về an toàn phòng cháy chữa cháy, bảo vệ môi trường, chống ngập úng và tiết kiệm tài nguyên nước trong công trình."
         }
       ]
     }

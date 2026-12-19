@@ -4372,6 +4372,24 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_4244_2005",
+              "docCode": "TCVN 4244:2005",
+              "title": "Thiết bị nâng - Thiết kế, chế tạo và kiểm tra kỹ thuật",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3146_1986",
+              "docCode": "TCVN 3146:1986",
+              "title": "Công tác hàn điện - Yêu cầu chung về an toàn",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7968,6 +7986,42 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9346_2012",
+              "docCode": "TCVN 9346:2012",
+              "title": "Chất lượng công trình xây dựng - Nguyên tắc cơ bản kiểm định chất lượng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9347_2012",
+              "docCode": "TCVN 9347:2012",
+              "title": "Quy phạm thi công và nghiệm thu - Nhà và công trình - Công tác khảo sát địa chất",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9357_2012",
+              "docCode": "TCVN 9357:2012",
+              "title": "Gia cố nền đất yếu - Phương pháp thí nghiệm hiện trường - Thí nghiệm cánh cắt (Vane Shear Test)",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9335_2012",
+              "docCode": "TCVN 9335:2012",
+              "title": "Công trình beton và beton cốt thép - Thi công và nghiệm thu cấu kiện đúc sẵn",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9591,6 +9645,33 @@
               "id": "tcvn_6284_1_1997",
               "docCode": "TCVN 6284-1:1997",
               "title": "Tài liệu kỹ thuật sản phẩm - Bản vẽ kỹ thuật - Từ vựng - Phần 1: Tên gọi các loại bản vẽ",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12301_2018",
+              "docCode": "TCVN 12301:2018",
+              "title": "Tiêu chuẩn quốc gia TCVN 12301:2018 về Nhà văn hóa - Thể thao - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12041_2017",
+              "docCode": "TCVN 12041:2017",
+              "title": "Tiêu chuẩn quốc gia TCVN 12041:2017 về Cầu đường sắt đô thị - Yêu cầu thiết kế kết cấu",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_25_1991",
+              "docCode": "TCXD 25:1991",
+              "title": "Đặt đường ống dẫn nước và thoát nước trong nhà - Tiêu chuẩn thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
