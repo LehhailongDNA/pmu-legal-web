@@ -1,13 +1,13 @@
 {
   "date": "2026-12-20",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Áp dụng theo nguyên tắc hiệu lực pháp lý cao nhất và thời điểm có hiệu lực thi hành của văn bản mới ban hành trong lĩnh vực đầu tư công và xây dựng.",
+    "nguyen_tac_ap_dung": "Các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật mới ban hành trong giai đoạn này cần được rà soát để thay thế hoặc bổ sung các quy định hiện hành, đảm bảo tính liên tục và hợp pháp của dự án.",
     "luu_y_pmu": [
-      "Rà soát ngay các gói thầu đang chuẩn bị đấu thầu hoặc đang thực hiện để cập nhật quy định mới.",
-      "Phổ biến các tiêu chuẩn, quy chuẩn mới ban hành cho các tư vấn thiết kế, nhà thầu thi công.",
-      "Cập nhật danh mục văn bản pháp lý áp dụng cho hồ sơ dự án."
+      "Theo dõi sát sao các văn bản hướng dẫn thi hành Luật Đất đai và Luật Đấu thầu mới trong giai đoạn chuyển tiếp.",
+      "Cập nhật các tiêu chuẩn kỹ thuật (TCVN/QCVN) mới vào hồ sơ thiết kế, dự toán và quản lý chất lượng.",
+      "Kiểm tra tính hiệu lực của các văn bản để điều chỉnh kịp thời các bước trong quy trình đầu tư công."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-lite-latest"
+  "note": "gemini:gemini-3-flash-preview"
 }
