@@ -2146,6 +2146,33 @@
       "hasFullText": true
     },
     {
+      "id": "tt_24_2025_tt-bxd",
+      "so_hieu": "24/2025/TT-BXD",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-05-20",
+      "ngay_hieu_luc": "2025-07-05",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư này quy định chi tiết về phương pháp xác định chi phí đầu tư xây dựng, lập và quản lý dự toán, định mức và giá xây dựng công trình, thay thế các quy định cũ về quản lý chi phí.",
+      "diem_moi": [
+        "Cập nhật phương pháp xác định chi phí nhân công và máy thi công theo thị trường",
+        "Quy định mới về quản lý chi phí đối với các dự án đầu tư theo phương thức đối tác công tư (PPP)",
+        "Đơn giản hóa thủ tục thẩm định dự toán đối với các dự án nhóm C"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại toàn bộ hồ sơ dự toán đang lập để áp dụng đơn giá và định mức mới theo Thông tư 24/2025/TT-BXD, đặc biệt lưu ý các dự án đang trong giai đoạn phê duyệt thiết kế - dự toán.",
+      "van_ban_lien_quan": [
+        "Thay thế Thông tư số 11/2021/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_36_2025_tt-bca",
       "so_hieu": "36/2025/TT-BCA",
       "ten": "Thông tư quy định về công tác phòng cháy, chữa cháy và cứu nạn, cứu hộ đối với cơ sở, công trình xây dựng",
@@ -2257,6 +2284,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tt_02_2025_tt-bxd",
+      "so_hieu": "02/2025/TT-BXD",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-02-15",
+      "ngay_hieu_luc": "2025-04-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, năng lực hoạt động xây dựng và các thủ tục hành chính liên quan đến quản lý dự án đầu tư xây dựng theo Luật Xây dựng sửa đổi.",
+      "diem_moi": [
+        "Đơn giản hóa thủ tục thẩm định dự án đầu tư xây dựng",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc quản lý chi phí và tiến độ",
+        "Cập nhật các tiêu chuẩn về năng lực của cá nhân, tổ chức tham gia hoạt động xây dựng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình quản lý dự án nội bộ để đảm bảo tuân thủ các quy định mới về thẩm định và báo cáo tiến độ.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng 2014",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng 2020"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -5801,6 +5856,35 @@
       "hasFullText": true
     },
     {
+      "id": "tt_14_2021_tt-bxd",
+      "so_hieu": "14/2021/TT-BXD",
+      "ten": "Thông tư hướng dẫn xác định một số chi phí đo đạc, khảo sát, lập báo cáo nghiên cứu khả thi, lập thiết kế xây dựng và chi phí tư vấn đầu tư xây dựng khác",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2021-09-08",
+      "ngay_hieu_luc": "2021-10-25",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Thông tư này quy định phương pháp xác định các chi phí đo đạc, khảo sát xây dựng, lập báo cáo nghiên cứu khả thi, lập thiết kế xây dựng và một số chi phí tư vấn đầu tư xây dựng khác làm cơ sở để lập và quản lý chi phí đầu tư xây dựng các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và hợp đồng theo phương thức đối tác công tư (PPP).",
+      "diem_moi": [
+        "Quy định chi tiết phương pháp xác định chi phí lập Báo cáo nghiên cứu khả thi, thiết kế xây dựng triển khai sau thiết kế cơ sở.",
+        "Hướng dẫn xác định chi phí khảo sát xây dựng, lập nhiệm vụ và phương án khảo sát.",
+        "Cập nhật cách tính chi phí tư vấn đầu tư xây dựng dựa trên định mức tỷ lệ phần trăm (%) hoặc lập dự toán."
+      ],
+      "anh_huong_pmu": "PMU bắt buộc phải áp dụng để lập, thẩm định và phê duyệt dự toán các gói thầu tư vấn (khảo sát, thiết kế, lập BCNCKT...) trong giai đoạn chuẩn bị dự án và thực hiện dự án đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "Nghị định số 10/2021/NĐ-CP",
+        "Thông tư số 11/2021/TT-BXD",
+        "Thông tư số 12/2021/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_13316",
       "so_hieu": "TCVN 13316:2021",
       "ten": "Công trình đường sắt - Yêu cầu thiết kế hệ thống cấp điện sức kéo",
@@ -8655,6 +8739,35 @@
       "hasFullText": true
     },
     {
+      "id": "tt_02_2018_tt-bxd",
+      "so_hieu": "02/2018/TT-BXD",
+      "ten": "Thông tư quy định về bảo vệ môi trường trong thi công xây dựng công trình và chế độ báo cáo công tác bảo vệ môi trường ngành xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2018-02-06",
+      "ngay_hieu_luc": "2018-04-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC. Thông tư này đã bị bãi bỏ toàn bộ bởi Thông tư số 03/2024/TT-BXD ngày 01/10/2024 của Bộ Xây dựng quy định về phân cấp, ủy quyền và hướng dẫn một số nội dung về quản lý đầu tư xây dựng, quản lý chất lượng, bảo vệ môi trường trong thi công xây dựng công trình.",
+      "diem_moi": [
+        "Quy định trách nhiệm về bảo vệ môi trường của chủ đầu tư và nhà thầu trong thi công xây dựng.",
+        "Hướng dẫn lập, phê duyệt và thực hiện kế hoạch bảo vệ môi trường công trình.",
+        "Quy định chế độ báo cáo công tác bảo vệ môi trường ngành xây dựng định kỳ."
+      ],
+      "anh_huong_pmu": "Do Thông tư 02/2018/TT-BXD đã hết hiệu lực, các Ban QLDA (PMU) không được viện dẫn văn bản này nữa. Mọi công tác quản lý bảo vệ môi trường trong thi công xây dựng phải tuân thủ Luật Bảo vệ môi trường 2020, Nghị định số 08/2022/NĐ-CP và Thông tư số 03/2024/TT-BXD.",
+      "van_ban_lien_quan": [
+        "Thông tư số 03/2024/TT-BXD",
+        "Luật Bảo vệ môi trường năm 2020",
+        "Nghị định số 08/2022/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_12110",
       "so_hieu": "TCVN 12110:2018",
       "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu hệ thống tưới tiết kiệm nước cho cây trồng",
@@ -9301,6 +9414,34 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "113_2017_nd-cp",
+      "so_hieu": "113/2017/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2017-10-09",
+      "ngay_hieu_luc": "2017-11-25",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Đã hết hiệu lực toàn bộ. Nghị định này đã bị thay thế bởi Nghị định số 82/2022/NĐ-CP ngày 18/10/2022 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định liên quan đến hoạt động đầu tư kinh doanh trong lĩnh vực hóa chất. Nội dung cốt lõi của NĐ 113/2017/NĐ-CP trước đây quy định chi tiết về sản xuất, kinh doanh hóa chất hạn chế, hóa chất độc hại, kế hoạch phòng ngừa, ứng phó sự cố hóa chất trong các dự án đầu tư xây dựng công trình.",
+      "diem_moi": [
+        "Quy định danh mục hóa chất sản xuất, kinh doanh có điều kiện và hạn chế",
+        "Quy định lập Kế hoạch phòng ngừa, ứng phó sự cố hóa chất (PNCQ) đối với các dự án đầu tư xây dựng công trình có hóa chất nguy hiểm",
+        "Quy định về khoảng cách an toàn đối với cơ sở sản xuất, kinh doanh hóa chất nguy hiểm"
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) đang triển khai dự án có hạng mục hóa chất, cần lưu ý áp dụng quy định mới tại Nghị định số 82/2022/NĐ-CP thay thế cho Nghị định 113/2017/NĐ-CP khi lập, thẩm định và phê duyệt thiết kế, đánh giá tác động môi trường và phòng ngừa ứng phó sự cố hóa chất.",
+      "van_ban_lien_quan": [
+        "Nghị định số 82/2022/NĐ-CP",
+        "Luật Hóa chất 2007"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
@@ -10428,6 +10569,35 @@
       "hasFullText": true
     },
     {
+      "id": "44_2016_nd-cp",
+      "so_hieu": "44/2016/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật an toàn, vệ sinh lao động về hoạt động kiểm định kỹ thuật an toàn lao động, huấn luyện an toàn, vệ sinh lao động và quan trắc môi trường lao động",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2016-05-15",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Đã bị sửa đổi, bổ sung bởi Nghị định số 140/2018/NĐ-CP và Nghị định số 04/2023/NĐ-CP; đồng thời một số nội dung về quan trắc môi trường lao động được hướng dẫn/điều chỉnh bởi các văn bản pháp luật chuyên ngành về y tế. Nội dung cốt lõi quy định về hoạt động kiểm định kỹ thuật an toàn lao động đối với máy, thiết bị có yêu cầu nghiêm ngặt về an toàn lao động; tổ chức huấn luyện an toàn, vệ sinh lao động và quan trắc môi trường lao động.",
+      "diem_moi": [
+        "Quy định rõ danh mục máy, thiết bị, vật tư có yêu cầu nghiêm ngặt về an toàn lao động bắt buộc phải kiểm định.",
+        "Quy định cụ thể về điều kiện, trình tự cấp giấy chứng nhận đủ điều kiện hoạt động kiểm định kỹ thuật an toàn lao động và huấn luyện an toàn, vệ sinh lao động.",
+        "Quy định hoạt động quan trắc môi trường lao động đối với các cơ sở lao động, trong đó có các công trường xây dựng."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) phải rà soát các nhà thầu thi công, đơn vị cung cấp thiết bị thi công (cẩu tháp, vận thăng, nồi hơi...) phải có giấy chứng nhận kiểm định kỹ thuật an toàn còn hiệu lực. Đảm bảo 100% cán bộ, kỹ sư và công nhân trực tiếp trên công trường được huấn luyện an toàn lao động đúng quy định.",
+      "van_ban_lien_quan": [
+        "Nghị định số 140/2018/NĐ-CP",
+        "Nghị định số 04/2023/NĐ-CP",
+        "Luật An toàn, vệ sinh lao động số 84/2015/QH13"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_23_2016_bgtvt",
       "so_hieu": "QCVN 23:2016/BGTVT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ",
@@ -11506,6 +11676,33 @@
       "hasFullText": true
     },
     {
+      "id": "tt_33_2015_tt-bct",
+      "so_hieu": "33/2015/TT-BCT",
+      "ten": "Thông tư quy định về kiểm định an toàn kỹ thuật các thiết bị, dụng cụ điện",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2015-10-27",
+      "ngay_hieu_luc": "2015-12-15",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Thông tư số 05/2021/TT-BCT ngày 02/8/2021 của Bộ trưởng Bộ Công Thương quy định chi tiết một số nội dung về an toàn điện.",
+      "diem_moi": [
+        "Quy định danh mục thiết bị, dụng cụ điện phải kiểm định an toàn",
+        "Quy định quy trình và thời hạn kiểm định định kỳ",
+        "Quy định trách nhiệm của đơn vị sử dụng và đơn vị kiểm định"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát các thiết bị điện tại công trường theo quy định mới tại Thông tư 05/2021/TT-BCT để đảm bảo tuân thủ an toàn điện.",
+      "van_ban_lien_quan": [
+        "Thông tư 05/2021/TT-BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_152_2015_tt-btc",
       "so_hieu": "152/2015/TT-BTC",
       "ten": "Thông tư hướng dẫn về thuế tài nguyên",
@@ -12079,6 +12276,35 @@
       "hasFullText": true
     },
     {
+      "id": "tt_14_2014_tt-bxd",
+      "so_hieu": "14/2014/TT-BXD",
+      "ten": "Thông tư quy định việc lập, phê duyệt và quản lý hồ sơ khảo sát xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2014-09-08",
+      "ngay_hieu_luc": "2014-10-25",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC TOÀN BỘ. Văn bản này đã bị thay thế bởi các quy định pháp luật về xây dựng mới hơn, cụ thể là Luật Xây dựng 2014, Nghị định số 46/2015/NĐ-CP (sau đó được thay thế tiếp bởi Nghị định số 06/2021/NĐ-CP) và các Thông tư hướng dẫn về quản lý dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết việc lập nhiệm vụ khảo sát xây dựng.",
+        "Quy định phương pháp lập, phê duyệt phương án kỹ thuật khảo sát xây dựng.",
+        "Hướng dẫn công tác quản lý chất lượng và nghiệm thu kết quả khảo sát xây dựng."
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, Ban QLDA (PMU) không được áp dụng thông tư này cho các dự án đang triển khai. Cần áp dụng Luật Xây dựng hiện hành, Nghị định số 15/2021/NĐ-CP, Nghị định số 06/2021/NĐ-CP và các quy chuẩn kỹ thuật quốc gia mới nhất về khảo sát xây dựng.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "80_2014_nd-cp",
       "so_hieu": "80/2014/NĐ-CP",
       "ten": "Nghị định về thoát nước và xử lý nước thải",
@@ -12186,6 +12412,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tt_04_2014_tt-bl",
+      "so_hieu": "04/2014/TT-BLĐTBXH",
+      "ten": "Thông tư hướng dẫn thực hiện chế độ bồi dưỡng dưỡng sức, phục hồi sức khỏe sau khi ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp đối với người lao động",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2014-02-12",
+      "ngay_hieu_luc": "2014-04-01",
+      "co_quan": "Bộ Lao động - Thương binh và Xã hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Thông tư này hướng dẫn thực hiện chế độ bồi dưỡng dưỡng sức, phục hồi sức khỏe sau khi ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp theo quy định của Luật Bảo hiểm xã hội. Hiện tại, một số nội dung về mức hưởng và cách tính đã được điều chỉnh theo các quy định mới của Luật Bảo hiểm xã hội 2014 và Luật Bảo hiểm xã hội 2024.",
+      "diem_moi": [
+        "Quy định chi tiết mức tiền bồi dưỡng dưỡng sức, phục hồi sức khỏe sau ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp.",
+        "Quy định rõ trách nhiệm của người sử dụng lao động trong việc lập danh sách và phối hợp với cơ quan bảo hiểm xã hội giải quyết chế độ.",
+        "Hướng dẫn phương thức chi trả trực tiếp cho người lao động hoặc thông qua đơn vị sử dụng lao động."
+      ],
+      "anh_huong_pmu": "PMU với tư cách là chủ đầu tư/đơn vị sử dụng lao động cần lưu ý khi có cán bộ, nhân viên nghỉ dưỡng sức sau ốm đau, thai sản hoặc tai nạn lao động để phối hợp với cơ quan BHXH chi trả đúng chế độ, thời hạn quy định, tránh khiếu nại.",
+      "van_ban_lien_quan": [
+        "Luật Bảo hiểm xã hội số 58/2014/QH13",
+        "Luật Bảo hiểm xã hội số 41/2024/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },

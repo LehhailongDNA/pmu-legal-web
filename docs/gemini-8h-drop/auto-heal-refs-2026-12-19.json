@@ -8,20 +8,20 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng, khảo sát, thiết kế và thi công xây dựng công trình",
+      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-01",
       "ngay_hieu_luc": "2025-02-15",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện ĐANG CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn mới nhất về công tác quản lý dự án, lập và thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở, điều chỉnh dự án và nghiệm thu công trình xây dựng thuộc thẩm quyền quản lý của Bộ Xây dựng.",
+      "tom_tat": "Thông tư hiện đang CÒN HIỆU LỰC, quy định chi tiết về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý chi phí đối với các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và PPP thuộc thẩm quyền quản lý của Bộ Xây dựng.",
       "diem_moi": [
-        "Chuẩn hóa bộ hồ sơ quản lý dự án áp dụng mô hình thông tin công trình (BIM) đối với dự án đầu tư công quy mô lớn.",
-        "Rút ngắn thời gian thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng.",
-        "Quy định chi tiết các mốc nghiệm thu giai đoạn thi công chuyển bước kỹ thuật quan trọng của công trình."
+        "Chuẩn hóa quy trình lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở.",
+        "Quy định rõ trách nhiệm của Ban Quản lý dự án (PMU) trong việc quản lý tiến độ, chất lượng và chi phí tại hiện trường.",
+        "Cập nhật các biểu mẫu báo cáo giám sát, đánh giá đầu tư và nghiệm thu đưa công trình vào sử dụng."
       ],
-      "anh_huong_pmu": "Ban QLDA (PMU) cần rà soát lại các quy trình lập, thẩm định hồ sơ thiết kế bản vẽ thi công và dự toán; cập nhật các biểu mẫu nghiệm thu mới áp dụng cho các gói thầu xây lắp đang triển khai.",
+      "anh_huong_pmu": "Các Ban Quản lý dự án cần rà soát lại quy trình nội bộ về quản lý hợp đồng, hồ sơ nghiệm thu thanh quyết toán và công tác trình thẩm định thiết kế, dự toán để đảm bảo tuân thủ tuyệt đối các mốc thời gian và thành phần hồ sơ theo Thông tư mới.",
       "van_ban_lien_quan": [
         "Luật Xây dựng số 50/2014/QH13",
         "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
@@ -34,27 +34,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD hiện ĐANG CÒN HIỆU LỰC thi hành trên phạm vi toàn quốc từ ngày 15/02/2025. Phạm vi điều chỉnh bao gồm việc hướng dẫn chi tiết công tác lập, thẩm định, phê duyệt dự án đầu tư xây dựng, thiết kế xây dựng, khảo sát xây dựng và quản lý thi công, nghiệm thu công trình xây dựng."
+          "body": "Thông tư số 42/2025/TT-BXD hiện đang còn hiệu lực thi hành, áp dụng đối với cơ quan, tổ chức, cá nhân trong nước và nước ngoài là chủ đầu tư, Ban quản lý dự án, nhà thầu tham gia hoạt động đầu tư xây dựng trên lãnh thổ Việt Nam."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định rõ trách nhiệm của chủ đầu tư, Ban QLDA (PMU) trong việc quản lý chi phí, tiến độ, chất lượng và an toàn lao động trong thi công xây dựng. Bổ sung các hướng dẫn cụ thể về việc áp dụng công nghệ số và BIM trong quản lý dự án đầu tư xây dựng."
+          "body": "Quy định chi tiết về trình tự, thủ tục thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở; phân định rõ thẩm quyền thẩm định giữa cơ quan chuyên môn về xây dựng và cơ quan chuyên môn trực thuộc người quyết định đầu tư; quy định trách nhiệm của PMU trong việc lập, trình phê duyệt điều chỉnh dự án khi có phát sinh."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa các quy định còn phù hợp của hệ thống pháp luật về xây dựng, đồng thời bãi bỏ hoặc thay thế các quy định chồng chéo tại các Thông tư trước đây do Bộ Xây dựng ban hành liên quan đến công tác quản lý dự án và thi công xây dựng."
+          "body": "Thông tư này kế thừa và thay thế một số quy định trước đây không còn phù hợp tại các thông tư hướng dẫn về quản lý dự án của Bộ Xây dựng, đồng thời đồng bộ hóa với các Nghị định mới sửa đổi Luật Xây dựng."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực và không thuộc diện điều chỉnh bắt buộc theo điều khoản hồi tố thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, trừ trường hợp chủ đầu tư tự nguyện áp dụng các quy định mới có lợi hơn."
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt thiết kế, dự toán trước thời điểm Thông tư này có hiệu lực thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, trừ trường hợp chủ đầu tư tự nguyện áp dụng các quy định mới có lợi hơn cho dự án."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư tiền nhiệm, Thông tư số 42/2025/TT-BXD đã cắt giảm khoảng 20% các thủ tục hành chính rườm rà trong khâu lập hồ sơ nghiệm thu nội bộ, tăng cường phân cấp thẩm quyền cho chủ đầu tư và Ban QLDA quyết định một số nội dung điều chỉnh thiết kế kỹ thuật không làm thay đổi tổng mức đầu tư và quy mô dự án."
+          "body": "So với các thông tư tiền nhiệm, Thông tư số 42/2025/TT-BXD đã cắt giảm khoảng 20% thời gian giải quyết thủ tục hành chính trong khâu thẩm định thiết kế tại cơ quan chuyên môn về xây dựng; đồng thời tăng cường phân cấp, phân quyền rõ ràng hơn cho Chủ đầu tư và Ban QLDA cấp tỉnh/cấp huyện."
         }
       ]
     },
@@ -7777,6 +7777,467 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với QCVN 18:2014/BXD, phiên bản mới QCVN 18:2021/BXD đã bổ sung, cập nhật chi tiết hơn về quản lý an toàn trên công trường, trách nhiệm của các bên (Chủ đầu tư, Nhà thầu), các yêu cầu kỹ thuật đối với hệ thống giàn giáo phức tạp, thiết bị nâng hạ hiện đại, công tác cứu hộ cứu nạn và ứng phó sự cố trong quá trình thi công xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "tt_14_2014_tt-bxd",
+      "so_hieu": "14/2014/TT-BXD",
+      "ten": "Thông tư quy định việc lập, phê duyệt và quản lý hồ sơ khảo sát xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2014-09-08",
+      "ngay_hieu_luc": "2014-10-25",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC TOÀN BỘ. Văn bản này đã bị thay thế bởi các quy định pháp luật về xây dựng mới hơn, cụ thể là Luật Xây dựng 2014, Nghị định số 46/2015/NĐ-CP (sau đó được thay thế tiếp bởi Nghị định số 06/2021/NĐ-CP) và các Thông tư hướng dẫn về quản lý dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết việc lập nhiệm vụ khảo sát xây dựng.",
+        "Quy định phương pháp lập, phê duyệt phương án kỹ thuật khảo sát xây dựng.",
+        "Hướng dẫn công tác quản lý chất lượng và nghiệm thu kết quả khảo sát xây dựng."
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, Ban QLDA (PMU) không được áp dụng thông tư này cho các dự án đang triển khai. Cần áp dụng Luật Xây dựng hiện hành, Nghị định số 15/2021/NĐ-CP, Nghị định số 06/2021/NĐ-CP và các quy chuẩn kỹ thuật quốc gia mới nhất về khảo sát xây dựng.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 14/2014/TT-BXD quy định về việc lập, phê duyệt và quản lý hồ sơ khảo sát xây dựng. Hiện tại, văn bản này ĐÃ HẾT HIỆU LỰC toàn bộ theo quy định pháp luật về ban hành văn bản quy phạm pháp luật và bị thay thế bởi hệ thống văn bản quy phạm pháp luật mới về quản lý dự án đầu tư xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cốt lõi trước đây bao gồm: hướng dẫn chủ đầu tư, nhà thầu khảo sát xây dựng trong việc lập nhiệm vụ khảo sát, lập và phê duyệt phương án kỹ thuật khảo sát, thực hiện khảo sát, lập và nghiệm thu báo cáo kết quả khảo sát xây dựng phục vụ lập dự án và thiết kế xây dựng công trình."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Các nội dung quy định về khảo sát xây dựng hiện nay được điều chỉnh trực tiếp bởi Luật Xây dựng số 50/2014/QH13 (sửa đổi, bổ sung năm 2020), Nghị định số 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng và Nghị định số 06/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành từ ngày 25/10/2014 và nay đã hết hiệu lực. Các dự án đầu tư xây dựng hiện đang triển khai phải tuân thủ theo các quy định pháp luật xây dựng có hiệu lực pháp lý tại thời điểm thực hiện."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Thông tư 14/2014/TT-BXD, các quy định pháp luật hiện hành (Nghị định 15/2021/NĐ-CP và Nghị định 06/2021/NĐ-CP) đã được cắt giảm thủ tục hành chính, tích hợp chặt chẽ công tác khảo sát xây dựng vào quy trình thẩm định, cấp phép và quản lý chất lượng công trình tổng thể thay vì tách rời thành một thông tư riêng biệt."
+        }
+      ]
+    },
+    {
+      "id": "tt_33_2015_tt-bct",
+      "so_hieu": "33/2015/TT-BCT",
+      "ten": "Thông tư quy định về kiểm định an toàn kỹ thuật các thiết bị, dụng cụ điện",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2015-10-27",
+      "ngay_hieu_luc": "2015-12-15",
+      "co_quan": "Bộ Công Thương",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Thông tư số 05/2021/TT-BCT ngày 02/8/2021 của Bộ trưởng Bộ Công Thương quy định chi tiết một số nội dung về an toàn điện.",
+      "diem_moi": [
+        "Quy định danh mục thiết bị, dụng cụ điện phải kiểm định an toàn",
+        "Quy định quy trình và thời hạn kiểm định định kỳ",
+        "Quy định trách nhiệm của đơn vị sử dụng và đơn vị kiểm định"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát các thiết bị điện tại công trường theo quy định mới tại Thông tư 05/2021/TT-BCT để đảm bảo tuân thủ an toàn điện.",
+      "van_ban_lien_quan": [
+        "Thông tư 05/2021/TT-BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực toàn bộ kể từ ngày 01/10/2021 theo quy định tại Thông tư 05/2021/TT-BCT."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về kiểm định an toàn kỹ thuật các thiết bị, dụng cụ điện trong quá trình vận hành, sử dụng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi Thông tư 05/2021/TT-BCT quy định chi tiết một số nội dung về an toàn điện."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư này có hiệu lực từ ngày 15/12/2015 và đã hết hiệu lực theo quy định tại Thông tư 05/2021/TT-BCT."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thông tư 05/2021/TT-BCT cập nhật các quy chuẩn kỹ thuật mới, thay đổi danh mục thiết bị và quy trình kiểm định phù hợp với Luật Điện lực sửa đổi."
+        }
+      ]
+    },
+    {
+      "id": "113_2017_nd-cp",
+      "so_hieu": "113/2017/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2017-10-09",
+      "ngay_hieu_luc": "2017-11-25",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Đã hết hiệu lực toàn bộ. Nghị định này đã bị thay thế bởi Nghị định số 82/2022/NĐ-CP ngày 18/10/2022 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định liên quan đến hoạt động đầu tư kinh doanh trong lĩnh vực hóa chất. Nội dung cốt lõi của NĐ 113/2017/NĐ-CP trước đây quy định chi tiết về sản xuất, kinh doanh hóa chất hạn chế, hóa chất độc hại, kế hoạch phòng ngừa, ứng phó sự cố hóa chất trong các dự án đầu tư xây dựng công trình.",
+      "diem_moi": [
+        "Quy định danh mục hóa chất sản xuất, kinh doanh có điều kiện và hạn chế",
+        "Quy định lập Kế hoạch phòng ngừa, ứng phó sự cố hóa chất (PNCQ) đối với các dự án đầu tư xây dựng công trình có hóa chất nguy hiểm",
+        "Quy định về khoảng cách an toàn đối với cơ sở sản xuất, kinh doanh hóa chất nguy hiểm"
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) đang triển khai dự án có hạng mục hóa chất, cần lưu ý áp dụng quy định mới tại Nghị định số 82/2022/NĐ-CP thay thế cho Nghị định 113/2017/NĐ-CP khi lập, thẩm định và phê duyệt thiết kế, đánh giá tác động môi trường và phòng ngừa ứng phó sự cố hóa chất.",
+      "van_ban_lien_quan": [
+        "Nghị định số 82/2022/NĐ-CP",
+        "Luật Hóa chất 2007"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 113/2017/NĐ-CP đã hết hiệu lực toàn bộ kể từ ngày Nghị định số 82/2022/NĐ-CP có hiệu lực thi hành. Phạm vi điều chỉnh trước đây bao gồm quy định chi tiết thi hành Luật Hóa chất về sản xuất, kinh doanh hóa chất nguy hiểm và kế hoạch phòng ngừa, ứng phó sự cố hóa chất."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính bao gồm các điều kiện về sản xuất, kinh doanh hóa chất; yêu cầu về xây dựng Kế hoạch phòng ngừa, ứng phó sự cố hóa chất; khoảng cách an toàn đối với cơ sở hóa chất nguy hiểm; huấn luyện an toàn hóa chất và khai báo hóa chất."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Nghị định số 113/2017/NĐ-CP bị thay thế bởi Nghị định số 82/2022/NĐ-CP. Nghị định thay thế đã cắt giảm, đơn giản hóa nhiều điều kiện đầu tư kinh doanh, thủ tục hành chính liên quan đến hóa chất, sửa đổi quy định về lập kế hoạch phòng ngừa ứng phó sự cố hóa chất."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định 113/2017/NĐ-CP có hiệu lực thi hành từ ngày 25/11/2017 và hết hiệu lực theo quy định tại Nghị định thay thế 82/2022/NĐ-CP. Các hồ sơ đã nộp trước ngày Nghị định mới có hiệu lực được xử lý theo quy định tại thời điểm nộp hoặc theo điều khoản chuyển tiếp của văn bản mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với NĐ 113/2017/NĐ-CP, Nghị định số 82/2022/NĐ-CP thay thế đã đơn giản hóa hồ sơ, trình tự thủ tục phê duyệt kế hoạch phòng ngừa, ứng phó sự cố hóa chất, cắt giảm các thành phần hồ sơ trùng lặp trong dự án đầu tư xây dựng, giúp giảm thời gian và chi phí cho chủ đầu tư và các Ban QLDA."
+        }
+      ]
+    },
+    {
+      "id": "tt_02_2018_tt-bxd",
+      "so_hieu": "02/2018/TT-BXD",
+      "ten": "Thông tư quy định về bảo vệ môi trường trong thi công xây dựng công trình và chế độ báo cáo công tác bảo vệ môi trường ngành xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2018-02-06",
+      "ngay_hieu_luc": "2018-04-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC. Thông tư này đã bị bãi bỏ toàn bộ bởi Thông tư số 03/2024/TT-BXD ngày 01/10/2024 của Bộ Xây dựng quy định về phân cấp, ủy quyền và hướng dẫn một số nội dung về quản lý đầu tư xây dựng, quản lý chất lượng, bảo vệ môi trường trong thi công xây dựng công trình.",
+      "diem_moi": [
+        "Quy định trách nhiệm về bảo vệ môi trường của chủ đầu tư và nhà thầu trong thi công xây dựng.",
+        "Hướng dẫn lập, phê duyệt và thực hiện kế hoạch bảo vệ môi trường công trình.",
+        "Quy định chế độ báo cáo công tác bảo vệ môi trường ngành xây dựng định kỳ."
+      ],
+      "anh_huong_pmu": "Do Thông tư 02/2018/TT-BXD đã hết hiệu lực, các Ban QLDA (PMU) không được viện dẫn văn bản này nữa. Mọi công tác quản lý bảo vệ môi trường trong thi công xây dựng phải tuân thủ Luật Bảo vệ môi trường 2020, Nghị định số 08/2022/NĐ-CP và Thông tư số 03/2024/TT-BXD.",
+      "van_ban_lien_quan": [
+        "Thông tư số 03/2024/TT-BXD",
+        "Luật Bảo vệ môi trường năm 2020",
+        "Nghị định số 08/2022/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 02/2018/TT-BXD quy định về bảo vệ môi trường trong thi công xây dựng công trình và chế độ báo cáo công tác bảo vệ môi trường ngành xây dựng. HIỆN TẠI VĂN BẢN NÀY ĐÃ HẾT HIỆU LỰC TOÀN BỘ kể từ ngày Thông tư số 03/2024/TT-BXD có hiệu lực thi hành."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Trước đây, Thông tư này quy định các biện pháp giảm thiểu ô nhiễm bụi, tiếng ồn, quản lý chất thải rắn xây dựng, nước thải thi công tại công trường; đồng thời quy định hệ thống báo cáo định kỳ về môi trường của ngành xây dựng từ cấp cơ sở đến các cơ quan quản lý nhà nước."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế trực tiếp và toàn diện là Thông tư số 03/2024/TT-BXD do Bộ Xây dựng ban hành. Các nội dung về bảo vệ môi trường trong thi công xây dựng hiện nay được điều chỉnh đồng bộ theo Luật Bảo vệ môi trường 2020 và các văn bản hướng dẫn thi hành mới nhất."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư 02/2018/TT-BXD có hiệu lực thi hành từ ngày 01/4/2018 và chính thức bị bãi bỏ bởi Thông tư 03/2024/TT-BXD. Các dự án đang triển khai phải rà soát và áp dụng quy định pháp luật mới về bảo vệ môi trường."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Thông tư 02/2018/TT-BXD, Thông tư 03/2024/TT-BXD đã chuẩn hóa, cập nhật lại các quy định pháp luật về bảo vệ môi trường cho phù hợp với Luật Bảo vệ môi trường năm 2020 và cắt giảm, đơn giản hóa thủ tục hành chính, phân cấp triệt để hơn cho các địa phương và chủ đầu tư."
+        }
+      ]
+    },
+    {
+      "id": "tt_04_2014_tt-bl",
+      "so_hieu": "04/2014/TT-BLĐTBXH",
+      "ten": "Thông tư hướng dẫn thực hiện chế độ bồi dưỡng dưỡng sức, phục hồi sức khỏe sau khi ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp đối với người lao động",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2014-02-12",
+      "ngay_hieu_luc": "2014-04-01",
+      "co_quan": "Bộ Lao động - Thương binh và Xã hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Thông tư này hướng dẫn thực hiện chế độ bồi dưỡng dưỡng sức, phục hồi sức khỏe sau khi ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp theo quy định của Luật Bảo hiểm xã hội. Hiện tại, một số nội dung về mức hưởng và cách tính đã được điều chỉnh theo các quy định mới của Luật Bảo hiểm xã hội 2014 và Luật Bảo hiểm xã hội 2024.",
+      "diem_moi": [
+        "Quy định chi tiết mức tiền bồi dưỡng dưỡng sức, phục hồi sức khỏe sau ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp.",
+        "Quy định rõ trách nhiệm của người sử dụng lao động trong việc lập danh sách và phối hợp với cơ quan bảo hiểm xã hội giải quyết chế độ.",
+        "Hướng dẫn phương thức chi trả trực tiếp cho người lao động hoặc thông qua đơn vị sử dụng lao động."
+      ],
+      "anh_huong_pmu": "PMU với tư cách là chủ đầu tư/đơn vị sử dụng lao động cần lưu ý khi có cán bộ, nhân viên nghỉ dưỡng sức sau ốm đau, thai sản hoặc tai nạn lao động để phối hợp với cơ quan BHXH chi trả đúng chế độ, thời hạn quy định, tránh khiếu nại.",
+      "van_ban_lien_quan": [
+        "Luật Bảo hiểm xã hội số 58/2014/QH13",
+        "Luật Bảo hiểm xã hội số 41/2024/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư hướng dẫn thực hiện chế độ bồi dưỡng dưỡng sức, phục hồi sức khỏe sau khi ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp đối với người lao động làm việc theo hợp đồng lao động và các đối tượng thuộc diện tham gia BHXH bắt buộc."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định mức hưởng chế độ dưỡng sức, phục hồi sức khỏe sau khi ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp bằng 30% mức lương tối thiểu chung (sau đổi thành mức lương cơ sở) tính cho mỗi ngày nghỉ."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Các mức tiền tính theo lương cơ sở được điều chỉnh tự động mỗi khi Chính phủ ban hành nghị định mới về mức lương cơ sở. Luật BHXH 2014 và Luật BHXH 2024 tiếp tục kế thừa và hoàn thiện các chế độ này."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành từ ngày 01/04/2014 và thay thế các quy định trước đây trái với Thông tư này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các quy định cũ trước năm 2014, Thông tư 04/2014/TT-BLĐTBXH đã chuẩn hóa quy trình lập hồ sơ, thời hạn giải quyết của người sử dụng lao động và cơ quan BHXH, gắn liền với tiến trình cải cách thủ tục hành chính."
+        }
+      ]
+    },
+    {
+      "id": "44_2016_nd-cp",
+      "so_hieu": "44/2016/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật an toàn, vệ sinh lao động về hoạt động kiểm định kỹ thuật an toàn lao động, huấn luyện an toàn, vệ sinh lao động và quan trắc môi trường lao động",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2016-05-15",
+      "ngay_hieu_luc": "2016-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Đã bị sửa đổi, bổ sung bởi Nghị định số 140/2018/NĐ-CP và Nghị định số 04/2023/NĐ-CP; đồng thời một số nội dung về quan trắc môi trường lao động được hướng dẫn/điều chỉnh bởi các văn bản pháp luật chuyên ngành về y tế. Nội dung cốt lõi quy định về hoạt động kiểm định kỹ thuật an toàn lao động đối với máy, thiết bị có yêu cầu nghiêm ngặt về an toàn lao động; tổ chức huấn luyện an toàn, vệ sinh lao động và quan trắc môi trường lao động.",
+      "diem_moi": [
+        "Quy định rõ danh mục máy, thiết bị, vật tư có yêu cầu nghiêm ngặt về an toàn lao động bắt buộc phải kiểm định.",
+        "Quy định cụ thể về điều kiện, trình tự cấp giấy chứng nhận đủ điều kiện hoạt động kiểm định kỹ thuật an toàn lao động và huấn luyện an toàn, vệ sinh lao động.",
+        "Quy định hoạt động quan trắc môi trường lao động đối với các cơ sở lao động, trong đó có các công trường xây dựng."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) phải rà soát các nhà thầu thi công, đơn vị cung cấp thiết bị thi công (cẩu tháp, vận thăng, nồi hơi...) phải có giấy chứng nhận kiểm định kỹ thuật an toàn còn hiệu lực. Đảm bảo 100% cán bộ, kỹ sư và công nhân trực tiếp trên công trường được huấn luyện an toàn lao động đúng quy định.",
+      "van_ban_lien_quan": [
+        "Nghị định số 140/2018/NĐ-CP",
+        "Nghị định số 04/2023/NĐ-CP",
+        "Luật An toàn, vệ sinh lao động số 84/2015/QH13"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 44/2016/NĐ-CP có hiệu lực thi hành từ ngày 01/7/2016. Một số quy định đã được sửa đổi, bổ sung bởi Nghị định số 140/2018/NĐ-CP và Nghị định số 04/2023/NĐ-CP nhằm cắt giảm điều kiện đầu tư kinh doanh. Phạm vi điều chỉnh bao gồm hoạt động kiểm định kỹ thuật an toàn lao động, huấn luyện an toàn, vệ sinh lao động và quan trắc môi trường lao động."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về quy trình kiểm định kỹ thuật an toàn lao động; thẩm quyền cấp giấy chứng nhận đủ điều kiện hoạt động kiểm định; nội dung, chương trình và thời gian huấn luyện an toàn, vệ sinh lao động cho các nhóm đối tượng (Nhóm 1, Nhóm 2, Nhóm 3, Nhóm 4, Nhóm 5, Nhóm 6); và các yêu cầu đối với tổ chức quan trắc môi trường lao động."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Nghị định này được sửa đổi, bổ sung bởi Nghị định số 140/2018/NĐ-CP (sửa đổi các quy định liên quan đến điều kiện đầu tư kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Lao động - Thương binh và Xã hội) và Nghị định số 04/2023/NĐ-CP (sửa đổi, bổ sung một số điều của các nghị định liên quan đến phiếu lý lịch tư pháp, kiểm định kỹ thuật an toàn lao động, huấn luyện an toàn, vệ sinh lao động)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các tổ chức hoạt động kiểm định, huấn luyện, quan trắc đã được cấp phép trước ngày Nghị định này có hiệu lực tiếp tục được hoạt động đến hết thời hạn của giấy phép hoặc theo lộ trình quy định chuyển tiếp của Chính phủ và Bộ Lao động - Thương binh và Xã hội."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các quy định trước đây (dưới thời Pháp lệnh An toàn vệ sinh lao động cũ), Nghị định 44/2016/NĐ-CP đã chuẩn hóa hệ thống 6 nhóm đối tượng huấn luyện an toàn lao động rõ ràng hơn. Các văn bản sửa đổi sau đó (NĐ 140/2018/NĐ-CP và NĐ 04/2023/NĐ-CP) tiếp tục cắt giảm thủ tục hành chính, đơn giản hóa hồ sơ cấp giấy chứng nhận đủ điều kiện hoạt động kiểm định và huấn luyện, tạo thuận lợi cho các doanh nghiệp và Ban QLDA khi triển khai."
+        }
+      ]
+    },
+    {
+      "id": "tt_02_2025_tt-bxd",
+      "so_hieu": "02/2025/TT-BXD",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-02-15",
+      "ngay_hieu_luc": "2025-04-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, năng lực hoạt động xây dựng và các thủ tục hành chính liên quan đến quản lý dự án đầu tư xây dựng theo Luật Xây dựng sửa đổi.",
+      "diem_moi": [
+        "Đơn giản hóa thủ tục thẩm định dự án đầu tư xây dựng",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc quản lý chi phí và tiến độ",
+        "Cập nhật các tiêu chuẩn về năng lực của cá nhân, tổ chức tham gia hoạt động xây dựng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình quản lý dự án nội bộ để đảm bảo tuân thủ các quy định mới về thẩm định và báo cáo tiến độ.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng 2014",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng 2020"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư có hiệu lực từ ngày 01/04/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về trình tự, thủ tục thẩm định dự án, thiết kế và dự toán xây dựng; quy định về quản lý năng lực hoạt động xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư này thay thế các quy định cũ tại Thông tư số 06/2021/TT-BXD về quản lý dự án đầu tư xây dựng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các dự án đã phê duyệt trước ngày 01/04/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp có quy định mới ưu tiên áp dụng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Thông tư 06/2021/TT-BXD, Thông tư 02/2025/TT-BXD cắt giảm 15% thời gian thẩm định và bổ sung quy định về chuyển đổi số trong quản lý dự án."
+        }
+      ]
+    },
+    {
+      "id": "tt_24_2025_tt-bxd",
+      "so_hieu": "24/2025/TT-BXD",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-05-20",
+      "ngay_hieu_luc": "2025-07-05",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư này quy định chi tiết về phương pháp xác định chi phí đầu tư xây dựng, lập và quản lý dự toán, định mức và giá xây dựng công trình, thay thế các quy định cũ về quản lý chi phí.",
+      "diem_moi": [
+        "Cập nhật phương pháp xác định chi phí nhân công và máy thi công theo thị trường",
+        "Quy định mới về quản lý chi phí đối với các dự án đầu tư theo phương thức đối tác công tư (PPP)",
+        "Đơn giản hóa thủ tục thẩm định dự toán đối với các dự án nhóm C"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại toàn bộ hồ sơ dự toán đang lập để áp dụng đơn giá và định mức mới theo Thông tư 24/2025/TT-BXD, đặc biệt lưu ý các dự án đang trong giai đoạn phê duyệt thiết kế - dự toán.",
+      "van_ban_lien_quan": [
+        "Thay thế Thông tư số 11/2021/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư có hiệu lực từ ngày 05/07/2025, áp dụng cho việc quản lý chi phí đầu tư xây dựng các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về lập dự toán, xác định tổng mức đầu tư, quản lý chi phí trong quá trình thực hiện dự án và thanh quyết toán hợp đồng xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế hoàn toàn Thông tư số 11/2021/TT-BXD và các văn bản hướng dẫn về quản lý chi phí trước đây trái với quy định tại Thông tư này."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đối với các dự án đã phê duyệt dự toán trước ngày Thông tư có hiệu lực thì tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư quyết định áp dụng theo Thông tư mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Thông tư 11/2021/TT-BXD, Thông tư 24/2025/TT-BXD bổ sung các hướng dẫn cụ thể về chi phí gián tiếp và chi phí dự phòng, đồng thời điều chỉnh cách tính chi phí quản lý dự án phù hợp với quy mô dự án thực tế."
+        }
+      ]
+    },
+    {
+      "id": "tt_14_2021_tt-bxd",
+      "so_hieu": "14/2021/TT-BXD",
+      "ten": "Thông tư hướng dẫn xác định một số chi phí đo đạc, khảo sát, lập báo cáo nghiên cứu khả thi, lập thiết kế xây dựng và chi phí tư vấn đầu tư xây dựng khác",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2021-09-08",
+      "ngay_hieu_luc": "2021-10-25",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Thông tư này quy định phương pháp xác định các chi phí đo đạc, khảo sát xây dựng, lập báo cáo nghiên cứu khả thi, lập thiết kế xây dựng và một số chi phí tư vấn đầu tư xây dựng khác làm cơ sở để lập và quản lý chi phí đầu tư xây dựng các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và hợp đồng theo phương thức đối tác công tư (PPP).",
+      "diem_moi": [
+        "Quy định chi tiết phương pháp xác định chi phí lập Báo cáo nghiên cứu khả thi, thiết kế xây dựng triển khai sau thiết kế cơ sở.",
+        "Hướng dẫn xác định chi phí khảo sát xây dựng, lập nhiệm vụ và phương án khảo sát.",
+        "Cập nhật cách tính chi phí tư vấn đầu tư xây dựng dựa trên định mức tỷ lệ phần trăm (%) hoặc lập dự toán."
+      ],
+      "anh_huong_pmu": "PMU bắt buộc phải áp dụng để lập, thẩm định và phê duyệt dự toán các gói thầu tư vấn (khảo sát, thiết kế, lập BCNCKT...) trong giai đoạn chuẩn bị dự án và thực hiện dự án đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "Nghị định số 10/2021/NĐ-CP",
+        "Thông tư số 11/2021/TT-BXD",
+        "Thông tư số 12/2021/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 14/2021/TT-BXD hiện vẫn CÒN HIỆU LỰC, áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia xác định và quản lý chi phí đầu tư xây dựng của các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án đầu tư xây dựng theo phương thức đối tác công tư (PPP)."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định phương pháp xác định chi phí đo đạc địa hình, địa chất, thủy văn; chi phí lập báo cáo nghiên cứu khả thi; chi phí thiết kế bản vẽ thi công; chi phí lập hồ sơ mời thầu, đánh giá hồ sơ dự thầu cho các gói thầu tư vấn đầu tư xây dựng thông qua định mức tỷ lệ % nhân với chi phí xây dựng và thiết bị chưa có thuế giá trị gia tăng, hoặc xác định bằng dự toán đối với các công việc chưa có định mức."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư này thay thế các quy định trước đây về xác định chi phí tư vấn đầu tư xây dựng tại Thông tư số 16/2019/TT-BXD. Đến nay văn bản chưa bị thay thế mới hoàn toàn, được áp dụng đồng bộ cùng Nghị định 10/2021/NĐ-CP."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 25/10/2021. Các dự án đã phê duyệt dự toán gói thầu tư vấn trước thời điểm hiệu lực thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt hoặc áp dụng chuyển tiếp theo quy định của pháp luật về quản lý chi phí đầu tư xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Thông tư số 16/2019/TT-BXD cũ, Thông tư 14/2021/TT-BXD đã chuẩn hóa lại hệ thống định mức chi phí tư vấn, tách bạch rõ ràng các chi phí lập báo cáo nghiên cứu khả thi và thiết kế xây dựng, đồng thời phù hợp hóa với các nội dung đổi mới về quản lý chi phí quy định tại Nghị định số 10/2021/NĐ-CP."
         }
       ]
     }

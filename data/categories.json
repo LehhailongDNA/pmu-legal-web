@@ -2367,6 +2367,24 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "113_2017_nd_cp",
+              "docCode": "113/2017/NĐ-CP",
+              "title": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "44_2016_nd_cp",
+              "docCode": "44/2016/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều của Luật an toàn, vệ sinh lao động về hoạt động kiểm định kỹ thuật an toàn lao động, huấn luyện an toàn, vệ sinh lao động và quan trắc môi trường lao động",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3250,6 +3268,60 @@
               "id": "tt_16_2021_tt_bxd",
               "docCode": "16/2021/TT-BXD",
               "title": "Thông tư quy định một số nội dung về định mức, giá xây dựng và lập mặt bằng giá xây dựng công trình",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_24_2025_tt_bxd",
+              "docCode": "24/2025/TT-BXD",
+              "title": "Thông tư quy định về quản lý chi phí đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_02_2025_tt_bxd",
+              "docCode": "02/2025/TT-BXD",
+              "title": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_14_2021_tt_bxd",
+              "docCode": "14/2021/TT-BXD",
+              "title": "Thông tư hướng dẫn xác định một số chi phí đo đạc, khảo sát, lập báo cáo nghiên cứu khả thi, lập thiết kế xây dựng và chi phí tư vấn đầu tư xây dựng khác",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_33_2015_tt_bct",
+              "docCode": "33/2015/TT-BCT",
+              "title": "Thông tư quy định về kiểm định an toàn kỹ thuật các thiết bị, dụng cụ điện",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_14_2014_tt_bxd",
+              "docCode": "14/2014/TT-BXD",
+              "title": "Thông tư quy định việc lập, phê duyệt và quản lý hồ sơ khảo sát xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_04_2014_tt_bl",
+              "docCode": "04/2014/TT-BLĐTBXH",
+              "title": "Thông tư hướng dẫn thực hiện chế độ bồi dưỡng dưỡng sức, phục hồi sức khỏe sau khi ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp đối với người lao động",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
@@ -4494,6 +4566,15 @@
               "id": "tcvn_7435_1",
               "docCode": "TCVN 7435-1:2004",
               "title": "ISO 14020:2000 Nhãn và công bố môi trường - Nhãn môi trường loại I - Nguyên tắc và thủ tục",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_02_2018_tt_bxd",
+              "docCode": "02/2018/TT-BXD",
+              "title": "Thông tư quy định về bảo vệ môi trường trong thi công xây dựng công trình và chế độ báo cáo công tác bảo vệ môi trường ngành xây dựng",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
