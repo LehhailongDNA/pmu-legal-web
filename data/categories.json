@@ -4723,6 +4723,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7455_2004",
+              "docCode": "TCVN 7455:2004",
+              "title": "Cơ khí xây dựng - Máy và thiết bị nâng - Yêu cầu an toàn",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7052,6 +7061,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7624_2007",
+              "docCode": "TCVN 7624:2007",
+              "title": "TCVN 7624:2007 về Cửa đi, cửa sổ - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8504,6 +8522,33 @@
               "id": "tcvn_5026_2010",
               "docCode": "TCVN 5026:2010",
               "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7625_2007",
+              "docCode": "TCVN 7625:2007",
+              "title": "Cọc nhồi bê tông - Phương pháp thử tải trọng tĩnh dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7472_2005",
+              "docCode": "TCVN 7472:2005",
+              "title": "Tài liệu hàn. Phân loại khuyết tật trong mối hàn kim loại kèm theo định nghĩa",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_330_2004",
+              "docCode": "TCXDVN 330:2004",
+              "title": "Chỉ dẫn kỹ thuật thiết kế, thi công và nghiệm thu cọc khoan nhồi",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -10243,6 +10288,33 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7472_2018",
+              "docCode": "TCVN 7472:2018",
+              "title": "Tài liệu kỹ thuật của sản phẩm - Chuẩn bị và bố trí tài liệu cho người sử dụng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12109_3_2018",
+              "docCode": "TCVN 12109-3:2018",
+              "title": "Tiêu chuẩn quốc gia TCVN 12109-3:2018 về Kết cấu bê tông cốt thép chôn sẵn - Phần 3: Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4454",
+              "docCode": "TCVN 4454:1987",
+              "title": "Quy hoạch tổng mặt bằng các xí nghiệp công nghiệp - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10759,6 +10831,15 @@
               "id": "tcvn_7161",
               "docCode": "TCVN 7161:2002",
               "title": "Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_14_2015",
+              "docCode": "TCVN 7568-14:2015",
+              "title": "Hệ thống báo cháy - Phần 14: Thiết kế, lắp đặt, vận hành và bảo trì các hệ thống báo cháy trong và ngoài tòa nhà",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
