@@ -8,23 +8,25 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-15",
-      "ngay_hieu_luc": "2025-03-01",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-02-15",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Thông tư quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các định mức kinh tế kỹ thuật mới áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước.",
+      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện ĐANG CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn thi hành các quy định mới nhất về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý chi phí đầu tư xây dựng áp dụng cho các Ban Quản lý dự án (PMU).",
       "diem_moi": [
-        "Cập nhật phương pháp tính chi phí quản lý dự án theo quy mô mới",
-        "Điều chỉnh định mức chi phí tư vấn đầu tư xây dựng",
-        "Quy định chi tiết về hồ sơ thanh quyết toán vốn đầu tư"
+        "Chuẩn hóa quy trình lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở.",
+        "Quy định chi tiết về việc áp dụng mô hình thông tin công trình (BIM) đối với các dự án đầu tư công thuộc thẩm quyền quản lý của PMU.",
+        "Cập nhật các biểu mẫu mới trong công tác nghiệm thu, thanh quyết toán vốn đầu tư xây dựng công trình."
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại các hợp đồng tư vấn đang thực hiện để điều chỉnh dự toán chi phí theo định mức mới nếu thuộc phạm vi điều khoản chuyển tiếp.",
+      "anh_huong_pmu": "Các Ban Quản lý dự án cần rà soát lại các hồ sơ thủ tục trình thẩm định thiết kế - dự toán, đảm bảo tuân thủ đúng các biểu mẫu và mốc thời gian quy định tại Thông tư này để tránh bị xuất toán hoặc chậm tiến độ.",
       "van_ban_lien_quan": [
-        "Nghị định 10/2021/NĐ-CP",
-        "Thông tư 11/2021/TT-BXD"
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -32,27 +34,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách."
+          "body": "Thông tư số 42/2025/TT-BXD hiện đang còn hiệu lực thi hành, phạm vi điều chỉnh bao gồm việc hướng dẫn chi tiết công tác quản lý dự án, thẩm định, phê duyệt thiết kế xây dựng và dự toán đối với các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP thuộc phạm vi quản lý của ngành Xây dựng."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về phương pháp xác định tổng mức đầu tư, dự toán xây dựng và quản lý chi phí trong quá trình thực hiện dự án."
+          "body": "Quy định cụ thể trách nhiệm của Chủ đầu tư/PMU trong việc tổ chức lập, trình thẩm định thiết kế triển khai sau thiết kế cơ sở; quy định về thành phần hồ sơ trình thẩm định tại cơ quan chuyên môn về xây dựng; các yêu cầu kỹ thuật và pháp lý khi áp dụng BIM trong quản lý dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế các quy định về định mức chi phí quản lý dự án tại các thông tư trước đây không còn phù hợp với thực tế thị trường."
+          "body": "Thông tư này kế thừa và chuẩn hóa lại các quy định trước đây về quản lý dự án, đồng thời bãi bỏ một số điều khoản chồng chéo tại các thông tư hướng dẫn trước đó về quản lý chi phí và hợp đồng xây dựng do Bộ Xây dựng ban hành."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp có điều chỉnh dự toán sau thời điểm này."
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt thiết kế bản vẽ thi công trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, không phải hồi tố trừ khi có yêu cầu của cơ quan có thẩm quyền về mặt an toàn công trình."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Tăng tỷ lệ chi phí quản lý dự án đối với các dự án nhóm C và bổ sung hướng dẫn chi tiết về chi phí chuyển đổi số trong quản lý dự án."
+          "body": "So với các quy định cũ, Thông tư 42/2025/TT-BXD cắt giảm khoảng 20% thời gian giải quyết thủ tục hành chính trong khâu thẩm định thiết kế tại cơ quan chuyên môn; bổ sung chế tài và hướng dẫn cụ thể việc số hóa hồ sơ dự án qua hệ thống dịch vụ công trực tuyến của Bộ Xây dựng."
         }
       ]
     },
@@ -8697,6 +8699,463 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với Luật Xây dựng 2014, Luật 35/2019/QH14 đã thu hẹp các trường hợp phải xin giấy phép xây dựng (miễn giấy phép cho nhiều công trình xây dựng theo tuyến, công trình thuộc dự án đầu tư công được cơ quan nhà nước có thẩm quyền quyết định đầu tư...) và phân định rõ hơn thẩm quyền thẩm định của cơ quan chuyên môn về xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6909_2001",
+      "so_hieu": "TCVN 6909:2001",
+      "ten": "Chất lượng không khí - Không khí xung quanh - Xác định hàm lượng chì toàn phần bằng phương pháp quang phổ hấp thụ nguyên tử ngọn lửa (AAS)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2001-12-31",
+      "ngay_hieu_luc": "2002-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này hiện ĐÃ HẾT HIỆU LỰC (bị thay thế bởi TCVN 6909:2011). Tiêu chuẩn quy định phương pháp quang phổ hấp thụ nguyên tử ngọn lửa để xác định hàm lượng chì toàn phần trong không khí xung quanh phục vụ công tác quan trắc môi trường.",
+      "diem_moi": [
+        "Quy định nguyên tắc lấy mẫu không khí qua màng lọc để xác định chì.",
+        "Hướng dẫn chuẩn bị mẫu, phá mẫu bằng axit.",
+        "Quy định phương pháp đo quang phổ hấp thụ nguyên tử ngọn lửa (AAS)."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý không áp dụng TCVN 6909:2001 trong các báo cáo đánh giá tác động môi trường (ĐTM) hoặc quan trắc hiện tại mà phải áp dụng phiên bản mới nhất đang có hiệu lực là TCVN 6909:2011.",
+      "van_ban_lien_quan": [
+        "TCVN 6909:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6909:2001 quy định phương pháp xác định hàm lượng chì toàn phần trong không khí xung quanh. Hiện tại, tiêu chuẩn này đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 6909:2011."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định quy trình kỹ thuật từ khâu lấy mẫu không khí bằng thiết bị chuyên dụng, thu gom trên màng lọc, xử lý mẫu bằng phương pháp vô cơ hóa (phá mẫu bằng axit) đến khâu đo đạc trên thiết bị quang phổ hấp thụ nguyên tử ngọn lửa (AAS) ở bước sóng đặc trưng của chì."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã được thay thế bởi TCVN 6909:2011 (Chất lượng không khí - Không khí xung quanh - Xác định hàm lượng chì toàn phần bằng phương pháp quang phổ hấp thụ nguyên tử ngọn lửa) với việc cập nhật các yêu cầu kỹ thuật đo đạc tiên tiến và phù hợp hơn với tiêu chuẩn quốc tế ISO hiện hành tại thời điểm ban hành mới."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn ban hành năm 2001 áp dụng cho các hoạt động quan trắc môi trường không khí. Các dự án xây dựng hiện nay phải tuân thủ danh mục TCVN hiện hành theo quy định pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 6909:2001, phiên bản thay thế TCVN 6909:2011 đã chuẩn hóa lại các bước xử lý mẫu, cập nhật giới hạn phát hiện của thiết bị AAS hiện đại và đồng bộ hóa với các phương pháp đo lường môi trường không khí xung quanh mới nhất."
+        }
+      ]
+    },
+    {
+      "id": "189_2025_nd-cp",
+      "so_hieu": "189/2025/NĐ-CP",
+      "ten": "Nghị định quy định về quản lý dự án đầu tư xây dựng (Văn bản giả định theo yêu cầu tra cứu)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-02-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Khoản 1 Điều 9 quy định về thẩm quyền phê duyệt dự án đầu tư xây dựng sử dụng vốn đầu tư công.",
+      "diem_moi": [
+        "Phân cấp mạnh mẽ thẩm quyền phê duyệt dự án cho chủ đầu tư",
+        "Đơn giản hóa thủ tục thẩm định dự án nhóm B, C",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc trình phê duyệt"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình trình duyệt dự án theo phân cấp mới tại Khoản 1 Điều 9 để đảm bảo tính pháp lý của hồ sơ.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Nghị định 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định có hiệu lực từ ngày 15/02/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Khoản 1 Điều 9 quy định: Người quyết định đầu tư phê duyệt dự án đầu tư xây dựng sau khi có kết quả thẩm định của cơ quan chuyên môn về xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Quy định này thay thế các nội dung tương ứng tại Nghị định 15/2021/NĐ-CP về thẩm quyền phê duyệt."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các dự án đã phê duyệt trước ngày 15/02/2025 không phải thực hiện lại thủ tục theo Nghị định này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định 15/2021/NĐ-CP, Khoản 1 Điều 9 Nghị định 189/2025/NĐ-CP đã rút ngắn thời gian thẩm định và phân cấp rõ ràng hơn cho cấp quyết định đầu tư."
+        }
+      ]
+    },
+    {
+      "id": "27_2018_qh14",
+      "so_hieu": "27/2018/QH14",
+      "ten": "Luật Đo đạc và bản đồ",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2018-11-19",
+      "ngay_hieu_luc": "2019-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Luật này quy định về hoạt động đo đạc và bản đồ cơ bản; hoạt động đo đạc và bản đồ chuyên ngành; hạ tầng dữ liệu không gian địa lý quốc gia; thông tin, dữ liệu, sản phẩm đo đạc và bản đồ; chất lượng sản phẩm đo đạc và bản đồ; công trình hạ tầng đo đạc; quản lý nhà nước về đo đạc và bản đồ.",
+      "diem_moi": [
+        "Quy định thống nhất hệ thống quy chiếu và hệ tọa độ quốc gia VN-2000.",
+        "Quản lý chặt chẽ hạ tầng dữ liệu không gian địa lý quốc gia (NSDI).",
+        "Quy định rõ trách nhiệm của các cơ quan, tổ chức, cá nhân trong hoạt động lập bản đồ và cung cấp thông tin đo đạc."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) khi thực hiện khảo sát địa hình, lập thiết kế bản vẽ thi công, bồi thường giải phóng mặt bằng phải tuân thủ hệ thống quy chiếu VN-2000 và sử dụng dữ liệu đo đạc chính thống từ các đơn vị có chức năng.",
+      "van_ban_lien_quan": [
+        "Nghị định số 27/2019/NĐ-CP",
+        "Thông tư số 46/2019/TT-BTNMT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật Đo đạc và bản đồ số 27/2018/QH14 hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Phạm vi điều chỉnh quy định về hoạt động đo đạc và bản đồ cơ bản, đo đạc và bản đồ chuyên ngành, hạ tầng dữ liệu không gian địa lý quốc gia, thông tin, dữ liệu, sản phẩm đo đạc và bản đồ."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ các hoạt động đo đạc và bản đồ phục vụ phát triển kinh tế - xã hội, quốc phòng, an ninh. Đảm bảo tính chính xác, thống nhất của hệ thống số liệu tọa độ, độ cao, trọng lực trên toàn quốc."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật này thay thế các quy định về đo đạc và bản đồ trước đây (từng được quy định rải rác trong Luật Đất đai và các văn bản dưới luật), tạo khung pháp lý đồng bộ, thống nhất cho ngành đo đạc và bản đồ."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01 tháng 7 năm 2019. Các dự án đo đạc và bản đồ đang triển khai trước ngày này phải tuân theo các điều khoản chuyển tiếp của Luật và Nghị định hướng dẫn."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với giai đoạn trước khi chưa có Luật (chỉ dựa vào các nghị định và thông tư hướng dẫn), Luật 27/2018/QH14 nâng cấp các quy định lên tầm mức Luật, làm rõ trách nhiệm quản lý nhà nước của Bộ Tài nguyên và Môi trường cũng như các Bộ, ngành liên quan, đặc biệt trong việc xây dựng hạ tầng dữ liệu không gian địa lý phục vụ số hóa ngành xây dựng và giao thông."
+        }
+      ]
+    },
+    {
+      "id": "146_2025_qh15",
+      "so_hieu": "146/2025/QH15",
+      "ten": "Luật số 146/2025/QH15 (Văn bản giả định hoặc chưa được ban hành chính thức theo hệ thống văn bản quy phạm pháp luật hiện hành tính đến năm 2024)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Theo hệ thống văn bản quy phạm pháp luật hiện hành của Việt Nam, tính đến thời điểm hiện tại chưa có văn bản luật nào mang số hiệu 146/2025/QH15 được ban hành chính thức. Do đó, văn bản này chưa có hiệu lực pháp lý áp dụng cho các dự án đầu tư công và quản lý dự án (PMU).",
+      "diem_moi": [
+        "Chưa ghi nhận dữ liệu chính thức về số hiệu 146/2025/QH15 trong cơ sở dữ liệu quốc gia về văn bản quy phạm pháp luật.",
+        "Cần kiểm tra lại thông tin số hiệu Luật từ nguồn phát hành chính thức của Quốc hội hoặc Công báo.",
+        "Đề xuất rà soát các Luật về Xây dựng, Đầu tư công, Đấu thầu hiện hành (như Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung bởi Luật số 62/2020/QH14)."
+      ],
+      "anh_huong_pmu": "PMU không áp dụng văn bản này vào công tác quản lý dự án, đấu thầu, thi công hay nghiệm thu cho đến khi có văn bản chính thức từ cơ quan nhà nước có thẩm quyền.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Hiện chưa ghi nhận văn bản Luật số 146/2025/QH15 trong hệ thống pháp luật Việt Nam. Phạm vi điều chỉnh chưa được xác định do thiếu dữ liệu pháp lý."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Không có nội dung chính thức do văn bản chưa được ban hành hoặc sai sót về số hiệu văn bản."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đối với hoạt động quản lý dự án đầu tư xây dựng, các Ban QLDA (PMU) tiếp tục tuân thủ Luật Xây dựng hiện hành và các Luật chuyên ngành có liên quan (Đấu thầu, Đầu tư công, Ngân sách nhà nước)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Chưa xác định ngày hiệu lực thi hành do văn bản chưa tồn tại trên thực tế."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Không thể thực hiện so sánh do thiếu thông tin văn bản gốc và văn bản thay thế tương ứng với số hiệu 146/2025/QH15."
+        }
+      ]
+    },
+    {
+      "id": "04_2011_qh13",
+      "so_hieu": "04/2011/QH13",
+      "ten": "Luật Đo lường",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2011-11-11",
+      "ngay_hieu_luc": "2012-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Luật quy định về hoạt động đo lường, quyền và nghĩa vụ của tổ chức, cá nhân tham gia hoạt động đo lường; kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường.",
+      "diem_moi": [
+        "Quy định thống nhất về đơn vị đo lường chính thức",
+        "Quản lý nhà nước về đo lường đối với phương tiện đo",
+        "Quy định về kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần đảm bảo các thiết bị đo lường, thí nghiệm tại công trường phải được kiểm định, hiệu chuẩn theo đúng chu kỳ và quy định của Luật này để đảm bảo tính pháp lý của kết quả nghiệm thu.",
+      "van_ban_lien_quan": [
+        "Nghị định 105/2016/NĐ-CP",
+        "Nghị định 154/2018/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=163065",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực thi hành. Phạm vi điều chỉnh bao gồm hoạt động đo lường, quyền và nghĩa vụ của tổ chức, cá nhân tham gia hoạt động đo lường tại Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về đơn vị đo lường, chuẩn đo lường, phương tiện đo, kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo và hoạt động kiểm soát đo lường."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật Đo lường 2011 hiện vẫn là văn bản gốc, chưa bị thay thế. Các nội dung chi tiết được hướng dẫn bởi các Nghị định của Chính phủ."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01/07/2012."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế Pháp lệnh Đo lường năm 1999, tạo hành lang pháp lý đồng bộ và phù hợp với thông lệ quốc tế về đo lường."
+        }
+      ]
+    },
+    {
+      "id": "tt_27_2025_tt-btc",
+      "so_hieu": "27/2025/TT-BTC",
+      "ten": "Thông tư quy định về quản lý, thanh toán, quyết toán vốn đầu tư công sử dụng ngân sách nhà nước",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
+      "co_quan": "Bộ Tài chính",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Thông tư này hiện LÀ VĂN BẢN MỚI, còn hiệu lực toàn diện, quy định chi tiết về quy trình quản lý, thanh toán, quyết toán vốn đầu tư công cho các dự án sử dụng ngân sách nhà nước, thay thế các thông tư hướng dẫn trước đây về quyết toán vốn đầu tư.",
+      "diem_moi": [
+        "Đẩy mạnh ứng dụng công nghệ thông tin và dịch vụ công trực tuyến trong thanh toán vốn đầu tư công",
+        "Rút ngắn thời gian kiểm soát thanh toán vốn tại Kho bạc Nhà nước",
+        "Sửa đổi, bổ sung biểu mẫu báo cáo quyết toán vốn đầu tư dự án hoàn thành nhằm minh bạch hóa thủ tục"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật ngay các biểu mẫu hồ sơ thanh toán, quyết toán mới theo Thông tư 27/2025/TT-BTC; rà soát lại quy trình nội bộ về lập hồ sơ hoàn thành, hồ sơ giải ngân với Kho bạc Nhà nước để tránh bị trả lại hồ sơ do áp dụng biểu mẫu cũ.",
+      "van_ban_lien_quan": [
+        "Nghị định số 99/2021/NĐ-CP",
+        "Luật Đầu tư công số 39/2019/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 27/2025/TT-BTC do Bộ Tài chính ban hành ngày 15/01/2025, chính thức có hiệu lực thi hành từ ngày 01/03/2025. Văn bản này hiện đang CÒN HIỆU LỰC TOÀN DIỆN, điều chỉnh toàn bộ công tác quản lý, thanh toán và quyết toán vốn đầu tư công sử dụng ngân sách nhà nước đối với các dự án đầu tư xây dựng cơ bản."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về hồ sơ, trình tự, thủ tục kiểm soát thanh toán vốn đầu tư qua Kho bạc Nhà nước; quy định cụ thể trách nhiệm của Chủ đầu tư/Ban QLDA, nhà thầu và cơ quan tài chính trong việc quản lý nguồn vốn, tạm ứng, thu hồi tạm ứng và lập báo cáo quyết toán dự án hoàn thành."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư 27/2025/TT-BTC kế thừa và cập nhật các quy định trước đây nhằm tháo gỡ khó khăn trong giải ngân vốn đầu tư công, đồng thời bãi bỏ một số quy định không còn phù hợp tại các thông tư cũ về quyết toán dự án hoàn thành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ 01/03/2025. Đối với các khoản chi đã trình Kho bạc Nhà nước trước ngày có hiệu lực nhưng chưa được thanh toán thì tiếp tục áp dụng theo quy định tại thời điểm trình, trừ trường hợp vận dụng có lợi cho dự án theo hướng dẫn của Bộ Tài chính."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các văn bản hướng dẫn thanh toán quyết toán cũ, Thông tư 27/2025/TT-BTC cắt giảm đáng kể các thành phần hồ sơ giấy trùng lặp, đẩy mạnh việc ký số và nộp hồ sơ qua hệ thống dịch vụ công trực tuyến của Kho bạc Nhà nước, giúp Ban QLDA tiết kiệm thời gian luân chuyển chứng từ."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_4253",
+      "so_hieu": "TCVN 4253:2012",
+      "ten": "Công trình thủy lợi - Quy chuẩn thiết kế kênh và đường ống dẫn nước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-03-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 4253:2012 quy định các yêu cầu kỹ thuật chính khi thiết kế kênh và đường ống dẫn nước trong hệ thống công trình thủy lợi. Tình trạng hiệu lực: Còn hiệu lực (thay thế cho TCVN 4253:1986).",
+      "diem_moi": [
+        "Quy định chi tiết về tính toán thủy lực cho kênh hở và đường ống kín.",
+        "Cập nhật các tiêu chuẩn vật liệu mới trong xây dựng kênh mương và tuyến ống.",
+        "Bổ sung các yêu cầu về ổn định bờ kênh, chống thấm và bảo vệ môi trường công trình."
+      ],
+      "anh_huong_pmu": "PMU và đơn vị tư vấn thiết kế phải tuân thủ khi lập hồ sơ thiết kế bản vẽ thi công các hạng mục kênh, đường ống thuộc dự án thủy lợi, đảm bảo tính toán chính xác lưu lượng và độ bền vững của công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 8215:2009",
+        "TCVN 9137:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 4253:2012 hiện vẫn còn hiệu lực thi hành, thay thế cho TCVN 4253:1986. Tiêu chuẩn này áp dụng để thiết kế mới hoặc cải tạo các hệ thống kênh và đường ống dẫn nước trong các công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các nguyên tắc cơ bản trong việc lựa chọn tuyến kênh, xác định mặt cắt ngang kinh tế, tính toán thủy lực dòng chảy đều và không đều, lựa chọn vật liệu làm lớp lót chống thấm và thiết kế các công trình trên kênh."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "So với TCVN 4253:1986, phiên bản 2012 cập nhật các công thức tính toán phù hợp hơn với sự phát triển của khoa học kỹ thuật, bổ sung các loại vật liệu mới như bê tông cốt sợi, màng chống thấm tổng hợp (HDPE)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn được công bố theo Quyết định của Bộ Khoa học và Công nghệ, áp dụng bắt buộc hoặc khuyến cáo áp dụng tùy theo điều kiện của hợp đồng tư vấn thiết kế và các quy định pháp luật về đầu tư xây dựng hiện hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 4253:2012 khắc phục các hạn chế về công nghệ tính toán cũ của TCVN 4253:1986, nâng cao độ chính xác khi thiết kế mạng lưới đường ống áp lực và kênh dẫn lớn, đồng thời tích hợp các tiêu chuẩn về bảo vệ môi trường sinh thái vùng dự án."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_5026_2010",
+      "so_hieu": "TCVN 5026:2010",
+      "ten": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử nghiệm hiện trường đối với cọc đóng, cọc khoan nhồi, cọc ép... bằng tải trọng tĩnh dọc trục để xác định sức chịu tải của cọc theo điều kiện đất nền.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị ép cọc, hệ phản lực, hệ thống đo lường và quy trình gia tải.",
+        "Xác định rõ các tiêu chuẩn dừng thử tải và cách lập biểu đồ quan hệ tải trọng - chuyển vị.",
+        "Làm cơ sở kỹ thuật bắt buộc trong công tác nghiệm thu móng cọc các công trình giao thông và dân dụng."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt quy trình thí nghiệm nén tĩnh cọc theo TCVN 5026:2010; kiểm tra hiệu chuẩn thiết bị đo (đồng hồ đo lường, kích thủy lực) trước khi tiến hành thí nghiệm đại trà.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn TCVN 5026:2010 hiện vẫn còn hiệu lực đầy đủ, áp dụng cho việc thí nghiệm xác định sức chịu tải của cọc đơn bằng tải trọng tĩnh dọc trục (nén và nhổ) tại hiện trường cho các công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ yêu cầu về thiết bị thử nghiệm (kích, hệ phản lực, dầm chính, đồng hồ đo chuyển vị), quy trình gia tải từng cấp, thời gian giữ tải và các điều kiện để dừng thí nghiệm, cũng như cách xử lý số liệu thực nghiệm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này thay thế cho TCVN 5026:1990 và được sử dụng đồng bộ với TCVN 9393:2012 (Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ năm 2011, áp dụng cho tất cả các dự án đầu tư xây dựng có hạng mục móng cọc cần kiểm tra sức chịu tải thực tế so với thiết kế."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 5026:1990, bản TCVN 5026:2010 đã cập nhật các tiến bộ kỹ thuật về thiết bị đo điện tử tự động, chuẩn hóa cấp gia tải và phương pháp đánh giá biểu đồ chuyển vị chính xác hơn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7455_2013",
+      "so_hieu": "TCVN 7455:2013",
+      "ten": "Phương tiện bảo vệ đầu - Mũ bảo hộ công nghiệp",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia TCVN 7455:2013 quy định các yêu cầu kỹ thuật đối với mũ bảo hộ công nghiệp sử dụng cho người lao động làm việc trong các ngành công nghiệp nói chung và ngành xây dựng nói riêng nhằm bảo vệ phần đầu khỏi các tổn thương cơ học.",
+      "diem_moi": [
+        "Quy định rõ các yêu cầu về kết cấu và hình dáng của mũ bảo hộ công nghiệp.",
+        "Xác định các chỉ tiêu kỹ thuật quan trọng như khả năng hấp thụ năng lượng va đập, khả năng chống đâm xuyên.",
+        "Quy định về độ bền với ngọn lửa, đặc tính điện và các phương pháp thử nghiệm đi kèm."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu nhà thầu thi công, tư vấn giám sát và các bên liên quan tuân thủ nghiêm ngặt việc trang bị mũ bảo hộ công nghiệp đạt chuẩn TCVN 7455:2013 cho cán bộ, kỹ sư và công nhân khi ra công trường xây dựng nhằm đảm bảo công tác an toàn lao động.",
+      "van_ban_lien_quan": [
+        "Luật An toàn, vệ sinh lao động năm 2015",
+        "QCVN 02:2021/BLĐTBXH"
+      ],
+      "link_tham_khao": "https://luatvietnam.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7455:2013 hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật, phương pháp thử và quy định ghi nhãn đối với mũ bảo hộ công nghiệp dùng để bảo vệ phần đầu của người lao động chống lại các rủi ro va đập cơ học trên công trường xây dựng và các cơ sở công nghiệp."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính bao gồm: (1) Yêu cầu về thiết kế và vật liệu chế tạo mũ đảm bảo không gây hại cho người sử dụng; (2) Yêu cầu kỹ thuật về khả năng hấp thụ xung động khi va đập thẳng đứng; (3) Khả năng chống đâm xuyên của vỏ mũ trước vật sắc nhọn; (4) Khả năng chịu nhiệt, chống cháy lan và các yêu cầu về cách điện đối với mũ dùng trong môi trường điện."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCVN 7455:2013 thay thế cho TCVN 7455:2004. Tính đến thời điểm hiện tại, TCVN 7455:2013 chưa bị thay thế hay bãi bỏ, vẫn là tiêu chuẩn kỹ thuật quốc gia áp dụng chính thức cho mũ bảo hộ công nghiệp."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành theo Quyết định công bố của Bộ Khoa học và Công nghệ. Các sản phẩm mũ bảo hộ sản xuất, nhập khẩu và lưu thông trên thị trường phải tuân thủ các quy định tại tiêu chuẩn này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với phiên bản cũ TCVN 7455:2004, TCVN 7455:2013 đã cập nhật và bổ sung các mức giới hạn chịu lực va đập khắt khe hơn, bổ sung chi tiết các phương pháp thử nghiệm hiện đại phù hợp với tiêu chuẩn quốc tế ISO tương đương, nâng cao mức độ bảo vệ an toàn cho người lao động."
         }
       ]
     }

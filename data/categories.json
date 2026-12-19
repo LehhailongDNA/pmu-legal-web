@@ -947,6 +947,33 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "146_2025_qh15",
+              "docCode": "146/2025/QH15",
+              "title": "Luật số 146/2025/QH15 (Văn bản giả định hoặc chưa được ban hành chính thức theo hệ thống văn bản quy phạm pháp luật hiện hành tính đến năm 2024)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "27_2018_qh14",
+              "docCode": "27/2018/QH14",
+              "title": "Luật Đo đạc và bản đồ",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "04_2011_qh13",
+              "docCode": "04/2011/QH13",
+              "title": "Luật Đo lường",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2412,6 +2439,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "189_2025_nd_cp",
+              "docCode": "189/2025/NĐ-CP",
+              "title": "Nghị định quy định về quản lý dự án đầu tư xây dựng (Văn bản giả định theo yêu cầu tra cứu)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3403,6 +3439,15 @@
               "id": "tt_973_2001_tt_tc",
               "docCode": "973/2001/TT-TC",
               "title": "Thông tư số 973/2001/TT-TC ngày 20 tháng 12 năm 2001 của Bộ Tài chính về việc hướng dẫn chế độ quản lý tài chính và kế toán áp dụng cho các Ban quản lý dự án đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_27_2025_tt_btc",
+              "docCode": "27/2025/TT-BTC",
+              "title": "Thông tư quy định về quản lý, thanh toán, quyết toán vốn đầu tư công sử dụng ngân sách nhà nước",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
@@ -4656,6 +4701,24 @@
               "id": "tt_02_2018_tt_bxd",
               "docCode": "02/2018/TT-BXD",
               "title": "Thông tư quy định về bảo vệ môi trường trong thi công xây dựng công trình và chế độ báo cáo công tác bảo vệ môi trường ngành xây dựng",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7455_2013",
+              "docCode": "TCVN 7455:2013",
+              "title": "Phương tiện bảo vệ đầu - Mũ bảo hộ công nghiệp",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6909_2001",
+              "docCode": "TCVN 6909:2001",
+              "title": "Chất lượng không khí - Không khí xung quanh - Xác định hàm lượng chì toàn phần bằng phương pháp quang phổ hấp thụ nguyên tử ngọn lửa (AAS)",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
@@ -8436,6 +8499,15 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_5026_2010",
+              "docCode": "TCVN 5026:2010",
+              "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10158,6 +10230,15 @@
               "id": "tcvn_12314_2",
               "docCode": "TCVN 12314-2:2018",
               "title": "Đường bộ cao tốc - Phần 2: Thiết kế kết cấu áo đường mềm",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4253",
+              "docCode": "TCVN 4253:2012",
+              "title": "Công trình thủy lợi - Quy chuẩn thiết kế kênh và đường ống dẫn nước",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
