@@ -1,9 +1,13 @@
 {
   "date": "2026-12-19",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Khoảng thời gian tra cứu thuộc tương lai (12/12/2026 - 19/12/2026) nên chưa có văn bản quy phạm pháp luật và tiêu chuẩn xây dựng nào được ban hành.",
-    "luu_y_pmu": "- Tiếp tục thực thi và áp dụng nghiêm ngặt hệ thống pháp luật hiện hành về đầu tư công, xây dựng, đấu thầu, đất đai.\n- Định kỳ rà soát, cập nhật các văn bản mới ban hành theo thời gian thực tế phát sinh để điều chỉnh hồ sơ dự án kịp thời."
+    "nguyen_tac_ap_dung": "Các văn bản được áp dụng theo nguyên tắc ưu tiên văn bản mới nhất, văn bản chuyên ngành thay thế văn bản chung và tuân thủ hiệu lực thi hành ghi trong văn bản.",
+    "luu_y_pmu": [
+      "- Rà soát ngay các dự án đang trong giai đoạn lập HSMT để cập nhật các quy định mới về đấu thầu và định mức.",
+      "- Cập nhật danh mục tiêu chuẩn kỹ thuật áp dụng cho các gói thầu thiết kế và thi công đang triển khai.",
+      "- Điều chỉnh kế hoạch lựa chọn nhà thầu nếu có thay đổi về phân cấp thẩm quyền phê duyệt."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-3.1-flash-lite-preview"
 }
