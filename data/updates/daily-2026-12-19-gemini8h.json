@@ -4495,6 +4495,35 @@
       "hasFullText": true
     },
     {
+      "id": "58_2023_nd-cp",
+      "so_hieu": "58/2023/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 37/2015/NĐ-CP ngày 22 tháng 4 năm 2015 của Chính phủ quy định chi tiết về hợp đồng xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2023-08-12",
+      "ngay_hieu_luc": "2023-09-28",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Nghị định 58/2023/NĐ-CP sửa đổi, bổ sung nhiều quy định quan trọng về hợp đồng xây dựng như điều chỉnh giá hợp đồng, thời gian thực hiện hợp đồng, tạm ứng hợp đồng, thanh toán hợp đồng và xử lý tranh chấp, tạo hành lang pháp lý tháo gỡ khó khăn cho các dự án đầu tư công.",
+      "diem_moi": [
+        "Sửa đổi, bổ sung quy định về nguyên tắc điều chỉnh giá hợp đồng xây dựng.",
+        "Bổ sung các trường hợp được điều chỉnh thời gian thực hiện hợp đồng không làm tăng giá hợp đồng.",
+        "Hoàn thiện quy định về mức tạm ứng, thu hồi tạm ứng và bảo đảm tiền tạm ứng hợp đồng xây dựng."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các điều khoản thương thảo, ký kết và thực hiện hợp đồng xây dựng (đặc biệt là hợp đồng trọn gói, hợp đồng theo đơn giá cố định và điều chỉnh giá) để áp dụng chính xác các quy định mới về tạm ứng, thanh toán và điều chỉnh giá, tránh rủi ro pháp lý và suất đầu tư.",
+      "van_ban_lien_quan": [
+        "Nghị định số 37/2015/NĐ-CP",
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật số 62/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_07_3_2023",
       "so_hieu": "QCVN 07-3:2023/BXD",
       "ten": "Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật - Công trình chiếu sáng",
@@ -5607,6 +5636,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_13332",
+      "so_hieu": "TCVN 13332:2021",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2021-12-31",
+      "ngay_hieu_luc": "2021-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. TCVN 13332:2021 quy định các yêu cầu kỹ thuật cơ bản trong thiết kế đập đất cho các công trình thủy lợi, bao gồm yêu cầu về địa chất, vật liệu, tính toán ổn định và thấm.",
+      "diem_moi": [
+        "Quy định chi tiết về phân cấp đập đất theo quy mô và tầm quan trọng",
+        "Cập nhật các tiêu chuẩn về tính toán thấm và ổn định mái dốc theo phương pháp hiện đại",
+        "Yêu cầu cụ thể về thiết kế bộ phận lọc và thoát nước cho đập"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để rà soát hồ sơ thiết kế cơ sở và thiết kế bản vẽ thi công đối với các dự án thủy lợi có hạng mục đập đất, đảm bảo tuân thủ các quy định về an toàn đập.",
+      "van_ban_lien_quan": [
+        "Nghị định 114/2018/NĐ-CP về quản lý an toàn đập, hồ chứa nước"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "118_2021_nd-cp",
       "so_hieu": "118/2021/NĐ-CP",
       "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xử lý vi phạm hành chính",
@@ -5630,6 +5686,35 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tt_16_2021_tt-bxd",
+      "so_hieu": "16/2021/TT-BXD",
+      "ten": "Thông tư quy định một số nội dung về định mức, giá xây dựng và lập mặt bằng giá xây dựng công trình",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2021-12-20",
+      "ngay_hieu_luc": "2022-02-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Thông tư này quy định chi tiết về phương pháp xác định định mức xây dựng, giá ca máy và thiết bị thi công, giá xây dựng công trình và suất vốn đầu tư xây dựng, lập và quản lý hệ thống cơ sở dữ liệu về định mức và giá xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết phương pháp xác định định mức xây dựng mới, điều chỉnh định mức và định mức dự trữ.",
+        "Hướng dẫn xác định giá ca máy và thiết bị thi công xây dựng theo thị trường.",
+        "Quy định phương pháp lập suất vốn đầu tư xây dựng và giá xây dựng tổng hợp."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần áp dụng để lập và thẩm định dự toán, tổng mức đầu tư, xác định giá gói thầu xây dựng theo đúng phương pháp hướng dẫn của Bộ Xây dựng.",
+      "van_ban_lien_quan": [
+        "Nghị định số 10/2021/NĐ-CP",
+        "Thông tư số 11/2021/TT-BXD",
+        "Thông tư số 13/2021/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -5712,6 +5797,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_13316",
+      "so_hieu": "TCVN 13316:2021",
+      "ten": "Công trình đường sắt - Yêu cầu thiết kế hệ thống cấp điện sức kéo",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2021-08-31",
+      "ngay_hieu_luc": "2021-09-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 13316:2021 hiện vẫn còn hiệu lực, quy định các yêu cầu kỹ thuật chính trong thiết kế hệ thống cấp điện sức kéo cho công trình đường sắt, đảm bảo an toàn, đồng bộ và hiệu quả trong quá trình đầu tư xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết về yêu cầu thiết kế hệ thống cấp điện sức kéo đường sắt.",
+        "Đảm bảo tính đồng bộ với các tiêu chuẩn kỹ thuật hạ tầng giao thông đường sắt hiện hành.",
+        "Nâng cao yêu cầu an toàn điện, phòng chống cháy nổ và bảo vệ môi trường."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) khi quản lý các dự án giao thông đường sắt cần tuân thủ nghiêm ngặt các yêu cầu thiết kế hệ thống cấp điện sức kéo theo tiêu chuẩn này trong bước lập, thẩm định và phê duyệt thiết kế bản vẽ thi công.",
+      "van_ban_lien_quan": [
+        "Luật Đường sắt số 06/2017/QH14",
+        "Các TCVN về công trình đường sắt khác"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -7898,6 +8011,36 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_12314_2",
+      "so_hieu": "TCVN 12314-2:2018",
+      "ten": "Đường bộ cao tốc - Phần 2: Thiết kế kết cấu áo đường mềm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC. TCVN 12314-2:2018 quy định các yêu cầu kỹ thuật và phương pháp thiết kế kết cấu áo đường mềm cho đường bộ cao tốc, áp dụng trong giai đoạn lập dự án, thiết kế kỹ thuật và thiết kế bản vẽ thi công các dự án đầu tư xây dựng đường bộ cao tốc.",
+      "diem_moi": [
+        "Quy định chi tiết phương pháp tính toán và thiết kế kết cấu áo đường mềm cho đường ô tô cao tốc",
+        "Đưa ra các tiêu chí về độ bền, cường độ yêu cầu đối với các lớp vật liệu cấu tạo áo đường",
+        "Phù hợp với tốc độ thiết kế và tải trọng trục tiêu chuẩn áp dụng cho đường cao tốc tại Việt Nam"
+      ],
+      "anh_huong_pmu": "PMU và các đơn vị tư vấn thiết kế phải tuân thủ nghiêm ngặt khi lập, thẩm định và phê duyệt thiết kế bản vẽ thi công các gói thầu xây lắp đường cao tốc thuộc dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 12314-1:2018",
+        "TCVN 12314-3:2018",
+        "TCVN 4054:2005",
+        "TCVD 22 TCN 211-06"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_34_2018_bl",
       "so_hieu": "QCVN 34:2018/BLĐTBXH",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thang máy điện",
@@ -8402,6 +8545,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_12314",
+      "so_hieu": "TCVN 12314:2018",
+      "ten": "Hệ thống quản lý an toàn giao thông đường bộ - Yêu cầu và hướng dẫn áp dụng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2018-04-25",
+      "ngay_hieu_luc": "2018-05-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC. TCVN 12314:2018 quy định các yêu cầu đối với hệ thống quản lý an toàn giao thông đường bộ (RTS) nhằm giúp các tổ chức tương tác với hệ thống đường bộ giảm thiểu số người tử vong và bị thương nặng do tai nạn giao thông. Tiêu chuẩn này có thể áp dụng cho các ban quản lý dự án, đơn vị tư vấn, nhà thầu thi công xây dựng công trình giao thông có hoạt động liên quan đến vận tải và khai thác đường bộ.",
+      "diem_moi": [
+        "Thiết lập hệ thống quản lý an toàn giao thông (RTS) cho các tổ chức liên quan đến hoạt động đường bộ.",
+        "Xác định các yếu tố thực hiện an toàn giao thông (RTS performance factors) bao gồm lập kế hoạch, thực hiện và đánh giá.",
+        "Yêu cầu kiểm soát rủi ro và cải tiến liên tục đối với các nguy cơ gây mất an toàn giao thông trong quá trình thực hiện dự án."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công, tư vấn giám sát cần tham khảo áp dụng các yêu cầu về quản lý an toàn giao thông trong suốt quá trình lập dự án, thiết kế, thi công và khai thác các công trình giao thông để đảm bảo tuân thủ quy định về an toàn, giảm thiểu tai nạn lao động và tai nạn giao thông trên công trường.",
+      "van_ban_lien_quan": [
+        "ISO 39001:2012",
+        "Luật Giao thông đường bộ"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "56_2018_nd-cp",
       "so_hieu": "56/2018/NĐ-CP",
       "ten": "Nghị định quy định về quản lý ở vùng nước cảng biển và khu vực quản lý của cảng vụ hàng hải",
@@ -8530,6 +8701,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "01_2018_nd-cp",
+      "so_hieu": "01/2018/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết thi hành Luật Đấu giá tài sản",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2018-01-06",
+      "ngay_hieu_luc": "2018-03-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Nghị định này hiện VẪN CÒN HIỆU LỰC (được sửa đổi, bổ sung bởi Nghị định số 221/2025/NĐ-CP hoặc các văn bản hướng dẫn Luật Đấu giá tài sản sửa đổi). Quy định chi tiết về tổ chức đấu giá tài sản, trình tự, thủ tục đấu giá tài sản và quản lý nhà nước về đấu giá tài sản, áp dụng trong việc đấu giá quyền sử dụng đất hoặc tài sản thanh lý tại các Ban Quản lý dự án.",
+      "diem_moi": [
+        "Quy định chi tiết về trình tự, thủ tục đấu giá tài sản theo Luật Đấu giá tài sản năm 2016.",
+        "Quy định về tiêu chuẩn, điều kiện bổ nhiệm Đấu giá viên, thành lập và hoạt động của doanh nghiệp đấu giá tài sản.",
+        "Quy định về Hội đồng đấu giá tài sản trong trường hợp đấu giá tài sản nhà nước, tang vật, phương tiện vi phạm hành chính bị tịch thu."
+      ],
+      "anh_huong_pmu": "PMU cần tuân thủ chặt chẽ khi tổ chức đấu giá thanh lý tài sản cố định, vật tư thu hồi từ dự án hoặc phối hợp với Trung tâm dịch vụ đấu giá tài sản/Hội đồng đấu giá trong việc đấu giá quyền sử dụng đất giải phóng mặt bằng (nếu có giao nhiệm vụ).",
+      "van_ban_lien_quan": [
+        "Luật Đấu giá tài sản số 01/2016/QH14",
+        "Luật sửa đổi, bổ sung một số điều của Luật Đấu giá tài sản số 55/2024/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -11792,6 +11991,34 @@
       ],
       "link_tham_khao": "https://vqi.vn/",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_18_2014_bxd",
+      "so_hieu": "QCVN 18:2014/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về An toàn trong xây dựng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2014-12-19",
+      "ngay_hieu_luc": "2015-06-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC. Quy chuẩn này đã bị thay thế hoàn toàn bởi QCVN 18:2021/BXD ban hành kèm theo Thông tư số 16/2021/TT-BXD ngày 30/12/2021 của Bộ Xây dựng. Nội dung cốt lõi của QCVN 18:2014/BXD quy định các yêu cầu kỹ thuật an toàn bắt buộc phải tuân thủ trong quá trình thi công xây dựng công trình dân dụng, công nghiệp, giao thông, hạ tầng kỹ thuật.",
+      "diem_moi": [
+        "Quy định chung về công tác an toàn lao động trong thi công xây dựng",
+        "An toàn khi thực hiện các công tác đất, giàn giáo, thang, công tác nâng",
+        "An toàn khi thi công công ngầm, công trình biển và hàn cắt"
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công không được viện dẫn QCVN 18:2014/BXD để lập và phê duyệt biện pháp thi công, an toàn lao động cho các dự án hiện hành. Phải rà soát, cập nhật và áp dụng phiên bản mới nhất là QCVN 18:2021/BXD để đảm bảo tính pháp lý và an toàn tại công trường.",
+      "van_ban_lien_quan": [
+        "QCVN 18:2021/BXD",
+        "Thông tư số 16/2021/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
@@ -18180,6 +18407,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7435_1",
+      "so_hieu": "TCVN 7435-1:2004",
+      "ten": "ISO 14020:2000 Nhãn và công bố môi trường - Nhãn môi trường loại I - Nguyên tắc và thủ tục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2004-12-28",
+      "ngay_hieu_luc": "2005-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các nguyên tắc và thủ tục để phát triển và đánh giá các chương trình nhãn môi trường Loại I (gắn nhãn sinh thái), bao gồm việc lựa chọn các tiêu chí môi trường, các đặc tính chức năng của sản phẩm và thủ tục chứng nhận.",
+      "diem_moi": [
+        "Xác định nguyên tắc cơ bản cho chương trình nhãn môi trường Loại I",
+        "Quy trình xây dựng tiêu chí môi trường dựa trên cách tiếp cận vòng đời sản phẩm (LCA)",
+        "Yêu cầu về tính minh bạch, độc lập và khách quan trong quá trình chứng nhận và cấp phép sử dụng nhãn"
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu cần lưu ý khi lựa chọn vật liệu xây dựng, thiết bị công trình có chứng nhận nhãn môi trường loại I để đáp ứng các tiêu chí công trình xanh và bảo vệ môi trường theo yêu cầu của dự án.",
+      "van_ban_lien_quan": [
+        "ISO 14024:1999",
+        "TCVN 7435-2:2004"
+      ],
+      "link_tham_khao": "https://vcv.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },

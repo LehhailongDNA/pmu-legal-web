@@ -2349,6 +2349,24 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "58_2023_nd_cp",
+              "docCode": "58/2023/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 37/2015/NĐ-CP ngày 22 tháng 4 năm 2015 của Chính phủ quy định chi tiết về hợp đồng xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "01_2018_nd_cp",
+              "docCode": "01/2018/NĐ-CP",
+              "title": "Nghị định quy định chi tiết thi hành Luật Đấu giá tài sản",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3223,6 +3241,15 @@
               "id": "tt_36_2025_tt_bca",
               "docCode": "36/2025/TT-BCA",
               "title": "Thông tư quy định về công tác phòng cháy, chữa cháy và cứu nạn, cứu hộ đối với cơ sở, công trình xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_16_2021_tt_bxd",
+              "docCode": "16/2021/TT-BXD",
+              "title": "Thông tư quy định một số nội dung về định mức, giá xây dựng và lập mặt bằng giá xây dựng công trình",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
@@ -4440,6 +4467,33 @@
               "id": "tcvn_6379",
               "docCode": "TCVN 6379:1998",
               "title": "Thiết bị nâng - Kiểm tra kỹ thuật - Yêu cầu chung",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12314",
+              "docCode": "TCVN 12314:2018",
+              "title": "Hệ thống quản lý an toàn giao thông đường bộ - Yêu cầu và hướng dẫn áp dụng",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_18_2014_bxd",
+              "docCode": "QCVN 18:2014/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về An toàn trong xây dựng",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7435_1",
+              "docCode": "TCVN 7435-1:2004",
+              "title": "ISO 14020:2000 Nhãn và công bố môi trường - Nhãn môi trường loại I - Nguyên tắc và thủ tục",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
@@ -9915,6 +9969,33 @@
               "id": "tcvn_7026",
               "docCode": "TCVN 7026:2002",
               "title": "Đường ống chính cấp nước - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13332",
+              "docCode": "TCVN 13332:2021",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13316",
+              "docCode": "TCVN 13316:2021",
+              "title": "Công trình đường sắt - Yêu cầu thiết kế hệ thống cấp điện sức kéo",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12314_2",
+              "docCode": "TCVN 12314-2:2018",
+              "title": "Đường bộ cao tốc - Phần 2: Thiết kế kết cấu áo đường mềm",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
