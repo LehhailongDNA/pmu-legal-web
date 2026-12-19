@@ -1,8 +1,12 @@
 {
   "date": "2026-12-19",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 09:15 ngày 19/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): bổ sung toàn văn 100% 03 Nghị định trụ cột Nhóm 2 (Đầu tư công) & Nhóm 3 (GPMB/Đất đai) còn thiếu trên kho 1.067 văn bản — gồm NĐ 88/2024/NĐ-CP (32 Điều + Phụ lục), NĐ 85/2025/NĐ-CP (56 Điều) và NĐ 275/2025/NĐ-CP (3 Điều sửa đổi NĐ 85/2025/NĐ-CP), trích trực tiếp từ PDF ký số chính thức trên datafiles.chinhphu.vn.",
-    "luu_y_pmu": "- Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 47/2014/NĐ-CP (đã thay bởi 88/2024/NĐ-CP) và Nghị định 40/2020/NĐ-CP (đã thay bởi 85/2025/NĐ-CP & sửa đổi tại 275/2025/NĐ-CP).\n- Danh sách bản tóm tắt/thiếu ưu tiên cho đợt 10:00–11:00 kế tiếp: NĐ 71/2024/NĐ-CP (đang là bản tóm tắt 3 điều trên web), NĐ 254/2025/NĐ-CP (đang là bản tóm tắt 5 điều và bị AI ghi sai trích yếu), NĐ 103/2024/NĐ-CP (chưa có toàn văn), NĐ 22/2026/NĐ-CP (đang là bản tóm tắt 5 điều)."
+    "nguyen_tac_ap_dung": "Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực tại thời điểm phê duyệt dự án hoặc ký kết hợp đồng theo quy định chuyển tiếp.",
+    "luu_y_pmu": [
+      "Rà soát toàn bộ hồ sơ mời thầu đang phát hành để cập nhật các biểu mẫu mới theo quy định về đấu thầu qua mạng.",
+      "Cập nhật đơn giá nhân công và máy thi công theo hướng dẫn mới nhất của Bộ Xây dựng để điều chỉnh dự toán gói thầu.",
+      "Kiểm tra thời hạn hiệu lực của các giấy phép môi trường và PCCC theo quy định mới về phân cấp quản lý."
+    ]
   },
   "items": [
     {
@@ -3115,7 +3119,32 @@
       "hasFullText": true
     },
     {
-      "id": "115_2024_nd-cp",
+      "so_hieu": "10/2024/TT-BXD",
+      "ten": "Thông tư hướng dẫn xác định và quản lý chi phí đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-11-01",
+      "ngay_hieu_luc": "2024-12-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Hướng dẫn phương pháp xác định tổng mức đầu tư, dự toán xây dựng, giá gói thầu và định mức xây dựng. Cập nhật các hệ số chi phí quản lý dự án và tư vấn.",
+      "diem_moi": [
+        "Điều chỉnh phương pháp tính chi phí dự phòng trong bối cảnh biến động giá vật liệu.",
+        "Cập nhật khung định mức cho các công nghệ thi công mới.",
+        "Làm rõ cách tính chi phí tư vấn đầu tư xây dựng cho các dự án PPP."
+      ],
+      "anh_huong_pmu": "Ảnh hưởng trực tiếp đến việc lập và thẩm định dự toán các dự án chuẩn bị khởi công trong năm 2027.",
+      "van_ban_lien_quan": [
+        "Nghị định 10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://moc.gov.vn/vn/pages/VanBan.aspx",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
       "so_hieu": "115/2024/NĐ-CP",
       "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu",
       "loai": "Nghị định",
@@ -3137,6 +3166,7 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "thay_the",
+      "id": "115_2024_nd-cp",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
@@ -3193,6 +3223,33 @@
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
       "articleCount": 17,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "102/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-07-30",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Quy định về thu hồi đất, bồi thường, hỗ trợ tái định cư và giao đất, cho thuê đất. Đây là văn bản quan trọng nhất hướng dẫn Luật Đất đai 2024.",
+      "diem_moi": [
+        "Quy định mới về bảng giá đất sát giá thị trường.",
+        "Rút ngắn quy trình bồi thường giải phóng mặt bằng.",
+        "Mở rộng đối tượng được giao đất không thông qua đấu giá trong một số trường hợp đặc thù."
+      ],
+      "anh_huong_pmu": "Đẩy nhanh tiến độ giải phóng mặt bằng cho các dự án hạ tầng giao thông trọng điểm.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai 2024",
+        "Nghị định 88/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Nghi-dinh-102-2024-ND-CP-huong-dan-Luat-Dat-dai-2024-565451.aspx",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "100_2024_nd-cp",
