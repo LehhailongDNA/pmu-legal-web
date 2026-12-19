@@ -12287,6 +12287,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_9622_2",
+      "so_hieu": "TCVN 9622-2:2013",
+      "ten": "Độ tin cậy của các công trình xây dựng - Phần 2: Cơ sở thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. TCVN 9622-2:2013 quy định các nguyên tắc và yêu cầu cơ bản về độ tin cậy, cơ sở thiết kế kết cấu công trình xây dựng, áp dụng cho việc thiết kế mới, cải tạo và đánh giá độ bền vững, tuổi thọ của công trình.",
+      "diem_moi": [
+        "Quy định phương pháp thiết kế theo trạng thái giới hạn (trạng thái giới hạn về khả năng chịu lực và trạng thái giới hạn sử dụng).",
+        "Đưa ra các hệ số độ tin cậy đối với tải trọng và vật liệu trong quá trình tính toán kết cấu.",
+        "Xác định nguyên tắc kết hợp tải trọng và tác động ngoại cảnh lên công trình xây dựng."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu các tư vấn thiết kế áp dụng triệt để tiêu chuẩn này trong bước lập hồ sơ thiết kế kỹ thuật, thiết kế bản vẽ thi công nhằm đảm bảo an toàn kết cấu và tuân thủ quy chuẩn kỹ thuật quốc gia.",
+      "van_ban_lien_quan": [
+        "TCVN 9622-1:2013",
+        "QCVN 02:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_03_2013_bct",
       "so_hieu": "QCVN 03:2013/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm",
@@ -15570,6 +15598,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6385_2009",
+      "so_hieu": "TCVN 6385:2009",
+      "ten": "Tiêu chuẩn quốc gia về thiết bị nâng - Phân loại",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2009-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng: Còn hiệu lực. Tiêu chuẩn này quy định việc phân loại các thiết bị nâng dựa trên các đặc tính kỹ thuật, mục đích sử dụng và các yếu tố vận hành, làm cơ sở cho việc thiết kế, chế tạo và kiểm định an toàn.",
+      "diem_moi": [
+        "Thiết lập hệ thống phân loại thống nhất cho các loại thiết bị nâng.",
+        "Định nghĩa rõ ràng các thông số kỹ thuật cơ bản cho từng nhóm thiết bị.",
+        "Cung cấp cơ sở kỹ thuật cho công tác kiểm định an toàn thiết bị nâng tại công trường."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp hồ sơ thiết bị nâng đúng chủng loại theo phân loại của TCVN 6385:2009 để phục vụ công tác kiểm định và đảm bảo an toàn lao động.",
+      "van_ban_lien_quan": [
+        "Luật An toàn, vệ sinh lao động 2015",
+        "Thông tư 36/2019/TT-BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7393_2",
       "so_hieu": "TCVN 7393-2:2009",
       "ten": "Đồ bảo vệ mắt - Kính bảo mắt kỹ thuật nghiệp vụ và kính chống laser - Phần 2: Kính chống laser",
@@ -16522,34 +16578,6 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_7745_2007",
-      "so_hieu": "TCVN 7745:2007",
-      "ten": "Đất xây dựng - Phân loại theo thành phần hạt",
-      "loai": "TCVN",
-      "categoryId": "tcvn-vat-lieu",
-      "ngay_ban_hanh": "2007-11-26",
-      "ngay_hieu_luc": "2007-12-15",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định việc phân loại đất xây dựng theo thành phần hạt áp dụng trong khảo sát địa kỹ thuật, thiết kế và thi công nền móng công trình xây dựng.",
-      "diem_moi": [
-        "Quy định rõ các tiêu chí phân loại đất theo kích thước thành phần hạt (sỏi, cát, bụi, sét).",
-        "Làm cơ sở kỹ thuật thống nhất cho công tác thí nghiệm cơ lý đất tại hiện trường và phòng thí nghiệm.",
-        "Phục vụ trực tiếp cho việc đánh giá tính chất chịu lực và biến dạng của nền đất công trình."
-      ],
-      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn khảo sát địa chất và nhà thầu tuân thủ nghiêm ngặt quy chuẩn phân loại đất này trong các bước lập hồ sơ thiết kế bản vẽ thi công và dự toán xử lý nền móng.",
-      "van_ban_lien_quan": [
-        "TCVN 9363:2012",
-        "TCVN 4447:2012"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-19",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
       "id": "tcvn_7711",
       "so_hieu": "TCVN 7711:2007",
       "ten": "Cọc - Phương pháp thí nghiệm nén tĩnh dọc trục",
@@ -16598,6 +16626,59 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7745",
+      "so_hieu": "TCVN 7745:2007",
+      "ten": "Đất xây dựng - Phương pháp xác định độ chặt bằng phễu rót cát trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-08-06",
+      "ngay_hieu_luc": "2007-08-20",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ chặt (khối lượng thể tích khô lớn nhất và độ ẩm tối ưu) của đất xây dựng trong phòng thí nghiệm bằng thiết bị phễu rót cát.",
+      "diem_moi": [
+        "Quy định thiết bị phễu rót cát tiêu chuẩn và các dụng cụ phụ trợ.",
+        "Quy trình xác định khối lượng thể tích khô lớn nhất và độ ẩm tối ưu của đất.",
+        "Công thức tính toán và quy định về độ chính xác của phép đo."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công, đơn vị tư vấn giám sát, thí nghiệm kiểm tra chất lượng vật liệu đất đắp nền đường, nền công trình phải tuân thủ phương pháp thử nghiệm này để nghiệm thu chất lượng đất đắp.",
+      "van_ban_lien_quan": [
+        "TCVN 4447:2012",
+        "TCVN 9199:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7744",
+      "so_hieu": "TCVN 7744:2007",
+      "ten": "Gạch gốm ốp lát - Gạch gốm ốp lát đùn dẻo - Phân loại, yêu cầu kỹ thuật, phương pháp thử và quy định nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-08-06",
+      "ngay_hieu_luc": "2007-08-06",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật, phương pháp thử và quy định nghiệm thu đối với gạch gốm ốp lát được sản xuất bằng phương pháp đùn dẻo.",
+      "diem_moi": [
+        "Phân loại gạch gốm ốp lát theo độ hút nước và phương pháp tạo hình",
+        "Quy định chi tiết về kích thước, độ cong vênh và chất lượng bề mặt",
+        "Quy định các phương pháp thử nghiệm cơ lý hóa cho gạch đùn dẻo"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng vật liệu đầu vào tại công trường, đảm bảo gạch gốm ốp lát đùn dẻo đáp ứng các tiêu chuẩn kỹ thuật theo TCVN 7744:2007 trước khi nghiệm thu lắp đặt.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -17351,6 +17432,35 @@
       "hasFullText": true
     },
     {
+      "id": "tcxdvn_336",
+      "so_hieu": "TCXDVN 336 : 2005",
+      "ten": "Công trình ngầm đô thị - Phần ngầm các công trình xây dựng trên mặt đất - Tiêu chuẩn thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2005-12-26",
+      "ngay_hieu_luc": "2006-01-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực và được thay thế. Tiêu chuẩn này quy định các yêu cầu kỹ thuật khi thiết kế phần ngầm của các công trình xây dựng trên mặt đất trong đô thị. Hiện nay, hệ thống tiêu chuẩn kỹ thuật về công trình ngầm và kết cấu ngầm đã được cập nhật, bổ sung theo các TCVN mới hơn và hệ thống QCVN hiện hành.",
+      "diem_moi": [
+        "Quy định nguyên tắc chung khi thiết kế phần ngầm và tầng hầm công trình.",
+        "Yêu cầu về khảo sát địa chất, thủy văn và đánh giá tác động môi trường xung quanh.",
+        "Quy định về chống thấm, thoát nước, thông gió và phòng cháy chữa cháy cho phần ngầm."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý TCXDVN 336:2005 đã hết hiệu lực. Khi lập thiết kế cơ sở và thiết kế bản vẽ thi công cho các hạng mục tầng hầm, công trình ngầm thuộc dự án, tư vấn thiết kế phải áp dụng các tiêu chuẩn, quy chuẩn kỹ thuật hiện hành mới nhất (như QCVN 06:2022/BXD và sửa đổi, các TCVN về thiết kế kết cấu ngầm, móng công trình) để đảm bảo tuân thủ pháp luật về xây dựng.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2022/BXD",
+        "QCVN 07:2016/BXD",
+        "Các TCVN về thiết kế kết cấu bê tông cốt thép và móng công trình hiện hành"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7529_2005",
       "so_hieu": "TCVN 7529:2005",
       "ten": "Đường ống chính cấp nước - Yêu cầu chung về thiết kế",
@@ -17537,6 +17647,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7483",
+      "so_hieu": "TCVN 7483:2005",
+      "ten": "Tiêu chuẩn Quốc gia TCVN 7483:2005 về Mạng viễn thông số tích hợp đa dịch vụ (ISDN) - Giao diện người dùng - mạng - Giao diện truy nhập cơ bản - Lớp liên kết dữ liệu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2005-07-25",
+      "ngay_hieu_luc": "2005-08-10",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7483:2005 quy định kỹ thuật về giao diện người dùng - mạng cho mạng viễn thông số tích hợp đa dịch vụ (ISDN) đối với giao diện truy nhập cơ bản ở lớp liên kết dữ liệu. Tình trạng hiệu lực: Đang được rà soát áp dụng trong lĩnh vực hạ tầng viễn thông công trình xây dựng, cần đối chiếu với các tiêu chuẩn công nghệ IP/NGN mới hơn nếu áp dụng cho hạ tầng hiện đại.",
+      "diem_moi": [
+        "Quy định đặc tả kỹ thuật lớp liên kết dữ liệu cho giao diện truy nhập cơ bản ISDN.",
+        "Đảm bảo tính tương thích giữa thiết bị đầu cuối và mạng viễn thông số.",
+        "Làm căn cứ thiết kế và nghiệm thu hệ thống viễn thông truyền thống trong công trình."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý khi thực hiện các dự án đầu tư xây dựng có hạng mục hạ tầng mạng viễn thông, CNTT; kiểm tra kỹ yêu cầu kỹ thuật của chủ đầu tư/đơn vị khai thác xem còn sử dụng công nghệ ISDN hay đã chuyển sang các chuẩn mạng IP/Fiber hiện đại để áp dụng tiêu chuẩn cho phù hợp.",
+      "van_ban_lien_quan": [
+        "Các tiêu chuẩn quốc gia về viễn thông, mạng LAN, cáp quang mới hơn."
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -17870,6 +18007,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcxdvn_325_2004",
+      "so_hieu": "TCXDVN 325:2004",
+      "ten": "Đất xây dựng - Phương pháp thử dải tải trọng tấm phẳng trong hiện trường",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2004-01-01",
+      "ngay_hieu_luc": "2004-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCXDVN 325:2004 đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 9181:2012. Tiêu chuẩn này quy định phương pháp xác định độ biến dạng của đất xây dựng tại hiện trường bằng tải trọng tấm phẳng.",
+      "diem_moi": [
+        "Quy định thiết bị thử nghiệm tải trọng tấm phẳng tại hiện trường",
+        "Trình tự tiến hành thí nghiệm nén tĩnh tấm phẳng",
+        "Phương pháp xử lý số liệu và tính toán mô đun biến dạng của đất"
+      ],
+      "anh_huong_pmu": "Đã hết hiệu lực. Các Ban QLDA và đơn vị tư vấn giám sát, nhà thầu phải áp dụng TCVN 9181:2012 thay thế cho TCXDVN 325:2004 trong công tác khảo sát, thí nghiệm kiểm tra nền móng công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 9181:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7336_2003",
       "so_hieu": "TCVN 7336:2003",
       "ten": "Phòng cháy chữa cháy - Hệ thống sprinkler tự động - Yêu cầu thiết kế và lắp đặt",
@@ -18194,6 +18358,33 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7079",
+      "so_hieu": "TCVN 7079:2002",
+      "ten": "Thiết bị điện dùng trong môi trường khí cháy nổ - Phần 0: Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2002-01-01",
+      "ngay_hieu_luc": "2002-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi bộ tiêu chuẩn TCVN 7388 (IEC 60079) về thiết bị điện dùng trong môi trường khí cháy nổ.",
+      "diem_moi": [
+        "Quy định các yêu cầu chung về thiết kế, chế tạo và thử nghiệm thiết bị điện",
+        "Phân loại các vùng nguy hiểm cháy nổ",
+        "Yêu cầu về nhãn mác và tài liệu kỹ thuật cho thiết bị phòng nổ"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Cần rà soát và cập nhật theo bộ tiêu chuẩn TCVN 7388 (IEC 60079) hiện hành để đảm bảo an toàn cháy nổ.",
+      "van_ban_lien_quan": [
+        "TCVN 7388-0:2010 (IEC 60079-0:2007)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
@@ -18546,6 +18737,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6284_1_1997",
+      "so_hieu": "TCVN 6284-1:1997",
+      "ten": "Tài liệu kỹ thuật sản phẩm - Bản vẽ kỹ thuật - Từ vựng - Phần 1: Tên gọi các loại bản vẽ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1997-12-31",
+      "ngay_hieu_luc": "1998-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Cần rà soát và đối chiếu với TCVN 7285:2003 hoặc các tiêu chuẩn ISO tương đương mới hơn, tuy nhiên trong nhiều hồ sơ thiết kế kỹ thuật xây dựng cũ vẫn viện dẫn. Tiêu chuẩn quy định các thuật ngữ và định nghĩa về tên gọi các loại bản vẽ trong tài liệu kỹ thuật sản phẩm.",
+      "diem_moi": [
+        "Quy định hệ thống thuật ngữ chuẩn hóa về tên gọi các loại bản vẽ kỹ thuật.",
+        "Phân loại các loại bản vẽ theo mục đích sử dụng trong thiết kế và thi công.",
+        "Làm cơ sở để thống nhất cách lập và đọc bản vẽ kỹ thuật trong các dự án đầu tư xây dựng."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn thiết kế cần kiểm tra tính cập nhật của các tiêu chuẩn viện dẫn trong hồ sơ thiết kế, đảm bảo tuân thủ hệ thống tiêu chuẩn kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN tương đương hệ thống ISO về bản vẽ kỹ thuật"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },

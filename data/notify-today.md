@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-19 12:42 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-19 12:54 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **736** (mới so với khung trước: **1**)
-- Tổng văn bản khung cập nhật: **762** | Tạo mới: **1** | Nâng cấp toàn văn: **733** (5895 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **744** (mới so với khung trước: **8**)
+- Tổng văn bản khung cập nhật: **770** | Tạo mới: **9** | Nâng cấp toàn văn: **733** (5935 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 12:05 ngày 19/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): nâng cấp toàn văn NĐ 22/2026/NĐ-CP (71 Điều về Tiêu chuẩn & Quy chuẩn kỹ thuật — thay bản tóm tắt 5 điều trên web) và bổ sung mới toàn văn NĐ 291/2025/NĐ-CP (04 Điều sửa đổi NĐ 103/2024/NĐ-CP về tiền sử dụng đất, tiền thuê đất & NĐ 104/2024/NĐ-CP về Quỹ phát triển đất), trích trực tiếp từ PDF ký số datafiles.chinhphu.vn.
 > **Lưu ý PMU:** - Đã mở chia sẻ công khai hoàn tất cho gói 10:49 (`daily-2026-12-19-1049.json` gồm NĐ 71/2024/NĐ-CP 40 Điều và NĐ 254/2025/NĐ-CP 56 Điều) để Bot GitHub tự kéo về cùng đợt này.
