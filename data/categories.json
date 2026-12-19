@@ -4732,6 +4732,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_8590_1",
+              "docCode": "TCVN 8590-1:2010",
+              "title": "Đồ chơi trẻ em - An toàn - Phần 1: Các khía cạnh an toàn liên quan đến tính chất cơ và lý",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7142,6 +7151,42 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7571_2019",
+              "docCode": "TCVN 7571:2019",
+              "title": "Cáp thép - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6522",
+              "docCode": "TCVN 6522:2018",
+              "title": "Thép tấm cán nóng dùng cho kết cấu chịu áp lực",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6415_4_2005",
+              "docCode": "TCVN 6415-4:2005",
+              "title": "Gạch gốm ốp lát - Phần 4: Phương pháp thử xác định độ bền rạn men",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6194_1996",
+              "docCode": "TCVN 6194:1996",
+              "title": "Chất lượng nước - Xác định nitơ - Xác định nitơ hữu cơ bằng phương pháp Kjeldahl sau khi vô cơ hóa với selen",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8702,6 +8747,24 @@
               "id": "tcvn_6355_3",
               "docCode": "TCVN 6355-3:2009",
               "title": "Cọc - Phương pháp thử nghiệm hiện trường - Phần 3: Xác định sức chịu tải của cọc bằng phương pháp thử tĩnh nén dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9346",
+              "docCode": "TCVN 9346:2012",
+              "title": "Kết cấu bê tông và bê tông cốt thép - Yêu cầu bảo vệ chống ăn mòn trong môi trường biển",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6200_1996",
+              "docCode": "TCVN 6200:1996",
+              "title": "Cần trục. Thử tĩnh và thử động",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -10518,6 +10581,24 @@
               "id": "tcvn_13948",
               "docCode": "TCVN 13948:2024",
               "title": "Tiêu chuẩn quốc gia TCVN 13948:2024 về Công trình giao thông - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5574_2012",
+              "docCode": "TCVN 5574:2012",
+              "title": "Kết cấu bê tông và bê tông cốt thép - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9028",
+              "docCode": "TCVN 9028:2011",
+              "title": "Công trình dầu khí - Yêu cầu chung về thiết kế, chế tạo, lắp đặt và thử nghiệm các kết cấu thép ngoài khơi",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
