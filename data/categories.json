@@ -4390,6 +4390,24 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7960_2008",
+              "docCode": "TCVN 7960:2008",
+              "title": "Tiêu chuẩn quốc gia TCVN 7960:2008 về Phương tiện giao thông đường bộ - Xe mô tô và xe gắn máy - Đo nồng độ khí thải ở chế độ không tải",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3255_1989",
+              "docCode": "TCVN 3255:1989",
+              "title": "An toàn nổ - Yêu cầu chung",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6620,6 +6638,51 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6884_2001",
+              "docCode": "TCVN 6884:2001",
+              "title": "Đất xây dựng - Phân loại đất",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6883_2001",
+              "docCode": "TCVN 6883:2001",
+              "title": "Đất xây dựng - Phân loại đất",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5279_1990",
+              "docCode": "TCVN 5279:1990",
+              "title": "Bê tông nặng - Phương pháp xác định cường độ lăng trụ và mô đun đàn hồi khi nén tĩnh",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4029_1985",
+              "docCode": "TCVN 4029:1985",
+              "title": "Đất xây dựng - Phương pháp xác định độ ẩm bằng sấy khô",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4032_1985",
+              "docCode": "TCVN 4032:1985",
+              "title": "Đất xây dựng - Phương pháp xác định giới hạn dẻo trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8018,6 +8081,15 @@
               "id": "tcvn_9335_2012",
               "docCode": "TCVN 9335:2012",
               "title": "Công trình beton và beton cốt thép - Thi công và nghiệm thu cấu kiện đúc sẵn",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6074_1995",
+              "docCode": "TCVN 6074:1995",
+              "title": "Thiết bị nâng. Cáp thép. Yêu cầu kỹ thuật",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -9672,6 +9744,15 @@
               "id": "tcxd_25_1991",
               "docCode": "TCXD 25:1991",
               "title": "Đặt đường ống dẫn nước và thoát nước trong nhà - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6414_1998",
+              "docCode": "TCVN 6414:1998",
+              "title": "Nhà ở và công trình công cộng - Tiêu chuẩn thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
