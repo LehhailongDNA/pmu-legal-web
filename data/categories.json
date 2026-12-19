@@ -4318,6 +4318,24 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_13051",
+              "docCode": "TCVN 13051:2020",
+              "title": "Thiết bị nâng - Cần trục - An toàn - Kiểm tra kỹ thuật",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6450",
+              "docCode": "TCVN 6450:1998",
+              "title": "Thiết bị công nghệ thông tin - Đặc tính nhiễu tần số vô tuyến - Giới hạn và phương pháp đo",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6467,6 +6485,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_1811",
+              "docCode": "TCVN 1811:2009",
+              "title": "Than đá - Phương pháp lấy mẫu",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7802,6 +7829,24 @@
               "id": "tcxdvn_305_2004",
               "docCode": "TCXDVN 305:2004",
               "title": "Bê tông khối lớn - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8998",
+              "docCode": "TCVN 8998:2011",
+              "title": "Cọc - Phương pháp thử nghiệm hiện trường: Thí nghiệm nén tĩnh cọc chịu tải trọng dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4252_1988",
+              "docCode": "TCVN 4252:1988",
+              "title": "Tiêu chuẩn xây dựng Việt Nam TCVN 4252:1988: Quy trình lập thiết kế tổ chức xây dựng và thiết kế thi công",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -9330,6 +9375,42 @@
               "id": "tcvn_12252",
               "docCode": "TCVN 12252:2018",
               "title": "Tiêu chuẩn quốc gia TCVN 12252:2018 về Công trình giao thông - Tiêu chuẩn thiết kế chiếu sáng đường bộ, đường cao tốc",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11833_2017",
+              "docCode": "TCVN 11833:2017",
+              "title": "Cầu đường bộ - Yêu cầu thiết kế mố và trụ",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6017_2015",
+              "docCode": "TCVN 6017:2015",
+              "title": "ISO 9000:2015 Hệ thống quản lý chất lượng - Cơ sở và từ vựng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7938",
+              "docCode": "TCVN 7938",
+              "title": "Tiêu chuẩn quốc gia về phương tiện giao thông đường bộ - Phương pháp thử va chạm",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6287",
+              "docCode": "TCVN 6287 : 1997",
+              "title": "Chất lượng nước. Lấy mẫu. Hướng dẫn chung về thiết kế chương trình lấy mẫu",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
