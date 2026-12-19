@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt sáng 16/12/2026 chuẩn 4 lớp Bot V5: gộp 03 văn bản trụ cột chưa lên kho từ cuối sáng 15/12 (Luật NSNN 89/2025/QH15, Luật PPP 81/VBHN-VPQH, QCVN 01:2026/BXD) + 03 VBHN mới ngày 16/12 (83/VBHN-BNNMT đất đai/GCN, 34/VBHN-BNNMT bản đồ địa chính, 71/2026/VBHN-TT-BXD tài sản công & ĐTXD chi thường xuyên).",
-    "luu_y_pmu": "- Toàn bộ 06 văn bản đều có 100% nguyên văn từng Điều/Phụ lục và mục cuối 'So sánh & Chi tiết Điều/Khoản thay đổi so với văn bản cũ'.\n- Cảnh báo hết hiệu lực (Lớp 4): QCVN 01:2021/BXD (đã thay bởi QCVN 01:2026/BXD), Luật NSNN 83/2015/QH13 (đã thay bởi 89/2025/QH15), và phát hiện nghi_dinh_71_2024_nd_cp trên web đang ở dạng bản tóm tắt 3 điều cần nâng cấp toàn văn."
+    "nguyen_tac_ap_dung": "Đợt 09:15 ngày 19/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): bổ sung toàn văn 100% 03 Nghị định trụ cột Nhóm 2 (Đầu tư công) & Nhóm 3 (GPMB/Đất đai) còn thiếu trên kho 1.067 văn bản — gồm NĐ 88/2024/NĐ-CP (32 Điều + Phụ lục), NĐ 85/2025/NĐ-CP (56 Điều) và NĐ 275/2025/NĐ-CP (3 Điều sửa đổi NĐ 85/2025/NĐ-CP), trích trực tiếp từ PDF ký số chính thức trên datafiles.chinhphu.vn.",
+    "luu_y_pmu": "- Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 47/2014/NĐ-CP (đã thay bởi 88/2024/NĐ-CP) và Nghị định 40/2020/NĐ-CP (đã thay bởi 85/2025/NĐ-CP & sửa đổi tại 275/2025/NĐ-CP).\n- Danh sách bản tóm tắt/thiếu ưu tiên cho đợt 10:00–11:00 kế tiếp: NĐ 71/2024/NĐ-CP (đang là bản tóm tắt 3 điều trên web), NĐ 254/2025/NĐ-CP (đang là bản tóm tắt 5 điều và bị AI ghi sai trích yếu), NĐ 103/2024/NĐ-CP (chưa có toàn văn), NĐ 22/2026/NĐ-CP (đang là bản tóm tắt 5 điều)."
   },
   "items": [
     {
@@ -1846,6 +1846,37 @@
       "hasFullText": true
     },
     {
+      "id": "275_2025_nd_cp",
+      "so_hieu": "275/2025/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 85/2025/NĐ-CP ngày 08 tháng 4 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đầu tư công",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-10-18",
+      "ngay_hieu_luc": "2025-10-18",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Hồ Đức Phớc",
+      "linh_vuc": "dau-tu-cong",
+      "muc_do": "sua_doi",
+      "tom_tat": "Toàn văn nguyên văn 03 Điều Nghị định 275/2025/NĐ-CP sửa đổi, bổ sung nhiều điều khoản trọng yếu của Nghị định 85/2025/NĐ-CP về trình tự thẩm định, phân cấp thẩm quyền quyết định chủ trương đầu tư và kế hoạch đầu tư công theo mô hình chính quyền địa phương 2 cấp.",
+      "diem_moi": [
+        "Điều chỉnh thẩm quyền quyết định chủ trương đầu tư, giao kế hoạch vốn phù hợp mô hình chính quyền địa phương 2 cấp.",
+        "Cập nhật quy định chuyển tiếp (Điều 2) đối với các chương trình, dự án đầu tư công đang triển khai dở dang trước 18/10/2025."
+      ],
+      "anh_huong_pmu": "PMU tra cứu trực tiếp cùng NĐ 85/2025/NĐ-CP để xác định đúng cấp có thẩm quyền thẩm định, phê duyệt và điều chỉnh dự án đầu tư công từ ngày 18/10/2025.",
+      "van_ban_lien_quan": [
+        "85/2025/NĐ-CP",
+        "58/2024/QH15",
+        "90/2025/QH15",
+        "89/2025/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=215680",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/275-ndcp.signed.pdf",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1Y0cRefRBWs",
+      "articleCount": 4,
+      "hasFullText": true
+    },
+    {
       "id": "261_2025_nd_cp",
       "so_hieu": "261/2025/NĐ-CP",
       "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 100/2024/NĐ-CP ngày 26 tháng 7 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội và Nghị định số 192/2025/NĐ-CP",
@@ -2070,6 +2101,39 @@
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "85_2025_nd_cp",
+      "so_hieu": "85/2025/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Đầu tư công",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-04-08",
+      "ngay_hieu_luc": "2025-04-08",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Hồ Đức Phớc",
+      "linh_vuc": "dau-tu-cong",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 56 Điều Nghị định 85/2025/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đầu tư công số 58/2024/QH15 về tách GPMB thành dự án độc lập, trình tự quyết định chủ trương đầu tư, thẩm định, điều chỉnh dự án và quản lý kế hoạch đầu tư công trung hạn, hằng năm.",
+      "diem_moi": [
+        "Hướng dẫn tách công tác bồi thường, hỗ trợ, tái định cư thành dự án độc lập cho dự án nhóm A, B, C.",
+        "Rút gọn trình tự, thời gian thẩm định báo cáo đề xuất chủ trương đầu tư và báo cáo nghiên cứu khả thi (Điều 10–24).",
+        "Bổ sung cơ chế dừng chủ trương đầu tư (Điều 15) và quy định chi tiết lập, giao, điều chỉnh kế hoạch vốn đầu tư công (Điều 29–51)."
+      ],
+      "anh_huong_pmu": "Khung pháp lý xương sống của PMU trong giai đoạn chuẩn bị dự án đầu tư công: lập Báo cáo đề xuất chủ trương đầu tư, tách dự án GPMB độc lập, điều chỉnh dự án và đăng ký kế hoạch vốn trung hạn/hằng năm (đọc kèm NĐ 275/2025/NĐ-CP).",
+      "van_ban_lien_quan": [
+        "58/2024/QH15",
+        "90/2025/QH15",
+        "40/2020/NĐ-CP",
+        "275/2025/NĐ-CP",
+        "254/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=213344",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/4/85-cp-.signed.pdf",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1Y0cRefRBWs",
+      "articleCount": 57,
       "hasFullText": true
     },
     {
@@ -3241,6 +3305,39 @@
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "88_2024_nd_cp",
+      "so_hieu": "88/2024/NĐ-CP",
+      "ten": "Nghị định quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-07-15",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Trần Hồng Hà",
+      "linh_vuc": "dat-dai-gpmb",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 32 Điều và Phụ lục mẫu biểu Nghị định 88/2024/NĐ-CP quy định chi tiết về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất theo Luật Đất đai 31/2024/QH15, thay thế Nghị định 47/2014/NĐ-CP.",
+      "diem_moi": [
+        "Mở rộng hình thức bồi thường bằng đất có mục đích sử dụng khác hoặc bằng nhà ở (Điều 4).",
+        "Quy định cụ thể xử lý chênh lệch diện tích đo đạc thực tế (Điều 6) và ghi nợ tiền sử dụng đất tái định cư (Điều 26).",
+        "Chuẩn hóa chi phí bảo đảm tổ chức thực hiện bồi thường, hỗ trợ, tái định cư và cưỡng chế kiểm đếm/thu hồi đất (Điều 27)."
+      ],
+      "anh_huong_pmu": "Ban QLDA áp dụng trực tiếp khi lập dự toán chi phí GPMB, phối hợp tổ chức làm nhiệm vụ bồi thường thẩm định/phê duyệt phương án GPMB và bảo đảm quỹ đất/nhà tái định cư trước khi thu hồi đất dự án.",
+      "van_ban_lien_quan": [
+        "31/2024/QH15",
+        "47/2014/NĐ-CP",
+        "71/2024/NĐ-CP",
+        "102/2024/NĐ-CP",
+        "151/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210658",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/7/88nd.signed.pdf",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1Y0cRefRBWs",
+      "articleCount": 33,
       "hasFullText": true
     },
     {
