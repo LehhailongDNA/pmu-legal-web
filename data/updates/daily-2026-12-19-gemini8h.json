@@ -4832,6 +4832,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_13567_2022",
+      "so_hieu": "TCVN 13567:2022",
+      "ten": "Tiêu chuẩn quốc gia TCVN 13567:2022 về Công trình đường sắt - Yêu cầu thiết kế đường sắt đô thị",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2022-12-30",
+      "ngay_hieu_luc": "2023-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật chính trong thiết kế xây dựng mới hoặc cải tạo các công trình đường sắt đô thị, bao gồm các tiêu chí về kết cấu hạ tầng, khổ đường, tải trọng thiết kế, hệ thống tín hiệu và an toàn chạy tàu.",
+      "diem_moi": [
+        "Quy định chi tiết các thông số hình học của khổ đường sắt đô thị phù hợp với tiêu chuẩn quốc tế và thực tiễn triển khai tại Việt Nam.",
+        "Cập nhật các yêu cầu kỹ thuật về tải trọng thiết kế cầu, hầm và nền đường sắt đô thị.",
+        "Đồng bộ hóa tiêu chuẩn kỹ thuật cho hệ thống thông tin tín hiệu và cung cấp điện sức kéo."
+      ],
+      "anh_huong_pmu": "Ban QLDA các dự án đường sắt đô thị phải áp dụng để rà soát hồ sơ thiết kế cơ sở, thiết kế bản vẽ thi công và dự toán; đảm bảo tuân thủ quy chuẩn kỹ thuật quốc gia trong quá trình thẩm định, phê duyệt.",
+      "van_ban_lien_quan": [
+        "QCVN 08:2018/BGTVT",
+        "Luật Đường sắt số 13/2017/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "11_2022_qh15",
       "so_hieu": "11/2022/QH15",
       "ten": "Luật Phòng, chống bạo lực gia đình",
@@ -6408,6 +6436,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_12705_1",
+      "so_hieu": "TCVN 12705-1:2020",
+      "ten": "Giao thông thông minh - Hệ thống giao thông hợp tác (C-ITS) - Phần 1: Yêu cầu chung và mô hình tham chiếu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-03-31",
+      "ngay_hieu_luc": "2020-04-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 12705-1:2020 hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu chung, kiến trúc và mô hình tham chiếu cho hệ thống giao thông hợp tác (C-ITS) trong lĩnh vực giao thông thông minh (ITS), phục vụ công tác thiết kế, tích hợp hệ thống cho các dự án đầu tư xây dựng đường bộ cao tốc và giao thông đô thị quy mô lớn.",
+      "diem_moi": [
+        "Quy định rõ mô hình tham chiếu hệ thống giao thông hợp tác (C-ITS).",
+        "Xác định các yêu cầu chung về kỹ thuật, kết nối và truyền thông giữa phương tiện với hạ tầng (V2I) và giữa phương tiện với phương tiện (V2V).",
+        "Làm cơ sở kỹ thuật để triển khai các hệ thống thu phí không dừng, quản lý giao thông thông minh tại các Ban QLDA giao thông."
+      ],
+      "anh_huong_pmu": "PMU cần cập nhật tiêu chuẩn này khi lập đề xuất dự án, thiết kế bản vẽ thi công các gói thầu giao thông thông minh (ITS) trên tuyến cao tốc, đảm bảo tính đồng bộ, khả năng kết nối liên thông và tuân thủ quy chuẩn kỹ thuật quốc gia.",
+      "van_ban_lien_quan": [
+        "Các tiêu chuẩn TCVN liên quan đến hệ thống giao thông thông minh (ITS)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_12251",
       "so_hieu": "TCVN 12251:2020",
       "ten": "Tiêu chuẩn quốc gia TCVN 12251:2020 về Nhà và công trình - Chống thấm cho công trình xây dựng - Thiết kế, thi công và nghiệm thu",
@@ -7729,6 +7784,60 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_12393",
+      "so_hieu": "TCVN 12393:2018",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-09-28",
+      "ngay_hieu_luc": "2018-09-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật về thiết kế thành phần bê tông đầm lăn (RCC) sử dụng trong xây dựng công trình thủy lợi, bao gồm yêu cầu về vật liệu, tính chất hỗn hợp và bê tông đã đóng rắn.",
+      "diem_moi": [
+        "Quy định chi tiết về lựa chọn vật liệu đầu vào cho bê tông đầm lăn",
+        "Hướng dẫn phương pháp thiết kế thành phần cấp phối bê tông RCC",
+        "Quy định các chỉ tiêu kỹ thuật về cường độ, độ bền và tính công tác"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm soát chất lượng thiết kế và phê duyệt cấp phối bê tông đầm lăn trong các dự án thủy lợi, đảm bảo tính đồng nhất và độ bền công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_12005_6",
+      "so_hieu": "TCVN 12005-6:2018",
+      "ten": "Công trình ngầm đô thị - Phần 6: Khảo sát địa kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-09-26",
+      "ngay_hieu_luc": "2018-10-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với công tác khảo sát địa kỹ thuật phục vụ lập quy hoạch, lập dự án đầu tư xây dựng, thiết kế và thi công công trình ngầm đô thị.",
+      "diem_moi": [
+        "Quy định chi tiết phương pháp khảo sát địa chất ngầm đô thị",
+        "Yêu cầu về quan trắc địa kỹ thuật trong quá trình thi công công trình ngầm",
+        "Đồng bộ hóa với hệ thống tiêu chuẩn thiết kế công trình ngầm đô thị"
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu đơn vị tư vấn khảo sát và thiết kế tuân thủ nghiêm ngặt các phương pháp khảo sát địa kỹ thuật quy định tại TCVN này để giảm thiểu rủi ro địa chất, đặc biệt là khi thi công hầm, hào kỹ thuật và các công trình ngầm sâu trong đô thị.",
+      "van_ban_lien_quan": [
+        "TCVN 12005-1:2017",
+        "TCVN 12005-2:2017",
+        "QCVN 07:2023/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_01_2018_bct",
       "so_hieu": "QCVN 01:2018/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn điện",
@@ -8205,6 +8314,33 @@
       ],
       "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ nghiêm ngặt quy trình thi công và nghiệm thu theo tiêu chuẩn này để đảm bảo chất lượng công trình thủy lợi, đặc biệt là các hạng mục bê tông chịu lực và chống thấm.",
       "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_12005_1",
+      "so_hieu": "TCVN 12005-1:2017",
+      "ten": "Cầu phao - Phần 1: Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2017-12-29",
+      "ngay_hieu_luc": "2018-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. TCVN 12005-1:2017 quy định các yêu cầu kỹ thuật chung khi thiết kế cầu phao phục vụ giao thông đường bộ, bao gồm tải trọng thiết kế, tính toán thủy lực, cấu tạo phần nổi và phần đường dẫn.",
+      "diem_moi": [
+        "Quy định cụ thể tải trọng thiết kế cho cầu phao theo các cấp tải trọng đường bộ.",
+        "Yêu cầu về tính toán ổn định, mớn nước và khả năng chịu sóng gió của phao.",
+        "Quy định về kết cấu nhịp dầm, hệ thống neo giữ và thiết bị kết nối."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án giao thông có hạng mục cầu phao tạm hoặc cầu phao dân sinh cần áp dụng đúng các yêu cầu về thiết kế, tính toán neo đậu và an toàn chịu tải theo tiêu chuẩn này.",
+      "van_ban_lien_quan": [
+        "TCVN 12005-2:2017"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
@@ -11534,6 +11670,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_9879_2013",
+      "so_hieu": "TCVN 9879:2013",
+      "ten": "Đường thủy nội địa - Phân cấp kỹ thuật đường thủy nội địa",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định phân cấp kỹ thuật đường thủy nội địa, làm cơ sở cho việc lập quy hoạch, thiết kế, xây dựng và quản lý khai thác các tuyến đường thủy nội địa.",
+      "diem_moi": [
+        "Quy định tiêu chuẩn kỹ thuật phân cấp đường thủy nội địa thành các cấp khác nhau.",
+        "Làm căn cứ thiết kế luồng chạy tàu, tĩnh không công trình vượt sông.",
+        "Đồng bộ hóa với hệ thống tiêu chuẩn kỹ thuật hạ tầng giao thông đường thủy."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án đầu tư xây dựng công trình giao thông đường thủy nội địa, cầu vượt sông phải tuân thủ nghiêm ngặt cấp kỹ thuật quy định tại tiêu chuẩn này để xác định khẩu độ thông thuyền, chiều sâu luồng và kích thước hình học.",
+      "van_ban_lien_quan": [
+        "Luật Giao thông đường thủy nội địa",
+        "QCVN 41:2011/BGTVT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_03_2013_bct",
       "so_hieu": "QCVN 03:2013/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm",
@@ -12352,6 +12516,34 @@
       ],
       "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn khảo sát áp dụng đúng quy trình kỹ thuật này khi thực hiện khảo sát địa chất để đảm bảo số liệu đầu vào cho thiết kế nền móng công trình.",
       "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9404_2012",
+      "so_hieu": "TCVN 9404:2012",
+      "ten": "Tiêu chuẩn quốc gia TCVN 9404:2012 (ISO 10816-3:1998) về Cơ học kết cấu và độ rung - Đánh giá độ rung của máy thông qua đo đạc trên các bộ phận không quay - Phần 3: Máy công nghiệp công suất danh định trên 15 kW và tốc độ danh định từ 120 vòng/phút đến 15000 vòng/phút khi đo tại chỗ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Tiêu chuẩn này quy định các phương pháp và tiêu chuẩn đánh giá độ rung cho máy móc công nghiệp có công suất danh định trên 15 kW và tốc độ danh định từ 120 vòng/phút đến 15000 vòng/phút khi đo đạc tại chỗ trong điều kiện vận hành bình thường.",
+      "diem_moi": [
+        "Áp dụng cho các loại máy công nghiệp thông dụng như tuabin hơi, máy nén, bơm, quạt công suất lớn.",
+        "Thiết lập các tiêu chí đo đạc độ rung trên các bộ phận không quay (như ổ đỡ, vỏ máy).",
+        "Cung cấp hướng dẫn chi tiết về dải tốc độ và công suất để phân loại và đánh giá mức độ rung động."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý áp dụng trong công tác nghiệm thu thiết bị cơ điện (M&E), bơm, quạt gió công suất lớn tại các nhà máy xử lý nước thải, trạm bơm hoặc hệ thống thông gió của dự án xây dựng dân dụng và công nghiệp.",
+      "van_ban_lien_quan": [
+        "ISO 10816-3:1998",
+        "TCVN tương đương về đo đạc và đánh giá độ rung thiết bị công nghiệp"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
@@ -13804,6 +13996,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_5402_2010",
+      "so_hieu": "TCVN 5402:2010",
+      "ten": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng khô tại hiện trường",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ chặt bằng dung trọng khô tại hiện trường (phương pháp rót cát, phương pháp dao đai, v.v.) áp dụng cho các công trình xây dựng dân dụng, công nghiệp, giao thông và thủy lợi.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị, dụng cụ thí nghiệm xác định dung trọng khô tại hiện trường.",
+        "Hướng dẫn trình tự lấy mẫu, xác định độ ẩm và tính toán độ chặt nền đường, móng công trình.",
+        "Quy định sai số cho phép và yêu cầu về độ chính xác khi thí nghiệm kiểm tra chất lượng đất đắp."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát phải tuân thủ nghiêm ngặt khi nghiệm thu lớp đất đắp nền đường, nền móng công trình giao thông và hạ tầng kỹ thuật. Cần yêu cầu nhà thầu thí nghiệm đúng tần suất và phương pháp chuẩn hóa theo tiêu chuẩn này.",
+      "van_ban_lien_quan": [
+        "TCVN 4447:2012",
+        "TCVN 9153:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -17140,6 +17360,33 @@
       "anh_huong_pmu": "Ban QLDA (PMU) lưu ý các nhà thầu thi công và đơn vị tư vấn giám sát tuyệt đối không sử dụng tiêu chuẩn TCVN 6882:2001 cho các dự án hiện hành do đã hết hiệu lực. Phải rà soát hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật để áp dụng phiên bản mới nhất TCVN 6882:2016 khi nghiệm thu vật liệu xi măng poóc lăng hỗn hợp.",
       "van_ban_lien_quan": [
         "TCVN 6882:2016"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6834_3_2001",
+      "so_hieu": "TCVN 6834-3:2001",
+      "ten": "Độ chính xác (độ đúng và độ chụm) của phương pháp đo và kết quả đo - Phần 3: Các thước đo trung gian về độ chụm của một phương pháp đo tiêu chuẩn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2001-06-26",
+      "ngay_hieu_luc": "2001-06-26",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 6834-3:2001 đã được thay thế bởi TCVN 6910-3:2001 (ISO 5725-3:1994). Nội dung quy định về các thước đo trung gian để đánh giá độ chụm của phương pháp đo.",
+      "diem_moi": [
+        "Xác định các thành phần độ chụm trung gian",
+        "Phương pháp đánh giá độ chụm trong các điều kiện thay đổi",
+        "Hướng dẫn tính toán các chỉ số độ chụm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật sử dụng TCVN 6910-3:2001 thay thế cho văn bản này trong công tác quản lý chất lượng và thí nghiệm vật liệu.",
+      "van_ban_lien_quan": [
+        "TCVN 6910-3:2001"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
