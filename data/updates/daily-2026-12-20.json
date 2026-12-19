@@ -1,13 +1,13 @@
 {
   "date": "2026-12-20",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Trong giai đoạn từ 13/12/2026 đến 20/12/2026, hệ thống văn bản quy phạm pháp luật và tiêu chuẩn xây dựng không ghi nhận văn bản mới được ban hành hoặc công bố chính thức.",
+    "nguyen_tac_ap_dung": "Áp dụng theo nguyên tắc hiệu lực pháp lý cao nhất và thời điểm có hiệu lực thi hành của văn bản mới ban hành trong lĩnh vực đầu tư công và xây dựng.",
     "luu_y_pmu": [
-      "Tiếp tục áp dụng các quy định pháp luật và tiêu chuẩn kỹ thuật hiện hành đã có hiệu lực trước thời điểm này.",
-      "Thực hiện rà soát định kỳ các văn bản quy phạm pháp luật sắp hết hiệu lực để chuẩn bị phương án chuyển tiếp cho các dự án đang triển khai.",
-      "Theo dõi các thông báo mới nhất từ Bộ Xây dựng và các cơ quan quản lý chuyên ngành để cập nhật kịp thời các hướng dẫn kỹ thuật."
+      "Rà soát ngay các gói thầu đang chuẩn bị đấu thầu hoặc đang thực hiện để cập nhật quy định mới.",
+      "Phổ biến các tiêu chuẩn, quy chuẩn mới ban hành cho các tư vấn thiết kế, nhà thầu thi công.",
+      "Cập nhật danh mục văn bản pháp lý áp dụng cho hồ sơ dự án."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-flash-lite-latest"
 }
