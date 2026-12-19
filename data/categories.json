@@ -7088,6 +7088,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_8818_5",
+              "docCode": "TCVN 8818-5:2011",
+              "title": "Nhựa đường lỏng - Phần 5: Yêu cầu kỹ thuật loại nhanh khô (RC)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7493",
+              "docCode": "TCVN 7493:2005",
+              "title": "Bitum - Phương pháp xác định độ kim lún",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8585,6 +8603,42 @@
               "id": "tcvn_8092_2009",
               "docCode": "TCVN 8092:2009",
               "title": "Cần trục - Thử quá tải - Phương pháp thử",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13711_2",
+              "docCode": "TCVN 13711-2:2023",
+              "title": "Công trình thủy lợi - Thử nghiệm và đánh giá chất lượng thi công phần cơ khí và thiết bị điện - Phần 2: Thiết bị điện",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11711",
+              "docCode": "TCVN 11711:2016",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu hệ thống tưới phun mưa",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7496",
+              "docCode": "TCVN 7496:2005",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng và độ ẩm của đất tại hiện trường bằng phương pháp đai phóng xạ (hoặc phương pháp rót cát tùy theo tiêu chuẩn cụ thể được chuẩn hóa trong hệ thống TCVN)",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7499",
+              "docCode": "TCVN 7499:2005",
+              "title": "Đất xây dựng - Phương pháp xác định độ lún trong phòng bằng thiết bị nén lún một trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -10365,6 +10419,33 @@
               "id": "tcvn_198_2008",
               "docCode": "TCVN 198:2008",
               "title": "Nhà cao tầng - Thiết kế kết cấu bê tông cốt thép chịu lực",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11193_2021",
+              "docCode": "TCVN 11193:2021",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn (RCC)",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11710",
+              "docCode": "TCVN 11710:2016",
+              "title": "Cảng biển - Công trình thủy - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11633",
+              "docCode": "TCVN 11633:2016",
+              "title": "Tiêu chuẩn quốc gia TCVN 11633:2016 về Cảng hàng không, sân bay - Yêu cầu chung về thiết kế hệ thống đèn tín hiệu hàng không",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
