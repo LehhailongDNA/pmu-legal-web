@@ -1,10 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-19 11:45 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-19 11:57 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **728** (mới so với khung trước: **1**)
-- Tổng văn bản khung cập nhật: **753** | Tạo mới: **1** | Nâng cấp toàn văn: **725** (5697 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **734** (mới so với khung trước: **8**)
+- Tổng văn bản khung cập nhật: **761** | Tạo mới: **9** | Nâng cấp toàn văn: **723** (5731 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực tại thời điểm phê duyệt dự án hoặc ký kết hợp đồng theo quy định chuyển tiếp.
-> **Lưu ý PMU:** Rà soát toàn bộ hồ sơ mời thầu đang phát hành để cập nhật các biểu mẫu mới theo quy định về đấu thầu qua mạng.,Cập nhật đơn giá nhân công và máy thi công theo hướng dẫn mới nhất của Bộ Xây dựng để điều chỉnh dự toán gói thầu.,Kiểm tra thời hạn hiệu lực của các giấy phép môi trường và PCCC theo quy định mới về phân cấp quản lý.
+> **Nguyên tắc áp dụng:** Đợt 09:15 ngày 19/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): bổ sung toàn văn 100% 03 Nghị định trụ cột Nhóm 2 (Đầu tư công) & Nhóm 3 (GPMB/Đất đai) còn thiếu trên kho 1.067 văn bản — gồm NĐ 88/2024/NĐ-CP (32 Điều + Phụ lục), NĐ 85/2025/NĐ-CP (56 Điều) và NĐ 275/2025/NĐ-CP (3 Điều sửa đổi NĐ 85/2025/NĐ-CP), trích trực tiếp từ PDF ký số chính thức trên datafiles.chinhphu.vn.
+> **Lưu ý PMU:** - Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 47/2014/NĐ-CP (đã thay bởi 88/2024/NĐ-CP) và Nghị định 40/2020/NĐ-CP (đã thay bởi 85/2025/NĐ-CP & sửa đổi tại 275/2025/NĐ-CP).
+- Danh sách bản tóm tắt/thiếu ưu tiên cho đợt 10:00–11:00 kế tiếp: NĐ 71/2024/NĐ-CP (đang là bản tóm tắt 3 điều trên web), NĐ 254/2025/NĐ-CP (đang là bản tóm tắt 5 điều và bị AI ghi sai trích yếu), NĐ 103/2024/NĐ-CP (chưa có toàn văn), NĐ 22/2026/NĐ-CP (đang là bản tóm tắt 5 điều).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

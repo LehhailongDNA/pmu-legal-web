@@ -4345,6 +4345,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_4851",
+              "docCode": "TCVN 4851:1989",
+              "title": "Nước để ăn uống - Phương pháp lấy mẫu",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -6499,6 +6508,60 @@
               "id": "tcvn_1811",
               "docCode": "TCVN 1811:2009",
               "title": "Than đá - Phương pháp lấy mẫu",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7364_1_2018",
+              "docCode": "TCVN 7364-1:2018",
+              "title": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 1: Định nghĩa và yêu cầu chung",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6069",
+              "docCode": "TCVN 6069:2014",
+              "title": "Bê tông nặng - Phương pháp xác định cường độ kéo khi uốn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7712",
+              "docCode": "TCVN 7712:2007",
+              "title": "Tiêu chuẩn quốc gia về ống bê tông cốt thép thoát nước",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7526",
+              "docCode": "TCVN 7526:2005",
+              "title": "Thiết bị điện gia dụng và các thiết bị điện tương tự - An toàn - Phần 2-3: Yêu cầu cụ thể đối với bàn là điện",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6065",
+              "docCode": "TCVN 6065 : 1995",
+              "title": "Gạch xi măng lát nền - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4506_1987",
+              "docCode": "TCVN 4506:1987",
+              "title": "Nước cho bê tông và vữa - Yêu cầu kỹ thuật",
               "categoryId": "tcvn-vat-lieu",
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
@@ -9420,6 +9483,24 @@
               "id": "tcvn_6287",
               "docCode": "TCVN 6287 : 1997",
               "title": "Chất lượng nước. Lấy mẫu. Hướng dẫn chung về thiết kế chương trình lấy mẫu",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11228_1_2015",
+              "docCode": "TCVN 11228-1:2015",
+              "title": "Tiêu chuẩn quốc gia TCVN 11228-1:2015 (ISO 10848-1:2006) về Âm học - Phép đo trong phòng thí nghiệm sự truyền âm không khí và va chạm dọc và ngang giữa các phòng liền kề - Phần 1: Yêu cầu đóng khung",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9202",
+              "docCode": "TCVN 9202:2012",
+              "title": "Yêu cầu chung về thiết kế hệ thống cấp nước ngoài nhà và công trình",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

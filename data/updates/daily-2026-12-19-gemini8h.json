@@ -1,12 +1,8 @@
 {
   "date": "2026-12-19",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực tại thời điểm phê duyệt dự án hoặc ký kết hợp đồng theo quy định chuyển tiếp.",
-    "luu_y_pmu": [
-      "Rà soát toàn bộ hồ sơ mời thầu đang phát hành để cập nhật các biểu mẫu mới theo quy định về đấu thầu qua mạng.",
-      "Cập nhật đơn giá nhân công và máy thi công theo hướng dẫn mới nhất của Bộ Xây dựng để điều chỉnh dự toán gói thầu.",
-      "Kiểm tra thời hạn hiệu lực của các giấy phép môi trường và PCCC theo quy định mới về phân cấp quản lý."
-    ]
+    "nguyen_tac_ap_dung": "Đợt 09:15 ngày 19/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): bổ sung toàn văn 100% 03 Nghị định trụ cột Nhóm 2 (Đầu tư công) & Nhóm 3 (GPMB/Đất đai) còn thiếu trên kho 1.067 văn bản — gồm NĐ 88/2024/NĐ-CP (32 Điều + Phụ lục), NĐ 85/2025/NĐ-CP (56 Điều) và NĐ 275/2025/NĐ-CP (3 Điều sửa đổi NĐ 85/2025/NĐ-CP), trích trực tiếp từ PDF ký số chính thức trên datafiles.chinhphu.vn.",
+    "luu_y_pmu": "- Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 47/2014/NĐ-CP (đã thay bởi 88/2024/NĐ-CP) và Nghị định 40/2020/NĐ-CP (đã thay bởi 85/2025/NĐ-CP & sửa đổi tại 275/2025/NĐ-CP).\n- Danh sách bản tóm tắt/thiếu ưu tiên cho đợt 10:00–11:00 kế tiếp: NĐ 71/2024/NĐ-CP (đang là bản tóm tắt 3 điều trên web), NĐ 254/2025/NĐ-CP (đang là bản tóm tắt 5 điều và bị AI ghi sai trích yếu), NĐ 103/2024/NĐ-CP (chưa có toàn văn), NĐ 22/2026/NĐ-CP (đang là bản tóm tắt 5 điều)."
   },
   "items": [
     {
@@ -3119,32 +3115,7 @@
       "hasFullText": true
     },
     {
-      "so_hieu": "10/2024/TT-BXD",
-      "ten": "Thông tư hướng dẫn xác định và quản lý chi phí đầu tư xây dựng",
-      "loai": "Thông tư",
-      "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2024-11-01",
-      "ngay_hieu_luc": "2024-12-15",
-      "co_quan": "Bộ Xây dựng",
-      "linh_vuc": "chi-phi",
-      "tom_tat": "Hướng dẫn phương pháp xác định tổng mức đầu tư, dự toán xây dựng, giá gói thầu và định mức xây dựng. Cập nhật các hệ số chi phí quản lý dự án và tư vấn.",
-      "diem_moi": [
-        "Điều chỉnh phương pháp tính chi phí dự phòng trong bối cảnh biến động giá vật liệu.",
-        "Cập nhật khung định mức cho các công nghệ thi công mới.",
-        "Làm rõ cách tính chi phí tư vấn đầu tư xây dựng cho các dự án PPP."
-      ],
-      "anh_huong_pmu": "Ảnh hưởng trực tiếp đến việc lập và thẩm định dự toán các dự án chuẩn bị khởi công trong năm 2027.",
-      "van_ban_lien_quan": [
-        "Nghị định 10/2021/NĐ-CP"
-      ],
-      "link_tham_khao": "https://moc.gov.vn/vn/pages/VanBan.aspx",
-      "muc_do": "huong_dan",
-      "ngay_cap_nhat": "2026-12-19",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
+      "id": "115_2024_nd-cp",
       "so_hieu": "115/2024/NĐ-CP",
       "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu",
       "loai": "Nghị định",
@@ -3166,7 +3137,6 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "thay_the",
-      "id": "115_2024_nd-cp",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
       "articleCount": 5,
@@ -3223,33 +3193,6 @@
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
       "articleCount": 17,
       "hasFullText": true
-    },
-    {
-      "so_hieu": "102/2024/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2024-07-30",
-      "ngay_hieu_luc": "2024-08-01",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "dat-dai",
-      "tom_tat": "Quy định về thu hồi đất, bồi thường, hỗ trợ tái định cư và giao đất, cho thuê đất. Đây là văn bản quan trọng nhất hướng dẫn Luật Đất đai 2024.",
-      "diem_moi": [
-        "Quy định mới về bảng giá đất sát giá thị trường.",
-        "Rút ngắn quy trình bồi thường giải phóng mặt bằng.",
-        "Mở rộng đối tượng được giao đất không thông qua đấu giá trong một số trường hợp đặc thù."
-      ],
-      "anh_huong_pmu": "Đẩy nhanh tiến độ giải phóng mặt bằng cho các dự án hạ tầng giao thông trọng điểm.",
-      "van_ban_lien_quan": [
-        "Luật Đất đai 2024",
-        "Nghị định 88/2024/NĐ-CP"
-      ],
-      "link_tham_khao": "https://thuvienphapluat.vn/van-ban/Bat-dong-san/Nghi-dinh-102-2024-ND-CP-huong-dan-Luat-Dat-dai-2024-565451.aspx",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-19",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
     },
     {
       "id": "100_2024_nd-cp",
@@ -7792,6 +7735,35 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7364_1_2018",
+      "so_hieu": "TCVN 7364-1:2018",
+      "ten": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 1: Định nghĩa và yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Tiêu chuẩn này quy định các định nghĩa và yêu cầu chung đối với kính dán và kính dán an toàn sử dụng trong các công trình xây dựng, xác định các chỉ tiêu kỹ thuật về ngoại quan, kích thước và dung sai.",
+      "diem_moi": [
+        "Quy định rõ các thuật ngữ kỹ thuật, định nghĩa về kính dán và kính dán an toàn.",
+        "Cập nhật các yêu cầu kỹ thuật đối với vật liệu xen kẽ (PVB, EVA...) dùng trong kính dán.",
+        "Chuẩn hóa phương pháp kiểm tra khuyết tật ngoại quan và sai lệch kích thước."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu nhà thầu thi công, tư vấn giám sát kiểm tra chặt chẽ chứng chỉ chất lượng (CO/CQ) và kết quả thử nghiệm của các hạng mục kính dán an toàn tại công trình, đảm bảo tuân thủ đúng TCVN 7364-1:2018 từ khâu mua sắm đến nghiệm thu lắp đặt.",
+      "van_ban_lien_quan": [
+        "TCVN 7364-2:2018",
+        "TCVN 7364-3:2018",
+        "QCVN 16:2023/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_34_2018_bl",
       "so_hieu": "QCVN 34:2018/BLĐTBXH",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thang máy điện",
@@ -10759,6 +10731,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_11228_1_2015",
+      "so_hieu": "TCVN 11228-1:2015",
+      "ten": "Tiêu chuẩn quốc gia TCVN 11228-1:2015 (ISO 10848-1:2006) về Âm học - Phép đo trong phòng thí nghiệm sự truyền âm không khí và va chạm dọc và ngang giữa các phòng liền kề - Phần 1: Yêu cầu đóng khung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2016-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu đóng khung và điều kiện phòng thí nghiệm để đo sự truyền âm không khí, âm va chạm dọc và ngang giữa các phòng liền kề trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định rõ các điều kiện phòng thí nghiệm để đo lường sự truyền âm.",
+        "Thiết lập yêu cầu đóng khung tiêu chuẩn cho các cấu kiện xây dựng liền kề.",
+        "Làm cơ sở để đánh giá hiệu quả cách âm giữa các không gian liền kề trong thiết kế công trình."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi lựa chọn nhà thầu tư vấn thiết kế và thử nghiệm vật liệu cách âm, đảm bảo các phòng chức năng đặc thù tuân thủ đúng yêu cầu về tiêu chuẩn âm học.",
+      "van_ban_lien_quan": [
+        "TCVN 11228-2:2015",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_01_2015_bct",
       "so_hieu": "QCVN 01:2015/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong khai thác than hầm lò",
@@ -11384,6 +11384,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6069",
+      "so_hieu": "TCVN 6069:2014",
+      "ten": "Bê tông nặng - Phương pháp xác định cường độ kéo khi uốn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2014-12-31",
+      "ngay_hieu_luc": "2015-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định cường độ kéo khi uốn của bê tông nặng bằng cách thử nghiệm mẫu dầm trên thiết bị nén.",
+      "diem_moi": [
+        "Quy định chi tiết về kích thước mẫu thử dầm tiêu chuẩn",
+        "Yêu cầu kỹ thuật đối với thiết bị thử nghiệm và gối tựa",
+        "Phương pháp tính toán cường độ kéo khi uốn dựa trên tải trọng phá hủy"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn giám sát và nhà thầu tuân thủ đúng quy trình lấy mẫu và thử nghiệm tại phòng thí nghiệm LAS-XD để đảm bảo kết quả kiểm tra chất lượng bê tông chính xác.",
+      "van_ban_lien_quan": [
+        "TCVN 3118:1993"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -13031,6 +13058,34 @@
       "van_ban_lien_quan": [
         "ISO 10816-3:1998",
         "TCVN tương đương về đo đạc và đánh giá độ rung thiết bị công nghiệp"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9202",
+      "so_hieu": "TCVN 9202:2012",
+      "ten": "Yêu cầu chung về thiết kế hệ thống cấp nước ngoài nhà và công trình",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-02-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật cơ bản khi thiết kế hệ thống cấp nước ngoài nhà và công trình, bao gồm mạng lưới đường ống cấp nước, công trình thu, trạm bơm và các công trình xử lý nước phục vụ cho khu dân cư và khu công nghiệp.",
+      "diem_moi": [
+        "Quy định rõ các tiêu chuẩn tính toán lưu lượng nước cho các đối tượng sử dụng khác nhau.",
+        "Đưa ra yêu cầu về vật liệu đường ống, độ bền và áp lực làm việc của hệ thống cấp nước ngoài nhà.",
+        "Quy định về khoảng cách an toàn, bố cục mạng lưới đường ống và thiết bị phụ trợ trên mạng lưới."
+      ],
+      "anh_huong_pmu": "PMU và các đơn vị tư vấn thiết kế phải tuân thủ nghiêm ngặt khi lập dự án, thiết kế bản vẽ thi công các hạng mục hạ tầng kỹ thuật cấp nước ngoài nhà thuộc các dự án đầu tư xây dựng công trình.",
+      "van_ban_lien_quan": [
+        "QCVN 01:2021/BXD",
+        "TCVN 33:2006"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -16530,6 +16585,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7712",
+      "so_hieu": "TCVN 7712:2007",
+      "ten": "Tiêu chuẩn quốc gia về ống bê tông cốt thép thoát nước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-07-31",
+      "ngay_hieu_luc": "2007-07-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật, phương pháp thử, quy tắc nghiệm thu đối với ống bê tông cốt thép thoát nước.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật về vật liệu chế tạo ống",
+        "Quy định kích thước hình học và sai lệch cho phép",
+        "Quy định phương pháp thử nghiệm khả năng chịu tải và độ bền"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng vật liệu đầu vào của nhà thầu phải đáp ứng các chỉ tiêu kỹ thuật quy định tại TCVN 7712:2007.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "117_2007_nd-cp",
       "so_hieu": "117/2007/NĐ-CP",
       "ten": "Nghị định về sản xuất, cung cấp và tiêu thụ nước sạch",
@@ -16982,6 +17062,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7526",
+      "so_hieu": "TCVN 7526:2005",
+      "ten": "Thiết bị điện gia dụng và các thiết bị điện tương tự - An toàn - Phần 2-3: Yêu cầu cụ thể đối với bàn là điện",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2005-12-29",
+      "ngay_hieu_luc": "2006-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu an toàn đối với bàn là điện dùng trong gia đình và các mục đích tương tự, có điện áp định mức không quá 250V.",
+      "diem_moi": [
+        "Quy định về bảo vệ chống điện giật",
+        "Yêu cầu về độ bền nhiệt và khả năng chống cháy",
+        "Quy định về kết cấu và thử nghiệm an toàn cơ học"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi mua sắm, trang bị các thiết bị điện gia dụng cho văn phòng hoặc các công trình dân dụng, đảm bảo thiết bị đáp ứng tiêu chuẩn an toàn TCVN 7526:2005.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6415_14",
       "so_hieu": "TCVN 6415-14:2005",
       "ten": "Gạch gốm ốp lát - Phương pháp thử - Phần 14: Xác định độ chống mài mòn sâu cho gạch không phủ men",
@@ -17060,34 +17165,6 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
-      "id": "tcvn_7526_2005",
-      "so_hieu": "TCVN 7526:2005",
-      "ten": "Thiết bị bảo vệ chống sét cho các trạm viễn thông - Yêu cầu kỹ thuật và phương pháp đo",
-      "loai": "TCVN",
-      "categoryId": "tcvn-an-toan-bvmt",
-      "ngay_ban_hanh": "2005-12-28",
-      "ngay_hieu_luc": "2006-01-15",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật và phương pháp đo đối với thiết bị bảo vệ chống sét cho các trạm viễn thông. Hiện nay đã được thay thế bởi các tiêu chuẩn quốc gia mới hơn về chống sét cho công trình viễn thông.",
-      "diem_moi": [
-        "Quy định yêu cầu kỹ thuật cho thiết bị chống sét trạm viễn thông",
-        "Hướng dẫn phương pháp đo kiểm thiết bị bảo vệ",
-        "Thiết lập tiêu chuẩn an toàn cho hệ thống hạ tầng viễn thông"
-      ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát các dự án hạ tầng viễn thông cũ. Đối với các dự án mới, phải áp dụng các tiêu chuẩn hiện hành thay thế để đảm bảo tính pháp lý và an toàn kỹ thuật.",
-      "van_ban_lien_quan": [
-        "TCVN 9385:2012",
-        "TCVN 11361:2016"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "het_hieu_luc",
-      "ngay_cap_nhat": "2026-12-19",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -18750,6 +18827,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6065",
+      "so_hieu": "TCVN 6065 : 1995",
+      "ten": "Gạch xi măng lát nền - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1995-01-01",
+      "ngay_hieu_luc": "1995-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 6065:1995 quy định các yêu cầu kỹ thuật, phương pháp thử, quy định về bao gói, ghi nhãn, vận chuyển và bảo quản đối với gạch xi măng lát nền dùng trong xây dựng. Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 6065:2013.",
+      "diem_moi": [
+        "Quy định các chỉ tiêu cơ lý đối với gạch xi măng lát nền (độ bền uốn, độ mài mòn, độ hút nước).",
+        "Quy định sai số cho phép về kích thước và ngoại quan sản phẩm.",
+        "Hướng dẫn phương pháp thử các chỉ tiêu kỹ thuật tại phòng thí nghiệm."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) không được áp dụng TCVN 6065:1995 để nghiệm thu vật liệu gạch xi măng lát nền cho các gói thầu hiện tại. Cần yêu cầu nhà thầu tuân thủ phiên bản thay thế mới nhất là TCVN 6065:2013.",
+      "van_ban_lien_quan": [
+        "TCVN 6065:2013"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_3119",
       "so_hieu": "TCVN 3119:1993",
       "ten": "Bê tông nặng - Phương pháp xác định cường độ chịu kéo khi uốn",
@@ -19322,6 +19426,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_4851",
+      "so_hieu": "TCVN 4851:1989",
+      "ten": "Nước để ăn uống - Phương pháp lấy mẫu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "1989-01-01",
+      "ngay_hieu_luc": "1989-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 4851:1989 (ISO 5667-5:1986 tương đương về mặt phương pháp tại thời điểm ban hành) quy định các phương pháp lấy mẫu nước để ăn uống nhằm kiểm tra chất lượng. Hiện nay, TCVN 4851:1989 vẫn được sử dụng rộng rãi trong công tác quan trắc, kiểm định chất lượng nước sinh hoạt và nước cấp tại các công trình xây dựng trước khi bàn giao, tuy nhiên cần đối chiếu thêm với các tiêu chuẩn quốc gia mới hơn về lấy mẫu nước như hệ thống TCVN 6663 (ISO 5667) để đảm bảo độ chính xác toàn diện.",
+      "diem_moi": [
+        "Quy định nguyên tắc chung về lập kế hoạch lấy mẫu nước ăn uống.",
+        "Xác định các dụng cụ lấy mẫu, bảo quản và vận chuyển mẫu nước tiêu chuẩn.",
+        "Quy định các thao tác kỹ thuật lấy mẫu tại nguồn, tại vòi và trên hệ thống phân phối."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý áp dụng trong công tác nghiệm thu hệ thống cấp nước sinh hoạt, lấy mẫu kiểm định chất lượng nước nguồn và nước cấp tại các dự án xây dựng dân dụng, hạ tầng đô thị trước khi bàn giao cho đơn vị quản lý vận hành.",
+      "van_ban_lien_quan": [
+        "Hệ thống TCVN 6663 (ISO 5667) về Chất lượng nước - Lấy mẫu",
+        "QCVN 01-1:2018/BYT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_4605",
       "so_hieu": "TCVN 4605:1988",
       "ten": "Kỹ thuật nhiệt - Công tác xây dựng - Tiêu chuẩn thiết kế phần bao che",
@@ -19485,6 +19617,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4506_1987",
+      "so_hieu": "TCVN 4506:1987",
+      "ten": "Nước cho bê tông và vữa - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1987-01-01",
+      "ngay_hieu_luc": "1987-01-01",
+      "co_quan": "UB Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC. Văn bản này đã bị thay thế hoàn toàn bởi TCVN 4506:2012. Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với nước dùng để trộn và bảo dưỡng bê tông, vữa xây dựng, nhằm đảm bảo chất lượng công trình.",
+      "diem_moi": [
+        "Quy định hàm lượng các tạp chất cho phép trong nước trộn bê tông và vữa.",
+        "Quy định các chỉ tiêu về độ pH, hàm lượng muối hòa tan, ion sunfat, ion clorua.",
+        "Hướng dẫn phương pháp lấy mẫu và thử nghiệm chất lượng nước."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật của dự án. Không áp dụng TCVN 4506:1987 cho các gói thầu hiện tại mà phải áp dụng tiêu chuẩn mới thay thế là TCVN 4506:2012 để kiểm tra chất lượng nguồn nước thi công.",
+      "van_ban_lien_quan": [
+        "TCVN 4506:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
