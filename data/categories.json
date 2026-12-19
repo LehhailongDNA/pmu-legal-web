@@ -7286,6 +7286,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9615_2",
+              "docCode": "TCVN 9615-2:2013",
+              "title": "Đường ống dẫn chính bằng nhựa chịu áp lực dùng cho cấp nước - Phần 2: Ống",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7572_1_2006",
+              "docCode": "TCVN 7572-1:2006",
+              "title": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 1: Lấy mẫu",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7452_1",
+              "docCode": "TCVN 7452-1:2004",
+              "title": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 1: Định nghĩa và phân loại",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8900,6 +8927,24 @@
               "id": "tcvn_6482",
               "docCode": "TCVN 6482:1999",
               "title": "Cọc - Phương pháp thí nghiệm hiện nén tĩnh cọc khoan nhồi",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_269_2002",
+              "docCode": "TCXDVN 269:2002",
+              "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_85",
+              "docCode": "TCXD 85 : 1981",
+              "title": "Quy phạm thi công và nghiệm thu các công tác nền móng",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -10765,6 +10810,24 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9149",
+              "docCode": "TCVN 9149:2012",
+              "title": "Công trình hạ tầng kỹ thuật - Công trình chiếu sáng - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4400",
+              "docCode": "TCVN 4400:1987",
+              "title": "Kỹ thuật chiếu sáng - Thuật ngữ và định nghĩa",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11407,6 +11470,15 @@
               "id": "tcvn_5760",
               "docCode": "TCVN 5760:1993",
               "title": "Hệ thống tiêu chuẩn an toàn cháy. Yêu cầu chung",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7452_6_2004",
+              "docCode": "TCVN 7452-6:2004",
+              "title": "Phương tiện phòng cháy và chữa cháy - Vòi hút - Phần 6: Vòi hút bằng cao su và nhựa dùng cho xe chữa cháy",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
