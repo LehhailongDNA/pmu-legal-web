@@ -3945,6 +3945,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_14524",
+      "so_hieu": "TCVN 14524:2024",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế hệ thống tưới tiết kiệm nước cho cây trồng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2024-05-24",
+      "ngay_hieu_luc": "2024-05-24",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật trong thiết kế hệ thống tưới tiết kiệm nước (tưới nhỏ giọt, tưới phun mưa) cho cây trồng trong lĩnh vực thủy lợi.",
+      "diem_moi": [
+        "Quy định chi tiết về tính toán nhu cầu nước của cây trồng",
+        "Yêu cầu kỹ thuật đối với thiết bị tưới và mạng lưới đường ống",
+        "Quy định về kiểm tra, nghiệm thu hệ thống tưới tiết kiệm nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này khi lập dự án, thiết kế và thẩm định các công trình thủy lợi có hạng mục tưới tiết kiệm nước để đảm bảo tính đồng bộ và hiệu quả sử dụng nước.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_14177_2_2024",
       "so_hieu": "TCVN 14177-2:2024",
       "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế, thi công và nghiệm thu - Phần 2: Công trình đập đất",
@@ -4389,6 +4414,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7568_25_2023",
+      "so_hieu": "TCVN 7568-25:2023",
+      "ten": "Hệ thống báo cháy - Phần 25: Các thành phần sử dụng đường truyền vô tuyến",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2023-12-28",
+      "ngay_hieu_luc": "2024-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí hiệu năng đối với các thành phần của hệ thống báo cháy sử dụng đường truyền vô tuyến lắp đặt trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết các yêu cầu kỹ thuật đối với thiết bị báo cháy không dây.",
+        "Bổ sung các phương pháp kiểm tra độ tin cậy của đường truyền tín hiệu vô tuyến trong điều kiện thực tế.",
+        "Đảm bảo khả năng tương thích điện từ và chống nhiễu cho hệ thống báo cháy vô tuyến tại công trình."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi thẩm định thiết kế và thi công hệ thống PCCC sử dụng thiết bị không dây, yêu cầu nhà thầu cung cấp đầy đủ chứng nhận hợp chuẩn, hợp quy theo đúng TCVN 7568-25:2023.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2013",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vqi.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -10395,29 +10448,30 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_6882_2016",
+      "id": "tcvn_6882",
       "so_hieu": "TCVN 6882:2016",
-      "ten": "Xi măng poóc lăng bền sun phát - Yêu cầu kỹ thuật",
+      "ten": "Chất lượng cát nghiền cho bê tông và vữa",
       "loai": "TCVN",
       "categoryId": "tcvn-vat-lieu",
       "ngay_ban_hanh": "2016-12-28",
-      "ngay_hieu_luc": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-01",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với xi măng poóc lăng bền sun phát, bao gồm các loại xi măng có khả năng chịu tác động của môi trường xâm thực sun phát cao.",
+      "tom_tat": "Văn bản hiện CÒN HIỆU LỰC, thay thế cho TCVN 6882:2001. Quy định các yêu cầu kỹ thuật, phương pháp thử và các quy định khác đối với cát nghiền được sử dụng làm cốt liệu mịn để sản xuất bê tông và vữa trong xây dựng.",
       "diem_moi": [
-        "Quy định phân loại xi măng bền sun phát theo các mác (MS, HS).",
-        "Quy định chi tiết về thành phần hóa học và các chỉ tiêu cơ lý.",
-        "Quy định phương pháp thử nghiệm và yêu cầu về bao gói, ghi nhãn, vận chuyển, bảo quản."
+        "Quy định rõ phân loại cát nghiền theo kích thước hạt và hàm lượng hạt mịn.",
+        "Bổ sung các chỉ tiêu cơ lý khắt khe hơn về hàm lượng bụi, bùn, sét và hàm lượng khoáng sét.",
+        "Cập nhật các phương pháp thử phù hợp với các tiêu chuẩn quốc gia hiện hành."
       ],
-      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng vật liệu đầu vào tại công trường phải đáp ứng đúng mác xi măng bền sun phát theo thiết kế đối với các hạng mục công trình tiếp xúc với môi trường xâm thực.",
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần kiểm soát chặt chẽ nguồn cát nghiền sử dụng cho các dự án hạ tầng giao thông và dân dụng, đặc biệt khi thay thế cát tự nhiên bằng cát nghiền để đảm bảo mác bê tông và chống nứt.",
       "van_ban_lien_quan": [
-        "TCVN 6882:2001 (đã bị thay thế)"
+        "TCVN 7570:2006",
+        "TCVN 6882:2001"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -10524,6 +10578,60 @@
       ],
       "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ kiểm định thiết bị hút khói phù hợp với tiêu chuẩn này trong hồ sơ nghiệm thu hệ thống PCCC.",
       "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7568_21_2016",
+      "so_hieu": "TCVN 7568-21:2016",
+      "ten": "Hệ thống báo cháy - Phần 21: Thiết bị truyền tin báo cháy và báo sự cố",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2016-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí thực hiện đối với thiết bị truyền tin báo cháy và báo sự cố được sử dụng trong hệ thống báo cháy lắp đặt trong và xung quanh các tòa nhà.",
+      "diem_moi": [
+        "Quy định kỹ thuật về thiết bị truyền tin báo cháy",
+        "Yêu cầu về phương pháp thử nghiệm thiết bị",
+        "Tiêu chí thực hiện đối với thiết bị truyền tin báo sự cố"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra sự phù hợp của thiết bị truyền tin báo cháy trong hồ sơ thiết kế và nghiệm thu PCCC theo tiêu chuẩn này.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7568_22_2016",
+      "so_hieu": "TCVN 7568-22:2016",
+      "ten": "Hệ thống báo cháy - Phần 22: Thiết bị kiểm tra và phát hiện cháy qua đường ống",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí hiệu suất đối với thiết bị kiểm tra và phát hiện cháy qua đường ống sử dụng trong hệ thống báo cháy lắp đặt trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết về cấu tạo và nguyên lý hoạt động của thiết bị phát hiện khói qua hệ thống ống hút mẫu không khí.",
+        "Đưa ra các phương pháp thử nghiệm nghiêm ngặt đối với độ nhạy, khả năng chống nhiễu và độ tin cậy của thiết bị.",
+        "Đồng bộ với tiêu chuẩn quốc tế ISO 7240-20 trong công tác thiết kế và thẩm duyệt PCCC."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát thiết kế bản vẽ thi công và dự toán đối với hạng mục hệ thống báo cháy sớm (hút khí/qua đường ống) tại các khu vực đặc thù (phòng máy chủ, không gian trần/sàn kỹ thuật kín) để đảm bảo tuân thủ đúng TCVN 7568-22:2016 khi nghiệm thu với cơ quan Cảnh sát PCCC.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2013",
+        "QCVN 06:2022/BXD",
+        "Nghị định 136/2020/NĐ-CP"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-19",
@@ -12944,6 +13052,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_10303_2014",
+      "so_hieu": "TCVN 10303:2014",
+      "ten": "Móng cọc khoan nhồi - Kiểm tra chất lượng siêu âm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2014-05-19",
+      "ngay_hieu_luc": "2014-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia TCVN 10303:2014 quy định các yêu cầu kỹ thuật và trình tự thực hiện phương pháp siêu âm để kiểm tra chất lượng bê tông của móng cọc khoan nhồi trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị đo siêu âm, đầu dò và phương pháp hiệu chuẩn thiết bị.",
+        "Hướng dẫn công tác chuẩn bị ống siêu âm (ống thăm dò) trong cọc khoan nhồi.",
+        "Quy định phương pháp đánh giá kết quả kiểm tra, xác định các khuyết tật (rỗng, xốp, lẫn đất cát) của thân cọc."
+      ],
+      "anh_huong_pmu": "PMU và tư vấn giám sát cần áp dụng tiêu chuẩn này để nghiệm thu chất lượng cọc khoan nhồi đối với các gói thầu xây lắp cầu, công trình có quy mô lớn, yêu cầu kiểm tra siêu âm 100% hoặc theo chỉ dẫn kỹ thuật của dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 9395:2012",
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -17262,6 +17398,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8092_2009",
+      "so_hieu": "TCVN 8092:2009",
+      "ten": "Cần trục - Thử quá tải - Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2009-12-25",
+      "ngay_hieu_luc": "2010-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử quá tải tĩnh và thử quá tải động đối với các loại cần trục nhằm kiểm tra độ bền của kết cấu kim loại, độ ổn định và khả năng chịu lực của các cơ cấu, thiết bị an toàn trước khi đưa vào vận hành tại công trường.",
+      "diem_moi": [
+        "Quy định chi tiết hệ số tải trọng thử quá tải tĩnh (thường lớn hơn tải trọng định mức 25%)",
+        "Quy định hệ số tải trọng thử quá tải động (thường lớn hơn tải trọng định mức 10%)",
+        "Yêu cầu về thiết bị đo, quy trình tiến hành và các điều kiện an toàn bắt buộc trong quá trình thử tải cần trục."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công, đơn vị cho thuê thiết bị nâng hạ tại công trường thực hiện kiểm định và thử quá tải theo đúng TCVN 8092:2009 trước khi đưa cần trục tháp, cẩu bánh xích/bánh lốp vào vận hành. Hồ sơ thử quá tải là một phần bắt buộc trong hồ sơ nghiệm thu thiết bị thi công.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2012/BLĐTBXH",
+        "Thông tư 36/2019/TT-BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_07_2009_btnmt",
       "so_hieu": "QCVN 07:2009/BTNMT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại",
@@ -17577,6 +17741,34 @@
       "anh_huong_pmu": "Ban QLDA cần lưu ý khi tham gia quản lý các dự án đầu tư phương tiện giao thông, xe chuyên dụng hoặc trang thiết bị thuộc gói thầu giao thông, đảm bảo đáp ứng tiêu chuẩn thử nghiệm an toàn theo quy định.",
       "van_ban_lien_quan": [
         "Các quy định, tiêu chuẩn kỹ thuật quốc gia liên quan đến phương tiện giao thông đường bộ"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_198_2008",
+      "so_hieu": "TCVN 198:2008",
+      "ten": "Nhà cao tầng - Thiết kế kết cấu bê tông cốt thép chịu lực",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2008-12-31",
+      "ngay_hieu_luc": "2009-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực (hoặc cần đối chiếu các tiêu chuẩn cập nhật mới liên quan đến kết cấu nhà cao tầng). Quy định các yêu cầu kỹ thuật bắt buộc khi thiết kế kết cấu bê tông cốt thép chịu lực cho nhà cao tầng, đảm bảo độ bền, khả năng chịu lực và an toàn chịu động đất, gió bão.",
+      "diem_moi": [
+        "Quy định chi tiết về tính toán tải trọng gió và động đất tác động lên nhà cao tầng.",
+        "Yêu cầu về cấu tạo cốt thép chịu lực đối với các cấu kiện chính (dầm, cột, vách cứng, móng).",
+        "Quy định về giới hạn độ võng và biến dạng ngang của công trình."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu đơn vị tư vấn thiết kế tuân thủ nghiêm ngặt các công thức tính toán và cấu tạo cốt thép theo chuẩn TCVN 198:2008, đồng thời kiểm tra sự đồng bộ với các tiêu chuẩn mới hơn về tải trọng và tác động (như TCVN 2737:2023).",
+      "van_ban_lien_quan": [
+        "TCVN 2737:2023",
+        "TCVN 5574:2018"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -21809,6 +22001,33 @@
         "TCVN 4513:1988",
         "TCVN 4474:1987",
         "QCVN 01:2021/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_5403_1991",
+      "so_hieu": "TCVN 5403:1991",
+      "ten": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1991-01-01",
+      "ngay_hieu_luc": "1991-01-01",
+      "co_quan": "UB Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và bị thay thế hoàn toàn bởi TCVN 8862:2011 (hoặc các tiêu chuẩn thí nghiệm cơ học đất cập nhật mới hơn). Tiêu chuẩn này quy định phương pháp xác định độ lún của đất xây dựng bằng thiết bị nén lún một phương (nén tĩnh) trong phòng thí nghiệm.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thí nghiệm nén lún đất trong phòng",
+        "Trình tự các bước tiến hành thí nghiệm gia tải mẫu đất theo từng cấp tải trọng",
+        "Phương pháp tính toán và biểu diễn kết quả hệ số nén lún, mô đun biến dạng"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực, các Ban QLDA (PMU), đơn vị tư vấn thiết kế và phòng thí nghiệm LAS-XD không được áp dụng trong hồ sơ khảo sát địa chất và thiết kế công trình hiện hành. Cần yêu cầu tư vấn sử dụng các TCVN hiện hành (như TCVN 8862:2011 và các tiêu chuẩn thí nghiệm cơ sở hạ tầng mới).",
+      "van_ban_lien_quan": [
+        "TCVN 8862:2011"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",

@@ -8,25 +8,24 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng do Bộ Xây dựng ban hành",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-01",
       "ngay_hieu_luc": "2025-02-15",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết về các nội dung quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý chi phí đầu tư xây dựng áp dụng cho các Ban Quản lý dự án (PMU).",
+      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết về công tác quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và nghiệm thu công trình áp dụng cho các Ban Quản lý dự án (PMU).",
       "diem_moi": [
-        "Chuẩn hóa quy trình thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở.",
-        "Quy định rõ trách nhiệm của Chủ đầu tư/PMU trong việc lập và trình phê duyệt quyết toán dự án hoàn thành.",
-        "Cập nhật các biểu mẫu báo cáo giám sát, đánh giá đầu tư và quản lý hợp đồng xây dựng."
+        "Chuẩn hóa quy trình lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở.",
+        "Quy định rõ trách nhiệm của chủ đầu tư và Ban QLDA trong việc quản lý chi phí đầu tư xây dựng.",
+        "Cập nhật các biểu mẫu báo cáo giám sát, đánh giá đầu tư và nghiệm thu hoàn thành công trình."
       ],
-      "anh_huong_pmu": "PMU cần rà soát lại các mốc thời gian trình thẩm định thiết kế, dự toán và hồ sơ nghiệm thu thanh toán theo đúng biểu mẫu mới ban hành kèm theo Thông tư này.",
+      "anh_huong_pmu": "Các Ban QLDA cần rà soát lại quy trình nội bộ về quản lý tiến độ, chất lượng và chi phí để đảm bảo tuân thủ đúng các biểu mẫu và mốc thời gian quy định tại Thông tư.",
       "van_ban_lien_quan": [
         "Luật Xây dựng số 50/2014/QH13",
         "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 35/2023/NĐ-CP"
+        "Nghị định số 15/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -34,27 +33,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD hiện đang còn hiệu lực toàn bộ, áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động đầu tư xây dựng sử dụng vốn nhà nước, vốn đầu tư công và các nguồn vốn khác theo quy định pháp luật."
+          "body": "Thông tư số 42/2025/TT-BXD còn hiệu lực thi hành, áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động đầu tư xây dựng trên lãnh thổ Việt Nam, đặc biệt là các Chủ đầu tư và Ban Quản lý dự án chuyên ngành, khu vực."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về hồ sơ trình thẩm định báo cáo nghiên cứu khả thi, thiết kế xây dựng triển khai sau thiết kế cơ sở; quy định về quản lý chi phí, định mức và giá xây dựng công trình làm cơ sở cho PMU lập và quản lý chi phí dự án."
+          "body": "Quy định chi tiết về hồ sơ trình thẩm định thiết kế triển khai sau thiết kế cơ sở, dự toán xây dựng công trình; các yêu cầu về năng lực của tổ chức, cá nhân tham gia lập và thẩm định dự án; quy định về nghiệm thu, bàn giao đưa công trình vào khai thác sử dụng."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này thay thế hoặc chuẩn hóa các nội dung hướng dẫn trước đây chưa đồng bộ tại các thông tư cũ về quản lý dự án, đảm bảo tính thống nhất với hệ thống Nghị định hướng dẫn Luật Xây dựng hiện hành."
+          "body": "Thông tư này kế thừa và cụ thể hóa các quy định mới của Luật Xây dựng và các Nghị định hướng dẫn thi hành, đồng thời thay thế các thông tư cũ có nội dung không còn phù hợp về quản lý dự án và thiết kế xây dựng."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt chủ trương đầu tư hoặc đã nộp hồ sơ thẩm định trước ngày Thông tư có hiệu lực nhưng chưa được phê duyệt, chủ đầu tư rà soát để áp dụng quy định thuận lợi hoặc chuyển tiếp theo hướng dẫn cụ thể của Bộ Xây dựng."
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư có hiệu lực nhưng chưa triển khai các bước tiếp theo thì phải rà soát để áp dụng quy định mới cho phù hợp."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư tiền nhiệm, Thông tư 42/2025/TT-BXD cắt giảm tối đa các thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế bản vẽ thi công tại cơ quan chuyên môn về xây dựng đối với các công trình cấp nhỏ và vừa, đồng thời tăng cường tính tự chủ và chịu trách nhiệm của Ban QLDA."
+          "body": "So với các văn bản trước đây, Thông tư 42/2025/TT-BXD đã cắt giảm tối đa các thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế, tăng cường phân cấp cho chủ đầu tư/PMU đồng thời siết chặt kỷ luật tài chính và chất lượng công trình."
         }
       ]
     },
@@ -10069,6 +10068,459 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Đây là tiêu chuẩn kỹ thuật chuyên ngành, không có sự thay đổi so với các phiên bản trước đó vì đây là lần ban hành đầu tiên cho nội dung này."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_21_2016",
+      "so_hieu": "TCVN 7568-21:2016",
+      "ten": "Hệ thống báo cháy - Phần 21: Thiết bị truyền tin báo cháy và báo sự cố",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2016-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí thực hiện đối với thiết bị truyền tin báo cháy và báo sự cố được sử dụng trong hệ thống báo cháy lắp đặt trong và xung quanh các tòa nhà.",
+      "diem_moi": [
+        "Quy định kỹ thuật về thiết bị truyền tin báo cháy",
+        "Yêu cầu về phương pháp thử nghiệm thiết bị",
+        "Tiêu chí thực hiện đối với thiết bị truyền tin báo sự cố"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra sự phù hợp của thiết bị truyền tin báo cháy trong hồ sơ thiết kế và nghiệm thu PCCC theo tiêu chuẩn này.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Phạm vi áp dụng cho thiết bị truyền tin báo cháy và báo sự cố trong hệ thống báo cháy."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các yêu cầu kỹ thuật, phương pháp thử và tiêu chí thực hiện cho thiết bị truyền tin."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, tiêu chuẩn vẫn đang áp dụng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn quốc gia tương đương với ISO 7240-21:2005, thay thế cho các quy định cũ về thiết bị truyền tin."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_22_2016",
+      "so_hieu": "TCVN 7568-22:2016",
+      "ten": "Hệ thống báo cháy - Phần 22: Thiết bị kiểm tra và phát hiện cháy qua đường ống",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí hiệu suất đối với thiết bị kiểm tra và phát hiện cháy qua đường ống sử dụng trong hệ thống báo cháy lắp đặt trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết về cấu tạo và nguyên lý hoạt động của thiết bị phát hiện khói qua hệ thống ống hút mẫu không khí.",
+        "Đưa ra các phương pháp thử nghiệm nghiêm ngặt đối với độ nhạy, khả năng chống nhiễu và độ tin cậy của thiết bị.",
+        "Đồng bộ với tiêu chuẩn quốc tế ISO 7240-20 trong công tác thiết kế và thẩm duyệt PCCC."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát thiết kế bản vẽ thi công và dự toán đối với hạng mục hệ thống báo cháy sớm (hút khí/qua đường ống) tại các khu vực đặc thù (phòng máy chủ, không gian trần/sàn kỹ thuật kín) để đảm bảo tuân thủ đúng TCVN 7568-22:2016 khi nghiệm thu với cơ quan Cảnh sát PCCC.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2013",
+        "QCVN 06:2022/BXD",
+        "Nghị định 136/2020/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7568-22:2016 hiện vẫn đang còn hiệu lực thi hành. Tiêu chuẩn này áp dụng đối với thiết bị phát hiện cháy qua đường ống được sử dụng trong các hệ thống báo cháy tự động lắp đặt trong các công trình xây dựng dân dụng và công nghiệp."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với đầu dò khói hút mẫu qua đường ống, bao gồm: yêu cầu chung, độ nhạy đối với các loại khói khác nhau, khả năng chịu điều kiện môi trường (nhiệt độ, độ ẩm, rung động), và độ tin cậy của nguồn điện, mạch tín hiệu."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tính đến thời điểm hiện tại, TCVN 7568-22:2016 chưa bị thay thế hay bãi bỏ, vẫn giữ nguyên hiệu lực pháp lý trong hệ thống tiêu chuẩn quốc gia về phòng cháy chữa cháy."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực theo quyết định công bố của Bộ Khoa học và Công nghệ, được áp dụng bắt buộc trong công tác thiết kế, thẩm duyệt, thi công và nghiệm thu hệ thống PCCC cho các dự án đầu tư xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là phiên bản tiêu chuẩn quốc gia hiện hành áp dụng cho thiết bị phát hiện cháy qua đường ống, thay thế cho các hướng dẫn kỹ thuật cũ trước đây, đảm bảo tương thích hoàn toàn với tiêu chuẩn ISO tương đương."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7568_25_2023",
+      "so_hieu": "TCVN 7568-25:2023",
+      "ten": "Hệ thống báo cháy - Phần 25: Các thành phần sử dụng đường truyền vô tuyến",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2023-12-28",
+      "ngay_hieu_luc": "2024-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí hiệu năng đối với các thành phần của hệ thống báo cháy sử dụng đường truyền vô tuyến lắp đặt trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết các yêu cầu kỹ thuật đối với thiết bị báo cháy không dây.",
+        "Bổ sung các phương pháp kiểm tra độ tin cậy của đường truyền tín hiệu vô tuyến trong điều kiện thực tế.",
+        "Đảm bảo khả năng tương thích điện từ và chống nhiễu cho hệ thống báo cháy vô tuyến tại công trình."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi thẩm định thiết kế và thi công hệ thống PCCC sử dụng thiết bị không dây, yêu cầu nhà thầu cung cấp đầy đủ chứng nhận hợp chuẩn, hợp quy theo đúng TCVN 7568-25:2023.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2013",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vqi.gov.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản hiện còn hiệu lực. Tiêu chuẩn này áp dụng cho các thành phần của hệ thống báo cháy tự động sử dụng đường truyền vô tuyến được đặt bên trong hoặc xung quanh công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về tính năng kỹ thuật, độ bền cơ học, khả năng chống chịu môi trường (nhiệt độ, độ ẩm, rung động) và tính toàn vẹn của đường truyền vô tuyến giữa các thiết bị báo cháy."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế cho các phiên bản tiêu chuẩn cũ chưa cập nhật đầy đủ các yêu cầu kỹ thuật mới đối với công nghệ truyền dẫn vô tuyến hiện đại trong hệ thống PCCC."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ năm 2024. Các dự án đầu tư xây dựng đang lập thiết kế kỹ thuật hoặc thi công hệ thống PCCC có sử dụng thiết bị không dây phải áp dụng tiêu chuẩn này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Bổ sung các tiêu chí khắt khe hơn về tần số hoạt động, dung lượng pin dự phòng, và khả năng tự phục hồi đường truyền khi bị can thiệp hoặc che chắn tín hiệu."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_10303_2014",
+      "so_hieu": "TCVN 10303:2014",
+      "ten": "Móng cọc khoan nhồi - Kiểm tra chất lượng siêu âm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2014-05-19",
+      "ngay_hieu_luc": "2014-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia TCVN 10303:2014 quy định các yêu cầu kỹ thuật và trình tự thực hiện phương pháp siêu âm để kiểm tra chất lượng bê tông của móng cọc khoan nhồi trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị đo siêu âm, đầu dò và phương pháp hiệu chuẩn thiết bị.",
+        "Hướng dẫn công tác chuẩn bị ống siêu âm (ống thăm dò) trong cọc khoan nhồi.",
+        "Quy định phương pháp đánh giá kết quả kiểm tra, xác định các khuyết tật (rỗng, xốp, lẫn đất cát) của thân cọc."
+      ],
+      "anh_huong_pmu": "PMU và tư vấn giám sát cần áp dụng tiêu chuẩn này để nghiệm thu chất lượng cọc khoan nhồi đối với các gói thầu xây lắp cầu, công trình có quy mô lớn, yêu cầu kiểm tra siêu âm 100% hoặc theo chỉ dẫn kỹ thuật của dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 9395:2012",
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản hiện đang Còn hiệu lực. Phạm vi áp dụng quy định việc kiểm tra khuyết tật bê tông của móng cọc khoan nhồi bằng phương pháp truyền sóng siêu âm xuyên qua thân cọc."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định yêu cầu kỹ thuật đối với thiết bị đo, công tác chuẩn bị ống siêu âm, quy trình tiến hành đo đạc trên hiện trường và phương pháp phân tích, xử lý số liệu vận tốc truyền sóng, năng lượng siêu âm để đánh giá tính đồng nhất và chất lượng bê tông cọc."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này thay thế cho các hướng dẫn kiểm tra siêu âm cọc trước đây chưa được chuẩn hóa hoặc các quy định cũ không còn phù hợp, hiện tại chưa có văn bản nào thay thế TCVN 10303:2014."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ năm 2014, được áp dụng bắt buộc hoặc khuyến khích áp dụng trong hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật của các dự án đầu tư xây dựng công trình sử dụng vốn nhà nước."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 10303:2014 chuẩn hóa các phương pháp đo đạc siêu âm hiện đại, khắc phục các khoảng trống kỹ thuật của các tiêu chuẩn ngành trước đó, nâng cao độ tin cậy trong việc phát hiện khuyết tật cọc khoan nhồi."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_14524",
+      "so_hieu": "TCVN 14524:2024",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế hệ thống tưới tiết kiệm nước cho cây trồng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2024-05-24",
+      "ngay_hieu_luc": "2024-05-24",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật trong thiết kế hệ thống tưới tiết kiệm nước (tưới nhỏ giọt, tưới phun mưa) cho cây trồng trong lĩnh vực thủy lợi.",
+      "diem_moi": [
+        "Quy định chi tiết về tính toán nhu cầu nước của cây trồng",
+        "Yêu cầu kỹ thuật đối với thiết bị tưới và mạng lưới đường ống",
+        "Quy định về kiểm tra, nghiệm thu hệ thống tưới tiết kiệm nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này khi lập dự án, thiết kế và thẩm định các công trình thủy lợi có hạng mục tưới tiết kiệm nước để đảm bảo tính đồng bộ và hiệu quả sử dụng nước.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 14524:2024 còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật cơ bản trong thiết kế mới hoặc cải tạo hệ thống tưới tiết kiệm nước cho cây trồng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Bao gồm: xác định lưu lượng tưới, áp lực làm việc, lựa chọn thiết bị tưới, bố trí mạng lưới đường ống và các yêu cầu về an toàn, bảo vệ môi trường."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là tiêu chuẩn mới ban hành, không thay thế văn bản cũ."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành (24/05/2024)."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Là tiêu chuẩn mới, thiết lập khung kỹ thuật chuẩn hóa cho công nghệ tưới tiết kiệm nước tại Việt Nam."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_198_2008",
+      "so_hieu": "TCVN 198:2008",
+      "ten": "Nhà cao tầng - Thiết kế kết cấu bê tông cốt thép chịu lực",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2008-12-31",
+      "ngay_hieu_luc": "2009-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực (hoặc cần đối chiếu các tiêu chuẩn cập nhật mới liên quan đến kết cấu nhà cao tầng). Quy định các yêu cầu kỹ thuật bắt buộc khi thiết kế kết cấu bê tông cốt thép chịu lực cho nhà cao tầng, đảm bảo độ bền, khả năng chịu lực và an toàn chịu động đất, gió bão.",
+      "diem_moi": [
+        "Quy định chi tiết về tính toán tải trọng gió và động đất tác động lên nhà cao tầng.",
+        "Yêu cầu về cấu tạo cốt thép chịu lực đối với các cấu kiện chính (dầm, cột, vách cứng, móng).",
+        "Quy định về giới hạn độ võng và biến dạng ngang của công trình."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu đơn vị tư vấn thiết kế tuân thủ nghiêm ngặt các công thức tính toán và cấu tạo cốt thép theo chuẩn TCVN 198:2008, đồng thời kiểm tra sự đồng bộ với các tiêu chuẩn mới hơn về tải trọng và tác động (như TCVN 2737:2023).",
+      "van_ban_lien_quan": [
+        "TCVN 2737:2023",
+        "TCVN 5574:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 198:2008 áp dụng cho việc thiết kế kết cấu bê tông cốt thép chịu lực của nhà cao tầng (từ 9 tầng trở lên hoặc theo phân cấp công trình). Xác định rõ phạm vi áp dụng đối với công trình xây dựng mới, cải tạo mở rộng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định cụ thể về nguyên tắc tính toán trạng thái giới hạn thứ nhất (về cường độ, ổn định, mỏi) và trạng thái giới hạn thứ hai (về biến dạng, nứt). Đưa ra các chỉ dẫn về sơ đồ tính toán kết cấu không gian (sàn, vách cứng, khung chịu lực)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này cần được áp dụng đồng thời với các tiêu chuẩn thiết kế kết cấu bê tông cốt thép chung (TCVN 5574:2018) và tiêu chuẩn tải trọng (TCVN 2737:2023) để đảm bảo tính cập nhật kỹ thuật mới nhất."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ năm 2009. Các dự án đầu tư xây dựng nhà cao tầng đang trong giai đoạn thiết kế kỹ thuật và bản vẽ thi công phải áp dụng các quy định của tiêu chuẩn này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các tài liệu hướng dẫn thiết kế cũ, TCVN 198:2008 chuẩn hóa phương pháp tính toán kết cấu nhà cao tầng chịu tải trọng ngang (gió, động đất) bằng mô hình phần tử hữu hạn, đồng thời nâng cao yêu cầu về hàm lượng cốt thép tối thiểu và cấu tạo chống động đất."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_5403_1991",
+      "so_hieu": "TCVN 5403:1991",
+      "ten": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1991-01-01",
+      "ngay_hieu_luc": "1991-01-01",
+      "co_quan": "UB Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và bị thay thế hoàn toàn bởi TCVN 8862:2011 (hoặc các tiêu chuẩn thí nghiệm cơ học đất cập nhật mới hơn). Tiêu chuẩn này quy định phương pháp xác định độ lún của đất xây dựng bằng thiết bị nén lún một phương (nén tĩnh) trong phòng thí nghiệm.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thí nghiệm nén lún đất trong phòng",
+        "Trình tự các bước tiến hành thí nghiệm gia tải mẫu đất theo từng cấp tải trọng",
+        "Phương pháp tính toán và biểu diễn kết quả hệ số nén lún, mô đun biến dạng"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực, các Ban QLDA (PMU), đơn vị tư vấn thiết kế và phòng thí nghiệm LAS-XD không được áp dụng trong hồ sơ khảo sát địa chất và thiết kế công trình hiện hành. Cần yêu cầu tư vấn sử dụng các TCVN hiện hành (như TCVN 8862:2011 và các tiêu chuẩn thí nghiệm cơ sở hạ tầng mới).",
+      "van_ban_lien_quan": [
+        "TCVN 8862:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 5403:1991 quy định phương pháp xác định độ lún của đất xây dựng dưới tác dụng của tải trọng tĩnh trong phòng thí nghiệm. Hiện tại, văn bản này đã hết hiệu lực và được thay thế bởi TCVN 8862:2011."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cũ tập trung vào việc chuẩn bị mẫu đất nguyên trạng hoặc có độ ẩm kết cấu định trước, đặt vào hộp nén (oedometer) và gia tải theo các cấp khác nhau để đo độ biến dạng lún theo thời gian dưới tác dụng của áp lực tĩnh."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi TCVN 8862:2011 'Đất xây dựng - Phương pháp thử nghiệm nén lún một phương trong phòng thí nghiệm', với các yêu cầu kỹ thuật về thiết bị tự động hóa và độ chính xác đo đạc được nâng cao phù hợp với công nghệ hiện đại."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản chính thức chấm dứt hiệu lực từ thời điểm TCVN thay thế có hiệu lực thi hành theo công bố của cơ quan có thẩm quyền."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 5403:1991, các tiêu chuẩn thay thế sau này cập nhật thiết bị đo điện tử, giảm thiểu sai số do con người trong việc đọc số đọc đồng hồ so, đồng thời quy định rõ hơn về điều kiện bão hòa mẫu đất và biểu đồ xử lý số liệu tính toán mô đun biến dạng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8092_2009",
+      "so_hieu": "TCVN 8092:2009",
+      "ten": "Cần trục - Thử quá tải - Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2009-12-25",
+      "ngay_hieu_luc": "2010-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử quá tải tĩnh và thử quá tải động đối với các loại cần trục nhằm kiểm tra độ bền của kết cấu kim loại, độ ổn định và khả năng chịu lực của các cơ cấu, thiết bị an toàn trước khi đưa vào vận hành tại công trường.",
+      "diem_moi": [
+        "Quy định chi tiết hệ số tải trọng thử quá tải tĩnh (thường lớn hơn tải trọng định mức 25%)",
+        "Quy định hệ số tải trọng thử quá tải động (thường lớn hơn tải trọng định mức 10%)",
+        "Yêu cầu về thiết bị đo, quy trình tiến hành và các điều kiện an toàn bắt buộc trong quá trình thử tải cần trục."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công, đơn vị cho thuê thiết bị nâng hạ tại công trường thực hiện kiểm định và thử quá tải theo đúng TCVN 8092:2009 trước khi đưa cần trục tháp, cẩu bánh xích/bánh lốp vào vận hành. Hồ sơ thử quá tải là một phần bắt buộc trong hồ sơ nghiệm thu thiết bị thi công.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2012/BLĐTBXH",
+        "Thông tư 36/2019/TT-BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 8092:2009 hiện vẫn còn hiệu lực. Tiêu chuẩn này áp dụng cho các loại cần trục (cần trục tháp, cần trục tự hành, cần trục chân đế,...) nhằm xác định khả năng chịu lực, độ bền và độ ổn định của cần trục thông qua phương pháp thử quá tải."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ ràng về quy trình chuẩn bị, tải trọng thử tĩnh và thử động. Thử tĩnh áp dụng với tải trọng vượt định mức (ví dụ 125% tải định mức) để kiểm tra độ bền kết cấu; Thử động áp dụng với tải trọng cao hơn (ví dụ 110% tải định mức) để kiểm tra hoạt động của phanh, cơ cấu nâng hạ và hệ thống truyền động."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tính đến thời điểm hiện tại, TCVN 8092:2009 chưa bị thay thế hay bãi bỏ, tiếp tục được áp dụng rộng rãi làm căn cứ kỹ thuật để đánh giá an toàn thiết bị nâng trong ngành xây dựng và công nghiệp."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành theo Quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng bắt buộc hoặc khuyến nghị áp dụng trong các hợp đồng xây lắp có sử dụng thiết bị nâng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn quốc gia cơ bản làm nền tảng cho việc kiểm định kỹ thuật an toàn lao động đối với thiết bị nâng, không có sự thay thế so với các phiên bản trước đó do đây là bộ tiêu chuẩn ban hành lần đầu áp dụng tiêu chuẩn quốc tế tương đương."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6882",
+      "so_hieu": "TCVN 6882:2016",
+      "ten": "Chất lượng cát nghiền cho bê tông và vữa",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện CÒN HIỆU LỰC, thay thế cho TCVN 6882:2001. Quy định các yêu cầu kỹ thuật, phương pháp thử và các quy định khác đối với cát nghiền được sử dụng làm cốt liệu mịn để sản xuất bê tông và vữa trong xây dựng.",
+      "diem_moi": [
+        "Quy định rõ phân loại cát nghiền theo kích thước hạt và hàm lượng hạt mịn.",
+        "Bổ sung các chỉ tiêu cơ lý khắt khe hơn về hàm lượng bụi, bùn, sét và hàm lượng khoáng sét.",
+        "Cập nhật các phương pháp thử phù hợp với các tiêu chuẩn quốc gia hiện hành."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần kiểm soát chặt chẽ nguồn cát nghiền sử dụng cho các dự án hạ tầng giao thông và dân dụng, đặc biệt khi thay thế cát tự nhiên bằng cát nghiền để đảm bảo mác bê tông và chống nứt.",
+      "van_ban_lien_quan": [
+        "TCVN 7570:2006",
+        "TCVN 6882:2001"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6882:2016 còn hiệu lực thi hành, áp dụng để đánh giá chất lượng cát nghiền sản xuất từ đá nguyên khai dùng làm cốt liệu mịn cho bê tông và vữa xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về định nghĩa, phân loại theo độ lớn, các chỉ tiêu kỹ thuật bao gồm thành phần hạt, hàm lượng sét, bụi, bùn, hàm lượng mica và độ bền sunfat."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCVN 6882:2016 thay thế hoàn toàn phiên bản cũ TCVN 6882:2001 với các mức chỉ tiêu kỹ thuật được thắt chặt để nâng cao chất lượng bê tông sử dụng cát nghiền."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn được công bố theo Quyết định của Bộ Khoa học và Công nghệ, áp dụng cho tất cả các dự án xây dựng từ thời điểm có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 6882:2001, phiên bản 2016 bổ sung quy định cụ thể hơn về hàm lượng hạt mịn (< 0.125mm) và yêu cầu kiểm soát hàm lượng khoáng sét trong cát nghiền để tránh ảnh hưởng đến độ co ngót của bê tông."
         }
       ]
     }

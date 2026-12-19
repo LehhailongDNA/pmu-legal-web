@@ -7070,6 +7070,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6882",
+              "docCode": "TCVN 6882:2016",
+              "title": "Chất lượng cát nghiền cho bê tông và vữa",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5403_1991",
+              "docCode": "TCVN 5403:1991",
+              "title": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8549,6 +8567,24 @@
               "id": "tcxdvn_330_2004",
               "docCode": "TCXDVN 330:2004",
               "title": "Chỉ dẫn kỹ thuật thiết kế, thi công và nghiệm thu cọc khoan nhồi",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_10303_2014",
+              "docCode": "TCVN 10303:2014",
+              "title": "Móng cọc khoan nhồi - Kiểm tra chất lượng siêu âm",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8092_2009",
+              "docCode": "TCVN 8092:2009",
+              "title": "Cần trục - Thử quá tải - Phương pháp thử",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -10315,6 +10351,24 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_14524",
+              "docCode": "TCVN 14524:2024",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế hệ thống tưới tiết kiệm nước cho cây trồng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_198_2008",
+              "docCode": "TCVN 198:2008",
+              "title": "Nhà cao tầng - Thiết kế kết cấu bê tông cốt thép chịu lực",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10921,6 +10975,33 @@
               "id": "tcvn_7568_6_2013",
               "docCode": "TCVN 7568-6:2013",
               "title": "Tiêu chuẩn quốc gia TCVN 7568-6:2013 (ISO 7240-6:2007) Hệ thống báo cháy - Phần 6: Thiết bị báo cháy nổ khí - Thiết bị đo điểm cháy tập trung cho khí dễ cháy",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_25_2023",
+              "docCode": "TCVN 7568-25:2023",
+              "title": "Hệ thống báo cháy - Phần 25: Các thành phần sử dụng đường truyền vô tuyến",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_21_2016",
+              "docCode": "TCVN 7568-21:2016",
+              "title": "Hệ thống báo cháy - Phần 21: Thiết bị truyền tin báo cháy và báo sự cố",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_22_2016",
+              "docCode": "TCVN 7568-22:2016",
+              "title": "Hệ thống báo cháy - Phần 22: Thiết bị kiểm tra và phát hiện cháy qua đường ống",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
