@@ -1,7 +1,7 @@
 {
-  "last_run_vn": "2026-12-19 13:02 VN",
-  "count_ngay": 0,
+  "last_run_vn": "2026-12-19 13:54 VN",
+  "count_ngay": 744,
+  "count_moi_thuc": 0,
   "tong_khung": 770,
-  "docs_created": 0,
-  "mode": "gemini:gemini-flash-lite-latest"
+  "mode": "gemini-v5-fulltext-auto"
 }
