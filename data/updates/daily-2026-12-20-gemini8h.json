@@ -21457,6 +21457,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_4787",
+      "so_hieu": "TCVN 4787:2002",
+      "ten": "Xi măng - Phương pháp lấy mẫu và chuẩn bị mẫu thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2002-01-01",
+      "ngay_hieu_luc": "2002-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 4787:2002 đã bị thay thế bởi TCVN 4787:2009 (ISO 9597:2008). Tiêu chuẩn quy định phương pháp lấy mẫu và chuẩn bị mẫu thử cho xi măng.",
+      "diem_moi": [
+        "Quy định phương pháp lấy mẫu xi măng từ các lô hàng",
+        "Hướng dẫn chuẩn bị mẫu thử trong phòng thí nghiệm",
+        "Đảm bảo tính đại diện của mẫu thử cho toàn bộ lô hàng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý các nhà thầu và đơn vị tư vấn giám sát phải áp dụng tiêu chuẩn hiện hành là TCVN 4787:2009 trong công tác kiểm định chất lượng vật liệu đầu vào tại công trường.",
+      "van_ban_lien_quan": [
+        "TCVN 4787:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6909_2001",
       "so_hieu": "TCVN 6909:2001",
       "ten": "Chất lượng không khí - Không khí xung quanh - Xác định hàm lượng chì toàn phần bằng phương pháp quang phổ hấp thụ nguyên tử ngọn lửa (AAS)",
@@ -21781,6 +21808,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcxdvn_240",
+      "so_hieu": "TCXDVN 240:2000",
+      "ten": "Bê tông nặng - Xác định cường độ nén bằng phương pháp siêu âm kết hợp búa bật nẩy",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2000-01-01",
+      "ngay_hieu_luc": "2000-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 9357:2012. Tiêu chuẩn này quy định phương pháp không phá hủy để xác định cường độ nén của bê tông nặng bằng cách kết hợp đo vận tốc truyền sóng siêu âm và chỉ số bật nẩy của búa thử bê tông trên kết cấu công trình.",
+      "diem_moi": [
+        "Sử dụng phương pháp kết hợp (siêu âm + búa bật nẩy) nhằm nâng cao độ chính xác so với việc chỉ dùng đơn lẻ từng phương pháp.",
+        "Áp dụng cho kết cấu bê tông nặng có cường độ nén từ 10 MPa đến 50 MPa.",
+        "Quy định quy trình đo đạc, lập đồ thị chuẩn và tính toán kết quả."
+      ],
+      "anh_huong_pmu": "TCXDVN 240:2000 đã hết hiệu lực. Các Ban QLDA (PMU) và tư vấn giám sát tuyệt đối không sử dụng tiêu chuẩn này làm căn cứ nghiệm thu kỹ thuật hiện hành. Phải yêu cầu nhà thầu áp dụng TCVN mới thay thế khi kiểm tra chất lượng bê tông công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 9357:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6481",
       "so_hieu": "TCVN 6481:1999",
       "ten": "Đường ống chính dẫn khí đốt và dầu mỏ - Hệ thống đường ống vận chuyển",
@@ -21799,6 +21853,33 @@
       "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát các dự án hạ tầng kỹ thuật, năng lượng có hạng mục đường ống dẫn khí/dầu để áp dụng đúng danh mục tiêu chuẩn kỹ thuật hiện hành đang có hiệu lực pháp lý, tránh áp dụng TCVN cũ đã hết hiệu lực.",
       "van_ban_lien_quan": [
         "Các TCVN mới về hệ thống đường ống và QCVN hiện hành liên quan đến công trình dầu khí và năng lượng."
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_2682_1999",
+      "so_hieu": "TCVN 2682:1999",
+      "ten": "Xi măng ooc-lăng - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1999-12-31",
+      "ngay_hieu_luc": "2000-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường (nay là Bộ Khoa học và Công nghệ)",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC. Văn bản này đã bị thay thế hoàn toàn bởi TCVN 2682:2009 về Xi măng Portland (ooc-lăng) thông thường - Yêu cầu kỹ thuật. Tiêu chuẩn cũ quy định các chỉ tiêu kỹ thuật, cơ lý hóa, phương pháp thử và yêu cầu bao gói, ghi nhãn, vận chuyển, bảo quản đối với xi măng ooc-lăng.",
+      "diem_moi": [
+        "Quy định phân loại xi măng ooc-lăng theo mác (PC30, PC40, PC50).",
+        "Quy định các chỉ tiêu cơ lý: giới hạn độ mịn, thời gian ninh kết, độ ổn định thể tích, cường độ chịu nén.",
+        "Quy định các chỉ tiêu hóa học: hàm lượng SO3, MgO, tổn thất khi nung, cặn không tan."
+      ],
+      "anh_huong_pmu": "Văn bản này đã hết hiệu lực pháp lý và kỹ thuật. Ban QLDA (PMU) và đơn vị tư vấn giám sát tuyệt đối không sử dụng TCVN 2682:1999 để nghiệm thu vật liệu xi măng cho các dự án hiện hành. Phải áp dụng phiên bản hiện hành là TCVN 2682:2009 (hoặc các tiêu chuẩn kỹ thuật xi măng mới nhất tương ứng).",
+      "van_ban_lien_quan": [
+        "TCVN 2682:2009"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -21890,7 +21971,7 @@
       "hasFullText": true
     },
     {
-      "id": "tcxd_205_1998",
+      "id": "tcxd_205",
       "so_hieu": "TCXD 205:1998",
       "ten": "Móng cọc - Tiêu chuẩn thiết kế",
       "loai": "TCVN",
@@ -21901,18 +21982,18 @@
       "linh_vuc": "xay-dung",
       "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 10304:2014 Móng cọc - Tiêu chuẩn thiết kế.",
       "diem_moi": [
-        "Quy định về tính toán sức chịu tải của cọc theo đất nền",
-        "Quy định về tính toán cọc theo độ bền vật liệu",
-        "Quy định về bố trí cọc trong móng và tính toán móng cọc"
+        "Quy định về tính toán sức chịu tải của cọc",
+        "Quy định về bố trí cọc trong đài",
+        "Quy định về kiểm tra cọc theo trạng thái giới hạn"
       ],
-      "anh_huong_pmu": "Ban QLDA cần lưu ý các dự án hiện tại phải áp dụng TCVN 10304:2014 thay vì TCXD 205:1998 để đảm bảo tính pháp lý và an toàn công trình.",
+      "anh_huong_pmu": "Không còn áp dụng cho các dự án mới. Ban QLDA cần yêu cầu tư vấn thiết kế áp dụng TCVN 10304:2014 để đảm bảo tính pháp lý và kỹ thuật hiện hành.",
       "van_ban_lien_quan": [
         "TCVN 10304:2014"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-20",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -22647,6 +22728,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_5828",
+      "so_hieu": "TCVN 5828:1994",
+      "ten": "Xi măng poóc lăng - Phương pháp xác định độ mịn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1994-01-01",
+      "ngay_hieu_luc": "1994-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 5828:1994 quy định phương pháp xác định độ mịn của xi măng poóc lăng bằng phương pháp sàng và phương pháp xác định bề mặt riêng. Hiện nay đã được thay thế bởi các tiêu chuẩn mới hơn về phương pháp thử xi măng.",
+      "diem_moi": [
+        "Quy định phương pháp xác định độ mịn bằng sàng",
+        "Quy định phương pháp xác định bề mặt riêng bằng thiết bị đo độ thấm không khí",
+        "Áp dụng cho các loại xi măng poóc lăng thông dụng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này trong công tác nghiệm thu vật liệu đầu vào. Phải yêu cầu nhà thầu áp dụng các TCVN hiện hành về phương pháp thử xi măng theo quy chuẩn kỹ thuật quốc gia về sản phẩm hàng hóa vật liệu xây dựng.",
+      "van_ban_lien_quan": [
+        "TCVN 4030:2003",
+        "TCVN 6017:2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_3119",
       "so_hieu": "TCVN 3119:1993",
       "ten": "Bê tông nặng - Phương pháp xác định cường độ chịu kéo khi uốn",
@@ -23044,6 +23153,33 @@
       "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu và đơn vị tư vấn giám sát áp dụng TCVN 3118:2022 thay cho TCVN 3116:1993 trong công tác thí nghiệm kiểm tra chất lượng bê tông tại hiện trường.",
       "van_ban_lien_quan": [
         "TCVN 3118:2022"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_3113",
+      "so_hieu": "TCVN 3113:1993",
+      "ten": "Đất xây dựng - Phương pháp xác định độ chặt trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "UB Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này ĐÃ HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi TCVN 8868:2011 hoặc các tiêu chuẩn thí nghiệm hiện hành về đầm nén đất trong phòng. TCVN 3113:1993 quy định phương pháp xác định độ ẩm tối ưu và khối lượng thể tích khô cực đại của đất xây dựng trong phòng thí nghiệm.",
+      "diem_moi": [
+        "Quy định phương pháp đầm nén tiêu chuẩn trong phòng thí nghiệm",
+        "Xác định mối quan hệ giữa độ ẩm và khối lượng thể tích khô của đất",
+        "Làm cơ sở để kiểm tra độ chặt K của nền đất công trình giao thông và xây dựng"
+      ],
+      "anh_huong_pmu": "PMU và tư vấn giám sát tuyệt đối không sử dụng TCVN 3113:1993 để nghiệm thu công trình hiện nay do đã hết hiệu lực. Cần yêu cầu đơn vị thí nghiệm áp dụng TCVN 8868:2011 (hoặc các TCVN thí nghiệm đất mới nhất phù hợp với dự án).",
+      "van_ban_lien_quan": [
+        "TCVN 8868:2011"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -23629,6 +23765,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4560",
+      "so_hieu": "TCVN 4560:1988",
+      "ten": "Đường ống chính cấp nước - Quy phạm thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1988-01-01",
+      "ngay_hieu_luc": "1988-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực (hoặc không còn phù hợp với hệ thống tiêu chuẩn kỹ thuật hiện hành do được thay thế bởi các tiêu chuẩn mới hơn như TCVN 9845:2013 và các quy định về thi công nghiệm thu công trình hạ tầng kỹ thuật). Tiêu chuẩn quy định các yêu cầu kỹ thuật khi thi công và nghiệm thu đường ống chính cấp nước.",
+      "diem_moi": [
+        "Quy định chung về công tác chuẩn bị thi công đường ống cấp nước.",
+        "Yêu cầu kỹ thuật đối với việc lắp đặt ống, phụ kiện và mối nối.",
+        "Quy định về công tác thử áp lực, súc rửa, khử trùng và nghiệm thu đường ống."
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã cũ, cần rà soát và áp dụng các tiêu chuẩn mới hơn (như TCVN 9845:2013 Hệ thống cấp nước - Thi công và nghiệm thu đường ống nước) trong quá trình lập hồ sơ thiết kế, thi công và nghiệm thu các dự án hạ tầng cấp nước của Ban QLDA.",
+      "van_ban_lien_quan": [
+        "TCVN 9845:2013"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -24320,6 +24483,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_27",
+      "so_hieu": "TCXD 27:1984",
+      "ten": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1984-01-01",
+      "ngay_hieu_luc": "1984-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCXD 27:1984 Đã hết hiệu lực và đã bị thay thế bởi TCVN 8868:2011 (Thí nghiệm xác định độ lún của đất nền trong phòng thí nghiệm). Tiêu chuẩn này quy định phương pháp xác định đặc trưng nén lún của đất xây dựng dưới tác dụng của tải trọng tĩnh.",
+      "diem_moi": [
+        "Quy định phương pháp thí nghiệm nén lún không nở hông trong phòng thí nghiệm.",
+        "Xác định hệ số nén lún, mô đun biến dạng của đất nền phục vụ tính toán lún công trình.",
+        "Đã bị thay thế hoàn toàn bởi hệ thống TCVN hiện hành (TCVN 8868:2011)."
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn TCXD 27:1984 đã hết hiệu lực. Các Ban QLDA, đơn vị tư vấn thiết kế và khảo sát địa chất phải sử dụng TCVN 8868:2011 hoặc các tiêu chuẩn hiện hành mới nhất khi lập hồ sơ khảo sát địa chất và tính toán thiết kế kết cấu móng.",
+      "van_ban_lien_quan": [
+        "TCVN 8868:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcxd_85",
       "so_hieu": "TCXD 85 : 1981",
       "ten": "Quy phạm thi công và nghiệm thu các công tác nền móng",
@@ -24593,6 +24783,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_1961",
+      "so_hieu": "TCVN 1961:1975",
+      "ten": "Đất xây dựng - Phương pháp xác định độ ẩm bằng phương pháp sấy khô",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1975-01-01",
+      "ngay_hieu_luc": "1975-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 1961:1975 quy định phương pháp xác định độ ẩm của đất xây dựng bằng phương pháp sấy khô trong phòng thí nghiệm. Tình trạng hiệu lực: Hiện nay tiêu chuẩn này đã bị thay thế bởi TCVN 4196:2012.",
+      "diem_moi": [
+        "Quy định nguyên tắc xác định độ ẩm của đất bằng cách sấy mẫu đất ở nhiệt độ 100-105 độ C đến khối lượng không đổi.",
+        "Quy định thiết bị, dụng cụ thí nghiệm cần thiết như tủ sấy, cân kỹ thuật, hộp sấy.",
+        "Quy định trình tự các bước tiến hành thí nghiệm và công thức tính toán độ ẩm của đất."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU), khi thực hiện công tác thí nghiệm kiểm tra chất lượng nền móng, vật liệu đất đắp trong các dự án xây dựng, cần lưu ý áp dụng tiêu chuẩn mới thay thế là TCVN 4196:2012 thay vì sử dụng TCVN 1961:1975 đã hết hiệu lực.",
+      "van_ban_lien_quan": [
+        "TCVN 4196:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
     }

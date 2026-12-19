@@ -7313,6 +7313,51 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_4787",
+              "docCode": "TCVN 4787:2002",
+              "title": "Xi măng - Phương pháp lấy mẫu và chuẩn bị mẫu thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2682_1999",
+              "docCode": "TCVN 2682:1999",
+              "title": "Xi măng ooc-lăng - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5828",
+              "docCode": "TCVN 5828:1994",
+              "title": "Xi măng poóc lăng - Phương pháp xác định độ mịn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3113",
+              "docCode": "TCVN 3113:1993",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1961",
+              "docCode": "TCVN 1961:1975",
+              "title": "Đất xây dựng - Phương pháp xác định độ ẩm bằng phương pháp sấy khô",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8945,6 +8990,24 @@
               "id": "tcxd_85",
               "docCode": "TCXD 85 : 1981",
               "title": "Quy phạm thi công và nghiệm thu các công tác nền móng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_240",
+              "docCode": "TCXDVN 240:2000",
+              "title": "Bê tông nặng - Xác định cường độ nén bằng phương pháp siêu âm kết hợp búa bật nẩy",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4560",
+              "docCode": "TCVN 4560:1988",
+              "title": "Đường ống chính cấp nước - Quy phạm thi công và nghiệm thu",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -10824,6 +10887,24 @@
               "id": "tcvn_4400",
               "docCode": "TCVN 4400:1987",
               "title": "Kỹ thuật chiếu sáng - Thuật ngữ và định nghĩa",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_205",
+              "docCode": "TCXD 205:1998",
+              "title": "Móng cọc - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_27",
+              "docCode": "TCXD 27:1984",
+              "title": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
