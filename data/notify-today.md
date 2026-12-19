@@ -1,11 +1,12 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-19 11:57 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-19 12:42 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **734** (mới so với khung trước: **8**)
-- Tổng văn bản khung cập nhật: **761** | Tạo mới: **9** | Nâng cấp toàn văn: **723** (5731 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **736** (mới so với khung trước: **1**)
+- Tổng văn bản khung cập nhật: **762** | Tạo mới: **1** | Nâng cấp toàn văn: **733** (5895 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 09:15 ngày 19/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): bổ sung toàn văn 100% 03 Nghị định trụ cột Nhóm 2 (Đầu tư công) & Nhóm 3 (GPMB/Đất đai) còn thiếu trên kho 1.067 văn bản — gồm NĐ 88/2024/NĐ-CP (32 Điều + Phụ lục), NĐ 85/2025/NĐ-CP (56 Điều) và NĐ 275/2025/NĐ-CP (3 Điều sửa đổi NĐ 85/2025/NĐ-CP), trích trực tiếp từ PDF ký số chính thức trên datafiles.chinhphu.vn.
-> **Lưu ý PMU:** - Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 47/2014/NĐ-CP (đã thay bởi 88/2024/NĐ-CP) và Nghị định 40/2020/NĐ-CP (đã thay bởi 85/2025/NĐ-CP & sửa đổi tại 275/2025/NĐ-CP).
-- Danh sách bản tóm tắt/thiếu ưu tiên cho đợt 10:00–11:00 kế tiếp: NĐ 71/2024/NĐ-CP (đang là bản tóm tắt 3 điều trên web), NĐ 254/2025/NĐ-CP (đang là bản tóm tắt 5 điều và bị AI ghi sai trích yếu), NĐ 103/2024/NĐ-CP (chưa có toàn văn), NĐ 22/2026/NĐ-CP (đang là bản tóm tắt 5 điều).
+> **Nguyên tắc áp dụng:** Đợt 12:05 ngày 19/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): nâng cấp toàn văn NĐ 22/2026/NĐ-CP (71 Điều về Tiêu chuẩn & Quy chuẩn kỹ thuật — thay bản tóm tắt 5 điều trên web) và bổ sung mới toàn văn NĐ 291/2025/NĐ-CP (04 Điều sửa đổi NĐ 103/2024/NĐ-CP về tiền sử dụng đất, tiền thuê đất & NĐ 104/2024/NĐ-CP về Quỹ phát triển đất), trích trực tiếp từ PDF ký số datafiles.chinhphu.vn.
+> **Lưu ý PMU:** - Đã mở chia sẻ công khai hoàn tất cho gói 10:49 (`daily-2026-12-19-1049.json` gồm NĐ 71/2024/NĐ-CP 40 Điều và NĐ 254/2025/NĐ-CP 56 Điều) để Bot GitHub tự kéo về cùng đợt này.
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 127/2007/NĐ-CP & NĐ 78/2018/NĐ-CP (đã thay bởi NĐ 22/2026/NĐ-CP).
+- Lộ trình đợt kế tiếp: Bổ sung toàn văn NĐ 103/2024/NĐ-CP (bản gốc tiền sử dụng đất, tiền thuê đất) và các Nghị định/Thông tư hướng dẫn Luật NSNN 89/2025/QH15 & Luật PCCC 55/2024/QH15.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

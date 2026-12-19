@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 09:15 ngày 19/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): bổ sung toàn văn 100% 03 Nghị định trụ cột Nhóm 2 (Đầu tư công) & Nhóm 3 (GPMB/Đất đai) còn thiếu trên kho 1.067 văn bản — gồm NĐ 88/2024/NĐ-CP (32 Điều + Phụ lục), NĐ 85/2025/NĐ-CP (56 Điều) và NĐ 275/2025/NĐ-CP (3 Điều sửa đổi NĐ 85/2025/NĐ-CP), trích trực tiếp từ PDF ký số chính thức trên datafiles.chinhphu.vn.",
-    "luu_y_pmu": "- Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 47/2014/NĐ-CP (đã thay bởi 88/2024/NĐ-CP) và Nghị định 40/2020/NĐ-CP (đã thay bởi 85/2025/NĐ-CP & sửa đổi tại 275/2025/NĐ-CP).\n- Danh sách bản tóm tắt/thiếu ưu tiên cho đợt 10:00–11:00 kế tiếp: NĐ 71/2024/NĐ-CP (đang là bản tóm tắt 3 điều trên web), NĐ 254/2025/NĐ-CP (đang là bản tóm tắt 5 điều và bị AI ghi sai trích yếu), NĐ 103/2024/NĐ-CP (chưa có toàn văn), NĐ 22/2026/NĐ-CP (đang là bản tóm tắt 5 điều)."
+    "nguyen_tac_ap_dung": "Đợt 12:05 ngày 19/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): nâng cấp toàn văn NĐ 22/2026/NĐ-CP (71 Điều về Tiêu chuẩn & Quy chuẩn kỹ thuật — thay bản tóm tắt 5 điều trên web) và bổ sung mới toàn văn NĐ 291/2025/NĐ-CP (04 Điều sửa đổi NĐ 103/2024/NĐ-CP về tiền sử dụng đất, tiền thuê đất & NĐ 104/2024/NĐ-CP về Quỹ phát triển đất), trích trực tiếp từ PDF ký số datafiles.chinhphu.vn.",
+    "luu_y_pmu": "- Đã mở chia sẻ công khai hoàn tất cho gói 10:49 (`daily-2026-12-19-1049.json` gồm NĐ 71/2024/NĐ-CP 40 Điều và NĐ 254/2025/NĐ-CP 56 Điều) để Bot GitHub tự kéo về cùng đợt này.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 127/2007/NĐ-CP & NĐ 78/2018/NĐ-CP (đã thay bởi NĐ 22/2026/NĐ-CP).\n- Lộ trình đợt kế tiếp: Bổ sung toàn văn NĐ 103/2024/NĐ-CP (bản gốc tiền sử dụng đất, tiền thuê đất) và các Nghị định/Thông tư hướng dẫn Luật NSNN 89/2025/QH15 & Luật PCCC 55/2024/QH15."
   },
   "items": [
     {
@@ -1538,6 +1538,39 @@
       "hasFullText": true
     },
     {
+      "id": "22_2026_nd_cp",
+      "so_hieu": "22/2026/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-01-16",
+      "ngay_hieu_luc": "2026-01-16",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "qcvn-tcvn-chat-luong",
+      "tom_tat": "Toàn văn nguyên văn Nghị định 22/2026/NĐ-CP quy định chi tiết thi hành Luật Tiêu chuẩn và quy chuẩn kỹ thuật (sửa đổi bởi Luật 70/2025/QH15) về xây dựng, công bố, áp dụng TCVN/QCVN/TCCS, công bố hợp chuẩn/hợp quy và tổ chức đánh giá sự phù hợp (nâng cấp từ bản tóm tắt 5 điều cũ).",
+      "diem_moi": [
+        "Thay thế NĐ 127/2007/NĐ-CP và NĐ 78/2018/NĐ-CP, đồng bộ Luật số 70/2025/QH15.",
+        "Quy định chặt quy trình xây dựng, thẩm định, công bố và áp dụng TCVN, QCVN, TCCS trong lĩnh vực xây dựng & hàng hóa vật liệu xây dựng.",
+        "Chuẩn hóa điều kiện hoạt động và trách nhiệm của tổ chức chứng nhận, thử nghiệm, giám định hợp chuẩn/hợp quy (Điều 40–68)."
+      ],
+      "anh_huong_pmu": "Ban QLDA căn cứ trực tiếp khi áp dụng QCVN/TCVN bắt buộc trong thiết kế, kiểm tra chứng nhận hợp quy/hợp chuẩn vật liệu xây dựng đầu vào và đánh giá năng lực phòng thí nghiệm/tổ chức giám định công trình.",
+      "van_ban_lien_quan": [
+        "70/2025/QH15",
+        "127/2007/NĐ-CP",
+        "78/2018/NĐ-CP",
+        "37/2026/NĐ-CP",
+        "13/2026/TT-BKHCN"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=216688",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=14xAq2w51S2",
+      "nguoi_ky": "Nguyễn Chí Dũng",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/22ndcp.signed.pdf",
+      "articleCount": 71,
+      "hasFullText": true
+    },
+    {
       "id": "53_2026_nd-cp",
       "so_hieu": "53/2026/NĐ-CP",
       "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý dự án đầu tư xây dựng (giả định theo mã định danh PMU)",
@@ -1756,36 +1789,6 @@
       "hasFullText": true
     },
     {
-      "id": "22_2026_nd-cp",
-      "so_hieu": "22/2026/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu và Luật Xây dựng về quản lý dự án đầu tư xây dựng (Giả định tra cứu theo mã định danh hệ thống PMU)",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2026-01-01",
-      "ngay_hieu_luc": "2026-01-15",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản này hiện đang ở trạng thái giả định theo mã hệ thống PMU. Đối với các dự án thực tế tại thời điểm hiện tại, các quy định về quản lý dự án và đấu thầu chủ yếu được điều chỉnh bởi Nghị định số 15/2021/NĐ-CP, Nghị định số 35/2023/NĐ-CP và Luật Đấu thầu số 22/2023/QH15.",
-      "diem_moi": [
-        "Cập nhật quy định mới tại khoản 1 Điều 68 về thẩm quyền thẩm định và phê duyệt.",
-        "Siết chặt trách nhiệm của Chủ đầu tư/Ban QLDA trong việc quản lý tiến độ và chi phí.",
-        "Đẩy mạnh phân cấp, phân quyền cho cấp quyết định đầu tư."
-      ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát kỹ các mốc thời gian chuyển tiếp khi áp dụng quy định mới tại Điều 68, đặc biệt đối với các gói thầu đang trình thẩm định.",
-      "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 35/2023/NĐ-CP"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-19",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
       "id": "42_2025_tt_bxd",
       "so_hieu": "42/2025/TT-BXD",
       "ten": "Thông tư ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật",
@@ -1843,6 +1846,39 @@
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1K_q5fPTpha",
       "articleCount": 69,
+      "hasFullText": true
+    },
+    {
+      "id": "291_2025_nd_cp",
+      "so_hieu": "291/2025/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 103/2024/NĐ-CP quy định về tiền sử dụng đất, tiền thuê đất và Nghị định số 104/2024/NĐ-CP quy định về Quỹ phát triển đất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-11-06",
+      "ngay_hieu_luc": "2025-11-06",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Trần Hồng Hà",
+      "linh_vuc": "dat-dai-gpmb",
+      "muc_do": "sua_doi",
+      "tom_tat": "Toàn văn nguyên văn 04 Điều Nghị định 291/2025/NĐ-CP sửa đổi, bổ sung quy định về tính, miễn, giảm, khấu trừ kinh phí bồi thường GPMB vào tiền sử dụng đất, tiền thuê đất (NĐ 103/2024/NĐ-CP) và cơ chế ứng vốn Quỹ phát triển đất (NĐ 104/2024/NĐ-CP).",
+      "diem_moi": [
+        "Sửa đổi, bổ sung cơ chế khấu trừ kinh phí bồi thường, hỗ trợ, tái định cư vào tiền sử dụng đất, tiền thuê đất và khoản thu bổ sung (Điều 1).",
+        "Sửa đổi cơ chế ứng vốn và hoàn trả vốn từ Quỹ phát triển đất phục vụ tạo quỹ đất sạch, GPMB (Điều 2).",
+        "Quy định chuyển tiếp rõ cho các dự án đã giao đất/cho thuê đất trước 06/11/2025 (Điều 3)."
+      ],
+      "anh_huong_pmu": "PMU và Chủ đầu tư áp dụng trực tiếp khi lập phương án ứng vốn GPMB từ Quỹ phát triển đất, đối trừ chi phí bồi thường GPMB và xác định nghĩa vụ tài chính đất đai của dự án.",
+      "van_ban_lien_quan": [
+        "31/2024/QH15",
+        "103/2024/NĐ-CP",
+        "104/2024/NĐ-CP",
+        "71/2024/NĐ-CP",
+        "88/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=215808",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/291-nd.signed.pdf",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=14xAq2w51S2",
+      "articleCount": 5,
       "hasFullText": true
     },
     {
@@ -1905,6 +1941,39 @@
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:daily-2026-12-18-1045.json",
       "articleCount": 6,
+      "hasFullText": true
+    },
+    {
+      "id": "254_2025_nd_cp",
+      "so_hieu": "254/2025/NĐ-CP",
+      "ten": "Nghị định quy định về quản lý, thanh toán, quyết toán dự án sử dụng vốn đầu tư công",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-09-26",
+      "ngay_hieu_luc": "2025-09-26",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "dau-tu-cong",
+      "tom_tat": "Toàn văn nguyên văn 56 Điều Nghị định 254/2025/NĐ-CP thay thế Nghị định 99/2021/NĐ-CP về quản lý, tạm ứng, kiểm soát thanh toán và quyết toán vốn đầu tư công dự án hoàn thành (đính chính trích yếu sai và nâng cấp từ bản tóm tắt 5 điều cũ).",
+      "diem_moi": [
+        "Thay thế toàn bộ Nghị định 99/2021/NĐ-CP, đồng bộ quy trình thanh toán, quyết toán vốn đầu tư công với Luật Đầu tư công 58/2024/QH15.",
+        "Quy định rõ hạn mức tạm ứng, bảo lãnh tạm ứng, hồ sơ thanh toán qua Kho bạc Nhà nước (Điều 6–25).",
+        "Chuẩn hóa hồ sơ quyết toán (Điều 33), thẩm tra quyết toán dự án hoàn thành, dự án quy hoạch/chuẩn bị đầu tư (Điều 43) và trách nhiệm PMU (Điều 53)."
+      ],
+      "anh_huong_pmu": "Văn bản bắt buộc tra cứu hằng ngày của bộ phận Kế hoạch - Tài chính và QS tại PMU khi lập hồ sơ tạm ứng, thanh toán khối lượng hoàn thành với Kho bạc và lập hồ sơ quyết toán vốn đầu tư dự án hoàn thành.",
+      "van_ban_lien_quan": [
+        "58/2024/QH15",
+        "89/2025/QH15",
+        "99/2021/NĐ-CP",
+        "85/2025/NĐ-CP",
+        "275/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=215446",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1LXLZ28lj1e",
+      "nguoi_ky": "Hồ Đức Phớc",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/254-cp.signed.pdf",
+      "articleCount": 57,
       "hasFullText": true
     },
     {
@@ -2718,34 +2787,6 @@
       "anh_huong_pmu": "PMU cần rà soát lại quy trình lập, thẩm định, phê duyệt và thực hiện dự án theo đúng thẩm quyền tại điểm d khoản 1 Điều 10 Luật số 90/2025/QH15 để tránh vướng mắc trong công tác thanh quyết toán và kiểm toán.",
       "van_ban_lien_quan": [
         "Các nghị định hướng dẫn thi hành Luật số 90/2025/QH15"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-19",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
-      "id": "254_2025_nd-cp",
-      "so_hieu": "254/2025/NĐ-CP",
-      "ten": "Nghị định quy định về việc tra cứu, cập nhật hệ thống văn bản quy phạm pháp luật và tình trạng hiệu lực",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-01-15",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản giả định/tra cứu mẫu dùng cho hệ thống PMU. Theo cơ sở dữ liệu thực tế tại thời điểm hiện tại, số hiệu Nghị định 254/2025/NĐ-CP chưa được ban hành chính thức. Do đó, đây là biểu mẫu tra cứu chuẩn hóa phục vụ công tác pháp chế quản lý dự án đầu tư xây dựng.",
-      "diem_moi": [
-        "Chuẩn hóa mã định danh văn bản pháp luật trên hệ thống PMU Việt Nam",
-        "Cập nhật quy định về quản lý chi phí và hợp đồng xây dựng",
-        "Tăng cường trách nhiệm của Chủ đầu tư/Ban QLDA trong việc rà soát hiệu lực văn bản"
-      ],
-      "anh_huong_pmu": "Ban QLDA cần lưu ý kiểm tra lại số hiệu văn bản thực tế trên Cơ sở dữ liệu quốc gia về pháp luật trước khi áp dụng vào công tác lập, thẩm định và phê duyệt thiết kế - dự toán.",
-      "van_ban_lien_quan": [
-        "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 35/2023/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -3620,6 +3661,39 @@
       "ngay_cap_nhat": "2026-12-19",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "71_2024_nd_cp",
+      "so_hieu": "71/2024/NĐ-CP",
+      "ten": "Nghị định quy định về giá đất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-06-27",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Trần Hồng Hà",
+      "linh_vuc": "dat-dai-gpmb",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 40 Điều Nghị định 71/2024/NĐ-CP quy định chi tiết 04 phương pháp định giá đất, trình tự xây dựng/điều chỉnh Bảng giá đất hằng năm, định giá đất cụ thể và tư vấn xác định giá đất theo Luật Đất đai 31/2024/QH15 (nâng cấp từ bản tóm tắt 3 điều cũ).",
+      "diem_moi": [
+        "Quy định chi tiết 04 phương pháp định giá đất: So sánh, Thu nhập, Thặng dư, Hệ số điều chỉnh giá đất (Điều 4–9).",
+        "Chuẩn hóa trình tự xây dựng, điều chỉnh Bảng giá đất hằng năm áp dụng từ 01/01/2026 (Điều 11–17).",
+        "Quy định rõ hồ sơ, trình tự xác định giá đất cụ thể làm căn cứ bồi thường GPMB và giao/thuê đất dự án (Điều 28–35)."
+      ],
+      "anh_huong_pmu": "Ban QLDA căn cứ trực tiếp khi thuê tư vấn định giá đất, thẩm định giá đất cụ thể phục vụ lập phương án bồi thường GPMB và tính chi phí sử dụng đất trong tổng mức đầu tư dự án.",
+      "van_ban_lien_quan": [
+        "31/2024/QH15",
+        "44/2014/NĐ-CP",
+        "12/2024/NĐ-CP",
+        "88/2024/NĐ-CP",
+        "226/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210523",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/7/71-cp.signed.pdf",
+      "ngay_cap_nhat": "2026-12-19",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1LXLZ28lj1e",
+      "articleCount": 41,
       "hasFullText": true
     },
     {
