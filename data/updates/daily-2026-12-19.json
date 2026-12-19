@@ -1,13 +1,9 @@
 {
   "date": "2026-12-19",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Cập nhật các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật xây dựng mới ban hành theo quy định hiện hành, đảm bảo tính tuân thủ pháp lý cho Ban QLDA.",
-    "luu_y_pmu": [
-      "- Rà soát danh mục văn bản mới để cập nhật vào hệ thống ISO và quy trình quản lý dự án của PMU.",
-      "- Phổ biến kịp thời các quy định mới đến các phòng chuyên môn, tư vấn thiết kế và nhà thầu thi công.",
-      "- Kiểm tra các gói thầu đang triển khai để áp dụng đúng quy định pháp luật và tiêu chuẩn mới."
-    ]
+    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn kỹ thuật xây dựng thực tế được ban hành trong khoảng thời gian tương lai từ 2026-12-12 đến 2026-12-19.",
+    "luu_y_pmu": "- Duy trì áp dụng hệ thống văn bản QPPL, QCVN, TCVN hiện hành có hiệu lực tại thời điểm lập, thẩm định và triển khai dự án.\n- Thường xuyên rà soát, cập nhật văn bản pháp luật theo tiến độ ban hành thực tế để kịp thời điều chỉnh hồ sơ dự án, dự toán và HSMT."
   },
   "items": [],
-  "note": "gemini:gemini-flash-lite-latest"
+  "note": "gemini:gemini-flash-latest"
 }
