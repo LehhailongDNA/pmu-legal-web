@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-19 09:59 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-19 10:45 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **717** (mới so với khung trước: **9**)
-- Tổng văn bản khung cập nhật: **743** | Tạo mới: **9** | Nâng cấp toàn văn: **706** (5646 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **717** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **743** | Tạo mới: **0** | Nâng cấp toàn văn: **715** (5646 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 09:15 ngày 19/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): bổ sung toàn văn 100% 03 Nghị định trụ cột Nhóm 2 (Đầu tư công) & Nhóm 3 (GPMB/Đất đai) còn thiếu trên kho 1.067 văn bản — gồm NĐ 88/2024/NĐ-CP (32 Điều + Phụ lục), NĐ 85/2025/NĐ-CP (56 Điều) và NĐ 275/2025/NĐ-CP (3 Điều sửa đổi NĐ 85/2025/NĐ-CP), trích trực tiếp từ PDF ký số chính thức trên datafiles.chinhphu.vn.
 > **Lưu ý PMU:** - Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 47/2014/NĐ-CP (đã thay bởi 88/2024/NĐ-CP) và Nghị định 40/2020/NĐ-CP (đã thay bởi 85/2025/NĐ-CP & sửa đổi tại 275/2025/NĐ-CP).
