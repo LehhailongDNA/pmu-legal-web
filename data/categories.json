@@ -7106,6 +7106,42 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_2090",
+              "docCode": "TCVN 2090:2013",
+              "title": "Sơn và véc ni - Phép thử cắt ô lưới",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4196_1995",
+              "docCode": "TCVN 4196:1995",
+              "title": "Đất xây dựng - Phương pháp xác định độ ẩm trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3116_1993",
+              "docCode": "TCVN 3116:1993",
+              "title": "Bê tông nặng - Phương pháp xác định cường độ nén",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5669",
+              "docCode": "TCVN 5669:1992",
+              "title": "Cao su và cao su tổng hợp - Xác định hàm lượng tro",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8639,6 +8675,33 @@
               "id": "tcvn_7499",
               "docCode": "TCVN 7499:2005",
               "title": "Đất xây dựng - Phương pháp xác định độ lún trong phòng bằng thiết bị nén lún một trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9191_2012",
+              "docCode": "TCVN 9191:2012",
+              "title": "Thi công và nghiệm thu hệ thống chống sét cho các công trình xây dựng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8877_2011",
+              "docCode": "TCVN 8877:2011",
+              "title": "Lớp móng cấp phối đá dăm trong kết cấu áo đường ô tô - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6355_3",
+              "docCode": "TCVN 6355-3:2009",
+              "title": "Cọc - Phương pháp thử nghiệm hiện trường - Phần 3: Xác định sức chịu tải của cọc bằng phương pháp thử tĩnh nén dọc trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -10450,6 +10513,15 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_13948",
+              "docCode": "TCVN 13948:2024",
+              "title": "Tiêu chuẩn quốc gia TCVN 13948:2024 về Công trình giao thông - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11083,6 +11155,15 @@
               "id": "tcvn_7568_22_2016",
               "docCode": "TCVN 7568-22:2016",
               "title": "Hệ thống báo cháy - Phần 22: Thiết bị kiểm tra và phát hiện cháy qua đường ống",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5760",
+              "docCode": "TCVN 5760:1993",
+              "title": "Hệ thống tiêu chuẩn an toàn cháy. Yêu cầu chung",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
