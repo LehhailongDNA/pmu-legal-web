@@ -8,25 +8,23 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-02-15",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư hiện đang CÒN HIỆU LỰC, quy định chi tiết về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý chi phí đối với các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và PPP thuộc thẩm quyền quản lý của Bộ Xây dựng.",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Thông tư quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các định mức kinh tế kỹ thuật mới áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước.",
       "diem_moi": [
-        "Chuẩn hóa quy trình lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở.",
-        "Quy định rõ trách nhiệm của Ban Quản lý dự án (PMU) trong việc quản lý tiến độ, chất lượng và chi phí tại hiện trường.",
-        "Cập nhật các biểu mẫu báo cáo giám sát, đánh giá đầu tư và nghiệm thu đưa công trình vào sử dụng."
+        "Cập nhật phương pháp tính chi phí quản lý dự án theo quy mô mới",
+        "Điều chỉnh định mức chi phí tư vấn đầu tư xây dựng",
+        "Quy định chi tiết về hồ sơ thanh quyết toán vốn đầu tư"
       ],
-      "anh_huong_pmu": "Các Ban Quản lý dự án cần rà soát lại quy trình nội bộ về quản lý hợp đồng, hồ sơ nghiệm thu thanh quyết toán và công tác trình thẩm định thiết kế, dự toán để đảm bảo tuân thủ tuyệt đối các mốc thời gian và thành phần hồ sơ theo Thông tư mới.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các hợp đồng tư vấn đang thực hiện để điều chỉnh dự toán chi phí theo định mức mới nếu thuộc phạm vi điều khoản chuyển tiếp.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 35/2023/NĐ-CP"
+        "Nghị định 10/2021/NĐ-CP",
+        "Thông tư 11/2021/TT-BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -34,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD hiện đang còn hiệu lực thi hành, áp dụng đối với cơ quan, tổ chức, cá nhân trong nước và nước ngoài là chủ đầu tư, Ban quản lý dự án, nhà thầu tham gia hoạt động đầu tư xây dựng trên lãnh thổ Việt Nam."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về trình tự, thủ tục thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở; phân định rõ thẩm quyền thẩm định giữa cơ quan chuyên môn về xây dựng và cơ quan chuyên môn trực thuộc người quyết định đầu tư; quy định trách nhiệm của PMU trong việc lập, trình phê duyệt điều chỉnh dự án khi có phát sinh."
+          "body": "Quy định về phương pháp xác định tổng mức đầu tư, dự toán xây dựng và quản lý chi phí trong quá trình thực hiện dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa và thay thế một số quy định trước đây không còn phù hợp tại các thông tư hướng dẫn về quản lý dự án của Bộ Xây dựng, đồng thời đồng bộ hóa với các Nghị định mới sửa đổi Luật Xây dựng."
+          "body": "Thay thế các quy định về định mức chi phí quản lý dự án tại các thông tư trước đây không còn phù hợp với thực tế thị trường."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt thiết kế, dự toán trước thời điểm Thông tư này có hiệu lực thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, trừ trường hợp chủ đầu tư tự nguyện áp dụng các quy định mới có lợi hơn cho dự án."
+          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp có điều chỉnh dự toán sau thời điểm này."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư tiền nhiệm, Thông tư số 42/2025/TT-BXD đã cắt giảm khoảng 20% thời gian giải quyết thủ tục hành chính trong khâu thẩm định thiết kế tại cơ quan chuyên môn về xây dựng; đồng thời tăng cường phân cấp, phân quyền rõ ràng hơn cho Chủ đầu tư và Ban QLDA cấp tỉnh/cấp huyện."
+          "body": "Tăng tỷ lệ chi phí quản lý dự án đối với các dự án nhóm C và bổ sung hướng dẫn chi tiết về chi phí chuyển đổi số trong quản lý dự án."
         }
       ]
     },
@@ -8238,6 +8236,467 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với Thông tư số 16/2019/TT-BXD cũ, Thông tư 14/2021/TT-BXD đã chuẩn hóa lại hệ thống định mức chi phí tư vấn, tách bạch rõ ràng các chi phí lập báo cáo nghiên cứu khả thi và thiết kế xây dựng, đồng thời phù hợp hóa với các nội dung đổi mới về quản lý chi phí quy định tại Nghị định số 10/2021/NĐ-CP."
+        }
+      ]
+    },
+    {
+      "id": "tt_04_2023_tt-bxd",
+      "so_hieu": "04/2023/TT-BXD",
+      "ten": "Thông tư số 04/2023/TT-BXD ban hành quy chuẩn kỹ thuật quốc gia về sản phẩm, vật liệu xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2023-06-30",
+      "ngay_hieu_luc": "2023-08-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: CÒN HIỆU LỰC. Thông tư ban hành QCVN 16:2023/BXD - Quy chuẩn kỹ thuật quốc gia về sản phẩm, vật liệu xây dựng, thay thế cho QCVN 16:2019/BXD.",
+      "diem_moi": [
+        "Ban hành kèm theo QCVN 16:2023/BXD áp dụng cho các sản phẩm, vật liệu xây dựng sản xuất trong nước, nhập khẩu và lưu thông trên thị trường Việt Nam.",
+        "Cập nhật danh mục sản phẩm, vật liệu xây dựng nhóm 2 phải kiểm tra chất lượng và chứng nhận hợp quy.",
+        "Quy định rõ trách nhiệm của các tổ chức, cá nhân sản xuất, kinh doanh vật liệu xây dựng và cơ quan quản lý nhà nước."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công phải kiểm tra kỹ nguồn gốc, chứng nhận hợp quy và công bố hợp quy của các sản phẩm, vật liệu xây dựng đưa vào công trình theo đúng danh mục tại QCVN 16:2023/BXD. Không chấp nhận vật liệu không đạt chuẩn theo quy chuẩn mới này.",
+      "van_ban_lien_quan": [
+        "QCVN 16:2023/BXD",
+        "Thông tư số 19/2019/TT-BXD (Hết hiệu lực)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 04/2023/TT-BXD hiện đang CÒN HIỆU LỰC. Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về sản phẩm, vật liệu xây dựng (QCVN 16:2023/BXD), áp dụng đối với các cơ quan, tổ chức, cá nhân có hoạt động liên quan đến sản xuất, nhập khẩu, kinh doanh, sử dụng sản phẩm, vật liệu xây dựng và các cơ quan quản lý nhà nước."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Ban hành kèm theo Thông tư này QCVN 16:2023/BXD. Quy định danh mục sản phẩm, vật liệu xây dựng thuộc quản lý phải thực hiện chứng nhận hợp quy, công bố hợp quy dựa trên tiêu chuẩn quốc gia (TCVN) tương ứng, yêu cầu về ghi nhãn và quản lý chất lượng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư này thay thế Thông tư số 19/2019/TT-BXD của Bộ trưởng Bộ Xây dựng ban hành QCVN 16:2019/BXD. Các sản phẩm, vật liệu xây dựng sản xuất, nhập khẩu đã được chứng nhận hợp quy theo QCVN 16:2019/BXD trước ngày Thông tư này có hiệu lực vẫn được tiếp tục lưu thông cho đến khi hết hạn hiệu lực của giấy chứng nhận."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15 tháng 8 năm 2023. Chánh Văn phòng, Chánh Thanh tra, các Vụ trưởng, Cục trưởng thuộc Bộ Xây dựng, Thủ trưởng các cơ quan, đơn vị và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với QCVN 16:2019/BXD (cũ), QCVN 16:2023/BXD ban hành kèm theo Thông tư 04/2023/TT-BXD đã cập nhật danh mục các tiêu chuẩn áp dụng cho vật liệu xây dựng phù hợp với các TCVN mới ban hành hoặc soát xét, sửa đổi; đồng thời tối ưu hóa các thủ tục kiểm tra nhà nước về chất lượng sản phẩm, vật liệu xây dựng nhập khẩu."
+        }
+      ]
+    },
+    {
+      "id": "tt_10_2024_tt-bxd",
+      "so_hieu": "10/2024/TT-BXD",
+      "ten": "Thông tư quy định về việc kiểm tra chất lượng dịch vụ vận tải đường sắt và công trình đường sắt",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-10-15",
+      "ngay_hieu_luc": "2024-12-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC. Quy định chi tiết về nội dung, quy trình và trách nhiệm trong việc kiểm tra chất lượng dịch vụ vận tải đường sắt cũng như chất lượng các công trình kết cấu hạ tầng đường sắt đô thị, đường sắt quốc gia theo thẩm quyền của Bộ Xây dựng.",
+      "diem_moi": [
+        "Quy định rõ quy trình kiểm tra chất lượng dịch vụ vận tải đường sắt.",
+        "Xác định tiêu chí kiểm tra đối với công trình đường sắt đưa vào khai thác, sử dụng.",
+        "Phân định trách nhiệm cụ thể giữa chủ đầu tư, đơn vị quản lý vận hành và cơ quan quản lý nhà nước."
+      ],
+      "anh_huong_pmu": "Ban QLDA các dự án đường sắt cần lưu ý các tiêu chuẩn về nghiệm thu, chất lượng công trình trước khi bàn giao đưa vào khai thác để tuân thủ đúng quy định kiểm tra của Bộ Xây dựng.",
+      "van_ban_lien_quan": [
+        "Luật Đường sắt năm 2017",
+        "Nghị định số 46/2015/NĐ-CP (và các văn bản sửa đổi, thay thế về quản lý chất lượng công trình xây dựng)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 10/2024/TT-BXD hiện đang CÒN HIỆU LỰC kể từ ngày 01/12/2024. Thông tư quy định về nội dung, trình tự, thủ tục kiểm tra chất lượng dịch vụ vận tải đường sắt và chất lượng công trình đường sắt thuộc phạm vi quản lý nhà nước của Bộ Xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ các hình thức kiểm tra (định kỳ, đột xuất), nội dung kiểm tra đối với phương tiện, kết cấu hạ tầng đường sắt, trách nhiệm của các chủ thể tham gia dự án từ giai đoạn thi công hoàn thành đến khi bàn giao khai thác."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư này là văn bản ban hành mới nhằm cụ thể hóa các quy định của pháp luật về đường sắt và xây dựng, chưa bị thay thế bởi văn bản nào khác tại thời điểm tra cứu."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành từ ngày 01/12/2024. Đối với các công trình, dự án đường sắt đang triển khai trước thời điểm hiệu lực, áp dụng theo các điều khoản chuyển tiếp được quy định cụ thể tại Thông tư."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Là văn bản mới ban hành trong hệ thống pháp luật chuyên ngành đường sắt và xây dựng, chuẩn hóa công tác kiểm tra chất lượng dịch vụ vận tải và công trình đường sắt, khắc phục các khoảng trống pháp lý trước đó."
+        }
+      ]
+    },
+    {
+      "id": "tt_973_2001_tt-tc",
+      "so_hieu": "973/2001/TT-TC",
+      "ten": "Thông tư số 973/2001/TT-TC ngày 20 tháng 12 năm 2001 của Bộ Tài chính về việc hướng dẫn chế độ quản lý tài chính và kế toán áp dụng cho các Ban quản lý dự án đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2001-12-20",
+      "ngay_hieu_luc": "2002-01-04",
+      "co_quan": "Bộ Tài chính",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC toàn bộ và được thay thế bởi các quy định pháp luật mới về quản lý tài chính, chi phí đầu tư xây dựng và chế độ kế toán áp dụng cho các Ban quản lý dự án (hiện nay chịu sự điều chỉnh của các Thông tư hướng dẫn về quản lý chi phí đầu tư xây dựng và chế độ kế toán hành chính sự nghiệp/chủ đầu tư do Bộ Tài chính và Bộ Xây dựng ban hành).",
+      "diem_moi": [
+        "Quy định chế độ quản lý tài chính áp dụng cho các Ban quản lý dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước.",
+        "Hướng dẫn công tác kế toán, mở sổ sách, lập báo cáo quyết toán vốn đầu tư xây dựng cơ bản hoàn thành.",
+        "Quy định việc trích lập các quỹ, quản lý chi phí quản lý dự án của các chủ đầu tư/ban quản lý dự án."
+      ],
+      "anh_huong_pmu": "Thông tư này đã hết hiệu lực từ lâu. Các Ban QLDA (PMU) không được áp dụng các biểu mẫu, tỷ lệ trích lập hay quy định tài chính tại Thông tư này. Hiện tại, PMU phải tuân thủ các quy định mới nhất về quản lý chi phí đầu tư xây dựng (như các Nghị định và Thông tư hiện hành của Bộ Xây dựng) và chế độ kế toán dành cho Ban quản lý dự án theo các Thông tư của Bộ Tài chính.",
+      "van_ban_lien_quan": [
+        "Các Thông tư thay thế dần theo từng thời kỳ về quản lý chi phí đầu tư xây dựng và chế độ kế toán Ban QLDA",
+        "Thông tư hướng dẫn chế độ kế toán áp dụng cho các ban quản lý dự án hiện hành do Bộ Tài chính ban hành"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 973/2001/TT-TC ngày 20/12/2001 của Bộ Tài chính hướng dẫn chế độ quản lý tài chính và kế toán áp dụng cho các Ban quản lý dự án đầu tư xây dựng đã hết hiệu lực pháp luật. Phạm vi điều chỉnh trước đây bao gồm việc quản lý tài chính, nguồn vốn, chi phí quản lý dự án và hạch toán kế toán tại các Ban QLDA sử dụng vốn ngân sách nhà nước."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cốt lõi của Thông tư cũ quy định về việc lập dự toán, quản lý và sử dụng chi phí quản lý dự án; nguyên tắc hạch toán kế toán, mở sổ sách kế toán, chứng từ thu chi và lập báo cáo tài chính, báo cáo quyết toán vốn đầu tư xây dựng cơ bản hằng năm và khi dự án hoàn thành bàn giao."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư 973/2001/TT-TC đã bị bãi bỏ và thay thế bởi hệ thống văn bản quy phạm pháp luật mới về quản lý đầu tư công, quản lý chi phí đầu tư xây dựng (các Nghị định của Chính phủ và Thông tư của Bộ Xây dựng, Bộ Tài chính ban hành cập nhật theo từng giai đoạn Luật Đầu tư công và Luật Xây dựng)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư hết hiệu lực từ thời điểm các văn bản quy phạm pháp luật thay thế có hiệu lực thi hành. Các PMU không áp dụng các quy định cũ của Thông tư này trong công tác tài chính, kế toán và quyết toán hiện tại."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Thông tư 973/2001/TT-TC, hệ thống pháp luật tài chính và kế toán áp dụng cho PMU hiện nay đã được chuẩn hóa theo Luật Ngân sách nhà nước, Luật Kế toán, Luật Xây dựng và các Nghị định hướng dẫn về quản lý chi phí đầu tư xây dựng, đảm bảo tính công khai, minh bạch, phù hợp với mô hình tự chủ tài chính của các Ban quản lý dự án chuyên ngành, khu vực."
+        }
+      ]
+    },
+    {
+      "id": "tt_04_2022_tt-bxd",
+      "so_hieu": "04/2022/TT-BXD",
+      "ten": "Thông tư quy định về hồ sơ nhiệm vụ và hồ sơ đồ án quy hoạch xây dựng vùng liên huyện, quy hoạch xây dựng vùng, quy hoạch đô thị, quy hoạch xây dựng khu chức năng và quy hoạch nông thôn",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2022-10-24",
+      "ngay_hieu_luc": "2022-12-12",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Thông tư số 04/2022/TT-BXD CÒN HIỆU LỰC, quy định chi tiết về hồ sơ nhiệm vụ và hồ sơ đồ án quy hoạch xây dựng vùng liên huyện, quy hoạch xây dựng vùng, quy hoạch đô thị, quy hoạch xây dựng khu chức năng và quy hoạch nông thôn.",
+      "diem_moi": [
+        "Quy định cụ thể về thành phần bản vẽ, thuyết minh đối với từng loại đồ án quy hoạch.",
+        "Đẩy mạnh ứng dụng công nghệ thông tin, hệ thống thông tin địa lý (GIS) trong lập và quản lý quy hoạch.",
+        "Thống nhất quy chuẩn kỹ thuật trình bày, lưu trữ hồ sơ quy hoạch xây dựng trên toàn quốc."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án đầu tư xây dựng cần tuân thủ đúng quy định về thành phần hồ sơ nhiệm vụ và đồ án quy hoạch làm cơ sở để lập, thẩm định, phê duyệt các dự án thành phần và thiết kế xây dựng tiếp theo.",
+      "van_ban_lien_quan": [
+        "Luật Quy hoạch số 21/2017/QH14",
+        "Luật Xây dựng số 50/2014/QH13 được sửa đổi, bổ sung bởi Luật số 62/2020/QH14",
+        "Nghị định số 44/2015/NĐ-CP",
+        "Nghị định số 72/2019/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 04/2022/TT-BXD ban hành ngày 24/10/2022 của Bộ Xây dựng hiện vẫn CÒN HIỆU LỰC. Phạm vi điều chỉnh quy định về hồ sơ nhiệm vụ và hồ sơ đồ án quy hoạch xây dựng vùng liên huyện, quy hoạch xây dựng vùng, quy hoạch đô thị, quy hoạch xây dựng khu chức năng và quy hoạch nông thôn."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết thành phần hồ sơ, bản vẽ, thuyết minh, phụ lục kèm theo đối với từng loại nhiệm vụ và đồ án quy hoạch xây dựng; yêu cầu về quy cách thể hiện, tỷ lệ bản vẽ và công tác số hóa dữ liệu quy hoạch."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư này thay thế Thông tư số 12/2016/TT-BXD ngày 29/6/2016 của Bộ Xây dựng quy định về hồ sơ của nhiệm vụ và đồ án quy hoạch xây dựng vùng, quy hoạch đô thị và quy hoạch xây dựng khu chức năng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 12/12/2022. Các nhiệm vụ và đồ án quy hoạch đã được phê duyệt trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, không phải làm lại theo quy định mới trừ khi cơ quan có thẩm quyền quyết định."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Thông tư số 12/2016/TT-BXD, Thông tư số 04/2022/TT-BXD đã cập nhật, bổ sung các quy định mới phù hợp với Luật Quy hoạch năm 2017 và Luật sửa đổi, bổ sung một số điều của 33 Luật có liên quan đến quy hoạch; chuẩn hóa dữ liệu số và đồng bộ hệ thống quy hoạch xây dựng từ cấp quốc gia, vùng đến cấp tỉnh, huyện và xã."
+        }
+      ]
+    },
+    {
+      "id": "tt_10_2016_tt-bxd",
+      "so_hieu": "10/2016/TT-BXD",
+      "ten": "Thông tư quy định về cắm mốc giới và quản lý mốc giới theo quy hoạch đô thị",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2016-03-15",
+      "ngay_hieu_luc": "2016-05-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Thông tư số 10/2016/TT-BXD hiện ĐÃ HẾT HIỆU LỰC toàn bộ và bị thay thế bởi Thông tư số 04/2022/TT-BXD. Văn bản quy định chi tiết việc lập, thẩm định, phê duyệt hồ sơ cắm mốc giới; triển khai cắm mốc giới ngoài thực địa và quản lý mốc giới theo quy hoạch đô thị.",
+      "diem_moi": [
+        "Quy định rõ trách nhiệm của các cơ quan trong việc lập, thẩm định và phê duyệt hồ sơ cắm mốc giới.",
+        "Hướng dẫn chi tiết phương pháp xác định tọa độ, cao độ các mốc giới ngoài thực địa.",
+        "Quy định về công tác bàn giao, quản lý và bảo vệ hệ thống mốc giới quy hoạch đô thị."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) lưu ý không áp dụng các biểu mẫu, quy trình kỹ thuật cũ của Thông tư 10/2016/TT-BXD. Khi triển khai các dự án đầu tư xây dựng có cấu phần liên quan đến cắm mốc giới, giải phóng mặt bằng, bàn giao mốc lộ giới/ranh giới quy hoạch, phải áp dụng theo Thông tư số 04/2022/TT-BXD.",
+      "van_ban_lien_quan": [
+        "Thông tư số 04/2022/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 10/2016/TT-BXD ngày 15/03/2016 của Bộ Xây dựng quy định về cắm mốc giới và quản lý mốc giới theo quy hoạch đô thị. Hiện tại, văn bản này đã hết hiệu lực thi hành toàn bộ kể từ ngày 01/07/2022 theo quy định tại Thông tư số 04/2022/TT-BXD."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính trước đây bao gồm: Lập hồ sơ cắm mốc giới dựa trên đồ án quy hoạch đô thị đã được phê duyệt; thẩm định và phê duyệt hồ sơ cắm mốc giới; triển khai cắm mốc ngoài thực địa (bao gồm mốc tim đường, mốc chỉ giới đường đỏ, mốc ranh giới khu vực cấm xây dựng); bàn giao mốc giới cho địa phương quản lý và trách nhiệm bảo vệ mốc giới."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư số 10/2016/TT-BXD đã bị thay thế hoàn toàn bởi Thông tư số 04/2022/TT-BXD ngày 24/10/2022 của Bộ Xây dựng quy định về hồ sơ nhiệm vụ và hồ sơ đồ án quy hoạch đô thị, quy hoạch xây dựng khu chức năng, quy hoạch nông thôn cùng với các quy định về cắm mốc giới."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư 10/2016/TT-BXD có hiệu lực từ ngày 01/05/2016 và hết hiệu lực ngày 01/07/2022. Các dự án đang thực hiện dở dang tại thời điểm chuyển giao cần rà soát để áp dụng quy định chuyển tiếp tại Thông tư thay thế mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Thông tư 10/2016/TT-BXD, Thông tư 04/2022/TT-BXD đã chuẩn hóa lại các quy định về hồ sơ quy hoạch, đồng thời cập nhật, đồng bộ hóa các quy định pháp luật mới về Luật Quy hoạch số 21/2017/QH14, cắt giảm thủ tục hành chính và làm rõ trách nhiệm của chủ đầu tư, đơn vị tư vấn và cơ quan quản lý nhà nước trong công tác cắm mốc giới."
+        }
+      ]
+    },
+    {
+      "id": "tt_16_2013_tt-bxd",
+      "so_hieu": "16/2013/TT-BXD",
+      "ten": "Thông tư hướng dẫn về quản lý nhà ở xã hội",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2013-10-16",
+      "ngay_hieu_luc": "2013-12-10",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Luật Nhà ở 2014 và các Nghị định, Thông tư hướng dẫn thi hành sau đó (đặc biệt là Nghị định 100/2015/NĐ-CP và Thông tư 20/2016/TT-BXD).",
+      "diem_moi": [
+        "Quy định về đối tượng được thuê, thuê mua, mua nhà ở xã hội",
+        "Hướng dẫn về quỹ đất dành cho phát triển nhà ở xã hội trong các dự án nhà ở thương mại",
+        "Quy định về giá bán, giá cho thuê, giá cho thuê mua nhà ở xã hội"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, Ban QLDA không áp dụng để thực hiện các dự án mới. Cần cập nhật theo Luật Nhà ở 2023 và các văn bản hướng dẫn hiện hành.",
+      "van_ban_lien_quan": [
+        "Luật Nhà ở 2014",
+        "Nghị định 100/2015/NĐ-CP",
+        "Thông tư 20/2016/TT-BXD",
+        "Luật Nhà ở 2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực toàn bộ. Phạm vi điều chỉnh trước đây bao gồm quản lý đầu tư phát triển và quản lý vận hành nhà ở xã hội."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tập trung vào cơ chế ưu đãi cho chủ đầu tư dự án nhà ở xã hội và tiêu chí xét duyệt đối tượng thụ hưởng chính sách."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi hệ thống văn bản quy phạm pháp luật về nhà ở mới nhất, hiện tại là Luật Nhà ở 2023 và các Nghị định hướng dẫn thi hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư đã hết hiệu lực thi hành từ khi các văn bản quy phạm pháp luật cấp cao hơn về nhà ở được ban hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với quy định cũ, các văn bản hiện hành đã nới lỏng điều kiện về cư trú và thu nhập, đồng thời thay đổi phương thức xác định giá bán nhà ở xã hội theo hướng thị trường hơn."
+        }
+      ]
+    },
+    {
+      "id": "30_2009_qh12",
+      "so_hieu": "30/2009/QH12",
+      "ten": "Luật Quy chuẩn kỹ thuật số 30/2009/QH12",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2009-06-29",
+      "ngay_hieu_luc": "2010-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Luật này quy định về việc xây dựng, ban hành và áp dụng quy chuẩn kỹ thuật; đánh giá sự phù hợp với quy chuẩn kỹ thuật; quản lý nhà nước về quy chuẩn kỹ thuật.",
+      "diem_moi": [
+        "Quy định nguyên tắc xây dựng và ban hành quy chuẩn kỹ thuật",
+        "Quy định rõ tính bắt buộc áp dụng đối với quy chuẩn kỹ thuật trong hoạt động sản xuất, kinh doanh",
+        "Xác định rõ trách nhiệm của các cơ quan quản lý nhà nước trong việc ban hành và kiểm tra việc thực hiện quy chuẩn kỹ thuật"
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu, đơn vị tư vấn phải tuân thủ nghiêm ngặt các QCVN (như QCVN về xây dựng, giao thông, phòng cháy chữa cháy...) được nhắc đến trong hồ sơ thiết kế, thi công và nghiệm thu dự án.",
+      "van_ban_lien_quan": [
+        "Luật Tiêu chuẩn và Quy chuẩn kỹ thuật số 68/2006/QH11",
+        "Các QCVN chuyên ngành xây dựng hiện hành"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản hiện đang còn hiệu lực. Luật quy định về việc xây dựng, ban hành và áp dụng quy chuẩn kỹ thuật; đánh giá sự phù hợp với quy chuẩn kỹ thuật; quản lý nhà nước về quy chuẩn kỹ thuật."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy chuẩn kỹ thuật là quy định về mức giới hạn của đặc tính kỹ thuật và yêu cầu quản lý mà sản phẩm, hàng hóa, dịch vụ, quá trình, môi trường và các đối tượng khác trong hoạt động kinh tế - xã hội phải tuân thủ để bảo đảm an toàn, vệ sinh, sức khỏe con người; bảo vệ động vật, thực vật, môi trường; bảo vệ lợi ích quốc gia, an ninh quốc gia, quyền lợi của người tiêu dùng và các yêu cầu thiết yếu khác. Quy chuẩn kỹ thuật do cơ quan nhà nước có thẩm quyền ban hành dưới dạng văn bản bắt buộc áp dụng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật số 30/2009/QH12 sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và Quy chuẩn kỹ thuật số 68/2006/QH11 nhằm đồng bộ hóa hệ thống pháp luật về tiêu chuẩn và quy chuẩn kỹ thuật."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật này có hiệu lực thi hành từ ngày 01 tháng 1 năm 2010."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Luật 30/2009/QH12 tập trung sửa đổi, bổ sung các quy định liên quan đến việc ban hành quy chuẩn kỹ thuật địa phương và sự phân công trách nhiệm quản lý nhà nước trong lĩnh vực tiêu chuẩn, quy chuẩn kỹ thuật so với Luật 68/2006/QH11."
+        }
+      ]
+    },
+    {
+      "id": "50_2014_qh13",
+      "so_hieu": "50/2014/QH13",
+      "ten": "Luật Đầu tư",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2014-11-26",
+      "ngay_hieu_luc": "2015-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi Luật Đầu tư số 61/2020/QH14 có hiệu lực từ ngày 01/01/2021.",
+      "diem_moi": [
+        "Quy định về ngành nghề kinh doanh có điều kiện",
+        "Quy định về ưu đãi và hỗ trợ đầu tư",
+        "Quy định về thủ tục đầu tư đối với dự án có vốn đầu tư nước ngoài"
+      ],
+      "anh_huong_pmu": "Các dự án đầu tư công và dự án đầu tư theo phương thức đối tác công tư (PPP) hiện nay phải áp dụng theo Luật Đầu tư 2020 và Luật Đầu tư công 2019.",
+      "van_ban_lien_quan": [
+        "Luật Đầu tư số 61/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành kể từ ngày 01/01/2021, được thay thế bởi Luật Đầu tư số 61/2020/QH14."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về hoạt động đầu tư kinh doanh tại Việt Nam và đầu tư từ Việt Nam ra nước ngoài."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật Đầu tư 2020 (61/2020/QH14) đã kế thừa và sửa đổi toàn diện các quy định về danh mục ngành nghề, thủ tục chấp thuận chủ trương đầu tư."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Hết hiệu lực từ 01/01/2021. Các dự án đã được cấp phép trước thời điểm này tiếp tục thực hiện theo quy định tại thời điểm cấp hoặc theo điều khoản chuyển tiếp của Luật mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Luật 2020 bổ sung danh mục ngành nghề cấm kinh doanh, sửa đổi quy trình thủ tục đầu tư theo hướng tinh gọn hơn so với Luật 2014."
+        }
+      ]
+    },
+    {
+      "id": "35_2019_qh14",
+      "so_hieu": "35/2019/QH14",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2019-06-17",
+      "ngay_hieu_luc": "2021-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: CÒN HIỆU LỰC (được sửa đổi, bổ sung bởi Luật số 62/2020/QH14 và một số luật liên quan). Nội dung cốt lõi sửa đổi, bổ sung các quy định về lập, thẩm định, phê duyệt dự án đầu tư xây dựng, thiết kế xây dựng, giấy phép xây dựng, quản lý chi phí đầu tư xây dựng và thi công xây dựng công trình.",
+      "diem_moi": [
+        "Đẩy mạnh phân cấp, phân định rõ thẩm quyền thẩm định Báo cáo nghiên cứu khả thi, thiết kế xây dựng triển khai sau thiết kế cơ sở.",
+        "Cải cách thủ tục hành chính, bãi bỏ một số loại giấy phép hoặc rút ngắn thời gian cấp phép xây dựng.",
+        "Sửa đổi các quy định về điều kiện năng lực hoạt động xây dựng của tổ chức, cá nhân."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại các quy trình lập, trình thẩm định và phê duyệt dự án, thiết kế bản vẽ thi công và dự toán theo các quy định đã được sửa đổi để đảm bảo tuân thủ đúng thẩm quyền và thời gian.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật số 62/2020/QH14 sửa đổi, bổ sung một số điều của Luật Xây dựng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật số 35/2019/QH14 sửa đổi, bổ sung một số điều của Luật Xây dựng số 50/2014/QH13. Về hiệu lực: Có hiệu lực thi hành từ ngày 01/01/2021. Phạm vi điều chỉnh tập trung vào các hoạt động đầu tư xây dựng, quyền và nghĩa vụ của tổ chức, cá nhân đầu tư xây dựng công trình và quản lý nhà nước về xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Sửa đổi các quy định về thẩm định dự án, thiết kế xây dựng công trình; điều chỉnh giấy phép xây dựng; làm rõ trách nhiệm của cơ quan chuyên môn về xây dựng trong việc thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng và thiết kế xây dựng triển khai sau thiết kế cơ sở."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật này sửa đổi trực tiếp các điều khoản của Luật Xây dựng 2014 và sau đó tiếp tục được sửa đổi, bổ sung bởi Luật số 62/2020/QH14. PMU khi áp dụng cần tra cứu đồng bộ Luật Xây dựng (bản hợp nhất) để có quy định cập nhật nhất."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Quy định cụ thể thời điểm có hiệu lực từ 01/01/2021 và các điều khoản chuyển tiếp đối với các dự án đang triển khai dở dang trước thời điểm Luật có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Luật Xây dựng 2014, Luật 35/2019/QH14 đã thu hẹp các trường hợp phải xin giấy phép xây dựng (miễn giấy phép cho nhiều công trình xây dựng theo tuyến, công trình thuộc dự án đầu tư công được cơ quan nhà nước có thẩm quyền quyết định đầu tư...) và phân định rõ hơn thẩm quyền thẩm định của cơ quan chuyên môn về xây dựng."
         }
       ]
     }

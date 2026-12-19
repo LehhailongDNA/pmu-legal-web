@@ -920,6 +920,33 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "35_2019_qh14",
+              "docCode": "35/2019/QH14",
+              "title": "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "50_2014_qh13",
+              "docCode": "50/2014/QH13",
+              "title": "Luật Đầu tư",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "30_2009_qh12",
+              "docCode": "30/2009/QH12",
+              "title": "Luật Quy chuẩn kỹ thuật số 30/2009/QH12",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3322,6 +3349,60 @@
               "id": "tt_04_2014_tt_bl",
               "docCode": "04/2014/TT-BLĐTBXH",
               "title": "Thông tư hướng dẫn thực hiện chế độ bồi dưỡng dưỡng sức, phục hồi sức khỏe sau khi ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp đối với người lao động",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_10_2024_tt_bxd",
+              "docCode": "10/2024/TT-BXD",
+              "title": "Thông tư quy định về việc kiểm tra chất lượng dịch vụ vận tải đường sắt và công trình đường sắt",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_04_2023_tt_bxd",
+              "docCode": "04/2023/TT-BXD",
+              "title": "Thông tư số 04/2023/TT-BXD ban hành quy chuẩn kỹ thuật quốc gia về sản phẩm, vật liệu xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_04_2022_tt_bxd",
+              "docCode": "04/2022/TT-BXD",
+              "title": "Thông tư quy định về hồ sơ nhiệm vụ và hồ sơ đồ án quy hoạch xây dựng vùng liên huyện, quy hoạch xây dựng vùng, quy hoạch đô thị, quy hoạch xây dựng khu chức năng và quy hoạch nông thôn",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_10_2016_tt_bxd",
+              "docCode": "10/2016/TT-BXD",
+              "title": "Thông tư quy định về cắm mốc giới và quản lý mốc giới theo quy hoạch đô thị",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_16_2013_tt_bxd",
+              "docCode": "16/2013/TT-BXD",
+              "title": "Thông tư hướng dẫn về quản lý nhà ở xã hội",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_973_2001_tt_tc",
+              "docCode": "973/2001/TT-TC",
+              "title": "Thông tư số 973/2001/TT-TC ngày 20 tháng 12 năm 2001 của Bộ Tài chính về việc hướng dẫn chế độ quản lý tài chính và kế toán áp dụng cho các Ban quản lý dự án đầu tư xây dựng",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
