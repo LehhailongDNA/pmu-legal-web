@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-20 13:00 VN",
-  "total": 974,
+  "updated_vn": "2026-12-20 13:56 VN (Gemini V5 Fulltext Auto)",
+  "total": 975,
   "by_linh_vuc": {
     "xay-dung": [
       "N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -118,7 +118,7 @@
       "TCVN 14524:2024 — Công trình thủy lợi - Yêu cầu thiết kế hệ thống tưới tiết kiệm nước cho cây trồng",
       "TCVN 14177-2:2024 — Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế, thi công và nghiệm thu - Phần 2: Công trình đập đất",
       "TCVN 14270:2024 — Công trình thủy lợi - Yêu cầu thiết kế đập đất",
-      "01/2024/TT-BXD — Thông tư quy định về phân cấp và ủy quyền trong quản lý nhà nước về xây dựng thuộc phạm vi quản lý của Bộ Xây dựng",
+      "01/2024/TT-BXD — Thông tư quy định về phân cấp quản lý nhà nước trong lĩnh vực xây dựng thuộc phạm vi quản lý của Bộ Xây dựng",
       "48/2024/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
       "34/2024/NĐ-CP — Nghị định quy định về danh mục vật chứng, phương tiện, tài liệu, mẫu vật được lưu giữ tại cơ quan tiến hành tố tụng; việc thu gom, vận chuyển, bàn giao, bảo quản, niêm phong, mở niêm phong, tiêu hủy vật chứng, tài liệu, mẫu vật trong tố tụng hình sự",
       "TCVN 13926:2024 — Công trình thủy lợi - Yêu cầu thiết kế hệ thống quan trắc công trình",
@@ -956,6 +956,7 @@
       "03/2026/TT-BXD — Thông tư hướng dẫn một số điều của Nghị định về phát triển đô thị thông minh",
       "417/QĐ-TTg — Quyết định thành lập Hội đồng điều phối vùng Trung du và miền núi phía Bắc",
       "414/QĐ-TTg — Phê duyệt Quy hoạch tỉnh Cao Bằng thời kỳ 2021-2030, tầm nhìn đến năm 2050",
+      "416/QĐ-TTg — Quyết định phê duyệt Kế hoạch thực hiện Quy hoạch tỉnh Cao Bằng thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
       "QCVN 07:2016/BXD — Quy chuẩn kỹ thuật quốc gia về Các công trình hạ tầng kỹ thuật (ban hành kèm Thông tư 01/2016/TT-BXD — ĐÃ HẾT HIỆU LỰC)"
     ],
     "ha-tang": [
@@ -994,7 +995,7 @@
       "71/2024/NĐ-CP — Nghị định quy định về giá đất"
     ],
     "pccc": [
-      "50/2024/NĐ-CP — Sửa đổi, bổ sung một số điều của Nghị định 136/2020/NĐ-CP về Luật Phòng cháy và chữa cháy",
+      "50/2024/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
       "QCVN 06:2022/BXD (Sửa đổi 1:2023) — Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình",
       "2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia (15 TCVN lĩnh vực giống cây lâm nghiệp và công trình phòng cháy, chữa cháy rừng)"
     ],
@@ -5873,26 +5874,26 @@
     },
     {
       "so_hieu": "01/2024/TT-BXD",
-      "ten": "Thông tư quy định về phân cấp và ủy quyền trong quản lý nhà nước về xây dựng thuộc phạm vi quản lý của Bộ Xây dựng",
+      "ten": "Thông tư quy định về phân cấp quản lý nhà nước trong lĩnh vực xây dựng thuộc phạm vi quản lý của Bộ Xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2024-05-14",
+      "ngay_ban_hanh": "2024-05-15",
       "ngay_hieu_luc": "2024-07-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Quy định chi tiết việc phân cấp cho Sở Xây dựng và các cơ quan chuyên môn địa phương trong việc thẩm định dự án, thiết kế và kiểm tra công tác nghiệm thu.",
+      "tom_tat": "Quy định việc phân cấp cho Sở Xây dựng và UBND cấp huyện thực hiện một số nhiệm vụ quản lý nhà nước về giám định, kiểm tra công tác nghiệm thu.",
       "diem_moi": [
-        "Đẩy mạnh phân cấp cho địa phương quản lý các dự án nhóm B, C.",
-        "Quy định rõ quy trình ủy quyền giữa cơ quan trung ương và địa phương."
+        "Đẩy mạnh phân cấp cho địa phương trong việc kiểm tra công tác nghiệm thu công trình.",
+        "Làm rõ trách nhiệm của các cơ quan chuyên môn về xây dựng tại địa phương."
       ],
-      "anh_huong_pmu": "Thay đổi đầu mối nộp hồ sơ thẩm định thiết kế triển khai sau thiết kế cơ sở đối với các dự án do Bộ Xây dựng quản lý trước đây.",
+      "anh_huong_pmu": "PMU cần xác định lại cơ quan chủ trì kiểm tra nghiệm thu cho các dự án sắp hoàn thành để gửi hồ sơ đúng thẩm quyền.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng 2014",
-        "Luật sửa đổi bổ sung một số điều của Luật Xây dựng 2020"
+        "Luật Xây dựng",
+        "06/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://moc.gov.vn/vn/pages/VanBan.aspx",
       "muc_do": "huong_dan",
-      "ngay_cap_nhat": "2026-12-17",
+      "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-api-auto",
       "articleCount": 0,
       "hasFullText": false
@@ -5974,27 +5975,52 @@
       "hasFullText": false
     },
     {
+      "so_hieu": "416/QĐ-TTg",
+      "ten": "Quyết định phê duyệt Kế hoạch thực hiện Quy hoạch tỉnh Cao Bằng thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2024-05-13",
+      "ngay_hieu_luc": "2024-05-13",
+      "co_quan": "Thủ tướng Chính phủ",
+      "linh_vuc": "quy-hoach",
+      "tom_tat": "Xác định các dự án ưu tiên đầu tư, nguồn lực thực hiện và tiến độ triển khai các dự án hạ tầng trọng điểm tại tỉnh Cao Bằng.",
+      "diem_moi": [
+        "Danh mục chi tiết các dự án giao thông, hạ tầng kỹ thuật ưu tiên sử dụng vốn đầu tư công."
+      ],
+      "anh_huong_pmu": "Căn cứ để PMU khu vực lập kế hoạch chuẩn bị đầu tư và giải ngân cho các dự án nằm trong danh mục.",
+      "van_ban_lien_quan": [
+        "Luật Quy hoạch"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
       "so_hieu": "50/2024/NĐ-CP",
-      "ten": "Sửa đổi, bổ sung một số điều của Nghị định 136/2020/NĐ-CP về Luật Phòng cháy và chữa cháy",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
       "loai": "Nghị định",
-      "categoryId": "tcvn-pccc",
+      "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-05-10",
       "ngay_hieu_luc": "2024-05-15",
       "co_quan": "Chính phủ",
       "linh_vuc": "pccc",
-      "tom_tat": "Thay đổi căn bản về thẩm quyền thẩm duyệt thiết kế PCCC và danh mục các công trình thuộc diện phải thẩm duyệt. Đơn giản hóa thủ tục nghiệm thu PCCC cho các dự án đầu tư công.",
+      "tom_tat": "Phân cấp mạnh mẽ thẩm quyền thẩm duyệt thiết kế và nghiệm thu PCCC cho Công an cấp tỉnh và cấp huyện. Bổ sung các đối tượng công trình được miễn giảm thủ tục hành chính về PCCC.",
       "diem_moi": [
-        "Cắt giảm nhiều loại hình công trình không bắt buộc phải thẩm duyệt thiết kế",
-        "Phân cấp thẩm quyền thẩm duyệt từ Cục PCCC về Công an cấp tỉnh và cấp huyện"
+        "Cắt giảm nhiều thủ tục hành chính trong thẩm duyệt thiết kế PCCC.",
+        "Phân cấp thẩm quyền nghiệm thu về PCCC cho địa phương.",
+        "Bổ sung quy định về cải tạo, thay đổi tính chất sử dụng công trình."
       ],
-      "anh_huong_pmu": "Rút ngắn thời gian thực hiện thủ tục hành chính; cần cập nhật lại danh mục hồ sơ trình thẩm duyệt cho các dự án dân dụng và công nghiệp.",
+      "anh_huong_pmu": "PMU cần rà soát lại hồ sơ thiết kế các dự án đang triển khai để áp dụng quy trình thẩm duyệt mới, rút ngắn thời gian chờ đợi.",
       "van_ban_lien_quan": [
-        "Nghị định 136/2020/NĐ-CP",
+        "136/2020/NĐ-CP",
         "Luật Phòng cháy và chữa cháy"
       ],
-      "link_tham_khao": "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Nghi-dinh-50-2024-ND-CP-sua-doi-Nghi-dinh-136-2020-ND-CP-huong-dan-Luat-Phong-chay-va-chua-chay-565451.aspx",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210167",
       "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-18",
+      "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-api-auto",
       "articleCount": 0,
       "hasFullText": false
@@ -6060,19 +6086,19 @@
       "ngay_hieu_luc": "2024-04-26",
       "co_quan": "Bộ Kế hoạch và Đầu tư",
       "linh_vuc": "dau-thau",
-      "tom_tat": "Ban hành các mẫu hồ sơ mời thầu (E-HSMT) mới cho xây lắp, mua sắm hàng hóa, dịch vụ tư vấn và phi tư vấn qua mạng.",
+      "tom_tat": "Quy định các mẫu hồ sơ mời thầu (E-HSMT) mới nhất áp dụng cho đấu thầu qua mạng theo Luật Đấu thầu 2023.",
       "diem_moi": [
-        "Cập nhật các tiêu chí đánh giá về uy tín nhà thầu và sử dụng hàng hóa nội địa.",
-        "Số hóa toàn bộ quy trình xét thầu trên hệ thống mới."
+        "Cập nhật toàn bộ mẫu E-HSMT cho xây lắp, mua sắm hàng hóa, dịch vụ tư vấn.",
+        "Quy định chi tiết việc đánh giá hồ sơ dự thầu trên hệ thống mới."
       ],
-      "anh_huong_pmu": "Bắt buộc áp dụng mẫu E-HSMT mới cho tất cả các gói thầu bắt đầu tổ chức lựa chọn nhà thầu từ ngày thông tư có hiệu lực.",
+      "anh_huong_pmu": "Bắt buộc áp dụng các mẫu hồ sơ mới cho tất cả các gói thầu đăng tải từ ngày Thông tư có hiệu lực.",
       "van_ban_lien_quan": [
         "Luật Đấu thầu 2023",
-        "Nghị định 24/2024/NĐ-CP"
+        "24/2024/NĐ-CP"
       ],
-      "link_tham_khao": "https://thuvienphapluat.vn/van-ban/Dau-thau/Thong-tu-06-2024-TT-BKHDT-huong-dan-cung-cap-thong-tin-ve-lua-chon-nha-thau-608465.aspx",
-      "muc_do": "thay_the",
-      "ngay_cap_nhat": "2026-12-18",
+      "link_tham_khao": "https://muasamcong.mpi.gov.vn/",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-api-auto",
       "articleCount": 0,
       "hasFullText": false
