@@ -8294,6 +8294,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_8825_2011",
+              "docCode": "TCVN 8825:2011",
+              "title": "Phụ gia khoáng cho bê tông và vữa - Phụ gia khoáng hoạt tính cao (Silica fume và tro trấu nghiền mịn)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1595_2",
+              "docCode": "TCVN 1595-2:1974",
+              "title": "Cao su - Phương pháp xác định độ cứng - Phần 2: Độ cứng IRHD (độ cứng cao su quốc tế)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10061,6 +10079,15 @@
               "id": "tcxd_259_2001",
               "docCode": "TCXD 259:2001",
               "title": "Tiêu chuẩn xây dựng Việt Nam về Nhà cao tầng - Tiêu chuẩn thiết kế thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8859_2011",
+              "docCode": "TCVN 8859:2011",
+              "title": "Mặt đường bê tông nhựa nóng - Thi công và nghiệm thu",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -12142,6 +12169,24 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9504",
+              "docCode": "TCVN 9504:2013",
+              "title": "Đường thủy nội địa - Công trình bờ - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8216_2009",
+              "docCode": "TCVN 8216:2009",
+              "title": "Công trình thủy lợi - Thiết kế đập đất đầm nén",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12802,6 +12847,42 @@
               "id": "tcvn_9311_6",
               "docCode": "TCVN 9311-6:2012",
               "title": "Thử nghiệm khả năng chịu lửa - Các bộ phận của công trình xây dựng - Phần 6: Yêu cầu cụ thể đối với cầu thang bộ",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_29_2023",
+              "docCode": "TCVN 7568-29:2023",
+              "title": "Hệ thống báo cháy - Phần 29: Đầu báo cháy khói kiểu điểm sử dụng tán xạ ánh sáng, truyền qua ánh sáng hoặc ion hóa",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_22",
+              "docCode": "TCVN 7568-22:2018",
+              "title": "Hệ thống báo cháy - Phần 22: Thiết bị kiểm tra và phát hiện khói đường hút",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_15",
+              "docCode": "TCVN 7568-15:2015",
+              "title": "Hệ thống báo cháy - Phần 15: Thiết bị chỉ báo cháy dạng điểm",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_8",
+              "docCode": "TCVN 7568-8:2013",
+              "title": "Hệ thống báo cháy - Phần 8: Thiết bị báo cháy và xả khí",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
