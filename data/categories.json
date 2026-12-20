@@ -1118,6 +1118,33 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "114_2025_qh15",
+              "docCode": "114/2025/QH15",
+              "title": "Luật Quy hoạch đô thị và nông thôn",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "127_2025_qh15",
+              "docCode": "127/2025/QH15",
+              "title": "Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "141_2025_qh15",
+              "docCode": "141/2025/QH15",
+              "title": "Luật số 141/2025/QH15 (Giả định/Tra cứu cơ sở dữ liệu pháp luật hiện hành)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2700,6 +2727,51 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 53
+            },
+            {
+              "id": "143_2017_nd_cp",
+              "docCode": "143/2017/NĐ-CP",
+              "title": "Nghị định quy định về bảo vệ công trình quan trọng liên quan đến an ninh quốc gia",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "62_2016_nd_cp",
+              "docCode": "62/2016/NĐ-CP",
+              "title": "Nghị định quy định về điều kiện hoạt động giám định tư pháp xây dựng và thí nghiệm chuyên ngành xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "23_2016_nd_cp",
+              "docCode": "23/2016/NĐ-CP",
+              "title": "Nghị định về xây dựng, quản lý, sử dụng nghĩa trang và cơ sở hỏa táng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "12_2015_nd_cp",
+              "docCode": "12/2015/NĐ-CP",
+              "title": "Nghị định quy định chi tiết thi hành một số điều của Luật Thuế thu nhập cá nhân, Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân và Luật sửa đổi, bổ sung một số điều của các Luật về thuế",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "50_2010_nd_cp",
+              "docCode": "50/2010/NĐ-CP",
+              "title": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế tài nguyên",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3763,6 +3835,15 @@
               "id": "tt_21_2014_tt_bxd",
               "docCode": "21/2014/TT-BXD",
               "title": "Thông tư quy định về quản lý chất lượng xây dựng các công trình đặc thù",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_41_2024_bxd",
+              "docCode": "41/2024/TT-BXD",
+              "title": "Thông tư quy định về quản lý chi phí đầu tư xây dựng",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
