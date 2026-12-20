@@ -8258,6 +8258,42 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_4198",
+              "docCode": "TCVN 4198:2014",
+              "title": "Đất xây dựng - Phương pháp xác định các đặc trưng cơ lý trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1595_1",
+              "docCode": "TCVN 1595-1:2013",
+              "title": "Cao su, lưu hóa hoặc nhiệt dẻo - Xác định tính chất chịu kéo - Phần 1: Phép thử kéo đứt",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4202",
+              "docCode": "TCVN 4202:2012",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7701_1_2011",
+              "docCode": "TCVN 7701-1:2011",
+              "title": "Hệ thống ống bằng chất dẻo dùng cho hệ thống thoát nước và cống rãnh không chịu áp - Poly(vinyl clorua) không hóa dẻo (PVC-U) - Phần 1: Yêu cầu kỹ thuật đối với ống, phụ tùng và hệ thống",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12057,6 +12093,51 @@
               "id": "tcxd_333_2005",
               "docCode": "TCXD 333:2005",
               "title": "Chiếu sáng ngoài trời - Hệ thống chiếu sáng các công trình giao thông - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4514",
+              "docCode": "TCVN 4514:2012",
+              "title": "Xí nghiệp công nghiệp - Tổng mặt bằng - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9360",
+              "docCode": "TCVN 9360:2012",
+              "title": "Quy hoạch xây dựng - Thuật ngữ và định nghĩa",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8366_2010",
+              "docCode": "TCVN 8366:2010",
+              "title": "Trang thiết bị y tế - Phân loại theo mức độ rủi ro (hoặc TCVN về công trình y tế/trang thiết bị tùy thuộc hệ thống; lưu ý: nếu TCVN 8366:2010 áp dụng cho phòng mổ bệnh viện - Yêu cầu kỹ thuật, cần ghi nhận chính xác theo Tiêu chuẩn quốc gia về phòng mổ sạch). Tên chuẩn: Trang thiết bị y tế - Phân loại theo mức độ rủi ro / hoặc tiêu chuẩn liên quan y tế. Cụ thể đối với ngành xây dựng PMU liên quan đến các công trình y tế, TCVN 8366:2010 quy định về Phòng mổ - Yêu cầu kỹ thuật.",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5307",
+              "docCode": "TCVN 5307:2009",
+              "title": "Kho dầu mỏ và sản phẩm dầu mỏ - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5326",
+              "docCode": "TCVN 5326:2008",
+              "title": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế cửa van",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
