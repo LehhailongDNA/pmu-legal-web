@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-20 17:39 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-20 17:52 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **984** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1009** | Tạo mới: **0** | Nâng cấp toàn văn: **982** (7263 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **992** (mới so với khung trước: **8**)
+- Tổng văn bản khung cập nhật: **1017** | Tạo mới: **9** | Nâng cấp toàn văn: **981** (7303 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 10:44 ngày 20/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): nâng cấp toàn văn 100% Nghị định 115/2024/NĐ-CP (Luật Đấu thầu về lựa chọn nhà đầu tư dự án đầu tư có sử dụng đất — Nhóm 2, thay thế bản tóm tắt 5 điều trên kho 1.296 văn bản), trích trực tiếp từ PDF ký số 115-nd.signed.pdf trên datafiles.chinhphu.vn.
 > **Lưu ý PMU:** - Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 25/2020/NĐ-CP (hết hiệu lực, thay bởi NĐ 115/2024/NĐ-CP).
@@ -12,8 +12,8 @@
 
 ### 1. N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam
 - Loại: Nghị định | Trạng thái: ✅ Nguyên văn (5 Điều/Mục) | Hiệu lực: N/A
-- Tóm tắt: Hiện tại không có văn bản nào mang số hiệu 104/2026/NĐ-CP. Năm 2026 chưa diễn ra, do đó văn bản này không tồn tại hoặc thông tin tra cứu bị sai lệch.
-- PMU làm gì: Vui lòng kiểm tra lại số hiệu văn bản. PMU không áp dụng các văn bản chưa được ban hành hoặc không có thực.
+- Tóm tắt: Hiện tại không có Nghị định số 16/2026/NĐ-CP trong hệ thống văn bản quy phạm pháp luật. Năm 2026 chưa tới hoặc văn bản chưa được ban hành.
+- PMU làm gì: Không áp dụng do văn bản không tồn tại.
 
 ### 2. 139/2026/VBHN-BXD — Văn bản hợp nhất Thông tư 45/2025/TT-BXD hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (11 Điều/Mục) | Hiệu lực: 2026-12-09

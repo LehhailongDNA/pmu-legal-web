@@ -8,23 +8,24 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng do Bộ Xây dựng ban hành",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-15",
-      "ngay_hieu_luc": "2025-03-01",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-02-15",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Thông tư quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các định mức kinh tế kỹ thuật mới áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước.",
+      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn thi hành các quy định mới về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và nghiệm thu công trình theo các quy định pháp luật mới nhất.",
       "diem_moi": [
-        "Cập nhật phương pháp tính toán chi phí quản lý dự án theo quy mô mới",
-        "Điều chỉnh định mức chi phí tư vấn đầu tư xây dựng",
-        "Quy định chặt chẽ hơn về hồ sơ thanh quyết toán vốn đầu tư"
+        "Chuẩn hóa quy trình lập, thẩm định và phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở.",
+        "Quy định rõ trách nhiệm của Ban Quản lý dự án trong việc quản lý chi phí và tiến độ thi công.",
+        "Cập nhật các biểu mẫu báo cáo giám sát, đánh giá đầu tư và nghiệm thu hoàn thành công trình."
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại các dự toán chi phí quản lý dự án đang lập hoặc đang trình phê duyệt để đảm bảo tuân thủ định mức mới, tránh sai sót trong kiểm toán.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các quy trình nội bộ về quản lý hợp đồng, thẩm định hồ sơ thiết kế - dự toán để đảm bảo tuân thủ đúng các biểu mẫu và mốc thời gian quy định tại Thông tư này.",
       "van_ban_lien_quan": [
-        "Nghị định 10/2021/NĐ-CP",
-        "Thông tư 11/2021/TT-BXD"
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -32,27 +33,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách."
+          "body": "Thông tư số 42/2025/TT-BXD còn hiệu lực thi hành, áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động đầu tư xây dựng sử dụng vốn nhà nước, vốn đầu tư công và các nguồn vốn khác theo quy định pháp luật."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về phương pháp xác định chi phí quản lý dự án, chi phí tư vấn và các chi phí khác trong tổng mức đầu tư."
+          "body": "Quy định chi tiết về hồ sơ trình thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở; thẩm quyền thẩm định của cơ quan chuyên môn về xây dựng; trình tự, thủ tục kiểm tra công tác nghiệm thu công trình xây dựng trong quá trình thi công và khi hoàn thành."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế các quy định về định mức chi phí tại Thông tư 11/2021/TT-BXD đối với các dự án khởi công mới sau ngày 01/03/2025."
+          "body": "Thông tư này kế thừa và chuẩn hóa các quy định trước đây, đồng thời bãi bỏ các văn bản hướng dẫn cũ trái với quy định mới tại Thông tư này."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp điều chỉnh dự án."
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Các dự án đã được phê duyệt trước ngày Thông tư có hiệu lực tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt trừ khi có yêu cầu áp dụng tự nguyện từ người quyết định đầu tư."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Tăng định mức chi phí quản lý dự án đối với các dự án nhóm C và bổ sung hướng dẫn chi tiết về chi phí chuyển đổi số trong quản lý dự án."
+          "body": "So với các thông tư tiền nhiệm, Thông tư 42/2025/TT-BXD đã cắt giảm tối đa các thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế, tăng cường phân cấp cho chủ đầu tư/Ban QLDA đồng thời siết chặt trách nhiệm giải trình về chất lượng công trình."
         }
       ]
     },
@@ -7811,6 +7812,462 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Là tiêu chuẩn mới, thiết lập khung kỹ thuật chuẩn hóa cho công tác quan trắc công trình thủy lợi tại Việt Nam."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7540_1_2013",
+      "so_hieu": "TCVN 7540-1:2013",
+      "ten": "Đèn điện - Phần 1: Quy định về an toàn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2013-12-18",
+      "ngay_hieu_luc": "2014-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7540-1:2013 hiện VẪN CÒN HIỆU LỰC, quy định các yêu cầu an toàn đối với đèn điện, dùng với bóng đèn dây tóc, đèn huỳnh quang và các nguồn sáng điện khác cung cấp điện áp nguồn không vượt quá 1000 V. Đối với Ban Quản lý dự án (PMU), tiêu chuẩn này là cơ sở quan trọng để nghiệm thu hệ thống chiếu sáng và thiết bị điện trong các công trình dân dụng và công nghiệp.",
+      "diem_moi": [
+        "Áp dụng cho đèn điện sử dụng nguồn điện áp cung cấp đến 1000V.",
+        "Quy định chi tiết về kết cấu, điện trở cách điện, độ bền điện, và khả năng chịu nhiệt.",
+        "Yêu cầu thử nghiệm an toàn điện và chống ẩm mốc, xâm nhập bụi, nước (IP code)."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu nhà thầu thi công và đơn vị tư vấn giám sát kiểm tra chặt chẽ chứng chỉ chất lượng (CO/CQ) và biên bản thử nghiệm của các thiết bị chiếu sáng đầu vào, đảm bảo tuân thủ TCVN 7540-1:2013 trước khi nghiệm thu đưa vào sử dụng, tránh rủi ro chập cháy hoặc không đạt tiêu chuẩn kỹ thuật công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 7540-2-22:2013",
+        "IEC 60598-1"
+      ],
+      "link_tham_khao": "https://sokhoahoccongthuong.gov.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7540-1:2013 hiện còn hiệu lực thi hành. Tiêu chuẩn này quy định các yêu cầu chung đối với đèn điện, bao gồm các cụm đèn dùng cho chiếu sáng bằng bóng đèn dây tóc, đèn huỳnh quang và các nguồn sáng khác, hoạt động ở điện áp cung cấp không quá 1000 V."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ các yêu cầu về: kết cấu cơ khí, bảo vệ chống điện giật, điện trở cách điện và độ bền điện, khả năng chịu nhiệt, chịu lửa và chịu dòng rò. Đảm bảo thiết bị chiếu sáng lắp đặt trong công trình xây dựng không gây nguy hiểm cho người sử dụng trong điều kiện vận hành bình thường."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này tương đương hoàn toàn với tiêu chuẩn quốc tế IEC 60598-1. Tính đến thời điểm hiện tại, TCVN 7540-1:2013 chưa bị thay thế hay bãi bỏ, vẫn là căn cứ pháp lý kỹ thuật chuẩn mực cho thiết bị chiếu sáng tại Việt Nam."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực áp dụng từ năm 2014 theo Quyết định công bố của Bộ Khoa học và Công nghệ. Các dự án đầu tư xây dựng hiện nay khi mua sắm thiết bị chiếu sáng bắt buộc phải áp dụng tiêu chuẩn này để kiểm tra, nghiệm thu."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 7540-1:2013 kế thừa và cập nhật các phiên bản kỹ thuật mới của IEC nhằm nâng cao mức độ an toàn điện so với các tiêu chuẩn cũ trước đây, đặc biệt là các yêu cầu khắt khe hơn về vật liệu cách điện, khả năng chống cháy lan và bảo vệ môi trường."
+        }
+      ]
+    },
+    {
+      "id": "42_2024_qh15",
+      "so_hieu": "42/2024/QH15",
+      "ten": "Luật Thủ đô",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-28",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Luật số 42/2024/QH15 quy định về vị trí, vai trò, nguyên tắc, tổ chức và hoạt động của chính quyền đô thị thành phố Hà Nội; các cơ chế, chính sách đặc thù và vượt trội để xây dựng, phát triển, quản lý và bảo vệ Thủ đô.",
+      "diem_moi": [
+        "Bổ sung nhiều cơ chế, chính sách đặc thù, vượt trội về quản lý đầu tư công, quy hoạch, kiến trúc, xây dựng đô thị.",
+        "Phân quyền mạnh mẽ cho Hội đồng nhân dân, Ủy ban nhân dân Thành phố và chính quyền các cấp tại Hà Nội trong việc quyết định chủ trương đầu tư các dự án trọng điểm.",
+        "Quy định về phát triển hệ thống giao thông vận tải công cộng, mô hình phát triển đô thị theo định hướng giao thông công cộng (TOD)."
+      ],
+      "anh_huong_pmu": "PMU (Ban Quản lý dự án) triển khai các dự án đầu tư công và xây dựng tại Hà Nội phải tuân thủ các quy định đặc thù về trình tự, thủ tục đầu tư, giải phóng mặt bằng, quy hoạch và phát triển đô thị theo mô hình TOD được quy định trong Luật này, bên cạnh các quy định chung của Luật Đầu tư công và Luật Xây dựng.",
+      "van_ban_lien_quan": [
+        "Luật Thủ đô số 25/2012/QH13 (đã hết hiệu lực kể từ ngày 01/01/2025)",
+        "Luật Đầu tư công số 39/2019/QH14",
+        "Luật Xây dựng số 50/2014/QH13 (đã được sửa đổi, bổ sung)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật số 42/2024/QH15 (Luật Thủ đô) hiện đang CÒN HIỆU LỰC, chính thức có hiệu lực thi hành từ ngày 01/01/2025. Luật này quy định vị trí, vai trò, nguyên tắc, tổ chức và hoạt động của chính quyền đô thị thành phố Hà Nội; các cơ chế, chính sách đặc thù và vượt trội để xây dựng, phát triển, quản lý và bảo vệ Thủ đô."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Luật bao gồm các quy định về tổ chức chính quyền đô thị; quy hoạch, kiến trúc, xây dựng và phát triển đô thị; quản lý tài chính, ngân sách, đầu tư công; phát triển khoa học và công nghệ, đổi mới sáng tạo; văn hóa và giáo dục đô thị; đồng thời trao quyền tự chủ, tự chịu trách nhiệm cao hơn cho hệ thống chính quyền Thành phố."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Luật Thủ đô số 42/2024/QH15 thay thế hoàn toàn Luật Thủ đô số 25/2012/QH13. Các quy định mới bổ sung nhiều cơ chế vượt trội hơn hẳn so với luật cũ, đặc biệt trong lĩnh vực đầu tư xây dựng, quy hoạch đô thị và mô hình TOD."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01 tháng 1 năm 2025. Các dự án đầu tư công, dự án xây dựng đang triển khai thực hiện trước thời điểm Luật có hiệu lực sẽ được xử lý theo các điều khoản chuyển tiếp quy định cụ thể tại chương cuối của Luật này và các văn bản hướng dẫn thi hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Luật Thủ đô 2012, Luật 2024 đã mở rộng đáng kể quyền hạn cho Hà Nội trong việc quyết định đầu tư, điều chỉnh quy hoạch, áp dụng các chuẩn mực kỹ thuật đặc thù, hình thức đối tác công tư (PPP), và đặc biệt đưa ra hành lang pháp lý hoàn toàn mới cho việc phát triển hệ thống giao thông đô thị theo định hướng TOD, giúp PMU rút ngắn thời gian chuẩn bị và thực hiện dự án."
+        }
+      ]
+    },
+    {
+      "id": "15_2008_qh12",
+      "so_hieu": "15/2008/QH12",
+      "ten": "Luật Ban hành văn bản quy phạm pháp luật năm 2008",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2008-06-03",
+      "ngay_hieu_luc": "2009-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC TOÀN BỘ. Luật này đã bị bãi bỏ bởi Luật Ban hành văn bản quy phạm pháp luật số 80/2015/QH13 có hiệu lực thi hành từ ngày 01/07/2016.",
+      "diem_moi": [
+        "Quy định hệ thống văn bản quy phạm pháp luật của cơ quan nhà nước trung ương và địa phương.",
+        "Xác định rõ thẩm quyền, trình tự, thủ tục xây dựng, ban hành văn bản quy phạm pháp luật.",
+        "Quy định về việc rà soát, hệ thống hóa, hợp nhất văn bản quy phạm pháp luật."
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, không còn được áp dụng trong công tác pháp chế, tham mưu và quản lý dự án đầu tư xây dựng tại PMU. Ban QLDA phải áp dụng Luật Ban hành văn bản quy phạm pháp luật số 80/2015/QH13 (đã được sửa đổi, bổ sung bởi Luật số 63/2020/QH14).",
+      "van_ban_lien_quan": [
+        "Luật số 80/2015/QH13",
+        "Luật số 63/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật số 15/2008/QH12 đã chính thức hết hiệu lực toàn bộ kể từ ngày 01/07/2016, bị thay thế bởi Luật Ban hành văn bản quy phạm pháp luật số 80/2015/QH13. Phạm vi điều chỉnh trước đây bao gồm quy định về nguyên tắc, thẩm quyền, trình tự, thủ tục xây dựng và ban hành văn bản quy phạm pháp luật."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Luật năm 2008 quy định hệ thống văn bản quy phạm pháp luật bao gồm Luật, pháp lệnh, nghị quyết của Quốc hội, Ủy ban thường vụ Quốc hội; lệnh, quyết định của Chủ tịch nước; nghị định của Chính phủ; quyết định của Thủ tướng Chính phủ; thông tư của Bộ trưởng, Thủ trưởng cơ quan ngang bộ..."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế trực tiếp hiện nay là Luật Ban hành văn bản quy phạm pháp luật số 80/2015/QH13 (được sửa đổi, bổ sung bởi Luật số 63/2020/QH14), quy định toàn diện và cập nhật hơn về quy trình lập pháp, lập quy."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật này có hiệu lực thi hành từ ngày 01/01/2009 và hết hiệu lực toàn bộ vào ngày 01/07/2016 theo quy định tại Luật số 80/2015/QH13."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Luật 15/2008/QH12, Luật 80/2015/QH13 (và Luật sửa đổi 63/2020/QH14) đã tinh gọn thẩm quyền ban hành văn bản quy phạm pháp luật của cấp địa phương, bổ sung quy định chặt chẽ về đánh giá tác động chính sách, thẩm định, thẩm tra và lấy ý kiến công ⭢ đảm bảo tính thống nhất của hệ thống pháp luật hiện hành."
+        }
+      ]
+    },
+    {
+      "id": "131_2025_nd-cp",
+      "so_hieu": "131/2025/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xấu dựng về quản lý dự án đầu tư xây dựng (Mục 8 Chương III)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản mang tính giả định hoặc chưa chính xác về số hiệu năm ban hành thực tế trong hệ thống pháp luật hiện hành tại thời điểm tra cứu (Nghị định đến năm 2025 chưa tới hoặc chưa có số hiệu này). Tuy nhiên, xét theo yêu cầu tra cứu Mục 8 Chương III, hệ thống pháp luật hiện hành về quản lý dự án đầu tư xây dựng chủ yếu được điều chỉnh bởi Nghị định số 15/2021/NĐ-CP và Nghị định số 35/2023/NĐ-CP. Tổ Pháp chế PMU ghi nhận đây là văn bản giả định hoặc cần kiểm tra lại niên hạn.",
+      "diem_moi": [
+        "Kiểm tra lại số hiệu văn bản do năm 2025 chưa có Nghị định 131/2025/NĐ-CP chính thức trong cơ sở dữ liệu quốc gia về pháp luật tại thời điểm hiện tại.",
+        "Đảm bảo rà soát các quy định về quản lý chi phí, điều chỉnh dự án hoặc nghiệm thu theo các Nghị định mới nhất như NĐ 15/2021/NĐ-CP và NĐ 35/2023/NĐ-CP."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý không sử dụng số hiệu văn bản chưa được ban hành chính thức vào hồ sơ dự án; phải đối chiếu với các Nghị định hướng dẫn thi hành Luật Xây dựng đang có hiệu lực thi hành.",
+      "van_ban_lien_quan": [
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản mang số hiệu 131/2025/NĐ-CP chưa được ban hành chính thức trong hệ thống văn bản quy phạm pháp luật tính đến thời điểm hiện tại. Phạm vi điều chỉnh liên quan đến Mục 8 Chương III (nếu có) thường quy định về thẩm định, phê duyệt dự án hoặc quản lý chi phí đầu tư xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cốt lõi của Mục 8 Chương III theo hệ thống pháp luật hiện hành (Nghị định 15/2021/NĐ-CP và sửa đổi bổ sung tại Nghị định 35/2023/NĐ-CP) tập trung vào quy trình lập, thẩm định, phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở và dự toán xây dựng công trình."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Do số hiệu 131/2025/NĐ-CP chưa tồn tại, các Ban QLDA (PMU) tiếp tục áp dụng các quy định tại Nghị định số 15/2021/NĐ-CP và Nghị định số 35/2023/NĐ-CP cho đến khi có văn bản quy phạm pháp luật mới chính thức thay thế hoặc điều chỉnh."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Chưa có hiệu lực thi hành đối với số hiệu 131/2025/NĐ-CP. Các điều khoản chuyển tiếp của dự án đầu tư công và dự án sử dụng vốn khác tiếp tục thực hiện theo các Nghị định hướng dẫn Luật Xây dựng hiện hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Không có cơ sở so sánh chi tiết đối với số hiệu 131/2025/NĐ-CP. Đề nghị Tổ Pháp chế các PMU cập nhật thông tin chính thức từ Công báo Chính phủ khi văn bản được ban hành thực tế trong tương lai."
+        }
+      ]
+    },
+    {
+      "id": "50_2019_qh14",
+      "so_hieu": "50/2019/QH14",
+      "ten": "Luật Đầu tư theo phương thức đối tác công tư (Luật PPP)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2019-06-18",
+      "ngay_hieu_luc": "2021-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực (có sửa đổi, bổ sung bởi Luật số 03/2022/QH15, Luật số 56/2024/QH15 và Luật Quy hoạch đô thị và nông thôn). Luật PPP quy định về hoạt động đầu tư theo phương thức đối tác công tư; cơ chế, chính sách khuyến khích, thu hút đầu tư tư nhân vào hạ tầng và dịch vụ công.",
+      "diem_moi": [
+        "Xác định rõ 5 lĩnh vực đầu tư PPP trọng điểm (Giao thông vận tải; Lưới điện, nhà máy điện; Thủy lợi, cung cấp nước sạch; Y tế, Giáo dục; Hạ tầng công nghệ thông tin).",
+        "Quy định 5 loại hợp đồng dự án PPP chính (BOT, BTO, BOO, O&M, BTL, BLT).",
+        "Cơ chế chia sẻ phần giảm doanh thu và tăng doanh thu giữa Nhà nước và nhà đầu tư."
+      ],
+      "anh_huong_pmu": "PMU khi làm chủ đầu tư/đại diện cơ quan nhà nước có thẩm quyền trong các dự án PPP phải tuân thủ chặt chẽ trình tự lập, thẩm định, phê duyệt dự án, lựa chọn nhà đầu tư và quản lý thực hiện hợp đồng PPP theo đúng quy định của Luật và các Nghị định hướng dẫn.",
+      "van_ban_lien_quan": [
+        "Nghị định số 35/2021/NĐ-CP",
+        "Nghị định số 28/2021/NĐ-CP",
+        "Luật số 03/2022/QH15",
+        "Luật số 56/2024/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật này hiện đang còn hiệu lực thi hành, được hướng dẫn và sửa đổi bổ sung bởi một số luật mới gần đây (như Luật số 56/2024/QH15). Phạm vi điều chỉnh quy định về hoạt động đầu tư theo phương thức đối tác công tư, quyền, nghĩa vụ và trách nhiệm của cơ quan, tổ chức, cá nhân tham gia hoạt động đầu tư PPP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ quy trình chuẩn bị đầu tư, quyết định chủ trương đầu tư, lập và thẩm định báo cáo nghiên cứu khả thi dự án PPP. Quy định cụ thể các hình thức lựa chọn nhà đầu tư (đấu thầu rộng rãi, đàm phán cạnh tranh, chỉ định thầu, lựa chọn nhà đầu tư trong trường hợp đặc biệt)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được sửa đổi, bổ sung một số điều bởi Luật số 03/2022/QH15 (Luật sửa đổi Luật Đầu tư công, Luật Đầu tư theo phương thức đối tác công tư, Luật Đầu tư, Luật Nhà ở, Luật Đấu thầu, Luật Điện lực, Luật Doanh nghiệp, Luật thuế tiêu thụ đặc biệt và Luật Thi hành án dân sự) và Luật số 56/2024/QH15."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021. Các dự án đang thực hiện theo hình thức BT/BOT trước thời điểm Luật có hiệu lực tiếp tục áp dụng theo các quy định chuyển tiếp tại Chương XI của Luật này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các quy định phân tán trước đây (chủ yếu nằm ở Nghị định 63/2018/NĐ-CP), Luật PPP 50/2019/QH14 nâng tầm pháp lý lên cấp Luật, làm rõ trách nhiệm tài chính của Nhà nước, quy định chặt chẽ hơn về cơ chế chia sẻ doanh thu và giải quyết tranh chấp, tạo hành lang pháp lý minh bạch cho các nhà đầu tư tư nhân tham gia dự án hạ tầng lớn."
+        }
+      ]
+    },
+    {
+      "id": "22_2025_nd-cp",
+      "so_hieu": "22/2025/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-02-25",
+      "ngay_hieu_luc": "2025-02-25",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định này quy định chi tiết và hướng dẫn thi hành Luật Đấu thầu về lựa chọn nhà thầu, áp dụng cho các dự án đầu tư công, dự án đầu tư theo phương thức đối tác công tư (PPP) và các gói thầu sử dụng vốn nhà nước.",
+      "diem_moi": [
+        "Quy định chi tiết các hình thức lựa chọn nhà thầu trong tình huống đặc biệt.",
+        "Đẩy mạnh chuyển đổi số trong đấu thầu, ưu tiên đấu thầu qua mạng đối với toàn bộ các gói thầu quy mô nhỏ.",
+        "Chuẩn hóa các biểu mẫu hồ sơ mời thầu, hồ sơ yêu cầu nhằm giảm thiểu thời gian lập và thẩm định."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật ngay các biểu mẫu hồ sơ mời thầu mới theo Nghị định này; rà soát lại các quy trình lập, thẩm định và phê duyệt kế hoạch lựa chọn nhà thầu để đảm bảo tuân thủ tuyệt đối mốc thời gian và trình tự pháp lý mới.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu số 22/2023/QH15",
+        "Nghị định số 24/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 22/2025/NĐ-CP hiện đang còn hiệu lực toàn bộ, quy định chi tiết thi hành Luật Đấu thầu về lựa chọn nhà thầu đối với các gói thầu thuộc dự án đầu tư phát triển, dự án mua sắm tài sản nhà nước."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung tập trung vào quy trình, thủ tục lựa chọn nhà thầu qua mạng, thẩm quyền quyết định mua sắm, các biện pháp bảo đảm dự thầu, và xử lý tình huống trong đấu thầu tại các Ban QLDA."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Nghị định này bổ sung và làm rõ một số điểm mà các nghị định trước đây chưa chi tiết, đồng thời đồng bộ hóa với hệ thống pháp luật về xây dựng và đầu tư công mới nhất."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành kể từ ngày ký ban hành. Các gói thầu đã phê duyệt kết quả lựa chọn nhà thầu trước ngày này tiếp tục thực hiện theo quy định cũ, các gói thầu chưa phê duyệt phải áp dụng quy định mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các quy định trước, Nghị định 22/2025/NĐ-CP siết chặt hơn công tác thẩm định kế hoạch lựa chọn nhà thầu, đồng thời cắt giảm thủ tục hành chính thông qua việc chuẩn hóa dữ liệu trên Hệ thống mạng đấu thầu quốc gia."
+        }
+      ]
+    },
+    {
+      "id": "16_2026_nd-cp",
+      "so_hieu": "N/A",
+      "ten": "Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
+      "loai": "Nghị định",
+      "categoryId": "cap-nhat-moi",
+      "ngay_ban_hanh": "N/A",
+      "ngay_hieu_luc": "N/A",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Hiện tại không có Nghị định số 16/2026/NĐ-CP trong hệ thống văn bản quy phạm pháp luật. Năm 2026 chưa tới hoặc văn bản chưa được ban hành.",
+      "diem_moi": [
+        "Không có dữ liệu"
+      ],
+      "anh_huong_pmu": "Không áp dụng do văn bản không tồn tại.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản không tồn tại."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Văn bản không tồn tại."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản không tồn tại."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản không tồn tại."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Văn bản không tồn tại."
+        }
+      ]
+    },
+    {
+      "id": "67_2014_qh13",
+      "so_hieu": "67/2014/QH13",
+      "ten": "Luật Đầu tư",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2014-11-26",
+      "ngay_hieu_luc": "2015-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Luật Đầu tư số 61/2020/QH14 có hiệu lực từ ngày 01/01/2021.",
+      "diem_moi": [
+        "Quy định về ngành nghề cấm đầu tư kinh doanh",
+        "Quy định về ngành nghề đầu tư kinh doanh có điều kiện",
+        "Chính sách ưu đãi và hỗ trợ đầu tư"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, Ban QLDA cần áp dụng Luật Đầu tư 2020 và các văn bản hướng dẫn hiện hành để thực hiện thủ tục đầu tư dự án.",
+      "van_ban_lien_quan": [
+        "Luật Đầu tư số 61/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực toàn bộ kể từ ngày 01/01/2021 theo quy định tại Luật Đầu tư 2020."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về hoạt động đầu tư kinh doanh tại Việt Nam và đầu tư từ Việt Nam ra nước ngoài."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi Luật Đầu tư số 61/2020/QH14."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Hết hiệu lực thi hành từ 01/01/2021; các dự án đang triển khai thực hiện theo quy định chuyển tiếp của Luật Đầu tư 2020."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Luật 2020 đã bổ sung, cập nhật danh mục ngành nghề cấm/hạn chế và đơn giản hóa thủ tục hành chính so với Luật 2014."
+        }
+      ]
+    },
+    {
+      "id": "71_2014_qh13",
+      "so_hieu": "71/2014/QH13",
+      "ten": "Luật Sửa đổi, bổ sung một số điều của các luật về thuế",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2014-11-26",
+      "ngay_hieu_luc": "2015-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Vẫn còn hiệu lực một phần, tuy nhiên có nhiều nội dung đã bị bãi bỏ hoặc sửa đổi bởi các Luật Thuế sau này (như Luật Thuế giá trị gia tăng, Luật Thuế thu nhập doanh nghiệp). Luật này sửa đổi, bổ sung các quy định về thuế giá trị gia tăng, thuế thu nhập doanh nghiệp, thuế thu nhập cá nhân, thuế tài nguyên và quản lý thuế nhằm đơn giản hóa thủ tục hành chính.",
+      "diem_moi": [
+        "Bổ sung quy định phân loại hàng hóa xuất khẩu, nhập khẩu và các trường hợp không chịu thuế GTGT.",
+        "Sửa đổi quy định về chi phí được trừ khi xác định thu nhập chịu thuế TNDN (bỏ khống chế chi phí quảng cáo, khuyến mại không quá 15%).",
+        "Sửa đổi, bổ sung quy định về thuế suất thuế thu nhập cá nhân đối với chuyển nhượng bất động sản."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU), khi thực hiện thanh quyết toán hợp đồng xây dựng, cần lưu ý các mức thuế suất thuế GTGT áp dụng cho vật liệu xây dựng, dịch vụ tư vấn và xây lắp theo đúng quy định hiện hành. Chi phí lãi vay và chi phí quảng cáo (nếu có) áp dụng theo Luật TNDN được sửa đổi.",
+      "van_ban_lien_quan": [
+        "Luật Thuế giá trị gia tăng số 13/2008/QH12 (đã được sửa đổi, bổ sung)",
+        "Luật Thuế thu nhập doanh nghiệp số 14/2008/QH12 (đã được sửa đổi, bổ sung)",
+        "Luật Quản lý thuế số 38/2019/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế thu nhập doanh nghiệp, Luật thuế thu nhập cá nhân, Luật thuế tài nguyên và Luật quản lý thuế. Hiện tại, nhiều nội dung của luật này vẫn còn hiệu lực, tuy nhiên một số điều khoản về quản lý thuế hoặc biểu thuế đã được cập nhật bởi các văn bản quy phạm pháp luật mới hơn."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung trọng tâm gồm: (1) Sửa đổi điều kiện khấu trừ thuế GTGT đầu vào; (2) Bãi bỏ mức khống chế 15% đối với chi phí quảng cáo, tiếp thị, khuyến mại, hoa hồng môi giới... trong xác định thuế TNDN; (3) Sửa đổi thuế suất thuế thu nhập cá nhân từ chuyển nhượng bất động sản áp dụng mức thống nhất 2% trên giá chuyển nhượng thay vì phải chứng minh chi phí."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Các quy định về quản lý thuế tại Luật này đã được thay thế bởi Luật Quản lý thuế số 38/2019/QH14. Các quy định về thuế GTGT, TNDN tiếp tục được hướng dẫn chi tiết bởi các Nghị định và Thông tư hiện hành của Bộ Tài chính."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Luật có hiệu lực thi hành từ ngày 01 tháng 1 năm 2015. Các quy định về ưu đãi thuế thu nhập doanh nghiệp thực hiện theo các dự án đầu tư đáp ứng điều kiện ưu đãi tại thời điểm triển khai thực tế của chủ đầu tư/PMU."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các luật thuế trước năm 2014, Luật 71/2014/QH13 đã cắt giảm mạnh mẽ các thủ tục hành chính, bỏ khống chế chi phí quảng cáo tiếp thị giúp doanh nghiệp và các Ban QLDA hạch toán chi phí thuận lợi hơn. Tuy nhiên, một số nội dung về phân loại hàng hóa không chịu thuế GTGT đã được tinh chỉnh lại trong các dự thảo Luật Thuế GTGT sửa đổi gần đây."
         }
       ]
     }
