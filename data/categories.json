@@ -5632,6 +5632,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_5303",
+              "docCode": "TCVN 5303:1990",
+              "title": "Tai nạn lao động - Phương pháp thống kê phân loại",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8425,6 +8434,69 @@
               "id": "tcvn_8860_4",
               "docCode": "TCVN 8860-4:2011",
               "title": "Bê tông nhựa - Phương pháp thử - Phần 4: Xác định độ ổn định, độ dẻo Marshall",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6355_1",
+              "docCode": "TCVN 6355-1:2009",
+              "title": "Gạch xây - Phương pháp thử - Phần 1: Xác định kích thước và khuyết tật ngoại quan",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6355_2",
+              "docCode": "TCVN 6355-2:2009",
+              "title": "Gạch xây - Phương pháp thử - Phần 2: Xác định cường độ nén",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6355_4",
+              "docCode": "TCVN 6355-4:2009",
+              "title": "Gạch xây - Phương pháp thử - Phần 4: Xác định độ hút nước",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6355_5",
+              "docCode": "TCVN 6355-5:2009",
+              "title": "Gạch xây - Phương pháp thử - Phần 5: Xác định độ hút nước",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6355_6",
+              "docCode": "TCVN 6355-6:2009",
+              "title": "Gạch xây - Phương pháp thử - Phần 6: Xác định độ hút nước",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6355_7",
+              "docCode": "TCVN 6355-7:2009",
+              "title": "Gạch xây - Phương pháp thử - Phần 7: Xác định độ hút nước",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3120",
+              "docCode": "TCVN 3120:1993",
+              "title": "Bê tông nặng - Phương pháp xác định độ hút nước",
               "categoryId": "tcvn-vat-lieu",
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
@@ -13288,6 +13360,15 @@
               "id": "tcvn_11229_2",
               "docCode": "TCVN 11229-2:2016",
               "title": "TCVN 11229-2:2016 (ISO 14520-2:2000) về Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 2: Khí chữa cháy CF3I",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3107_2022",
+              "docCode": "TCVN 3107:2022",
+              "title": "Cửa chống cháy - Yêu cầu kỹ thuật và phương pháp thử",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,

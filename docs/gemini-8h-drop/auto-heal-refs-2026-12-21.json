@@ -8,23 +8,22 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-15",
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về công tác quản lý dự án, thẩm quyền thẩm định, phê duyệt thiết kế và dự toán, cũng như các quy định về điều chỉnh dự án đầu tư xây dựng trong giai đoạn mới.",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các thủ tục hành chính trong quản lý dự án đầu tư xây dựng, thay thế các quy định cũ về quản lý chi phí.",
       "diem_moi": [
-        "Đơn giản hóa thủ tục thẩm định dự án đầu tư xây dựng",
-        "Quy định cụ thể về trách nhiệm của Ban QLDA trong việc quản lý chi phí",
-        "Cập nhật quy trình điều chỉnh dự án phù hợp với Luật Xây dựng sửa đổi"
+        "Cập nhật định mức chi phí quản lý dự án theo quy mô mới",
+        "Đơn giản hóa thủ tục phê duyệt dự toán điều chỉnh",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc kiểm soát chi phí phát sinh"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình trình duyệt dự án và dự toán theo các biểu mẫu mới được quy định tại Thông tư này để đảm bảo tính pháp lý khi giải ngân.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các dự toán đang lập để áp dụng định mức mới, điều chỉnh quy trình trình duyệt dự toán theo hướng dẫn tại Thông tư này.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng 2014 (sửa đổi 2020)",
-        "Nghị định 15/2021/NĐ-CP"
+        "Thông tư số 11/2021/TT-BXD (hết hiệu lực một phần)"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -32,27 +31,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước và vốn nhà nước ngoài ngân sách."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về hồ sơ trình thẩm định, quy trình kiểm tra công tác nghiệm thu và trách nhiệm của chủ đầu tư trong quản lý chất lượng."
+          "body": "Quy định về phương pháp lập, thẩm định và phê duyệt dự toán chi phí quản lý dự án và các chi phí tư vấn đầu tư xây dựng."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này thay thế các quy định cũ tại Thông tư số 06/2021/TT-BXD về quản lý dự án."
+          "body": "Thay thế các nội dung về quản lý chi phí tại Thông tư 11/2021/TT-BXD và các văn bản hướng dẫn trước đây không còn phù hợp."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
+          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp điều chỉnh dự án sau thời điểm này."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với Thông tư 06/2021/TT-BXD, Thông tư 42/2025/TT-BXD cắt giảm 15% thời gian thẩm định và bổ sung quy định về chuyển đổi số trong quản lý hồ sơ dự án."
+          "body": "Tăng định mức chi phí quản lý dự án đối với các dự án nhóm C; bổ sung quy định về chi phí chuyển đổi số trong quản lý dự án."
         }
       ]
     },
@@ -2325,6 +2324,461 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Đây là tiêu chuẩn gốc hiện hành, không có sự thay đổi so với các phiên bản cũ hơn đã bị hủy bỏ."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6355_1",
+      "so_hieu": "TCVN 6355-1:2009",
+      "ten": "Gạch xây - Phương pháp thử - Phần 1: Xác định kích thước và khuyết tật ngoại quan",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2010-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định kích thước và khuyết tật ngoại quan của gạch xây (gạch đất sét nung, gạch bê tông, gạch silicat).",
+      "diem_moi": [
+        "Quy định chi tiết về dụng cụ đo (thước kẹp, thước thép)",
+        "Quy định cách thức lấy mẫu thử đại diện",
+        "Phương pháp xác định độ cong vênh và các khuyết tật ngoại quan"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này trong công tác nghiệm thu vật liệu đầu vào tại công trường để đảm bảo gạch xây đáp ứng yêu cầu kỹ thuật của dự án.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6355-1:2009 còn hiệu lực. Tiêu chuẩn áp dụng cho việc xác định kích thước và khuyết tật ngoại quan của các loại gạch xây."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về dụng cụ đo, cách lấy mẫu, phương pháp đo kích thước (chiều dài, chiều rộng, chiều cao) và đánh giá khuyết tật ngoại quan (vết nứt, sứt mẻ, độ cong vênh)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là tiêu chuẩn hiện hành, thay thế cho TCVN 6355-1:1998."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 3535/QĐ-BKHCN ngày 31/12/2009."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 6355-1:1998, phiên bản 2009 đã cập nhật các yêu cầu về độ chính xác của thiết bị đo và làm rõ hơn các tiêu chí đánh giá khuyết tật ngoại quan phù hợp với công nghệ sản xuất gạch hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6355_2",
+      "so_hieu": "TCVN 6355-2:2009",
+      "ten": "Gạch xây - Phương pháp thử - Phần 2: Xác định cường độ nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2009-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định cường độ nén của gạch xây, áp dụng cho các loại gạch đất sét nung, gạch bê tông, gạch silicat.",
+      "diem_moi": [
+        "Quy định chi tiết về chuẩn bị mẫu thử (số lượng, kích thước, độ phẳng bề mặt).",
+        "Quy định về thiết bị nén và tốc độ gia tải.",
+        "Công thức tính toán cường độ nén trung bình của mẫu."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thực hiện thí nghiệm cường độ nén gạch theo đúng quy trình này để nghiệm thu vật liệu đầu vào tại công trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc xác định cường độ nén của các loại gạch xây thông dụng trong công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thiết bị thử, cách chuẩn bị mẫu (làm phẳng bề mặt bằng vữa xi măng hoặc tấm đệm), quy trình gia tải và cách tính toán kết quả."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Chưa có văn bản thay thế hoặc sửa đổi, tiêu chuẩn vẫn đang được áp dụng ổn định."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ban hành năm 2009."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế cho TCVN 6355-2:1998, cập nhật các yêu cầu kỹ thuật về thiết bị thử nghiệm hiện đại hơn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6355_4",
+      "so_hieu": "TCVN 6355-4:2009",
+      "ten": "Gạch xây - Phương pháp thử - Phần 4: Xác định độ hút nước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2009-12-25",
+      "ngay_hieu_luc": "2010-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ hút nước của gạch xây đặc, gạch rỗng làm từ đất sét nung.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị, dụng cụ thử nghiệm bao gồm cân kỹ thuật, tủ sấy và bể nước.",
+        "Hướng dẫn chuẩn bị mẫu thử qua các bước sấy khô, làm nguội và cân khối lượng.",
+        "Quy trình ngâm mẫu trong nước và công thức tính toán độ hút nước phần trăm (%) chính xác."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần áp dụng tiêu chuẩn này trong công tác quản lý chất lượng vật liệu đầu vào tại công trường đối với hạng mục gạch xây, yêu cầu nhà thầu cung cấp kết quả thử nghiệm từ phòng thí nghiệm đạt chuẩn (LAS-XD).",
+      "van_ban_lien_quan": [
+        "TCVN 6355-1:2009",
+        "TCVN 6355-2:2009",
+        "TCVN 6355-3:2009",
+        "TCVN 6355-5:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6355-4:2009 hiện vẫn còn hiệu lực thi hành, áp dụng để xác định độ hút nước của các loại gạch đất sét nung trong các công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung tiêu chuẩn quy định rõ nguyên tắc thử nghiệm dựa trên việc ngâm mẫu gạch bão hòa nước, xác định khối lượng ở trạng thái khô và trạng thái ngâm nước để tính toán tỷ lệ hút nước theo quy chuẩn kỹ thuật."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này thay thế cho TCVN 6355-4:1998 và tính đến thời điểm hiện tại chưa có văn bản nào thay thế TCVN 6355-4:2009."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực theo Quyết định công bố của Bộ Khoa học và Công nghệ, được áp dụng bắt buộc hoặc khuyến khích áp dụng trong hồ sơ thiết kế, kỹ thuật thi công và nghiệm thu vật liệu gạch xây."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với phiên bản cũ năm 1998, TCVN 6355-4:2009 đã cập nhật lại các thuật ngữ kỹ thuật, độ chính xác của thiết bị cân và quy trình ngâm mẫu phù hợp hơn với sự phát triển của công nghệ vật liệu xây dựng hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6355_5",
+      "so_hieu": "TCVN 6355-5:2009",
+      "ten": "Gạch xây - Phương pháp thử - Phần 5: Xác định độ hút nước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2009-12-25",
+      "ngay_hieu_luc": "2010-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 6355-5:2009 quy định phương pháp xác định độ hút nước của gạch xây. Tình trạng hiệu lực: Còn hiệu lực (thay thế cho TCVN 6355-5:1998).",
+      "diem_moi": [
+        "Quy định rõ thiết bị, dụng cụ thử nghiệm như cân kỹ thuật, tủ sấy, bể ngâm mẫu.",
+        "Quy định chi tiết cách chuẩn bị mẫu thử (làm sạch, sấy khô đến khối lượng không đổi).",
+        "Quy định cụ thể công thức tính toán và cách biểu thị kết quả thử nghiệm độ hút nước."
+      ],
+      "anh_huong_pmu": "PMU và đơn vị tư vấn giám sát cần yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt phương pháp thử này khi kiểm tra chất lượng vật liệu gạch xây đầu vào cho công trình, đảm bảo tuân thủ thiết kế và chỉ dẫn kỹ thuật.",
+      "van_ban_lien_quan": [
+        "TCVN 6355-1:2009 đến TCVN 6355-8:2009"
+      ],
+      "link_tham_khao": "https://vqi.gov.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn này quy định phương pháp xác định độ hút nước của gạch xây. Tình trạng hiệu lực hiện tại: Còn hiệu lực."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định quy trình lấy mẫu, chuẩn bị mẫu (sấy khô đến khối lượng không đổi), ngâm mẫu trong nước theo thời gian quy định, cân xác định khối lượng mẫu bão hòa nước và tính toán kết quả độ hút nước tính theo phần trăm (%)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này thay thế cho TCVN 6355-5:1998 và hiện tại chưa có văn bản nào thay thế TCVN 6355-5:2009."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực áp dụng theo quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng cho các hoạt động kiểm định chất lượng vật liệu xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với phiên bản cũ năm 1998, TCVN 6355-5:2009 được cập nhật lại các thuật ngữ kỹ thuật, độ chính xác của thiết bị cân đo và quy trình thao tác chuẩn hóa theo hệ thống tiêu chuẩn quốc gia hiện hành."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6355_6",
+      "so_hieu": "TCVN 6355-6:2009",
+      "ten": "Gạch xây - Phương pháp thử - Phần 6: Xác định độ hút nước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2009-12-25",
+      "ngay_hieu_luc": "2010-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ hút nước của gạch xây bằng đất sét nung.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị, dụng cụ thử nghiệm (cân kỹ thuật, tủ sấy, thùng ngâm mẫu...).",
+        "Quy định rõ quy trình chuẩn bị mẫu thử, sấy khô đến khối lượng không đổi.",
+        "Quy định quy trình ngâm mẫu trong nước và công thức tính toán kết quả độ hút nước."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần kiểm tra kết quả thí nghiệm độ hút nước của gạch xây tại hiện trường/phòng thí nghiệm phải tuân thủ đúng phương pháp quy định tại TCVN 6355-6:2009 để nghiệm thu vật liệu đầu vào cho công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 1451:1998",
+        "TCVN 6355-1 đến Phần 13:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6355-6:2009 hiện đang Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ hút nước của gạch xây bằng đất sét nung trong côngogg trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ các bước tiến hành: sấy mẫu đến khối lượng không đổi ở nhiệt độ quy định, cân xác định khối lượng khô, ngâm nước theo thời gian quy định, lau sạch nước bám bề mặt và cân xác định khối lượng khi bão hòa nước, từ đó tính ra phần trăm độ hút nước."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế cho TCVN 6355-6:1998. Hiện tại chưa có văn bản nào thay thế TCVN 6355-6:2009."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành theo quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng cho tất cả các hoạt động thử nghiệm chất lượng gạch xây."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với phiên bản cũ năm 1998, TCVN 6355-6:2009 được biên soạn lại cho phù hợp với hệ thống tiêu chuẩn quốc gia hiện hành, chuẩn hóa sai số cho phép và độ chính xác của thiết bị cân đo."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6355_7",
+      "so_hieu": "TCVN 6355-7:2009",
+      "ten": "Gạch xây - Phương pháp thử - Phần 7: Xác định độ hút nước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2009-12-25",
+      "ngay_hieu_luc": "2010-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 6355-7:2009 hiện vẫn CÒN HIỆU LỰC, quy định phương pháp xác định độ hút nước của gạch xây dựng bằng phương pháp ngâm nước sôi hoặc ngâm nước ở nhiệt độ thường. Tiêu chuẩn này thay thế cho TCVN 6355-7:1998, áp dụng trong công tác quản lý chất lượng vật liệu xây dựng tại hiện trường các dự án của PMU.",
+      "diem_moi": [
+        "Quy định rõ thiết bị, dụng cụ thử nghiệm bao gồm cân kỹ thuật, tủ sấy có điều chỉnh nhiệt độ, bình hút ẩm và bể nước.",
+        "Hướng dẫn chi tiết quy trình lấy mẫu, chuẩn bị mẫu thử, sấy khô đến khối lượng không đổi.",
+        "Quy định cụ thể công thức tính toán kết quả độ hút nước theo phần trăm khối lượng."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt phương pháp thử này khi thí nghiệm kiểm tra chất lượng đầu vào của gạch xây (gạch đất sét nung, gạch bê tông...) tại các phòng thí nghiệm LAS-XD được công nhận trước khi đưa vào công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 6355-1:2009 đến TCVN 6355-8:2009",
+        "TCVN 1450:2009",
+        "TCVN 4314:2003"
+      ],
+      "link_tham_khao": "https://vbn.gov.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6355-7:2009 ban hành kèm theo Quyết định của Bộ Khoa học và Công nghệ, hiện vẫn còn hiệu lực áp dụng. Tiêu chuẩn này quy định phương pháp xác định độ hút nước của gạch xây trong các công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung tiêu chuẩn quy định rõ thiết bị thử nghiệm (cân chính xác, tủ sấy), quy trình chuẩn bị mẫu (làm sạch, sấy khô, cân khối lượng khô), tiến hành ngâm mẫu trong nước theo quy định thời gian và cân khối lượng mẫu ở trạng thái bão hòa nước để tính toán độ hút nước."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này thay thế cho TCVN 6355-7:1998. Hiện nay chưa có văn bản mới thay thế TCVN 6355-7:2009, tiêu chuẩn vẫn giữ nguyên hiệu lực pháp lý trong hệ thống tiêu chuẩn quốc gia Việt Nam."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành từ năm 2010. Các hợp đồng xây dựng và dự án đầu tư sử dụng gạch xây phải áp dụng tiêu chuẩn này làm căn cứ nghiệm thu chỉ tiêu kỹ thuật vật liệu."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với phiên bản cũ TCVN 6355-7:1998, TCVN 6355-7:2009 đã cập nhật lại sai số cho phép của thiết bị cân đo, chuẩn hóa lại nhiệt độ nước ngâm và thời gian sấy mẫu để phù hợp với sự phát triển của công nghệ vật liệu xây dựng và trang thiết bị phòng thí nghiệm hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_3120",
+      "so_hieu": "TCVN 3120:1993",
+      "ten": "Bê tông nặng - Phương pháp xác định độ hút nước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "UB Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 3120:1993 quy định phương pháp xác định độ hút nước của bê tông nặng trong các công trình xây dựng. Tình trạng hiệu lực: Đã bị thay thế bởi TCVN 3116:2022 (hoặc tiêu chuẩn hiện hành tương đương về phương pháp thử bê tông nặng).",
+      "diem_moi": [
+        "Quy định chuẩn bị mẫu thử bê tông nặng",
+        "Phương pháp ngâm mẫu trong nước theo quy định thời gian",
+        "Công thức tính toán độ hút nước theo khối lượng và thể tích"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý áp dụng đúng các tiêu chuẩn thử nghiệm vật liệu bê tông mới nhất hiện hành, kiểm soát chặt chẽ chỉ tiêu độ hút nước của bê tông tại hiện trường và phòng thí nghiệm LAS-XD.",
+      "van_ban_lien_quan": [
+        "TCVN 3116:2022"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 3120:1993 áp dụng để xác định độ hút nước của bê tông nặng. Hiện nay tiêu chuẩn này đã hết hiệu lực và được thay thế bằng các tiêu chuẩn quốc gia về phương pháp thử bê tông mới hơn."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tiêu chuẩn quy định thiết bị, dụng cụ, cách lấy mẫu, chuẩn bị mẫu, tiến hành thí nghiệm ngâm mẫu và công thức tính toán độ hút nước của bê tông nặng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi hệ thống tiêu chuẩn quốc gia cập nhật (như TCVN 3116:2022 hoặc các TCVN thí nghiệm bê tông hiện hành) nhằm nâng cao độ chính xác và phù hợp với công nghệ xây dựng mới."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các hồ sơ thiết kế, chỉ dẫn kỹ thuật và hợp đồng thi công cũ áp dụng TCVN 3120:1993 cần rà soát để cập nhật sang tiêu chuẩn hiệu lực hiện hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 3120:1993, các tiêu chuẩn thay thế hiện nay cập nhật thiết bị đo lường điện tử chính xác hơn, quy trình thao tác chuẩn hóa theo tiêu chuẩn quốc tế (ISO/ASTM), đảm bảo kết quả thí nghiệm độ hút nước bê tông đáng tin cậy hơn cho nghiệm thu công trình."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_5303",
+      "so_hieu": "TCVN 5303:1990",
+      "ten": "Tai nạn lao động - Phương pháp thống kê phân loại",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "1990-01-01",
+      "ngay_hieu_luc": "1990-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. TCVN 5303:1990 quy định về phương pháp thống kê và phân loại tai nạn lao động trong các ngành kinh tế quốc dân, hiện đã bị thay thế bởi hệ thống văn bản pháp luật mới về an toàn, vệ sinh lao động và các tiêu chuẩn quốc gia tương ứng (như Luật An toàn, vệ sinh lao động số 84/2015/QH13, Nghị định số 39/2016/NĐ-CP và các TCVN về an toàn lao động hiện hành).",
+      "diem_moi": [
+        "Quy định nguyên tắc thống kê tai nạn lao động.",
+        "Xác định các tiêu chí phân loại tai nạn lao động theo mức độ và nguyên nhân.",
+        "Làm cơ sở để báo cáo tình hình tai nạn lao động trong các cơ quan, đơn vị sản xuất."
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, Ban QLDA (PMU) không áp dụng tiêu chuẩn này để thống kê hay báo cáo tai nạn lao động. PMU phải tuân thủ Luật An toàn, vệ sinh lao động 2015, Nghị định 39/2016/NĐ-CP và các quy định hiện hành về quản lý an toàn lao động trên công trường xây dựng.",
+      "van_ban_lien_quan": [
+        "Luật An toàn, vệ sinh lao động số 84/2015/QH13",
+        "Nghị định số 39/2016/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 5303:1990 quy định phương pháp thống kê phân loại tai nạn lao động đã hết hiệu lực thi hành và được thay thế bởi các quy định pháp luật hiện hành về an toàn, vệ sinh lao động."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung lịch sử của tiêu chuẩn bao gồm các chỉ tiêu thống kê tai nạn lao động, phương pháp tính toán hệ số tần suất và hệ số trọng suất tai nạn lao động trong các tổ chức sản xuất."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế toàn bộ bởi Luật An toàn, vệ sinh lao động số 84/2015/QH13 và Nghị định số 39/2016/NĐ-CP quy định chi tiết thi hành một số điều của Luật An toàn, vệ sinh lao động."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn không còn hiệu lực pháp lý áp dụng trong công tác quản lý dự án đầu tư xây dựng và thi công hiện nay."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 5303:1990 (chỉ tập trung vào phương pháp thống kê kỹ thuật), hệ thống pháp luật mới (Luật An toàn, vệ sinh lao động 2015 và các nghị định hướng dẫn) đã mở rộng toàn diện công tác quản lý, khai báo, điều tra, thống kê và bồi thường tai nạn lao động, gắn liền với trách nhiệm pháp lý rõ ràng của chủ đầu tư và nhà thầu."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_3107_2022",
+      "so_hieu": "TCVN 3107:2022",
+      "ten": "Cửa chống cháy - Yêu cầu kỹ thuật và phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2022-12-30",
+      "ngay_hieu_luc": "2023-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC, thay thế cho TCVN 3107:2007. Tiêu chuẩn này quy định các yêu cầu kỹ thuật về kết cấu, vật liệu, độ bền chịu lửa (EI 15, EI 30, EI 45, EI 60, EI 70, EI 90, EI 120, v.v.) đối với cửa chống cháy và vách ngăn cháy sử dụng trong các công trình xây dựng dân dụng và công nghiệp, cùng các phương pháp thử nghiệm khả năng chịu lửa tương ứng.",
+      "diem_moi": [
+        "Cập nhật các phương pháp thử nghiệm khả năng chịu lửa theo các tiêu chuẩn quốc tế mới nhất (ISO)",
+        "Bổ sung chi tiết các yêu cầu kỹ thuật đối với vật liệu chèn, gioăng chống cháy và phụ kiện đi kèm cửa",
+        "Quy định chặt chẽ hơn về việc phân loại giới hạn chịu lửa (EI, E) cho từng hạng mục công trình"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát các gói thầu thi công lắp đặt cửa chống cháy, vách ngăn cháy. Yêu cầu nhà thầu cung cấp đầy đủ chứng chỉ kiểm định chất lượng, kết quả thử nghiệm mẫu đạt chuẩn theo TCVN 3107:2022 trước khi nghiệm thu đưa vào sử dụng, đặc biệt tuân thủ các quy định về phòng cháy chữa cháy của cơ quan công an.",
+      "van_ban_lien_quan": [
+        "TCVN 3107:2007",
+        "QCVN 06:2022/BXD",
+        "QCVN 06:2023/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 3107:2022 hiện đang CÒN HIỆU LỰC, thay thế hoàn toàn cho TCVN 3107:2007. Tiêu chuẩn này áp dụng cho việc thiết kế, chế tạo, kiểm tra và nghiệm thu các loại cửa chống cháy, cửa ngăn khói và vách ngăn cháy sử dụng trong các công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các chỉ tiêu kỹ thuật cốt lõi gồm: Giới hạn chịu lửa (tính vẹn toàn E và tính cách nhiệt I) từ EI 15 đến EI 120 hoặc cao hơn; yêu cầu về vật liệu chế tạo cánh cửa, khung cửa, lớp vật liệu cách nhiệt bên trong; hệ thống phụ kiện (tay co thủy lực, bản lề, khóa, thanh thoát hiểm) phải đảm bảo độ bền nhiệt và vận hành ổn định trong điều kiện cháy."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "So với TCVN 3107:2007, phiên bản 2022 cập nhật phương pháp thử nghiệm khả năng chịu lửa phù hợp với công nghệ lò đốt hiện đại, siết chặt các tiêu chí đánh giá khe hở, độ biến dạng của mẫu thử dưới tác dụng của nhiệt độ cao và bổ sung danh mục các tiêu chuẩn viện dẫn liên quan đến vật liệu."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành từ năm 2023. Các dự án đầu tư xây dựng được phê duyệt thiết kế sau thời điểm tiêu chuẩn có hiệu lực bắt buộc phải áp dụng TCVN 3107:2022 trong khâu thẩm duyệt thiết kế PCCC và nghiệm thu công trình."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đã loại bỏ các quy định lỗi thời của TCVN 3107:2007. Phiên bản TCVN 3107:2022 đồng bộ hóa tốt hơn với hệ thống Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình (QCVN 06:2022/BXD và các sửa đổi tiếp theo), yêu cầu khắt khe hơn về hồ sơ thử nghiệm mẫu điển hình của đơn vị sản xuất."
         }
       ]
     }
