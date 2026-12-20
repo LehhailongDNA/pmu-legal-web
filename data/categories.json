@@ -10002,6 +10002,33 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_13657_2023",
+              "docCode": "TCVN 13657:2023",
+              "title": "Tiêu chuẩn quốc gia TCVN 13657:2023 về Công trình ngầm đô thị - Mạng lưới đường ống kỹ thuật hạ tầng - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8282",
+              "docCode": "TCVN 8282:2009",
+              "title": "Cọc - Phương pháp thử động bằng tải trọng đóng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_259_2001",
+              "docCode": "TCXD 259:2001",
+              "title": "Tiêu chuẩn xây dựng Việt Nam về Nhà cao tầng - Tiêu chuẩn thiết kế thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11976,6 +12003,60 @@
               "id": "tcvn_10304_2014",
               "docCode": "TCVN 10304:2014",
               "title": "Móng cọc - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_02_2020",
+              "docCode": "QCVN 02:2020/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Số liệu điều kiện tự nhiên dùng trong xây dựng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_4_2016_bxd",
+              "docCode": "QCVN 07-4:2016/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình giao thông",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_07_5_2015_bxd",
+              "docCode": "QCVN 07-5:2015/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về các công trình hạ tầng kỹ thuật - Công trình cấp nước",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7447_2011",
+              "docCode": "TCVN 7447:2011",
+              "title": "Hệ thống lắp đặt điện hạ thế - Phần giao diện kỹ thuật và an toàn điện",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_104_2007",
+              "docCode": "TCXDVN 104:2007",
+              "title": "Đường đô thị - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_333_2005",
+              "docCode": "TCXD 333:2005",
+              "title": "Chiếu sáng ngoài trời - Hệ thống chiếu sáng các công trình giao thông - Tiêu chuẩn thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
