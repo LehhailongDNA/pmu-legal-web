@@ -1,13 +1,9 @@
 {
   "date": "2026-12-20",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Áp dụng theo nguyên tắc hiệu lực pháp lý cao nhất và thời điểm có hiệu lực thi hành được quy định tại từng văn bản QPPL/tiêu chuẩn mới ban hành.",
-    "luu_y_pmu": [
-      "- Rà soát ngay danh mục các dự án đang triển khai để cập nhật các quy định, tiêu chuẩn kỹ thuật mới ban hành.",
-      "- Phổ biến kịp thời các nội dung thay đổi về định mức, đơn giá, đấu thầu và nghiệm thu cho các phòng chuyên môn và nhà thầu.",
-      "- Cập nhật hồ sơ pháp lý dự án, hồ sơ mời thầu và thiết kế bản vẽ thi công nếu có xung đột với quy định mới."
-    ]
+    "nguyen_tac_ap_dung": "Trong khoảng thời gian từ ngày 13/12/2026 đến ngày 20/12/2026, chưa ghi nhận văn bản quy phạm pháp luật hoặc tiêu chuẩn, quy chuẩn kỹ thuật xây dựng mới nào được ban hành.",
+    "luu_y_pmu": "Tiếp tục thực hiện quản lý dự án theo các quy định, tiêu chuẩn hiện hành; theo dõi các cổng thông tin điện tử chính thức để cập nhật kịp thời khi có văn bản mới."
   },
   "items": [],
-  "note": "gemini:gemini-flash-lite-latest"
+  "note": "gemini:gemini-flash-latest"
 }
