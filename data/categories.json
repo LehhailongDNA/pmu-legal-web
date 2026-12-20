@@ -3452,6 +3452,42 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tt_06_2022_tt_bxd",
+              "docCode": "06/2022/TT-BXD",
+              "title": "Thông tư quy định về phân cấp cơ quan chuyên môn thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, thiết kế xây dựng triển khai sau thiết kế cơ sở và kiểm tra công tác nghiệm thu công trình xây dựng thuộc phạm vi quản lý của Bộ Xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_02_2022_tt_bxd",
+              "docCode": "02/2022/TT-BXD",
+              "title": "Thông tư quy định nội dung chuyên môn về thanh tra, kiểm tra của cơ quan quản lý nhà nước về ngành, lĩnh vực xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_12_2012_tt_bxd",
+              "docCode": "12/2012/TT-BXD",
+              "title": "Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về an toàn trong thi công xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_29_2009_tt_bxd",
+              "docCode": "29/2009/TT-BXD",
+              "title": "Thông tư hướng dẫn việc cấp giấy phép xây dựng đối với công trình xây dựng theo tuyến",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -7358,6 +7394,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_2090_1993",
+              "docCode": "TCVN 2090:1993",
+              "title": "Sơn và vecni - Phương pháp xác định độ dày màng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9008,6 +9053,33 @@
               "id": "tcvn_4560",
               "docCode": "TCVN 4560:1988",
               "title": "Đường ống chính cấp nước - Quy phạm thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1772_1",
+              "docCode": "TCVN 1772-1:2005",
+              "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục - Phần 1: Tải trọng nén",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_325",
+              "docCode": "TCXDVN 325 : 2004",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt trong phòng bằng đầm nén Proctor",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_246",
+              "docCode": "TCXD 246 : 2000",
+              "title": "Can thiệp xử lý nứt bê tông và bê tông cốt thép bằng phương pháp bơm và rót epoxy",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -10905,6 +10977,15 @@
               "id": "tcxd_27",
               "docCode": "TCXD 27:1984",
               "title": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_03_2012_bxd",
+              "docCode": "QCVN 03:2012/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về Phân loại, phân cấp công trình xây dựng phục vụ thiết kế xây dựng",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

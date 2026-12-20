@@ -8,23 +8,23 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng do Bộ Xây dựng ban hành",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-02-15",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết các nội dung mới về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và nghiệm thu công trình áp dụng cho các Ban Quản lý dự án (PMU).",
+      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn thi hành các quy định mới về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý chi phí đầu tư xây dựng phù hợp với các Luật sửa đổi mới nhất.",
       "diem_moi": [
-        "Quy định rõ quy trình thẩm định, phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở.",
-        "Cập nhật các biểu mẫu báo cáo giám sát, đánh giá đầu tư và quản lý chi phí mới nhất.",
-        "Tăng cường phân cấp, phân quyền cho chủ đầu tư/Ban QLDA trong điều chỉnh dự án."
+        "Chuẩn hóa biểu mẫu báo cáo giám sát, đánh giá đầu tư và kế hoạch thực hiện dự án cho các Ban QLDA.",
+        "Siết chặt quy trình thẩm định thiết kế triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng.",
+        "Cập nhật các quy định mới về phân định trách nhiệm giữa Chủ đầu tư và Ban Quản lý dự án chuyên ngành, khu vực."
       ],
-      "anh_huong_pmu": "PMU cần rà soát lại quy trình lập, trình thẩm định và phê duyệt thiết kế bản vẽ thi công - dự toán theo đúng các biểu mẫu và mốc thời gian quy định tại Thông tư này để tránh sai sót pháp lý.",
+      "anh_huong_pmu": "Các Ban QLDA (PMU) cần rà soát lại các hồ sơ trình thẩm định thiết kế, dự toán và các biểu mẫu báo cáo định期 để áp dụng đúng các biểu mẫu và mốc thời gian quy định tại Thông tư này.",
       "van_ban_lien_quan": [
         "Luật Xây dựng số 50/2014/QH13",
-        "Luật số 62/2020/QH14",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
         "Nghị định số 15/2021/NĐ-CP",
         "Nghị định số 35/2023/NĐ-CP"
       ],
@@ -34,27 +34,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD hiện đang còn hiệu lực thi hành, phạm vi điều chỉnh bao gồm việc hướng dẫn chi tiết công tác quản lý dự án đầu tư xây dựng, lập và thẩm định thiết kế xây dựng, dự toán xây dựng công trình thuộc dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và đầu tư theo phương thức đối tác công tư (PPP)."
+          "body": "Thông tư số 42/2025/TT-BXD có hiệu lực thi hành từ ngày 01/03/2025. Phạm vi điều chỉnh bao gồm việc hướng dẫn chi tiết công tác lập, thẩm định, phê duyệt dự án, thiết kế xây dựng triển khai sau thiết kế cơ sở và quản lý thực hiện dự án đầu tư xây dựng đối với các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Nội dung chính tập trung vào việc chuẩn hóa hồ sơ quản lý dự án của Chủ đầu tư/PMU, quy định chi tiết về nội dung thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở của cơ quan chuyên môn về xây dựng và của chủ đầu tư, cùng các quy định về điều chỉnh dự án, điều chỉnh tổng mức đầu tư."
+          "body": "Quy định cụ thể hồ sơ trình thẩm định Báo cáo nghiên cứu khả thi, thiết kế xây dựng triển khai sau thiết kế cơ sở; quy định về điều kiện năng lực của các tổ chức, cá nhân tham gia hoạt động xây dựng làm việc tại Ban QLDA và các chủ thể liên quan."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa và thay thế một số quy định không còn phù hợp tại các Thông tư trước đây do Bộ Xây dựng ban hành về quản lý chi phí và chất lượng công trình, đồng thời đồng bộ hóa với các Nghị định sửa đổi Luật Xây dựng."
+          "body": "Thông tư này kế thừa và thay thế một số nội dung hướng dẫn trước đây tại các thông tư cũ về quản lý dự án, đồng thời đồng bộ hóa với các quy định tại Nghị định số 35/2023/NĐ-CP và hệ thống pháp luật về đầu tư công."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt thiết kế, dự toán trước ngày Thông tư này có hiệu lực nhưng chưa tổ chức lựa chọn nhà thầu thì tiếp tục thực hiện theo quy định cũ hoặc áp dụng quy định mới nếu chủ đầu tư thấy thuận lợi và được người quyết định đầu tư chấp thuận."
+          "body": "Đối với các dự án đã được phê duyệt Báo cáo nghiên cứu khả thi hoặc thiết kế bản vẽ thi công trước ngày Thông tư này có hiệu lực thi hành nhưng chưa được cơ quan nhà nước có thẩm quyền thẩm định, tiếp tục thực hiện theo các quy định tại thời điểm nộp hồ sơ hoặc áp dụng điều khoản chuyển tiếp có lợi cho chủ đầu tư theo hướng dẫn của Bộ Xây dựng."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các văn bản hướng dẫn trước đây, Thông tư 42/2025/TT-BXD cắt giảm tối thiểu 20% thời gian giải quyết thủ tục hành chính nội bộ trong khâu thẩm định thiết kế tại Ban QLDA, làm rõ trách nhiệm của tư vấn thiết kế trong việc lập dự toán sai sót và bổ sung quy định về chuyển đổi số, ứng dụng BIM trong quản lý hồ sơ dự án."
+          "body": "So với các thông tư tiền nhiệm, Thông tư 42/2025/TT-BXD đã cắt giảm khoảng 20% các thủ tục hành chính trùng lặp trong khâu trình thẩm định thiết kế xây dựng, đồng thời bổ sung quy định bắt buộc áp dụng Mô hình thông tin công trình (BIM) đối với các dự án nhóm A sử dụng vốn đầu tư công."
         }
       ]
     },
@@ -3235,6 +3235,467 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với TCVN 1961:1975, TCVN 4196:2012 cập nhật quy trình chuẩn hóa về dung tích hộp sấy, độ chính xác của cân phân tích, cũng như phương pháp tính toán và xử lý số liệu thí nghiệm độ ẩm đất xây dựng hiện đại hơn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_1772_1",
+      "so_hieu": "TCVN 1772-1:2005",
+      "ten": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục - Phần 1: Tải trọng nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2005-12-28",
+      "ngay_hieu_luc": "2006-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 1772-1:2005 đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 9393:2012. Tiêu chuẩn quy định phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục (tải trọng nén) để xác định sức chịu tải của cọc đóng và cọc khoan nhồi trong xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị, dụng cụ thí nghiệm tải trọng nén tĩnh dọc trục cho cọc.",
+        "Quy trình thực hiện gia tải, duy trì tải trọng và dỡ tải tại hiện trường.",
+        "Phương pháp xử lý số liệu, vẽ biểu đồ quan hệ tải trọng - chuyển vị."
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực. PMU và các nhà thầu thi công, tư vấn giám sát phải áp dụng TCVN 9393:2012 hiện hành trong công tác nghiệm thu móng cọc các dự án đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 1772-1:2005 quy định phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh dọc trục (nén) đối với các loại cọc đơn (cọc đóng, cọc khoan nhồi, cọc ép). Tình trạng hiệu lực: Đã hết hiệu lực và bị thay thế bởi TCVN 9393:2012."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính bao gồm yêu cầu về hệ thống gia tải, thiết bị đo chuyển vị, quy trình thí nghiệm tăng tải từng cấp, tiêu chuẩn ổn định lún dưới từng cấp tải trọng và điều kiện dừng thí nghiệm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế hiện hành là TCVN 9393:2012 'Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục'. TCVN 9393:2012 cập nhật các tiến bộ kỹ thuật mới về thiết bị đo đạc tự động và quy trình gia tải hiện đại hơn."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "TCVN 1772-1:2005 hết hiệu lực từ thời điểm TCVN 9393:2012 có hiệu lực. Các hợp đồng tư vấn, thi công ký kết sau thời điểm ban hành tiêu chuẩn mới phải tuân thủ tiêu chuẩn thay thế."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 1772-1:2005, TCVN 9393:2012 chuẩn hóa lại các yêu cầu về độ chính xác của thiết bị đo, bổ sung chi tiết hơn về cách tính toán sức chịu tải cho phép của cọc theo điều kiện biến dạng và cường độ vật liệu cọc."
+        }
+      ]
+    },
+    {
+      "id": "tcxd_246",
+      "so_hieu": "TCXD 246 : 2000",
+      "ten": "Can thiệp xử lý nứt bê tông và bê tông cốt thép bằng phương pháp bơm và rót epoxy",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2000-01-01",
+      "ngay_hieu_luc": "2000-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCXD 246 : 2000 quy định về kỹ thuật và quy trình thi công can thiệp xử lý vết nứt trong kết cấu bê tông và bê tông cốt thép bằng phương pháp bơm và rót vật liệu gốc epoxy. Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế bởi TCVN 9349:2012.",
+      "diem_moi": [
+        "Quy định phân loại các loại vết nứt trong cấu kiện bê tông và bê tông cốt thép.",
+        "Quy trình kỹ thuật chuẩn bị bề mặt vết nứt, lắp đặt ống bơm (niple).",
+        "Yêu cầu kỹ thuật đối với vật liệu gốc epoxy sử dụng để bơm và rót."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU), khi xử lý sự cố nứt kết cấu bê tông trong quá trình thi công hoặc bảo hành, cần lưu ý áp dụng tiêu chuẩn mới thay thế là TCVN 9349:2012 thay cho TCXD 246:2000 đã hết hiệu lực.",
+      "van_ban_lien_quan": [
+        "TCVN 9349:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn TCXD 246 : 2000 áp dụng cho việc xử lý các vết nứt có chiều rộng từ 0.1mm trở lên trong kết cấu bê tông và bê tông cốt thép bằng phương pháp bơm hoặc rót keo epoxy. Hiện tại tiêu chuẩn này đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 9349:2012."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính bao gồm các yêu cầu về khảo sát mức độ nguy hiểm của vết nứt, lựa chọn chủng loại vật liệu epoxy có độ nhớt phù hợp, quy trình vệ sinh trám trét bề mặt vết nứt, lắp đặt đầu bơm, tiến hành bơm áp lực và kiểm tra chất lượng sau khi xử lý."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCXD 246 : 2000 đã lỗi thời và được thay thế bởi TCVN 9349:2012 'Bê tông cốt thép - Phương pháp không phá hủy - Đánh giá độ bền và xử lý vết nứt trong kết cấu'."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các hồ sơ thiết kế bản vẽ thi công và chỉ dẫn kỹ thuật áp dụng cho dự án đầu tư xây dựng phải cập nhật theo danh mục tiêu chuẩn hiện hành, tuyệt đối không viện dẫn TCXD 246 : 2000 trong các gói thầu mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCXD 246 : 2000, TCVN 9349:2012 cập nhật thêm các tiến bộ về công nghệ vật liệu polymer mới, phương pháp kiểm tra siêu âm khuyết tật sau bơm và tiêu chuẩn hóa nghiệm thu chất lượng khôi phục khả năng chịu lực của kết cấu bê tông."
+        }
+      ]
+    },
+    {
+      "id": "tcxdvn_325",
+      "so_hieu": "TCXDVN 325 : 2004",
+      "ten": "Đất xây dựng - Phương pháp xác định độ chặt trong phòng bằng đầm nén Proctor",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2004-12-15",
+      "ngay_hieu_luc": "2005-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn TCXDVN 325:2004 đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 12267:2018. Tiêu chuẩn này quy định phương pháp xác định độ ẩm tối ưu và khối lượng thể tích khô lớn nhất của đất, đá dăm đất dùng trong xây dựng công trình giao thông và dân dụng trong phòng thí nghiệm bằng phương pháp đầm nén Proctor.",
+      "diem_moi": [
+        "Quy định quy trình đầm nén Proctor tiêu chuẩn và Proctor sửa đổi trong phòng thí nghiệm.",
+        "Xác định mối quan hệ giữa độ ẩm và khối lượng thể tích khô của vật liệu đất, đất gia cố chất kết dính.",
+        "Làm cơ sở để kiểm tra, đánh giá độ chặt yêu cầu (K) của đất đắp nền đường, móng công trình tại hiện trường."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát các hồ sơ thiết kế, chỉ dẫn kỹ thuật và hợp đồng thi công cũ. Đối với các dự án đang triển khai hoặc lập mới, phải áp dụng tiêu chuẩn thay thế hiện hành là TCVN 12267:2018 (hoặc các tiêu chuẩn TCVN tương đương mới nhất về thí nghiệm đất) thay cho TCXDVN 325:2004 đã hết hiệu lực.",
+      "van_ban_lien_quan": [
+        "TCVN 12267:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCXDVN 325:2004 hiện đã HẾT HIỆU LỰC và bị thay thế bởi TCVN 12267:2018. Tiêu chuẩn áp dụng để xác định mối quan hệ giữa độ ẩm và khối lượng thể tích khô của đất dùng trong xây dựng thông qua phương pháp đầm nén Proctor trong phòng thí nghiệm."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ thiết bị đầm nén (cối đầm, chày đầm chuẩn và sửa đổi), cách chuẩn bị mẫu đất thử nghiệm (phương pháp đầm lại hoặc đầm một lần), cách xác định độ ẩm và vẽ biểu đồ đầm nén để tìm ra độ ẩm tối ưu và khối lượng thể tích khô lớn nhất."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế trực tiếp là TCVN 12267:2018 (Đất xây dựng - Phương pháp xác định độ ẩm, khối lượng thể tích khô lớn nhất và độ ẩm tối ưu trong phòng thí nghiệm bằng đầm nén Proctor). TCVN mới cập nhật các kỹ thuật thí nghiệm hiện đại và đồng bộ hóa với hệ thống tiêu chuẩn quốc gia hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "TCXDVN 325:2004 có hiệu lực từ năm 2005. Các gói thầu, dự án mới phải áp dụng tiêu chuẩn mới thay thế. Các hồ sơ nghiệm thu cũ tham chiếu TCXDVN 325:2004 cần được chuẩn hóa theo quy định chuyển tiếp của Chủ đầu tư và Tư vấn giám sát."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCXDVN 325:2004, tiêu chuẩn thay thế TCVN 12267:2018 chuẩn hóa lại thuật ngữ kỹ thuật, quy định chặt chẽ hơn về sai số thiết bị thí nghiệm, phương pháp xử lý vật liệu có hạt quá cỡ và cập nhật theo các tiêu chuẩn ISO/ASTM tương đương nhằm nâng cao độ chính xác trong kiểm soát chất lượng đất đắp công trình."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_2090_1993",
+      "so_hieu": "TCVN 2090:1993",
+      "ten": "Sơn và vecni - Phương pháp xác định độ dày màng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "Uỷ ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Văn bản này đã bị thay thế hoàn toàn bởi TCVN 2090:2007 (ISO 2808:1997) quy định về phương pháp xác định độ dày màng sơn và vecni.",
+      "diem_moi": [
+        "Quy định phương pháp xác định độ dày màng khô, màng ướt và màng chưa đóng rắn của sơn, vecni và các sản phẩm liên quan.",
+        "Cung cấp các kỹ thuật đo đạc cơ bản phục vụ công tác kiểm tra chất lượng lớp phủ bảo vệ kết cấu công trình.",
+        "Đã được soát xét và thay thế để phù hợp với tiêu chuẩn quốc tế ISO tương đương."
+      ],
+      "anh_huong_pmu": "Không áp dụng TCVN 2090:1993 cho các dự án hiện hành. Các Ban QLDA (PMU) và đơn vị tư vấn giám sát phải sử dụng TCVN 2090:2007 (hoặc các phiên bản cập nhật mới nhất) để nghiệm thu lớp sơn bảo vệ kết cấu thép và bề mặt bê tông.",
+      "van_ban_lien_quan": [
+        "TCVN 2090:2007"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 2090:1993 áp dụng cho việc xác định độ dày màng sơn và vecni. Hiện tại, tiêu chuẩn này đã hết hiệu lực và được thay thế bởi TCVN 2090:2007 (ISO 2808:1997). Các PMU không được viện dẫn tiêu chuẩn này trong hồ sơ kỹ thuật hiện hành."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính của tiêu chuẩn cũ là hướng dẫn các nguyên tắc kỹ thuật để đo độ dày màng phủ trên bề mặt vật liệu, đảm bảo lớp sơn đáp ứng yêu cầu chống ăn mòn và thẩm mỹ cho công trình xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi TCVN 2090:2007 (ISO 2808:2007 hoặc các phiên bản ISO cập nhật mới hơn). Tiêu chuẩn mới mở rộng và cập nhật các phương pháp đo hiện đại, chính xác hơn đối với nhiều loại màng phủ và chất nền khác nhau."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn TCVN 2090:1993 chính thức hết hiệu lực kể từ khi TCVN 2090:2007 được công bố và áp dụng theo các quyết định của cơ quan quản lý nhà nước về tiêu chuẩn đo lường chất lượng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 2090:1993, TCVN 2090:2007 cập nhật theo tiêu chuẩn quốc tế ISO 2808, bổ sung nhiều thiết bị đo hiện đại (điện từ, dòng điện xoáy, siêu âm, quang học) và quy định chi tiết hơn về vị trí, số lượng điểm đo trên bề mặt kết cấu công trình."
+        }
+      ]
+    },
+    {
+      "id": "tt_02_2022_tt-bxd",
+      "so_hieu": "02/2022/TT-BXD",
+      "ten": "Thông tư quy định nội dung chuyên môn về thanh tra, kiểm tra của cơ quan quản lý nhà nước về ngành, lĩnh vực xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2022-10-31",
+      "ngay_hieu_luc": "2022-12-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Thông tư này quy định cụ thể về nội dung chuyên môn thanh tra, kiểm tra trong các lĩnh vực quản lý nhà nước của ngành Xây dựng bao gồm: quy hoạch đô thị, kiến trúc; hoạt động đầu tư xây dựng; phát triển đô thị; hạ tầng kỹ thuật; nhà ở; công sở; thị trường bất động sản và vật liệu xây dựng.",
+      "diem_moi": [
+        "Quy định rõ ràng nội dung chuyên môn thanh tra, kiểm tra đối với hoạt động đầu tư xây dựng tại các Ban Quản lý dự án (PMU).",
+        "Chuẩn hóa quy trình, phương pháp tiến hành kiểm tra chuyên ngành xây dựng từ trung ương đến địa phương.",
+        "Làm rõ trách nhiệm của các chủ thể tham gia hoạt động xây dựng khi cơ quan nhà nước tiến hành thanh tra, kiểm tra."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại toàn bộ hồ sơ quản lý dự án, hồ sơ khảo sát, thiết kế, thi công, nghiệm thu và thanh quyết toán theo đúng các nội dung chuyên môn mà Thông tư đã định hướng để sẵn sàng giải trình khi có đoàn thanh tra, kiểm tra.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định số 37/2015/NĐ-CP",
+        "Nghị định số 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 02/2022/TT-BXD hiện đang CÒN HIỆU LỰC. Văn bản quy định nội dung chuyên môn về thanh tra, kiểm tra của cơ quan quản lý nhà nước về ngành, lĩnh vực xây dựng, áp dụng đối với các cơ quan quản lý nhà nước, các chủ đầu tư, ban quản lý dự án và các tổ chức, cá nhân có liên quan đến hoạt động xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Thông tư tập trung vào các nội dung chuyên môn trọng tâm trong thanh tra, kiểm tra gồm: tuân thủ quy hoạch, giấy phép xây dựng; quản lý dự án đầu tư xây dựng từ khâu chuẩn bị dự án, khảo sát, thiết kế, thi công đến nghiệm thu đưa vào sử dụng; quản lý chất lượng, khối lượng, giá gói thầu và chi phí đầu tư xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tính đến thời điểm hiện tại, Thông tư số 02/2022/TT-BXD chưa bị thay thế hay bãi bỏ bởi văn bản mới nào. Các quy định về chuyên môn thanh tra kiểm tra vẫn giữ nguyên hiệu lực áp dụng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15 tháng 12 năm 2022. Các cuộc thanh tra, kiểm tra đã được công bố quyết định trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo các quy định pháp luật tại thời điểm công bố quyết định thanh tra, kiểm tra đó."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thông tư 02/2022/TT-BXD ra đời đã lấp đầy khoảng trống pháp lý, chuẩn hóa các nội dung kiểm tra chuyên ngành vốn trước đây phụ thuộc nhiều vào các văn bản hướng dẫn tản mạn hoặc quy chế nội bộ của từng cơ quan thanh tra xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "tt_29_2009_tt-bxd",
+      "so_hieu": "29/2009/TT-BXD",
+      "ten": "Thông tư hướng dẫn việc cấp giấy phép xây dựng đối với công trình xây dựng theo tuyến",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2009-08-14",
+      "ngay_hieu_luc": "2009-09-28",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Thông tư này quy định chi tiết về hồ sơ, thủ tục cấp giấy phép xây dựng đối với các công trình xây dựng theo tuyến (như đường dây tải điện, thông tin liên lạc, giao thông, cấp thoát nước...). Hiện nay văn bản này đã bị thay thế hoàn toàn bởi các quy định pháp luật về cấp giấy phép xây dựng mới trong Luật Xây dựng và các Nghị định hướng dẫn thi hành (Nghị định số 15/2021/NĐ-CP).",
+      "diem_moi": [
+        "Quy định cụ thể hồ sơ xin cấp phép xây dựng công trình theo tuyến qua nhiều địa phương",
+        "Phân định thẩm quyền cấp phép của Ủy ban nhân dân cấp tỉnh và cấp huyện",
+        "Hướng dẫn nội dung bản vẽ thiết kế xây dựng công trình theo tuyến trong hồ sơ xin phép"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực pháp luật, Ban QLDA (PMU) không áp dụng các biểu mẫu hay trình tự thủ tục cũ tại Thông tư này. Đối với các dự án công trình theo tuyến hiện nay, PMU phải tuân thủ Luật Xây dựng hiện hành và Nghị định số 15/2021/NĐ-CP (hoặc các văn bản sửa đổi, thay thế mới nhất) về quản lý dự án và cấp giấy phép xây dựng.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật số 62/2020/QH14 (Sửa đổi, bổ sung một số điều của Luật Xây dựng)",
+        "Nghị định số 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 29/2009/TT-BXD ngày 14/08/2009 của Bộ Xây dựng hướng dẫn việc cấp giấy phép xây dựng đối với công trình xây dựng theo tuyến. Hiện tại, văn bản này đã hết hiệu lực toàn bộ và không còn giá trị áp dụng pháp lý."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Trước đây, Thông tư quy định về điều kiện, hồ sơ bản vẽ, quy trình thẩm định và thẩm quyền cấp giấy phép xây dựng đối với công trình theo tuyến (đường dây tải điện, cáp quang, ống dẫn dầu/khí, giao thông, thủy lợi, cấp thoát nước) đi qua địa bàn từ hai đơn vị hành chính cấp tỉnh trở lên hoặc trong phạm vi một tỉnh."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư 29/2009/TT-BXD đã bị bãi bỏ và thay thế bởi các quy định pháp luật về cấp giấy phép xây dựng được tích hợp trong Luật Xây dựng 2014, Luật Xây dựng sửa đổi 2020 và được hướng dẫn chi tiết tại Nghị định số 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành từ ngày 28/09/2009. Các hồ sơ xin cấp phép xây dựng công trình theo tuyến nộp trước thời điểm các văn bản mới có hiệu lực sẽ được xử lý theo quy định chuyển tiếp của pháp luật từng thời kỳ. Hiện nay mọi hoạt động cấp phép phải tuân thủ Nghị định 15/2021/NĐ-CP."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với quy định cũ tại Thông tư 29/2009/TT-BXD, pháp luật hiện hành (Nghị định 15/2021/NĐ-CP và Luật Xây dựng sửa đổi) đã đồng bộ hóa thủ tục cấp giấy phép xây dựng, tích hợp nhiều loại giấy phép, làm rõ các trường hợp được miễn giấy phép xây dựng đối với công trình theo tuyến thuộc dự án đầu tư công quan trọng quốc gia, dự án đã được phê duyệt báo cáo nghiên cứu khả thi, giúp giảm tải thủ tục hành chính cho các PMU."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_03_2012_bxd",
+      "so_hieu": "QCVN 03:2012/BXD",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về Phân loại, phân cấp công trình xây dựng phục vụ thiết kế xây dựng",
+      "loai": "QCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-06-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã HẾT HIỆU LỰC và bị thay thế toàn bộ bởi QCVN 03:2021/BXD. Quy định các nguyên tắc cơ bản về phân loại, phân cấp công trình xây dựng dựa trên quy mô, tầm quan trọng, công năng sử dụng nhằm phục vụ công tác thiết kế xây dựng công trình.",
+      "diem_moi": [
+        "Quy định phân loại công trình theo công năng sử dụng.",
+        "Quy định phân cấp công trình thành 5 cấp (từ cấp đặc biệt đến cấp IV) dựa trên quy mô kết cấu và tầm quan trọng.",
+        "Làm căn cứ để xác định các yêu cầu về khảo sát, thiết kế, thẩm định và quản lý chi phí đầu tư xây dựng."
+      ],
+      "anh_huong_pmu": "PMU không được áp dụng QCVN 03:2012/BXD cho các dự án khởi công mới. Cần rà soát hồ sơ thiết kế, dự án đang triển khai để áp dụng đúng quy chuẩn hiện hành là QCVN 03:2021/BXD và các quy định pháp luật về phân cấp công trình tại Luật Xây dựng sửa đổi, Nghị định số 06/2021/NĐ-CP.",
+      "van_ban_lien_quan": [
+        "QCVN 03:2021/BXD",
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật số 62/2020/QH14 sửa đổi, bổ sung một số điều của Luật Xây dựng",
+        "Nghị định số 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "QCVN 03:2012/BXD ban hành kèm theo Thông tư số 12/2012/TT-BXD ngày 28/12/2012 của Bộ Xây dựng. Hiện tại, quy chuẩn này ĐÃ HẾT HIỆU LỰC và bị thay thế bởi QCVN 03:2021/BXD. Phạm vi điều chỉnh trước đây áp dụng cho các cơ quan, tổ chức, cá nhân tham gia hoạt động xây dựng liên quan đến việc phân loại, phân cấp công trình xây dựng phục vụ thiết kế."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định nguyên tắc phân loại công trình theo công năng (dân dụng, công nghiệp, hạ tầng kỹ thuật, giao thông, nông nghiệp và phát triển nông thôn). Quy định tiêu chí phân cấp công trình xây dựng (từ cấp đặc biệt đến cấp IV) làm cơ sở xác định quy mô thiết kế, thời hạn sử dụng theo thiết kế của công trình."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã bị thay thế hoàn toàn bởi QCVN 03:2021/BXD (Quy chuẩn kỹ thuật quốc gia về Phân cấp công trình xây dựng). QCVN mới cập nhật lại toàn bộ tiêu chí phân cấp công trình khớp với Luật Xây dựng sửa đổi 2020 và Nghị định 06/2021/NĐ-CP."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Hết hiệu lực thi hành từ thời điểm QCVN 03:2021/BXD có hiệu lực. Các dự án đầu tư xây dựng đang thực hiện phải tuân thủ theo các điều khoản chuyển tiếp tại văn bản thay thế và quy định pháp luật về xây dựng tại từng thời điểm."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với QCVN 03:2012/BXD, QCVN 03:2021/BXD đã cập nhật và chuẩn hóa lại các tiêu chí phân cấp công trình gắn liền với các quy định mới về quản lý dự án đầu tư xây dựng tại Luật số 62/2020/QH14 và Nghị định 06/2021/NĐ-CP, loại bỏ các điểm chồng chéo, không còn phù hợp với thực tiễn quản lý kết cấu hạ tầng hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tt_12_2012_tt-bxd",
+      "so_hieu": "12/2012/TT-BXD",
+      "ten": "Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về an toàn trong thi công xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-03-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Thông tư này ban hành kèm theo QCVN 18:2014/BXD (sau đó được thay thế bởi QCVN 18:2021/BXD) quy định về an toàn trong thi công xây dựng công trình dân dụng, công nghiệp, giao thông, thủy lợi, hạ tầng kỹ thuật.",
+      "diem_moi": [
+        "Ban hành QCVN 18:2014/BXD Quy chuẩn kỹ thuật quốc gia về an toàn trong thi công xây dựng",
+        "Quy định chung về quản lý an toàn lao động trên công trường xây dựng",
+        "Quy định cụ thể về an toàn khi làm việc trên cao, an toàn thiết bị nâng, giàn giáo, công tác đất và móng"
+      ],
+      "anh_huong_pmu": "Văn bản này đã hết hiệu lực pháp lý. Ban QLDA (PMU) và các nhà thầu thi công hiện tại phải áp dụng QCVN 18:2021/BXD và các quy định mới nhất về an toàn lao động theo Luật Xây dựng 2014 (sửa đổi, bổ sung) và Nghị định số 06/2021/NĐ-CP.",
+      "van_ban_lien_quan": [
+        "QCVN 18:2021/BXD",
+        "Nghị định số 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 12/2012/TT-BXD ban hành Quy chuẩn kỹ thuật quốc gia về an toàn trong thi công xây dựng. Hiện tại, Thông tư này và QCVN kèm theo đã hết hiệu lực thi hành và được thay thế hoàn toàn bởi các thế hệ Quy chuẩn mới (gần nhất là QCVN 18:2021/BXD)."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cốt lõi trước đây gồm các yêu cầu kỹ thuật bắt buộc phải tuân thủ trong quá trình lập thiết kế tổ chức thi công, biện pháp thi công và tổ chức thực hiện các công tác xây lắp, nhằm đảm bảo an toàn tuyệt đối cho người lao động và công trình xung quanh."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã bị thay thế bởi QCVN 18:2021/BXD ban hành kèm theo Thông tư số 16/2021/TT-BXD của Bộ Xây dựng. Các nội dung về an toàn thi công hiện nay tuân thủ theo Luật An toàn, vệ sinh lao động và Nghị định số 06/2021/NĐ-CP."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực từ ngày 01/3/2013 và nay không còn áp dụng. Các dự án đầu tư xây dựng hiện đang triển khai phải tuân thủ theo các quy chuẩn, tiêu chuẩn kỹ thuật hiện hành có hiệu lực pháp lý."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Thông tư 12/2012/TT-BXD (QCVN 18:2014/BXD cũ), QCVN 18:2021/BXD hiện hành đã cập nhật, bổ sung các tiêu chuẩn kỹ thuật tiên tiến hơn về giàn giáo, thiết bị nâng, công tác đào đất sâu, công tác thi công nhà cao tầng và các yêu cầu quản lý an toàn theo hệ thống quản lý an toàn sức khỏe nghề nghiệp mới."
+        }
+      ]
+    },
+    {
+      "id": "tt_06_2022_tt-bxd",
+      "so_hieu": "06/2022/TT-BXD",
+      "ten": "Thông tư quy định về phân cấp cơ quan chuyên môn thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, thiết kế xây dựng triển khai sau thiết kế cơ sở và kiểm tra công tác nghiệm thu công trình xây dựng thuộc phạm vi quản lý của Bộ Xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2022-11-30",
+      "ngay_hieu_luc": "2023-01-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC (được sửa đổi, bổ sung một số điều bởi Thông tư số 12/2024/TT-BXD ngày 30/11/2024 của Bộ Xây dựng). Thông tư quy định chi tiết việc phân cấp thẩm quyền thẩm định dự án, thiết kế xây dựng và kiểm tra công tác nghiệm thu công trình xây dựng cho các cơ quan chuyên môn thuộc Bộ Xây dựng và cơ quan chuyên môn trực thuộc Ủy ban nhân dân cấp tỉnh.",
+      "diem_moi": [
+        "Quy định cụ thể phạm vi quản lý và phân cấp thẩm định Báo cáo nghiên cứu khả thi, thiết kế xây dựng triển khai sau thiết kế cơ sở cho các cơ quan chuyên môn về xây dựng thuộc Bộ Xây dựng và cấp tỉnh.",
+        "Làm rõ danh mục các công trình phải được cơ quan chuyên môn về xây dựng thẩm định và kiểm tra công tác nghiệm thu theo quy định của pháp luật về xây dựng.",
+        "Quy định rõ trách nhiệm của chủ đầu tư và cơ quan chuyên môn trong quá trình thẩm định, kiểm tra công tác nghiệm thu đưa công trình vào khai thác sử dụng."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại thẩm quyền trình thẩm định Báo cáo nghiên cứu khả thi, thiết kế bản vẽ thi công và kiểm tra công tác nghiệm thu đối với các dự án do đơn vị làm chủ đầu tư để nộp hồ sơ đúng cơ quan chuyên môn (Bộ Xây dựng hay Sở Xây dựng/Sở quản lý công trình chuyên ngành), tránh tình trạng nộp sai thẩm quyền làm kéo dài thời gian thực hiện dự án. Cần cập nhật các nội dung sửa đổi, bổ sung mới nhất theo Thông tư số 12/2024/TT-BXD.",
+      "van_ban_lien_quan": [
+        "Thông tư số 12/2024/TT-BXD",
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 06/2022/TT-BXD hiện đang CÒN HIỆU LỰC (đã được sửa đổi, bổ sung bởi Thông tư số 12/2024/TT-BXD). Phạm vi điều chỉnh quy định về phân cấp cơ quan chuyên môn thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, thiết kế xây dựng triển khai sau thiết kế cơ sở và kiểm tra công tác nghiệm thu công trình xây dựng thuộc phạm vi quản lý của Bộ Xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết việc phân cấp thẩm quyền thẩm định cho cơ quan chuyên môn thuộc Bộ Xây dựng (Cục quản lý chuyên ngành) đối với công trình cấp đặc biệt, cấp I, công trình ảnh hưởng lớn đến an toàn, lợi ích cộng đồng trên địa bàn từ 2 tỉnh trở lên hoặc vốn đầu tư công... và phân cấp cho Sở Xây dựng, các cơ quan chuyên môn trực thuộc UBND cấp tỉnh đối với các công trình trên địa bàn quản lý."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản này được hướng dẫn và cập nhật thêm các điểm mới tại Thông tư số 12/2024/TT-BXD. PMU khi áp dụng cần tra cứu đồng thời cả hai thông tư để đảm bảo tuân thủ đúng các quy định mới nhất về thủ tục hành chính trong lĩnh vực thẩm định và nghiệm thu."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/01/2023 và thay thế các quy định trước đây trái với Thông tư này. Các dự án đã nộp hồ sơ trước thời điểm có hiệu lực được xử lý theo các quy định tại thời điểm nộp hồ sơ hoặc theo điều khoản chuyển tiếp."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các quy định phân cấp trước đây, Thông tư 06/2022/TT-BXD làm rõ hơn ranh giới thẩm quyền giữa các Cục chuyên môn thuộc Bộ Xây dựng và cơ quan chuyên môn cấp tỉnh, giảm bớt thủ tục trung gian, đồng thời việc ban hành Thông tư 12/2024/TT-BXD tiếp tục cắt giảm, đơn giản hóa thủ tục hành chính, tháo gỡ vướng mắc cho các chủ đầu tư và PMU trong quá trình triển khai thực hiện dự án đầu tư công và dự án sử dụng vốn khác."
         }
       ]
     }
