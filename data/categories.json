@@ -4100,6 +4100,33 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tt_61_2026_tt_bxd",
+              "docCode": "Thông tư 61/2026/TT-BXD",
+              "title": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán trong các dự án đầu tư công",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_47_2024_tt_btc",
+              "docCode": "47/2024/TT-BTC",
+              "title": "Thông tư quy định việc quản lý, sử dụng và quyết toán kinh phí sự nghiệp thực hiện các chương trình mục tiêu quốc gia giai đoạn 2021 - 2025",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_15_2017_tt_bxd",
+              "docCode": "15/2017/TT-BXD",
+              "title": "Thông tư quy định về hướng dẫn xác định chi phí quản lý dự án và tư vấn đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9741,6 +9768,24 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_13256_2026",
+              "docCode": "TCVN 13256:2026",
+              "title": "Tiêu chuẩn quốc gia TCVN 13256:2026 về Công trình giao thông - Quy định kỹ thuật...",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13469_2_2022",
+              "docCode": "TCVN 13469-2:2022",
+              "title": "Tiêu chuẩn quốc gia TCVN 13469-2:2022 về Công trình đường sắt - Nền đường - Phần 2: Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11652,6 +11697,42 @@
               "id": "tcvn_9310_8",
               "docCode": "TCVN 9310-8:2012",
               "title": "Tài liệu kỹ thuật của sản phẩm - Phần 8: Tập bản vẽ và sơ đồ",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13591_2023",
+              "docCode": "TCVN 13591:2023",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế hệ thống quan trắc, giám sát công trình",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13470_2_2022",
+              "docCode": "TCVN 13470-2:2022",
+              "title": "Tiêu chuẩn quốc gia TCVN 13470-2:2022 về Công trình đường sắt - Yêu cầu thiết kế - Phần 2: Khổ đường",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13138_2020",
+              "docCode": "TCVN 13138:2020",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13139_2020",
+              "docCode": "TCVN 13139:2020",
+              "title": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế đập đất",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
