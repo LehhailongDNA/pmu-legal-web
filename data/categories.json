@@ -5614,6 +5614,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7802_1_2007",
+              "docCode": "TCVN 7802-1:2007",
+              "title": "TCVN 7802-1:2007 (ISO 10381-1:2002) về Chất lượng đất - Lấy mẫu - Phần 1: Hướng dẫn lập chương trình lấy mẫu",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8357,6 +8366,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_8860_3",
+              "docCode": "TCVN 8860-3:2011",
+              "title": "Bê tông nhựa - Phương pháp thử - Phần 3: Xác định độ ổn định, độ dẻo Marshall",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7500",
+              "docCode": "TCVN 7500:2005",
+              "title": "Đồ hộp - Xác định hàm lượng clorua (phương pháp chuẩn độ)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10178,6 +10205,15 @@
               "id": "tcvn_9491_2012",
               "docCode": "TCVN 9491:2012",
               "title": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thi công và nghiệm thu bê tông và bê tông cốt thép",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11229_3",
+              "docCode": "TCVN 11229-3:2016",
+              "title": "Tiêu chuẩn quốc gia TCVN 11229-3:2016 về Cống bê tông cốt thép thoát nước - Phần 3: Yêu cầu kỹ thuật thi công và nghiệm thu",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -12340,6 +12376,42 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_5687_2010",
+              "docCode": "TCVN 5687:2010",
+              "title": "Thông gió - Điều hòa không khí - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7802_2_2007",
+              "docCode": "TCVN 7802-2:2007",
+              "title": "TCVN 7802-2:2007 - Công trình biển - Tải trọng và tác động - Phần 2: Tác động của gió",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7503",
+              "docCode": "TCVN 7503:2006",
+              "title": "Đồ án quy hoạch xây dựng - Các chỉ tiêu sử dụng đất quy hoạch đô thị",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7497",
+              "docCode": "TCVN 7497:2005",
+              "title": "Chống sét cho các công trình xây dựng - Hướng dẫn thiết kế, kiểm tra và bảo trì hệ thống",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -13045,6 +13117,15 @@
               "id": "tcvn_4879_1989",
               "docCode": "TCVN 4879:1989",
               "title": "Phòng cháy - Yêu cầu thiết kế",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11229_2",
+              "docCode": "TCVN 11229-2:2016",
+              "title": "TCVN 11229-2:2016 (ISO 14520-2:2000) về Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 2: Khí chữa cháy CF3I",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,

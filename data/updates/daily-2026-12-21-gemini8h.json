@@ -13498,6 +13498,36 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_11229_3",
+      "so_hieu": "TCVN 11229-3:2016",
+      "ten": "Tiêu chuẩn quốc gia TCVN 11229-3:2016 về Cống bê tông cốt thép thoát nước - Phần 3: Yêu cầu kỹ thuật thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-12",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với việc thi công và nghiệm thu các công trình thoát nước sử dụng cống bê tông cốt thép, bao gồm công tác chuẩn bị, thi công lắp đặt cống, đắp đất, hoàn trả mặt bằng và nghiệm thu kỹ thuật.",
+      "diem_moi": [
+        "Quy định chi tiết công tác chuẩn bị mặt bằng và kiểm tra chất lượng cấu kiện cống trước khi lắp đặt",
+        "Quy định nghiêm ngặt về độ dốc đáy mương, thi công lớp nền móng cống và biện pháp hạ cống",
+        "Hướng dẫn cụ thể quy trình lắp đặt, mối nối cống, đắp đất hai bên thành cống và trên đỉnh cống nhằm đảm bảo độ chặt",
+        "Tiêu chí nghiệm thu công trình qua từng giai đoạn và nghiệm thu hoàn thành đưa vào sử dụng"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu đơn vị thi công và tư vấn giám sát tuân thủ nghiêm ngặt các quy định về kiểm tra chất lượng cống đầu vào, quy trình thi công lớp móng, độ chặt đắp đất để tránh sụt lún mặt đường và biến dạng thân cống về sau.",
+      "van_ban_lien_quan": [
+        "TCVN 11229-1:2016",
+        "TCVN 11229-2:2016",
+        "TCVN 4447:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_09_2016_btttt",
       "so_hieu": "QCVN 09:2016/BTTTT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về hạ tầng kỹ thuật viễn thông - Công trình trạm thu, phát sóng thông tin di động",
@@ -14257,6 +14287,34 @@
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1KuE-ffxjhR",
       "ngay_het_hieu_luc": "2024-07-01",
       "tinh_trang_hieu_luc": "Hết hiệu lực toàn bộ từ 2024-07-01 — Đã thay thế bởi QCVN 07:2023/BXD (ban hành kèm Thông tư 15/2023/TT-BXD, sửa đổi bởi Thông tư 42/2025/TT-BXD và hợp nhất tại 81/2026/VBHN-TT-BXD)",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_11229_2",
+      "so_hieu": "TCVN 11229-2:2016",
+      "ten": "TCVN 11229-2:2016 (ISO 14520-2:2000) về Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 2: Khí chữa cháy CF3I",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2016-01-15",
+      "ngay_hieu_luc": "2016-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn quy định các yêu cầu cụ thể đối với hệ thống chữa cháy bằng khí CF3I, bao gồm thiết kế, lắp đặt, thử nghiệm và bảo trì.",
+      "diem_moi": [
+        "Quy định chi tiết về nồng độ thiết kế cho khí CF3I",
+        "Yêu cầu về tính toán thủy lực cho hệ thống đường ống",
+        "Quy định về an toàn đối với nhân sự trong khu vực bảo vệ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra hồ sơ thiết kế PCCC đối với các công trình có sử dụng hệ thống chữa cháy bằng khí CF3I để đảm bảo tuân thủ đúng nồng độ và áp suất thiết kế theo tiêu chuẩn.",
+      "van_ban_lien_quan": [
+        "TCVN 7161-1:2009",
+        "TCVN 11229-1:2016"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -20112,6 +20170,35 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8860_3",
+      "so_hieu": "TCVN 8860-3:2011",
+      "ten": "Bê tông nhựa - Phương pháp thử - Phần 3: Xác định độ ổn định, độ dẻo Marshall",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn quốc gia TCVN 8860-3:2011 quy định phương pháp xác định độ ổn định và độ dẻo Marshall của bê tông nhựa sử dụng nhựa đường đặc nóng trong xây dựng đường bộ.",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ thử nghiệm Marshall chuẩn (khuôn nén, đầu thử, máy nén)",
+        "Quy định quy trình chuẩn bị mẫu thử và điều kiện ngâm mẫu trong nước ổn định nhiệt độ",
+        "Công thức tính toán độ ổn định Marshall (kN) và độ dẻo Marshall (mm)"
+      ],
+      "anh_huong_pmu": "Ban QLDA và Tư vấn giám sát bắt buộc áp dụng khi kiểm tra chất lượng vật liệu bê tông nhựa thảm mặt đường tại các phòng thí nghiệm hiện trường (LAS-XD) trước và trong quá trình thi công.",
+      "van_ban_lien_quan": [
+        "TCVN 8819:2011",
+        "TCVN 8860-1:2011",
+        "TCVN 8860-2:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8866",
       "so_hieu": "TCVN 8866:2011",
       "ten": "Công trình giao thông - Áo đường mềm - Phương pháp đo độ bằng phẳng bằng thước 3 mét",
@@ -20679,6 +20766,33 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_5687_2010",
+      "so_hieu": "TCVN 5687:2010",
+      "ten": "Thông gió - Điều hòa không khí - Tiêu chuẩn thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 5687:2010 hiện ĐÃ HẾT HIỆU LỰC và được thay thế hoàn toàn bởi TCVN 5687:2024. Tiêu chuẩn này quy định các yêu cầu kỹ thuật khi thiết kế hệ thống thông gió và điều hòa không khí cho các công trình dân dụng và công nghiệp.",
+      "diem_moi": [
+        "Quy định các thông số khí hậu ngoài trời và trong nhà để tính toán tải nhiệt.",
+        "Yêu cầu về trao đổi không khí và hàm lượng CO2 trong phòng.",
+        "Các giải pháp phòng cháy chữa cháy, chống khói cho nhà và công trình."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý các dự án thiết kế mới phải áp dụng TCVN 5687:2024 thay cho phiên bản 2010 này. Rà soát lại các hồ sơ thiết kế kỹ thuật/thi công đã phê duyệt trước thời điểm TCVN 5687:2024 có hiệu lực để xử lý chuyển tiếp.",
+      "van_ban_lien_quan": [
+        "TCVN 5687:2024"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
@@ -22930,6 +23044,59 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7802_1_2007",
+      "so_hieu": "TCVN 7802-1:2007",
+      "ten": "TCVN 7802-1:2007 (ISO 10381-1:2002) về Chất lượng đất - Lấy mẫu - Phần 1: Hướng dẫn lập chương trình lấy mẫu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2007-12-28",
+      "ngay_hieu_luc": "2007-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này đưa ra các nguyên tắc cần được áp dụng khi lập chương trình lấy mẫu để đánh giá chất lượng đất, phục vụ công tác khảo sát, đánh giá tác động môi trường tại các dự án xây dựng.",
+      "diem_moi": [
+        "Quy định mục đích lấy mẫu đất",
+        "Hướng dẫn thiết kế chương trình lấy mẫu",
+        "Các yếu tố ảnh hưởng đến tính đại diện của mẫu"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng khi thực hiện khảo sát địa chất, đánh giá hiện trạng môi trường đất trước khi triển khai thi công dự án để đảm bảo tính pháp lý và khoa học.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7802_2_2007",
+      "so_hieu": "TCVN 7802-2:2007",
+      "ten": "TCVN 7802-2:2007 - Công trình biển - Tải trọng và tác động - Phần 2: Tác động của gió",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2007-12-28",
+      "ngay_hieu_luc": "2008-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Tiêu chuẩn này quy định các nguyên tắc và phương pháp xác định tải trọng và tác động của gió lên công trình biển trong suốt quá trình chế tạo, vận chuyển, lắp đặt và khai thác.",
+      "diem_moi": [
+        "Quy định phương pháp tính toán lực gió tác động lên kết cấu công trình biển cố định và di động.",
+        "Xác định vận tốc gió thiết kế cơ sở và các hệ số điều chỉnh theo độ cao, dạng địa hình bề mặt biển.",
+        "Cung cấp công thức tính lực tác động tĩnh và động của gió."
+      ],
+      "anh_huong_pmu": "PMU và đơn vị tư vấn thiết kế, thẩm tra phải áp dụng để tính toán tải trọng gió khi thiết kế các công trình hàng hải, giàn khoan, cầu vượt biển hoặc công trình ven biển thuộc dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 7802-1:2007",
+        "TCVN 7802-3:2007"
+      ],
+      "link_tham_khao": "https://v aque.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7737_2007",
       "so_hieu": "TCVN 7737:2007",
       "ten": "Tiêu chuẩn quốc gia về Cọc khoan nhồi - Thi công và nghiệm thu",
@@ -23839,6 +24006,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7503",
+      "so_hieu": "TCVN 7503:2006",
+      "ten": "Đồ án quy hoạch xây dựng - Các chỉ tiêu sử dụng đất quy hoạch đô thị",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2006-03-24",
+      "ngay_hieu_luc": "2006-04-10",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực áp dụng (một số nội dung có thể được tham chiếu đồng thời với QCXDVN 01:2008/BXD và QCVN 01:2021/BXD). Tiêu chuẩn quy định các chỉ tiêu sử dụng đất quy hoạch đô thị áp dụng cho việc lập, thẩm định và phê duyệt các đồ án quy hoạch xây dựng đô thị.",
+      "diem_moi": [
+        "Quy định hệ thống chỉ tiêu sử dụng đất đô thị cơ bản (đất ở, đất công trình công cộng, đất cây xanh, đất giao thông...).",
+        "Làm căn cứ để xác định quy mô đất đai cho các khu chức năng trong đô thị.",
+        "Đảm bảo tính đồng bộ trong công tác lập và quản lý quy hoạch xây dựng."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát các chỉ tiêu sử dụng đất trong hồ sơ thiết kế quy hoạch, dự án đầu tư xây dựng đảm bảo tuân thủ TCVN 7503:2006 đồng thời đối chiếu cập nhật với QCVN 01:2021/BXD (Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng) để không có sự vênh lệch pháp lý.",
+      "van_ban_lien_quan": [
+        "QCVN 01:2021/BXD",
+        "Luật Quy hoạch đô thị số 30/2009/QH12"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcxdvn_239",
       "so_hieu": "TCXDVN 239:2006",
       "ten": "Bê tông nặng - Chỉ dẫn đánh giá cường độ bê tông trong kết cấu công trình",
@@ -24440,6 +24635,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7497",
+      "so_hieu": "TCVN 7497:2005",
+      "ten": "Chống sét cho các công trình xây dựng - Hướng dẫn thiết kế, kiểm tra và bảo trì hệ thống",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2005-08-11",
+      "ngay_hieu_luc": "2005-09-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7497:2005 đưa ra các hướng dẫn kỹ thuật về thiết kế, kiểm tra và bảo trì hệ thống chống sét cho các công trình xây dựng dân dụng và công nghiệp. Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 9385:2012.",
+      "diem_moi": [
+        "Quy định nguyên tắc thiết kế hệ thống thu sét, dẫn sét và nối đất",
+        "Hướng dẫn phương pháp tính toán bán kính bảo vệ của kim thu sét",
+        "Quy định chế độ kiểm tra định kỳ và bảo trì hệ thống chống sét cho công trình"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ thiết kế bản vẽ thi công các dự án cũ có sử dụng TCVN 7497:2005. Đối với các dự án đang triển khai và chuẩn bị đầu tư mới, bắt buộc phải áp dụng TCVN 9385:2012 thay thế để đảm bảo tuân thủ quy chuẩn kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 9385:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6415_6",
       "so_hieu": "TCVN 6415-6:2005",
       "ten": "Gạch gốm ốp lát - Phương pháp thử - Phần 6: Xác định độ bền hóa học",
@@ -24708,6 +24930,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7500",
+      "so_hieu": "TCVN 7500:2005",
+      "ten": "Đồ hộp - Xác định hàm lượng clorua (phương pháp chuẩn độ)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2005-00-00",
+      "ngay_hieu_luc": "2005-00-00",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (hoặc cần kiểm tra thực tế trong lĩnh vực xây dựng giao thông/PMU do TCVN 7500 chủ yếu áp dụng cho công nghệ thực phẩm/đồ hộp, không phải văn bản chủ chốt về xây dựng hạ tầng). Quy định phương pháp chuẩn độ để xác định hàm lượng clorua trong các sản phẩm đồ hộp.",
+      "diem_moi": [
+        "Quy định nguyên tắc của phương pháp chuẩn độ để xác định hàm lượng clorua.",
+        "Quy định các thuốc thử và thiết bị, dụng cụ cần thiết cho quá trình thí nghiệm.",
+        "Hướng dẫn chi tiết trình tự tiến hành thử nghiệm và cách tính kết quả."
+      ],
+      "anh_huong_pmu": "Ít ảnh hưởng trực tiếp đến các Ban Quản lý dự án (PMU) đầu tư xây dựng hạ tầng thông thường, trừ khi dự án có hạng mục liên quan đến kiểm định chất lượng thực phẩm, dịch vụ hậu cần hoặc suất ăn công nghiệp (nếu có áp dụng chuẩn kỹ thuật liên quan).",
+      "van_ban_lien_quan": [
+        "Các tiêu chuẩn quốc gia về phương pháp thử đồ hộp khác."
+      ],
+      "link_tham_khao": "https://suckhoedoisong.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
