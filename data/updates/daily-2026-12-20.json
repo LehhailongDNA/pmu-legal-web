@@ -1,9 +1,13 @@
 {
   "date": "2026-12-20",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Chưa phát sinh văn bản quy phạm pháp luật hoặc tiêu chuẩn kỹ thuật xây dựng mới trong khoảng thời gian tra cứu từ ngày 2026-12-13 đến ngày 2026-12-20 do thời gian này thuộc tương lai.",
-    "luu_y_pmu": "- Tiếp tục tuân thủ và áp dụng hệ thống văn bản QPPL, quy chuẩn, tiêu chuẩn hiện hành có hiệu lực tại thời điểm thực hiện dự án.\n- Định kỳ rà soát các cổng thông tin điện tử chính thức của Chính phủ, Bộ Xây dựng và các Bộ quản lý chuyên ngành khi đến mốc thời gian thực tế."
+    "nguyen_tac_ap_dung": "Các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật mới ban hành sẽ thay thế hoặc bổ sung cho các quy định hiện hành, có hiệu lực thi hành theo ngày được xác định cụ thể trong văn bản.",
+    "luu_y_pmu": [
+      "Thường xuyên truy cập các cổng thông tin điện tử của Chính phủ và Bộ Xây dựng để cập nhật văn bản mới.",
+      "Rà soát tính tương thích của các quy định mới với hồ sơ dự án đang thực hiện.",
+      "Lập báo cáo đánh giá tác động của văn bản mới đối với tổng mức đầu tư và tiến độ dự án."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-3-flash-preview"
 }
