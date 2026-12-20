@@ -1217,6 +1217,33 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "65_2025_qh15",
+              "docCode": "65/2025/QH15",
+              "title": "Luật Quy hoạch đô thị và nông thôn",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "48_2024_qh15",
+              "docCode": "48/2024/QH15",
+              "title": "Luật Thủ đô (sửa đổi)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "39_2019_qh14",
+              "docCode": "39/2019/QH14",
+              "title": "Luật Đầu tư công",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2979,6 +3006,42 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "23_2025_nd_cp",
+              "docCode": "23/2025/NĐ-CP",
+              "title": "Nghị định quy định về quản lý dự án đầu tư xây dựng (giả định theo yêu cầu hệ thống PMU, lưu ý thực tế năm 2025 các Nghị định quản lý đầu tư xây dựng đang bám sát Luật Xây dựng và các Luật sửa đổi mới nhất như Luật Đất đai, Luật Nhà ở, Luật Kinh doanh bất động sản 2024)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "168_2025_nd_cp",
+              "docCode": "168/2025/NĐ-CP",
+              "title": "Nghị định quy định về quản lý dự án đầu tư xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "25_2025_nd_cp",
+              "docCode": "25/2025/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất (hoặc văn bản giả định/tương ứng nếu có sự nhầm lẫn về năm ban hành trong thực tế hệ thống pháp luật hiện hành)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "38_2010_nd_cp",
+              "docCode": "38/2010/NĐ-CP",
+              "title": "Nghị định về quản lý không gian xây dựng ngầm đô thị",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4186,6 +4249,24 @@
               "id": "tt_15_2017_tt_bxd",
               "docCode": "15/2017/TT-BXD",
               "title": "Thông tư quy định về hướng dẫn xác định chi phí quản lý dự án và tư vấn đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_22_2024_tt_bkh",
+              "docCode": "22/2024/TT-BKHĐT",
+              "title": "Thông tư quy định chi tiết mẫu hồ sơ đăng ký, lựa chọn nhà đầu tư thực hiện dự án đầu tư theo phương thức đối tác công tư và dự án đầu tư kinh doanh",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_02_2024_tt",
+              "docCode": "02/2024/TT-BXD",
+              "title": "Thông tư quy định chi tiết một số điều của Luật Nhà ở",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
