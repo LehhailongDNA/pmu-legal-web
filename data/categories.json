@@ -1145,6 +1145,15 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "130_2025_qh15",
+              "docCode": "130/2025/QH15",
+              "title": "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng, Luật Đầu tư công, Luật Đấu thầu và Luật Quy hoạch",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2772,6 +2781,60 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "151_2025_nd_cp",
+              "docCode": "151/2025/NĐ-CP",
+              "title": "Nghị định số 151/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý dự án đầu tư xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "226_2025_nd_cp",
+              "docCode": "226/2025/NĐ-CP",
+              "title": "Nghị định số 226/2025/NĐ-CP quy định về quản lý dự án đầu tư xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "101_2024_nd_cp",
+              "docCode": "101/2024/NĐ-CP",
+              "title": "Nghị định quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin quốc gia về đất đai",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "98_2024_nd_cp",
+              "docCode": "98/2024/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Nhà ở về cải tạo, xây dựng lại nhà chung cư",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "08_2021_nd_cp",
+              "docCode": "08/2021/NĐ-CP",
+              "title": "Nghị định quy định về quản lý hoạt động đường thủy nội địa",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "72_2019_nd_cp",
+              "docCode": "72/2019/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 116/2018/NĐ-CP ngày 07 tháng 9 năm 2018 của Chính phủ quy định về tuyển dụng, sử dụng và quản lý viên chức và Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3853,6 +3916,24 @@
               "id": "tt_41_2024_bxd",
               "docCode": "41/2024/TT-BXD",
               "title": "Thông tư quy định về quản lý chi phí đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_02_2024_tt_bxd",
+              "docCode": "02/2024/TT-BXD",
+              "title": "Thông tư quy định chi tiết một số điều của Luật Nhà ở",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_20_2019_tt_bxd",
+              "docCode": "20/2019/TT-BXD",
+              "title": "Thông tư quy định chi tiết một số nội dung về giám sát, đánh giá đầu tư đối với các dự án đầu tư xây dựng thuộc thẩm quyền quyết định của Bộ Xây dựng, Ủy ban nhân dân cấp tỉnh, cấp huyện",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
