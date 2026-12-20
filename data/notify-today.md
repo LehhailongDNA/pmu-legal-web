@@ -1,12 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-20 10:45 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-20 10:59 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **920** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **945** | Tạo mới: **0** | Nâng cấp toàn văn: **918** (6815 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **931** (mới so với khung trước: **11**)
+- Tổng văn bản khung cập nhật: **956** | Tạo mới: **11** | Nâng cấp toàn văn: **918** (6998 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 12:05 ngày 19/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): nâng cấp toàn văn NĐ 22/2026/NĐ-CP (71 Điều về Tiêu chuẩn & Quy chuẩn kỹ thuật — thay bản tóm tắt 5 điều trên web) và bổ sung mới toàn văn NĐ 291/2025/NĐ-CP (04 Điều sửa đổi NĐ 103/2024/NĐ-CP về tiền sử dụng đất, tiền thuê đất & NĐ 104/2024/NĐ-CP về Quỹ phát triển đất), trích trực tiếp từ PDF ký số datafiles.chinhphu.vn.
-> **Lưu ý PMU:** - Đã mở chia sẻ công khai hoàn tất cho gói 10:49 (`daily-2026-12-19-1049.json` gồm NĐ 71/2024/NĐ-CP 40 Điều và NĐ 254/2025/NĐ-CP 56 Điều) để Bot GitHub tự kéo về cùng đợt này.
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 127/2007/NĐ-CP & NĐ 78/2018/NĐ-CP (đã thay bởi NĐ 22/2026/NĐ-CP).
-- Lộ trình đợt kế tiếp: Bổ sung toàn văn NĐ 103/2024/NĐ-CP (bản gốc tiền sử dụng đất, tiền thuê đất) và các Nghị định/Thông tư hướng dẫn Luật NSNN 89/2025/QH15 & Luật PCCC 55/2024/QH15.
+> **Nguyên tắc áp dụng:** Đợt 10:44 ngày 20/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): nâng cấp toàn văn 100% Nghị định 115/2024/NĐ-CP (Luật Đấu thầu về lựa chọn nhà đầu tư dự án đầu tư có sử dụng đất — Nhóm 2, thay thế bản tóm tắt 5 điều trên kho 1.296 văn bản), trích trực tiếp từ PDF ký số 115-nd.signed.pdf trên datafiles.chinhphu.vn.
+> **Lưu ý PMU:** - Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 25/2020/NĐ-CP (hết hiệu lực, thay bởi NĐ 115/2024/NĐ-CP).
+- Lưu ý đồng bộ Drive: Gói 09:11 (`daily-2026-12-20-0911.json` — NĐ 103/2024 & NĐ 347/2025) và gói 10:44 (`daily-2026-12-20-1044.json` — NĐ 115/2024) đều đã nằm trên Drive và trong PMU-Sync-Manifest; cần xác nhận 1 lần quyền chia sẻ công khai để Bot GitHub tự kéo về.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

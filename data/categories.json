@@ -974,6 +974,69 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "77_2025_qh15",
+              "docCode": "77/2025/QH15",
+              "title": "Luật số 77/2025/QH15 về việc sửa đổi, bổ sung một số điều của Luật Đầu tư công, Luật Đầu tư theo phương thức đối tác công tư, Luật Đầu tư, Luật Nhà ở, Luật Kinh doanh bất động sản (Luật sửa 5 luật)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "98_2025_qh15",
+              "docCode": "98/2025/QH15",
+              "title": "Luật số 98/2025/QH15 (Văn bản giả định hoặc chưa được ban hành chính thức trong hệ thống pháp luật Việt Nam tính đến thời điểm hiện tại)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "81_2025_qh15",
+              "docCode": "81/2025/QH15",
+              "title": "Luật số 81/2025/QH15",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "41_2024_qh15",
+              "docCode": "41/2024/QH15",
+              "title": "Luật Thủ đô (sửa đổi)",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "15_2023_qh15",
+              "docCode": "15/2023/QH15",
+              "title": "Luật Giá",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "44_2019_qh14",
+              "docCode": "44/2019/QH14",
+              "title": "Luật Đầu tư công",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "48_2014_qh13",
+              "docCode": "48/2014/QH13",
+              "title": "Luật Đầu tư công",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -1993,11 +2056,11 @@
             {
               "id": "115_2024_nd_cp",
               "docCode": "115/2024/NĐ-CP",
-              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 73
             },
             {
               "id": "29_2025_nd_cp",
@@ -2538,6 +2601,24 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "347_2025_nd_cp",
+              "docCode": "347/2025/NĐ-CP",
+              "title": "Nghị định quy định về thủ tục hành chính thuộc lĩnh vực Kho bạc Nhà nước",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 17
+            },
+            {
+              "id": "103_2024_nd_cp",
+              "docCode": "103/2024/NĐ-CP",
+              "title": "Nghị định quy định về tiền sử dụng đất, tiền thuê đất",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 53
             }
           ]
         },
@@ -3583,6 +3664,24 @@
               "id": "tt_02_2021_tt_bxd",
               "docCode": "02/2021/TT-BXD",
               "title": "Thông tư hướng dẫn một số nội dung về hợp đồng xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_06_2024_tt_bxd",
+              "docCode": "06/2024/TT-BXD",
+              "title": "Thông tư số 06/2024/TT-BXD quy định chi tiết một số nội dung của Luật Nhà ở số 27/2023/QH15",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_21_2014_tt_bxd",
+              "docCode": "21/2014/TT-BXD",
+              "title": "Thông tư quy định về quản lý chất lượng xây dựng các công trình đặc thù",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,

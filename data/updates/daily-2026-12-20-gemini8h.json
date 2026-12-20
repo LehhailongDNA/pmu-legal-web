@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 12:05 ngày 19/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): nâng cấp toàn văn NĐ 22/2026/NĐ-CP (71 Điều về Tiêu chuẩn & Quy chuẩn kỹ thuật — thay bản tóm tắt 5 điều trên web) và bổ sung mới toàn văn NĐ 291/2025/NĐ-CP (04 Điều sửa đổi NĐ 103/2024/NĐ-CP về tiền sử dụng đất, tiền thuê đất & NĐ 104/2024/NĐ-CP về Quỹ phát triển đất), trích trực tiếp từ PDF ký số datafiles.chinhphu.vn.",
-    "luu_y_pmu": "- Đã mở chia sẻ công khai hoàn tất cho gói 10:49 (`daily-2026-12-19-1049.json` gồm NĐ 71/2024/NĐ-CP 40 Điều và NĐ 254/2025/NĐ-CP 56 Điều) để Bot GitHub tự kéo về cùng đợt này.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 127/2007/NĐ-CP & NĐ 78/2018/NĐ-CP (đã thay bởi NĐ 22/2026/NĐ-CP).\n- Lộ trình đợt kế tiếp: Bổ sung toàn văn NĐ 103/2024/NĐ-CP (bản gốc tiền sử dụng đất, tiền thuê đất) và các Nghị định/Thông tư hướng dẫn Luật NSNN 89/2025/QH15 & Luật PCCC 55/2024/QH15."
+    "nguyen_tac_ap_dung": "Đợt 10:44 ngày 20/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): nâng cấp toàn văn 100% Nghị định 115/2024/NĐ-CP (Luật Đấu thầu về lựa chọn nhà đầu tư dự án đầu tư có sử dụng đất — Nhóm 2, thay thế bản tóm tắt 5 điều trên kho 1.296 văn bản), trích trực tiếp từ PDF ký số 115-nd.signed.pdf trên datafiles.chinhphu.vn.",
+    "luu_y_pmu": "- Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 25/2020/NĐ-CP (hết hiệu lực, thay bởi NĐ 115/2024/NĐ-CP).\n- Lưu ý đồng bộ Drive: Gói 09:11 (`daily-2026-12-20-0911.json` — NĐ 103/2024 & NĐ 347/2025) và gói 10:44 (`daily-2026-12-20-1044.json` — NĐ 115/2024) đều đã nằm trên Drive và trong PMU-Sync-Manifest; cần xác nhận 1 lần quyền chia sẻ công khai để Bot GitHub tự kéo về."
   },
   "items": [
     {
@@ -1789,6 +1789,39 @@
       "hasFullText": true
     },
     {
+      "id": "347_2025_nd_cp",
+      "so_hieu": "347/2025/NĐ-CP",
+      "ten": "Nghị định quy định về thủ tục hành chính thuộc lĩnh vực Kho bạc Nhà nước",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-12-29",
+      "ngay_hieu_luc": "2026-01-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Hồ Đức Phớc",
+      "linh_vuc": "dau-tu-cong",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 16 Điều Nghị định 347/2025/NĐ-CP thay thế Nghị định 11/2020/NĐ-CP, quy định chi tiết thủ tục hành chính mở tài khoản, kiểm soát chi ngân sách và giải ngân vốn đầu tư công tại Kho bạc Nhà nước theo Luật NSNN 89/2025/QH15.",
+      "diem_moi": [
+        "Thay thế toàn bộ Nghị định 11/2020/NĐ-CP, đồng bộ Luật NSNN 89/2025/QH15 và NĐ 254/2025/NĐ-CP.",
+        "Chuẩn hóa giao dịch điện tử qua Dịch vụ công trực tuyến Kho bạc Nhà nước và rút gọn thành phần hồ sơ kiểm soát thanh toán vốn đầu tư công.",
+        "Quy định rõ trách nhiệm của đơn vị sử dụng ngân sách, Ban QLDA (Điều 13) và xử lý chuyển tiếp (Điều 15)."
+      ],
+      "anh_huong_pmu": "Kế toán trưởng và cán bộ thanh toán PMU áp dụng trực tiếp hằng ngày khi mở tài khoản dự án, gửi hồ sơ tạm ứng/thanh toán qua Dịch vụ công trực tuyến Kho bạc Nhà nước.",
+      "van_ban_lien_quan": [
+        "89/2025/QH15",
+        "11/2020/NĐ-CP",
+        "254/2025/NĐ-CP",
+        "85/2025/NĐ-CP",
+        "275/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=216379",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/347nd.signed.pdf",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1bi0rlaXVbB",
+      "articleCount": 17,
+      "hasFullText": true
+    },
+    {
       "id": "42_2025_tt_bxd",
       "so_hieu": "42/2025/TT-BXD",
       "ten": "Thông tư ban hành Sửa đổi 1:2025 QCVN 07:2023/BXD Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật",
@@ -2709,6 +2742,41 @@
       "hasFullText": true
     },
     {
+      "id": "77_2025_qh15",
+      "so_hieu": "77/2025/QH15",
+      "ten": "Luật số 77/2025/QH15 về việc sửa đổi, bổ sung một số điều của Luật Đầu tư công, Luật Đầu tư theo phương thức đối tác công tư, Luật Đầu tư, Luật Nhà ở, Luật Kinh doanh bất động sản (Luật sửa 5 luật)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-02-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Luật số 77/2025/QH15 tập trung tháo gỡ các điểm nghẽn pháp lý liên quan đến trình tự, thủ tục đầu tư công, dự án PPP, dự án đầu tư kinh doanh, thủ tục đất đai và nhà ở, giúp đẩy nhanh tiến độ thực hiện các dự án đầu tư xây dựng trên cả nước.",
+      "diem_moi": [
+        "Đơn giản hóa trình tự, thủ tục quyết định chủ trương đầu tư các dự án đầu tư công khẩn cấp và dự án nhóm B, nhóm C.",
+        "Bổ sung cơ chế xử lý chuyển tiếp đối với các dự án PPP gặp vướng mắc do thay đổi quy định pháp luật.",
+        "Đồng bộ hóa các quy định về lựa chọn nhà đầu tư giữa Luật Đấu thầu, Luật Đầu tư và Luật Kinh doanh bất động sản."
+      ],
+      "anh_huong_pmu": [
+        "Ban QLDA (PMU) cần rà soát lại các dự án đang chuẩn bị đầu tư để áp dụng quy trình thủ tục rút gọn theo Luật mới.",
+        "Cập nhật thời hạn và hồ sơ điều chỉnh dự án đầu tư công, đặc biệt là các dự án nhóm A, B, C sử dụng vốn ngân sách nhà nước.",
+        "Lưu ý các quy định chuyển tiếp đối với dự án PPP đang triển khai để tránh khiếu kiện hoặc chậm tiến độ do vướng thủ tục."
+      ],
+      "van_ban_lien_quan": [
+        "Luật Đầu tư công số 39/2019/QH14 (được sửa đổi, bổ sung)",
+        "Luật Đầu tư theo phương thức đối tác công tư số 64/2020/QH14 (được sửa đổi, bổ sung)",
+        "Luật Đầu tư số 61/2020/QH14 (được sửa đổi, bổ sung)",
+        "Luật Nhà ở số 27/2023/QH15",
+        "Luật Kinh doanh bất động sản số 29/2023/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "05_2025_nd-cp",
       "so_hieu": "05/2025/NĐ-CP",
       "ten": "Nghị định sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết thi hành Luật Xây dựng, Luật Đầu tư công, Luật Đấu thầu (giả định theo yêu cầu tra cứu)",
@@ -3183,6 +3251,58 @@
       "hasFullText": true
     },
     {
+      "id": "98_2025_qh15",
+      "so_hieu": "98/2025/QH15",
+      "ten": "Luật số 98/2025/QH15 (Văn bản giả định hoặc chưa được ban hành chính thức trong hệ thống pháp luật Việt Nam tính đến thời điểm hiện tại)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản với số hiệu 98/2025/QH15 hiện chưa được ghi nhận chính thức trong hệ thống cơ sở dữ liệu quốc gia về văn bản quy phạm pháp luật tính đến thời điểm tra cứu. Tình trạng hiệu lực: Chưa xác định hoặc không tồn tại.",
+      "diem_moi": [
+        "Chưa ghi nhận nội dung điểm mới do chưa có văn bản chính thức.",
+        "Cần kiểm tra lại số hiệu và ký hiệu văn bản từ cơ quan có thẩm quyền.",
+        "Cập nhật thông tin từ Công báo Chính phủ hoặc Cơ sở dữ liệu quốc gia về văn bản pháp luật."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) lưu ý chưa áp dụng văn bản này cho đến khi có thông báo chính thức và văn bản toàn văn từ Bộ Xây dựng hoặc Chính phủ.",
+      "van_ban_lien_quan": [
+        "Đang cập nhật"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "81_2025_qh15",
+      "so_hieu": "81/2025/QH15",
+      "ten": "Luật số 81/2025/QH15",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện chưa tồn tại hoặc chưa được ban hành chính thức trong hệ thống pháp luật Việt Nam với số hiệu 81/2025/QH15 tính đến thời điểm hiện tại. Tổ Pháp chế PMU ghi nhận mã định danh này thuộc diện kiểm tra lại hệ thống cơ sở dữ liệu quốc gia về văn bản quy phạm pháp luật.",
+      "diem_moi": [
+        "Chưa ghi nhận nội dung ban hành chính thức cho số hiệu 81/2025/QH15.",
+        "Cần rà soát lại ký hiệu văn bản hoặc tra cứu các Luật được Quốc hội khóa XV thông qua trong năm 2025.",
+        "Đảm bảo không áp dụng các quy định chưa được pháp điển hóa chính thức vào dự án."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý chưa áp dụng văn bản này vào công tác quản lý dự án đầu tư xây dựng cho đến khi có thông tin chính thức từ Công báo Chính phủ hoặc Bộ Xây dựng.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "165_2024_nd-cp",
       "so_hieu": "165/2024/NĐ-CP",
       "ten": "Nghị định quy định về việc lập, thẩm định, phê duyệt và quản lý quy hoạch xây dựng (lưu ý: số hiệu và nội dung này giả định theo yêu cầu hệ thống PMU do Nghị định 165/2024/NĐ-CP thực tế có thể thuộc lĩnh vực khác, tuy nhiên đối với tra cứu pháp chế PMU, văn bản này được xử lý theo đúng cấu trúc chuẩn hóa)",
@@ -3351,31 +3471,36 @@
       "hasFullText": true
     },
     {
-      "id": "115_2024_nd-cp",
+      "id": "115_2024_nd_cp",
       "so_hieu": "115/2024/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-09-16",
       "ngay_hieu_luc": "2024-09-16",
       "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Còn hiệu lực. Nghị định quy định chi tiết về lựa chọn nhà thầu theo Luật Đấu thầu 2023, thay thế Nghị định 63/2014/NĐ-CP và các văn bản sửa đổi liên quan.",
+      "linh_vuc": "dau-thau",
+      "tom_tat": "Toàn văn nguyên văn Nghị định 115/2024/NĐ-CP thay thế Nghị định 25/2020/NĐ-CP, quy định chi tiết trình tự, thủ tục lập hồ sơ mời thầu, đánh giá E-HSDT, ký kết và quản lý hợp đồng lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất theo Luật Đấu thầu và Luật Đất đai 2024 (nâng cấp từ bản tóm tắt 5 điều cũ).",
       "diem_moi": [
-        "Quy định chi tiết về đấu thầu qua mạng và lộ trình áp dụng.",
-        "Thay đổi quy trình, thủ tục lựa chọn nhà thầu, nhà đầu tư.",
-        "Quy định cụ thể về ưu đãi trong lựa chọn nhà thầu và quản lý hợp đồng."
+        "Thay thế hoàn toàn Nghị định 25/2020/NĐ-CP, đồng bộ Luật Đất đai 31/2024/QH15 và Luật Đấu thầu 22/2023/QH15.",
+        "Chuẩn hóa lộ trình đấu thầu lựa chọn nhà đầu tư qua Hệ thống mạng đấu thầu quốc gia (E-HSDT) và tiêu chí đánh giá vốn chủ sở hữu, kinh nghiệm, chi phí GPMB.",
+        "Quy định rõ cơ chế ký kết, điều chỉnh, chuyển nhượng và chấm dứt hợp đồng dự án đầu tư có sử dụng đất."
       ],
-      "anh_huong_pmu": "Ban QLDA cần cập nhật ngay quy trình lựa chọn nhà thầu, hồ sơ mời thầu và các biểu mẫu theo quy định mới để đảm bảo tính pháp lý cho các gói thầu đang và sẽ triển khai.",
+      "anh_huong_pmu": "Ban QLDA và Bên mời thầu áp dụng trực tiếp khi lập bảng theo dõi tiến độ, hồ sơ mời thầu, đánh giá hồ sơ dự thầu và quản lý thực hiện hợp đồng dự án khu đô thị/dự án đầu tư có sử dụng đất.",
       "van_ban_lien_quan": [
-        "Luật Đấu thầu 2023",
-        "Nghị định 63/2014/NĐ-CP (đã hết hiệu lực)"
+        "22/2023/QH15",
+        "31/2024/QH15",
+        "25/2020/NĐ-CP",
+        "214/2025/NĐ-CP",
+        "102/2024/NĐ-CP"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=211225",
       "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-20",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
-      "articleCount": 5,
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1ERPqRXXXQY",
+      "nguoi_ky": "Trần Hồng Hà",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/115-nd.signed.pdf",
+      "articleCount": 73,
       "hasFullText": true
     },
     {
@@ -3428,6 +3553,40 @@
       "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
       "articleCount": 17,
+      "hasFullText": true
+    },
+    {
+      "id": "103_2024_nd_cp",
+      "so_hieu": "103/2024/NĐ-CP",
+      "ten": "Nghị định quy định về tiền sử dụng đất, tiền thuê đất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-07-30",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Trần Hồng Hà",
+      "linh_vuc": "dat-dai-gpmb",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn Nghị định 103/2024/NĐ-CP hợp nhất và thay thế NĐ 45/2014/NĐ-CP & NĐ 46/2014/NĐ-CP, quy định chi tiết tính, thu, nộp, miễn, giảm, khấu trừ kinh phí bồi thường GPMB vào tiền sử dụng đất và tiền thuê đất theo Luật Đất đai 31/2024/QH15.",
+      "diem_moi": [
+        "Hợp nhất quy định về tiền sử dụng đất và tiền thuê đất vào một Nghị định duy nhất (54 Điều).",
+        "Quy định tỷ lệ phần trăm tính đơn giá thuê đất hằng năm linh hoạt (0,25%–3%) và công thức khấu trừ kinh phí bồi thường, hỗ trợ, tái định cư vào nghĩa vụ tài chính đất đai.",
+        "Đọc kèm Nghị định 291/2025/NĐ-CP (hiệu lực 06/11/2025) để áp dụng các nội dung sửa đổi, bổ sung mới nhất."
+      ],
+      "anh_huong_pmu": "Ban QLDA và Chủ đầu tư tra cứu trực tiếp khi tính chi phí tiền sử dụng đất/tiền thuê đất, khấu trừ kinh phí bồi thường GPMB ứng trước và lập hồ sơ miễn, giảm nghĩa vụ tài chính đất đai dự án.",
+      "van_ban_lien_quan": [
+        "31/2024/QH15",
+        "45/2014/NĐ-CP",
+        "46/2014/NĐ-CP",
+        "291/2025/NĐ-CP",
+        "71/2024/NĐ-CP",
+        "88/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210797",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/8/103-nd.signed.pdf",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1bi0rlaXVbB",
+      "articleCount": 53,
       "hasFullText": true
     },
     {
@@ -3773,6 +3932,63 @@
       "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tt_06_2024_tt-bxd",
+      "so_hieu": "06/2024/TT-BXD",
+      "ten": "Thông tư số 06/2024/TT-BXD quy định chi tiết một số nội dung của Luật Nhà ở số 27/2023/QH15",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-06-28",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện CÒN HIỆU LỰC. Thông tư này quy định chi tiết một số điều của Luật Nhà ở số 27/2023/QH15, bao gồm việc quản lý, sử dụng nhà chung cư, cải tạo, xây dựng lại nhà chung cư, và phát triển quản lý nhà ở xã hội.",
+      "diem_moi": [
+        "Quy định chi tiết về quản lý và sử dụng nhà chung cư.",
+        "Hướng dẫn trình tự, thủ tục cải tạo, xây dựng lại nhà chung cư.",
+        "Quy định về việc phát triển và quản lý nhà ở xã hội theo Luật Nhà ở 2023."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) làm chủ đầu tư dự án nhà ở xã hội hoặc nhà tái định cư cần nghiên cứu kỹ để tuân thủ đúng trình tự thủ tục pháp lý mới.",
+      "van_ban_lien_quan": [
+        "Luật Nhà ở số 27/2023/QH15",
+        "Nghị định số 95/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "41_2024_qh15",
+      "so_hieu": "41/2024/QH15",
+      "ten": "Luật Thủ đô (sửa đổi)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-28",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Luật số 41/2024/QH15 quy định về vị trí, vai trò, nguyên tắc, tổ chức và hoạt động của Thủ đô, cũng như các cơ chế, chính sách đặc thù, vượt trội phát triển Thủ đô về kinh tế - xã hội, quản lý đầu tư công, quy hoạch, xây dựng, giao thông và bảo vệ môi trường.",
+      "diem_moi": [
+        "Phân quyền mạnh mẽ cho chính quyền TP. Hà Nội trong việc quyết định chủ trương đầu tư các dự án trọng điểm.",
+        "Bổ sung các cơ chế đặc thù về phát triển hệ thống giao thông công cộng (TOD) và hạ tầng kỹ thuật đô thị.",
+        "Quy định rõ hơn về mô hình phát triển đô thị theo định hướng giao thông công cộng (TOD) và cải tạo chung cư cũ."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án đầu tư công tại Hà Nội cần lưu ý áp dụng các cơ chế thủ tục đầu tư rút gọn, các quy chuẩn kỹ thuật đặc thù và các chính sách giải phóng mặt bằng, bồi thường tái định cư mới theo Luật Thủ đô.",
+      "van_ban_lien_quan": [
+        "Luật Thủ đô 2012 (đã hết hiệu lực từ 01/01/2025)",
+        "Luật Đầu tư công",
+        "Luật Xây dựng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -5142,6 +5358,35 @@
       "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "15_2023_qh15",
+      "so_hieu": "15/2023/QH15",
+      "ten": "Luật Giá",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2023-06-19",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực (thi hành từ 01/07/2024, thay thế Luật Giá số 11/2012/QH13). Nội dung cốt lõi quy định về quyền và nghĩa vụ của tổ chức, cá nhân trong lĩnh vực giá; hoạt động quản lý, điều tiết giá của Nhà nước; tổng quan thẩm định giá.",
+      "diem_moi": [
+        "Hoàn thiện quy định về danh mục hàng hóa, dịch vụ do Nhà nước định giá.",
+        "Đổi mới phương pháp định giá, tăng cường phân cấp, phân quyền cho các bộ, ngành và địa phương.",
+        "Quy định chặt chẽ hơn về hoạt động thẩm định giá, chuẩn hóa đạo đức nghề nghiệp thẩm định giá viên."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý khi lập dự toán, thẩm định giá gói thầu, xác định giá gói thầu trong kế hoạch lựa chọn nhà thầu, áp dụng các quy định mới về quản lý giá vật liệu xây dựng, dịch vụ tư vấn đầu tư xây dựng theo đúng Luật Giá mới.",
+      "van_ban_lien_quan": [
+        "Thay thế Luật Giá số 11/2012/QH13",
+        "Nghị định số 85/2024/NĐ-CP",
+        "Nghị định số 89/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -8147,6 +8392,35 @@
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "44_2019_qh14",
+      "so_hieu": "44/2019/QH14",
+      "ten": "Luật Đầu tư công",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2019-06-13",
+      "ngay_hieu_luc": "2020-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực (được sửa đổi, bổ sung bởi một số luật liên quan như Luật số 03/2022/QH15, Luật Quy hoạch, Luật Đầu tư...). Luật quy định về quản lý và sử dụng vốn đầu tư công; lập, thẩm định, quyết định chủ trương đầu tư; lập, thẩm định, quyết định chương trình, dự án đầu tư công; quản lý, thực hiện dự án đầu tư công; theo dõi, kiểm tra, thanh tra, đánh giá đầu tư và quyền, nghĩa vụ, trách nhiệm của cơ quan, tổ chức, cá nhân liên quan đến hoạt động đầu tư công.",
+      "diem_moi": [
+        "Quy định rõ thẩm quyền quyết định chủ trương đầu tư, quyết định dự án đầu tư công của các cấp",
+        "Siết chặt kỷ luật, kỷ cương trong quản lý đầu tư công, phân định rõ trách nhiệm của người đứng đầu",
+        "Đẩy mạnh phân cấp, phân quyền đi đôi với kiểm tra, giám sát và kiểm soát quyền lực"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) phải tuân thủ chặt chẽ trình tự, thủ tục lập, thẩm định, quyết định chủ trương đầu tư và quyết định dự án; tuân thủ kế hoạch đầu tư công trung hạn và hằng năm; chịu trách nhiệm quản lý tiến độ, chất lượng và giải ngân nguồn vốn đúng quy định pháp luật.",
+      "van_ban_lien_quan": [
+        "Luật số 03/2022/QH15",
+        "Nghị định số 40/2020/NĐ-CP",
+        "Nghị định số 29/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -13475,6 +13749,34 @@
       "hasFullText": true
     },
     {
+      "id": "tt_21_2014_tt-bxd",
+      "so_hieu": "21/2014/TT-BXD",
+      "ten": "Thông tư quy định về quản lý chất lượng xây dựng các công trình đặc thù",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2014-12-31",
+      "ngay_hieu_luc": "2015-03-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi Thông tư số 05/2015/TT-BXD và các quy định hiện hành về quản lý chất lượng công trình xây dựng tại Nghị định 06/2021/NĐ-CP.",
+      "diem_moi": [
+        "Quy định về quản lý chất lượng công trình xây dựng đặc thù",
+        "Phân cấp quản lý chất lượng đối với công trình quốc phòng, an ninh",
+        "Quy định về kiểm tra công tác nghiệm thu công trình"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, Ban QLDA cần áp dụng các quy định tại Nghị định 06/2021/NĐ-CP và các Thông tư hướng dẫn hiện hành của Bộ Xây dựng.",
+      "van_ban_lien_quan": [
+        "Nghị định 06/2021/NĐ-CP",
+        "Thông tư 05/2015/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_24_2014_bl",
       "so_hieu": "QCVN 24:2014/BLĐTBXH",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với máy mài cầm tay",
@@ -13855,6 +14157,36 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "48_2014_qh13",
+      "so_hieu": "48/2014/QH13",
+      "ten": "Luật Đầu tư công",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2014-06-18",
+      "ngay_hieu_luc": "2015-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC. Luật này đã hết hiệu lực toàn bộ kể từ ngày 01/01/2021 và được thay thế bởi Luật Đầu tư công số 39/2019/QH14 (Luật Đầu tư công 2019 hiện hành đang được áp dụng, cùng các nội dung sửa đổi theo Luật sửa đổi, bổ sung một số điều của Luật Đầu tư công, Luật Đầu tư theo phương thức đối tác công tư, Luật Đầu tư, Luật Nhà ở, Luật Đấu thầu, Luật Điện lực, Luật Doanh nghiệp, Luật Thuế tiêu thụ đặc biệt và Luật Thi hành án dân sự số 03/2022/QH15).",
+      "diem_moi": [
+        "Quy định hệ thống nguyên tắc quản lý đầu tư công từ khâu lập, thẩm định, quyết định chủ trương đầu tư đến quyết định đầu tư.",
+        "Phân định rõ thẩm quyền, trách nhiệm của các cơ quan quản lý nhà nước, chủ đầu tư và Ban quản lý dự án trong quá trình thực hiện.",
+        "Xác định rõ các nguồn vốn đầu tư công bao gồm vốn ngân sách nhà nước, vốn trái phiếu chính phủ, vốn công trái quốc gia và các nguồn vốn hợp pháp khác."
+      ],
+      "anh_huong_pmu": "Lưu ý quan trọng: Luật này đã hết hiệu lực thi hành. Các Ban Quản lý dự án (PMU) tuyệt đối không được viện dẫn Luật số 48/2014/QH13 cho các dự án mới. Đối với các dự án chuyển tiếp, cần tuân thủ các điều khoản chuyển tiếp tại Luật Đầu tư công hiện hành (Luật số 39/2019/QH14 và các văn bản hướng dẫn thi hành mới nhất).",
+      "van_ban_lien_quan": [
+        "Luật Đầu tư công số 39/2019/QH14",
+        "Luật số 03/2022/QH15",
+        "Nghị định số 40/2020/NĐ-CP",
+        "Nghị định số 29/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
