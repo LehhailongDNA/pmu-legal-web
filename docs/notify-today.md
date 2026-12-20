@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-21 02:43 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-21 03:59 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1062** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1087** | Tạo mới: **0** | Nâng cấp toàn văn: **1060** (7653 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1069** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1094** | Tạo mới: **0** | Nâng cấp toàn văn: **1067** (7688 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 10:44 ngày 20/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): nâng cấp toàn văn 100% Nghị định 115/2024/NĐ-CP (Luật Đấu thầu về lựa chọn nhà đầu tư dự án đầu tư có sử dụng đất — Nhóm 2, thay thế bản tóm tắt 5 điều trên kho 1.296 văn bản), trích trực tiếp từ PDF ký số 115-nd.signed.pdf trên datafiles.chinhphu.vn.
 > **Lưu ý PMU:** - Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 25/2020/NĐ-CP (hết hiệu lực, thay bởi NĐ 115/2024/NĐ-CP).
