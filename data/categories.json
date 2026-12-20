@@ -2448,6 +2448,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "03_2015_nd_cp",
+              "docCode": "03/2015/NĐ-CP",
+              "title": "Nghị định quy định về địa bàn ưu đãi đầu tư và ưu đãi đầu tư đặc biệt",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3484,6 +3493,15 @@
               "id": "tt_29_2009_tt_bxd",
               "docCode": "29/2009/TT-BXD",
               "title": "Thông tư hướng dẫn việc cấp giấy phép xây dựng đối với công trình xây dựng theo tuyến",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_02_2021_tt_bxd",
+              "docCode": "02/2021/TT-BXD",
+              "title": "Thông tư hướng dẫn một số nội dung về hợp đồng xây dựng",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
@@ -7403,6 +7421,42 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9311_4",
+              "docCode": "TCVN 9311-4:2012",
+              "title": "Bê tông - Phương pháp xác định cường độ nén - Phần 4: Đặc tính của máy nén dùng cho thử nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9311_5",
+              "docCode": "TCVN 9311-5:2012",
+              "title": "Bê tông - Phương pháp thử - Phần 5: Xác định độ sụt",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9311_7",
+              "docCode": "TCVN 9311-7:2012",
+              "title": "Bê tông - Phương pháp thử - Phần 7: Phương pháp xác định độ hút nước",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9310_4",
+              "docCode": "TCVN 9310-4:2012",
+              "title": "ISO 7176-4:2008 - Xe lăn - Phần 4: Xác định năng lượng tiêu thụ của xe lăn điện và xe tay ga để xác định quãng đường di chuyển",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9080,6 +9134,15 @@
               "id": "tcxd_246",
               "docCode": "TCXD 246 : 2000",
               "title": "Can thiệp xử lý nứt bê tông và bê tông cốt thép bằng phương pháp bơm và rót epoxy",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9311_3",
+              "docCode": "TCVN 9311-3:2012",
+              "title": "Thử nghiệm chịu lửa - Các bộ phận công trình xây dựng - Phần 3: Chỉ dẫn riêng về thử nghiệm đối với các phần tử ngăn cách đứng chịu tải",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -10990,6 +11053,15 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9310_8",
+              "docCode": "TCVN 9310-8:2012",
+              "title": "Tài liệu kỹ thuật của sản phẩm - Phần 8: Tập bản vẽ và sơ đồ",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11641,6 +11713,15 @@
               "id": "tcvn_7452_6_2004",
               "docCode": "TCVN 7452-6:2004",
               "title": "Phương tiện phòng cháy và chữa cháy - Vòi hút - Phần 6: Vòi hút bằng cao su và nhựa dùng cho xe chữa cháy",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9311_6",
+              "docCode": "TCVN 9311-6:2012",
+              "title": "Thử nghiệm khả năng chịu lửa - Các bộ phận của công trình xây dựng - Phần 6: Yêu cầu cụ thể đối với cầu thang bộ",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
