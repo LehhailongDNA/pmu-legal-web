@@ -1,9 +1,13 @@
 {
   "date": "2026-12-20",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Trong khoảng thời gian từ 13/12/2026 đến 20/12/2026 không có văn bản quy phạm pháp luật hoặc tiêu chuẩn/quy chuẩn xây dựng mới nào được ban hành hoặc công bố chính thức.",
-    "luu_y_pmu": "- Tiếp tục thực hiện và áp dụng các văn bản QPPL, QCVN, TCVN hiện hành có hiệu lực tính đến thời điểm triển khai dự án.\n- Thường xuyên rà soát các văn bản pháp luật chuyển tiếp để chuẩn bị hồ sơ quản lý đầu tư xây dựng phù hợp.\n- Cập nhật định kỳ hệ thống cơ sở dữ liệu pháp luật xây dựng khi có công bố chính thức mới từ các cơ quan có thẩm quyền."
+    "nguyen_tac_ap_dung": "Áp dụng theo nguyên tắc hiệu lực pháp lý cao nhất và thời điểm có hiệu lực thi hành được quy định tại từng văn bản QPPL/tiêu chuẩn mới ban hành.",
+    "luu_y_pmu": [
+      "- Rà soát ngay danh mục các dự án đang triển khai để cập nhật các quy định, tiêu chuẩn kỹ thuật mới ban hành.",
+      "- Phổ biến kịp thời các nội dung thay đổi về định mức, đơn giá, đấu thầu và nghiệm thu cho các phòng chuyên môn và nhà thầu.",
+      "- Cập nhật hồ sơ pháp lý dự án, hồ sơ mời thầu và thiết kế bản vẽ thi công nếu có xung đột với quy định mới."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-flash-lite-latest"
 }
