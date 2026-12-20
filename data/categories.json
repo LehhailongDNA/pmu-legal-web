@@ -5605,6 +5605,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_2362_1993",
+              "docCode": "TCVN 2362:1993",
+              "title": "Tiêu chuẩn quốc gia về giàn giáo - Yêu cầu an toàn",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8312,6 +8321,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_12705_3_2021",
+              "docCode": "TCVN 12705-3:2021",
+              "title": "Tiêu chuẩn quốc gia TCVN 12705-3:2021 về Tấm nhựa dùng trong xây dựng - Phần 3: Yêu cầu kỹ thuật đối với tấm nhựa cốt sợi thủy tinh",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5017_1_2010",
+              "docCode": "TCVN 5017-1:2010",
+              "title": "Tiêu chuẩn quốc gia TCVN 5017-1:2010 về Mỡ bôi trơn - Phần 1: Phân loại",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7507_2005",
+              "docCode": "TCVN 7507:2005",
+              "title": "Sản phẩm dầu mỏ - Xăng không chì - Phương pháp xác định hàm lượng chì bằng phổ hấp thụ nguyên tử ngọn lửa (FAAS)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10088,6 +10124,24 @@
               "id": "tcvn_8859_2011",
               "docCode": "TCVN 8859:2011",
               "title": "Mặt đường bê tông nhựa nóng - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8311_2010",
+              "docCode": "TCVN 8311:2010",
+              "title": "Cần trục - Thử quá tải - Tải trọng thử",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2292_1978",
+              "docCode": "TCVN 2292:1978",
+              "title": "Cảng biển - Quy phạm kỹ thuật xếp dỡ hàng hóa",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -12183,6 +12237,33 @@
               "id": "tcvn_8216_2009",
               "docCode": "TCVN 8216:2009",
               "title": "Công trình thủy lợi - Thiết kế đập đất đầm nén",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12705_2_2021",
+              "docCode": "TCVN 12705-2:2021",
+              "title": "Tiêu chuẩn quốc gia TCVN 12705-2:2021 về Giao thông thông minh - Hệ thống giao thông hợp tác (C-ITS) - Phần 2: Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12705_5_2019",
+              "docCode": "TCVN 12705-5:2019",
+              "title": "Công trình ngầm đô thị - Phần 5: Khảo sát địa kỹ thuật",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8310_2010",
+              "docCode": "TCVN 8310:2010",
+              "title": "Cảng biển - Công trình thủy - Yêu cầu thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
