@@ -8348,6 +8348,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_5408",
+              "docCode": "TCVN 5408:2008",
+              "title": "Lớp phủ kim loại và các lớp phủ vô cơ khác. Lớp mạ kẽm nhúng nóng trên nền sắt và thép. Phương pháp thử và yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10142,6 +10151,33 @@
               "id": "tcvn_2292_1978",
               "docCode": "TCVN 2292:1978",
               "title": "Cảng biển - Quy phạm kỹ thuật xếp dỡ hàng hóa",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12705_7_2021",
+              "docCode": "TCVN 12705-7:2021",
+              "title": "Tiêu chuẩn quốc gia TCVN 12705-7:2021 về Đất xây dựng - Khảo sát địa kỹ thuật - Phần 7: Thí nghiệm hiện trường - Thí nghiệm nén ngang bằng phẳng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9391",
+              "docCode": "TCVN 9391:2012",
+              "title": "Công tác khảo sát xây dựng - Khảo sát địa kỹ thuật - Thí nghiệm hiện trường: Thử tĩnh cọc bằng tải trọng ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9491_2012",
+              "docCode": "TCVN 9491:2012",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thi công và nghiệm thu bê tông và bê tông cốt thép",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -12268,6 +12304,42 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_12705_8_2021",
+              "docCode": "TCVN 12705-8:2021",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 8: Quan trắc đập",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12705_9_2021",
+              "docCode": "TCVN 12705-9:2021",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế - Phần 9: Công trình trên kênh",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12705_6_2019",
+              "docCode": "TCVN 12705-6:2019",
+              "title": "Tiêu chuẩn quốc gia TCVN 12705-6:2019 về Tàu thuyền và hàng hải - Công nghệ thông tin hàng hải - Cổng dữ liệu hàng hải (MDG) - Phần 6: Bảo mật",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5053_1990",
+              "docCode": "TCVN 5053:1990",
+              "title": "Cọc móng - Gỗ - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12964,6 +13036,15 @@
               "id": "tcvn_7568_8",
               "docCode": "TCVN 7568-8:2013",
               "title": "Hệ thống báo cháy - Phần 8: Thiết bị báo cháy và xả khí",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4879_1989",
+              "docCode": "TCVN 4879:1989",
+              "title": "Phòng cháy - Yêu cầu thiết kế",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
