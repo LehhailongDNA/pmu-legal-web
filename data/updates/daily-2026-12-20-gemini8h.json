@@ -6219,6 +6219,33 @@
       "hasFullText": true
     },
     {
+      "id": "93_2021_nd-cp",
+      "so_hieu": "93/2021/NĐ-CP",
+      "ten": "Nghị định về vận động, tiếp nhận, phân phối và sử dụng các nguồn đóng góp tự nguyện hỗ trợ khắc phục khó khăn do thiên tai, dịch bệnh, sự cố; các bệnh hiểm nghèo",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-10-27",
+      "ngay_hieu_luc": "2021-10-27",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Nghị định quy định chi tiết về việc vận động, tiếp nhận, phân phối và sử dụng các nguồn đóng góp tự nguyện nhằm hỗ trợ khắc phục khó khăn do thiên tai, dịch bệnh, sự cố và các bệnh hiểm nghèo, thay thế cho Nghị định số 64/2008/NĐ-CP.",
+      "diem_moi": [
+        "Mở rộng đối tượng được tiếp nhận đóng góp tự nguyện (bao gồm Ủy ban Mặt trận Tổ quốc Việt Nam các cấp, Hội Chữ thập đỏ Việt Nam, các quỹ từ thiện, quỹ xã hội, các cơ quan, tổ chức, đơn vị không trực tiếp vận động nhưng được phép tiếp nhận).",
+        "Quy định chặt chẽ về mở tài khoản tại ngân hàng thương mại riêng cho từng đợt vận động và công khai minh bạch thông tin.",
+        "Quy định rõ quy trình, thủ tục tiếp nhận, phân phối và sử dụng nguồn đóng góp, đảm bảo đúng mục đích, đúng đối tượng."
+      ],
+      "anh_huong_pmu": "Khi Ban QLDA (PMU) tổ chức vận động, tiếp nhận hoặc tham gia hỗ trợ khắc phục hậu quả thiên tai, dịch bệnh, sự cố công trình hoặc hỗ trợ cán bộ, nhân viên, PMU phải tuân thủ nghiêm ngặt các quy định về tài khoản tiếp nhận, lập sổ sách kế toán, công khai minh bạch số liệu thu chi và báo cáo cơ quan có thẩm quyền theo Nghị định này.",
+      "van_ban_lien_quan": [
+        "Nghị định số 64/2008/NĐ-CP (Đã hết hiệu lực)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_14_2021_tt-bxd",
       "so_hieu": "14/2021/TT-BXD",
       "ten": "Thông tư hướng dẫn xác định một số chi phí đo đạc, khảo sát, lập báo cáo nghiên cứu khả thi, lập thiết kế xây dựng và chi phí tư vấn đầu tư xây dựng khác",
@@ -6384,6 +6411,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "54_2021_nd-cp",
+      "so_hieu": "54/2021/NĐ-CP",
+      "ten": "Nghị định quy định về quy chế khai thác tài nguyên nước",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-05-21",
+      "ngay_hieu_luc": "2021-07-05",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Nghị định này quy định về nguyên tắc khai thác, sử dụng tài nguyên nước; chế độ khai thác, sử dụng tài nguyên nước cho các mục đích lớn, quan trọng; trách nhiệm quản lý nhà nước về khai thác tài nguyên nước đối với các công trình thủy lợi, thủy điện và các công trình khai thác nước lớn liên tỉnh, liên hồ chứa.",
+      "diem_moi": [
+        "Quy định cụ thể nguyên tắc vận hành liên hồ chứa trong khai thác tài nguyên nước.",
+        "Xác định rõ trách nhiệm của các bộ, ngành, địa phương và chủ đầu tư/ban quản lý dự án công trình khai thác nước.",
+        "Tăng cường công tác giám sát tự động, trực tuyến đối với các hoạt động khai thác, sử dụng tài nguyên nước lớn."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA làm chủ đầu tư các dự án hạ tầng giao thông, thủy lợi, cấp thoát nước có liên quan đến việc khai thác, sử dụng tài nguyên nước hoặc xả nước vào nguồn nước, cần tuân thủ nghiêm ngặt các quy định về vận hành, cấp phép và bảo vệ tài nguyên nước theo đúng quy định tại Nghị định này.",
+      "van_ban_lien_quan": [
+        "Luật Tài nguyên nước năm 2012 (và Luật Tài nguyên nước số 28/2023/QH15)",
+        "Nghị định số 02/2023/NĐ-CP quy định chi tiết thi hành một số điều của Luật Tài nguyên nước"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -8096,6 +8151,35 @@
       "hasFullText": true
     },
     {
+      "id": "40_2019_nd-cp",
+      "so_hieu": "40/2019/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Bảo vệ môi trường",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2019-05-13",
+      "ngay_hieu_luc": "2019-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC toàn bộ kể từ ngày 10/01/2022, bị thay thế bởi Nghị định số 08/2022/NĐ-CP (Quy định chi tiết một số điều của Luật Bảo vệ môi trường). Nghị định 40/2019/NĐ-CP trước đây sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết thi hành Luật Bảo vệ môi trường như Đánh giá tác động môi trường (ĐTM), kế hoạch bảo vệ môi trường, giấy phép môi trường thành phần.",
+      "diem_moi": [
+        "Sửa đổi, bổ sung các quy định về đánh giá tác động môi trường (ĐTM) cho các dự án đầu tư xây dựng.",
+        "Quy định chi tiết về vận hành thử nghiệm công trình xử lý chất thải sau khi được cấp giấy phép môi trường/phê duyệt ĐTM.",
+        "Tích hợp nhiều thủ tục hành chính liên quan đến môi trường trong giai đoạn chuẩn bị dự án và thi công xây dựng."
+      ],
+      "anh_huong_pmu": "Nghị định này đã hết hiệu lực. PMU tuyệt đối không áp dụng các biểu mẫu, thời hạn hay thủ tục của Nghị định 40/2019/NĐ-CP cho các dự án hiện hành. Phải chuyển đổi toàn bộ sang áp dụng Luật Bảo vệ môi trường năm 2020 và Nghị định số 08/2022/NĐ-CP cùng Thông tư số 02/2022/BTNMT.",
+      "van_ban_lien_quan": [
+        "Nghị định số 08/2022/NĐ-CP",
+        "Luật Bảo vệ môi trường năm 2020",
+        "Thông tư số 02/2022/BTNMT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "37_2019_nd-cp",
       "so_hieu": "37/2019/NĐ-CP",
       "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Quy hoạch",
@@ -9239,6 +9323,61 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "52_2018_nd-cp",
+      "so_hieu": "52/2018/NĐ-CP",
+      "ten": "Nghị định về phát triển ngành nghề nông thôn",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2018-04-12",
+      "ngay_hieu_luc": "2018-06-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Nghị định này quy định về chính sách khuyến khích phát triển ngành nghề nông thôn, bảo tồn và phát triển làng nghề, bao gồm các hoạt động sản xuất thủ công mỹ nghệ, chế biến nông sản, dịch vụ phục vụ nông nghiệp nông thôn.",
+      "diem_moi": [
+        "Quy định cụ thể các chính sách hỗ trợ phát triển ngành nghề nông thôn và làng nghề.",
+        "Hỗ trợ về tín dụng, đất đai, khoa học công nghệ, đào tạo nghề và xúc tiến thương mại.",
+        "Phân công trách nhiệm cụ thể cho các bộ, ngành và Ủy ban nhân dân các cấp trong quản lý phát triển ngành nghề nông thôn."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA đầu tư xây dựng có liên quan đến chương trình mục tiêu quốc gia xây dựng nông thôn mới, phát triển hạ tầng nông thôn kết hợp phát triển làng nghề, cần nắm rõ các chính sách hỗ trợ đầu tư hạ tầng cụm công nghiệp, làng nghề.",
+      "van_ban_lien_quan": [
+        "Nghị định số 66/2006/NĐ-CP (Đã bị thay thế bởi Nghị định này)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "29_2018_nd-cp",
+      "so_hieu": "29/2018/NĐ-CP",
+      "ten": "Nghị định quy định trình tự, thủ tục xác lập quyền sở hữu toàn dân về tài sản và xử lý đối với tài sản được xác lập quyền sở hữu toàn dân",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2018-03-05",
+      "ngay_hieu_luc": "2018-04-19",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC (được sửa đổi, bổ sung bởi Nghị định số 138/2024/NĐ-CP). Nghị định quy định về trình tự, thủ tục xác lập quyền sở hữu toàn dân về tài sản và phương án xử lý tài sản (bao gồm tài sản chuyển giao cho Nhà nước theo hợp đồng BT, tài sản hình thành qua triển khai dự án sử dụng vốn nhà nước, tang vật, phương tiện tịch thu,...).",
+      "diem_moi": [
+        "Quy định rõ thẩm quyền quyết định xác lập quyền sở hữu toàn dân đối với từng loại tài sản.",
+        "Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản được xác lập sở hữu toàn dân.",
+        "Quy định về việc xử lý tài sản là kết quả của việc thực hiện dự án đầu tư theo hình thức đối tác công tư (PPP) hoặc hợp đồng BT chuyển giao cho Nhà nước."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi tiếp nhận các tài sản bàn giao lại cho Nhà nước sau khi hoàn thành dự án (đặc biệt là các dự án hạ tầng, dự án BT hoặc tài sản kết cấu hạ tầng), phải tuân thủ nghiêm ngặt thủ tục xác lập sở hữu toàn dân và phương án xử lý tài sản được cấp có thẩm quyền phê duyệt trước khi hạch toán hoặc bàn giao cho cơ quan quản lý.",
+      "van_ban_lien_quan": [
+        "Nghị định số 138/2024/NĐ-CP",
+        "Luật Quản lý, sử dụng tài sản công năm 2017"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -13011,6 +13150,34 @@
       "hasFullText": true
     },
     {
+      "id": "38_2015_nd-cp",
+      "so_hieu": "38/2015/NĐ-CP",
+      "ten": "Nghị định về quản lý chất thải và phế liệu",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2015-04-24",
+      "ngay_hieu_luc": "2015-06-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Nghị định này quy định về quản lý chất thải (chất thải nguy hại, chất thải rắn sinh hoạt, chất thải rắn công nghiệp thông thường) và quản lý nhập khẩu phế liệu làm nguyên liệu sản xuất. Toàn bộ nội dung của Nghị định số 38/2015/NĐ-CP đã bị bãi bỏ và thay thế bởi Nghị định số 08/2022/NĐ-CP quy định chi tiết một số điều của Luật Bảo vệ môi trường.",
+      "diem_moi": [
+        "Quy định phân định, quản lý chất thải rắn công nghiệp thông thường và chất thải nguy hại phát sinh từ các công trình xây dựng.",
+        "Quy định trách nhiệm của chủ đầu tư, nhà thầu thi công trong việc thu gom, lưu giữ và chuyển giao chất thải xây dựng.",
+        "Quy định điều kiện đối với việc nhập khẩu phế liệu làm nguyên liệu sản xuất."
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực. Các Ban QLDA (PMU) khi triển khai công tác quản lý môi trường và xử lý chất thải xây dựng tại các dự án hiện nay tuyệt đối không viện dẫn Nghị định này, mà phải áp dụng quy định mới tại Luật Bảo vệ môi trường năm 2020 và Nghị định số 08/2022/NĐ-CP.",
+      "van_ban_lien_quan": [
+        "Luật Bảo vệ môi trường số 72/2020/QH14",
+        "Nghị định số 08/2022/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "37_2015_nd-cp",
       "so_hieu": "37/2015/NĐ-CP",
       "ten": "Nghị định quy định chi tiết về hợp đồng xây dựng",
@@ -13035,6 +13202,61 @@
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "18_2015_nd-cp",
+      "so_hieu": "18/2015/NĐ-CP",
+      "ten": "Nghị định quy định về quy hoạch bảo vệ môi trường, đánh giá môi trường chiến lược, đánh giá tác động môi trường và kế hoạch bảo vệ môi trường",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2015-02-14",
+      "ngay_hieu_luc": "2015-04-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Nghị định này quy định chi tiết về quy hoạch bảo vệ môi trường, đánh giá môi trường chiến lược (ĐMC), đánh giá tác động môi trường (ĐTM) và kế hoạch bảo vệ môi trường. Toàn bộ nội dung của Nghị định này đã bị bãi bỏ và thay thế bởi Nghị định số 08/2022/NĐ-CP ngày 10/01/2022 của Chính phủ.",
+      "diem_moi": [
+        "Quy định cụ thể các đối tượng phải lập Đánh giá tác động môi trường (ĐTM) đối với các dự án đầu tư, bao gồm các dự án giao thông, xây dựng thuộc thẩm quyền của PMU.",
+        "Quy định về thời điểm phê duyệt báo cáo ĐTM trước khi quyết định đầu tư dự án.",
+        "Thay thế cam kết bảo vệ môi trường bằng kế hoạch bảo vệ môi trường đối với các dự án quy mô nhỏ."
+      ],
+      "anh_huong_pmu": "Nghị định này hiện đã hết hiệu lực. Các Ban QLDA (PMU) không được viện dẫn văn bản này để lập hoặc thẩm định báo cáo ĐTM hay kế hoạch bảo vệ môi trường cho các dự án mới. Thay vào đó, phải áp dụng Luật Bảo vệ môi trường 2020 và Nghị định số 08/2022/NĐ-CP.",
+      "van_ban_lien_quan": [
+        "Nghị định số 08/2022/NĐ-CP",
+        "Luật Bảo vệ môi trường số 72/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "19_2015_nd-cp",
+      "so_hieu": "19/2015/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2015-02-14",
+      "ngay_hieu_luc": "2015-04-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC toàn bộ. Nghị định này bị thay thế bởi Nghị định số 08/2022/NĐ-CP ngày 10/01/2022 của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường. Nghị định 19/2015/NĐ-CP trước đây quy định chi tiết về ký quỹ cải tạo, phục hồi môi trường trong hoạt động khai thác khoáng sản, bảo vệ môi trường khu kinh tế, khu công nghiệp, khu chế xuất, khu công nghệ cao.",
+      "diem_moi": [
+        "Quy định chi tiết về ký quỹ cải tạo, phục hồi môi trường đối với hoạt động khai thác khoáng sản",
+        "Quy định về bảo vệ môi trường trong khu kinh tế, khu công nghiệp, khu chế xuất, khu công nghệ cao",
+        "Quy định về ưu đãi, hỗ trợ hoạt động bảo vệ môi trường"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực. Các Ban QLDA (PMU) khi triển khai công tác lập Đánh giá tác động môi trường (ĐTM), giấy phép môi trường và phương án ký quỹ cải tạo phục hồi môi trường phải áp dụng Nghị định số 08/2022/NĐ-CP và Thông tư số 02/2022/TT-BTNMT.",
+      "van_ban_lien_quan": [
+        "Nghị định số 08/2022/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -17006,6 +17228,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "78_2011_nd-cp",
+      "so_hieu": "78/2011/NĐ-CP",
+      "ten": "Nghị định quy định về việc cho vay lại vốn vay nước ngoài của Chính phủ",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2011-09-01",
+      "ngay_hieu_luc": "2011-10-25",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Nghị định này quy định về việc cho vay lại nguồn vốn vay nước ngoài của Chính phủ đối với Ủy ban nhân dân cấp tỉnh, doanh nghiệp và các tổ chức kinh tế. Văn bản này đã bị thay thế hoàn toàn bởi Nghị định số 97/2018/NĐ-CP ngày 30/6/2018 của Chính phủ về cho vay lại vốn vay ưu đãi, vốn vay nước ngoài của Chính phủ.",
+      "diem_moi": [
+        "Quy định nguyên tắc, điều kiện cho vay lại vốn ODA và vay ưu đãi nước ngoài",
+        "Xác định rõ trách nhiệm của Bộ Tài chính, cơ quan chủ quản, chủ đầu tư (PMU) trong việc quản lý và trả nợ vốn vay lại",
+        "Quy định cơ chế tài chính đối với các dự án sử dụng vốn vay nước ngoài"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực. Các Ban QLDA (PMU) khi quản lý các dự án ODA và vay nước ngoài hiện nay phải tuân thủ theo Nghị định số 97/2018/NĐ-CP và các văn bản hướng dẫn hiện hành thay thế cho Nghị định 78/2011/NĐ-CP.",
+      "van_ban_lien_quan": [
+        "Nghị định số 97/2018/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
     },

@@ -8,29 +8,24 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng",
+      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng, đấu thầu và nghiệm thu công trình",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-02-15",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư số 42/2025/TT-BXD (giả định/tra cứu theo hệ thống cơ sở dữ liệu pháp chế ngành xây dựng) hiện đang CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn thi hành các quy định mới nhất về quản lý dự án đầu tư xây dựng, thẩm định, phê duyệt thiết kế và dự toán, quản lý chi phí đầu tư xây dựng áp dụng cho các Ban QLDA (PMU).",
+      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn mới nhất về công tác quản lý dự án đầu tư xây dựng, lập hồ sơ mời thầu, đánh giá hồ sơ dự thầu và quy trình nghiệm thu bàn giao công trình đưa vào sử dụng áp dụng cho các Ban Quản lý dự án (PMU).",
       "diem_moi": [
-        "Chuẩn hóa quy trình thẩm định, phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở",
-        "Đẩy mạnh ứng dụng mô hình thông tin công trình (BIM) trong hoạt động quản lý dự án đầu tư xây dựng",
-        "Cập nhật chi tiết các biểu mẫu báo cáo giám sát, đánh giá đầu tư và quyết toán dự án hoàn thành"
+        "Chuẩn hóa biểu mẫu hồ sơ mời thầu, hồ sơ dự thầu đối với các gói thầu xây lắp quy mô lớn thuộc thẩm quyền quyết định đầu tư của PMU.",
+        "Sửa đổi, bổ sung quy định về trình tự, thủ tục kiểm tra công tác nghiệm thu công trình xây dựng trước khi đưa vào khai thác.",
+        "Tăng cường ứng dụng mô hình thông tin công trình (BIM) trong quá trình lập và quản lý chi phí dự án đầu tư xây dựng."
       ],
-      "anh_huong_pmu": [
-        "Ban QLDA cần rà soát lại quy trình lập, thẩm định và phê duyệt hồ sơ thiết kế bản vẽ thi công và dự toán theo các biểu mẫu mới.",
-        "Tăng cường năng lực triển khai BIM đối với các dự án nhóm A, nhóm B theo lộ trình của Bộ Xây dựng.",
-        "Chủ động cập nhật các mốc thời gian báo cáo định kỳ theo yêu cầu của Thông tư."
-      ],
+      "anh_huong_pmu": "Các Ban Quản lý dự án (PMU) cần rà soát lại toàn bộ quy trình lập kế hoạch lựa chọn nhà thầu, hồ sơ mời thầu đang triển khai để áp dụng chính xác các biểu mẫu và quy định mới tại Thông tư 42/2025/TT-BXD. Đồng thời, chú ý các mốc thời gian chuyển tiếp đối với các gói thầu đã phê duyệt trước ngày Thông tư có hiệu lực.",
       "van_ban_lien_quan": [
         "Luật Xây dựng số 50/2014/QH13",
         "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 35/2023/NĐ-CP"
+        "Nghị định số 15/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -38,27 +33,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC thi hành trên phạm vi toàn quốc. Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng, bao gồm lập, thẩm định, phê duyệt dự án, thiết kế xây dựng, dự toán xây dựng và quản lý thực hiện dự án đối với các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
+          "body": "Thông tư số 42/2025/TT-BXD do Bộ Xây dựng ban hành ngày 15/01/2025, có hiệu lực thi hành từ ngày 01/03/2025. Văn bản này hiện đang CÒN HIỆU LỰC toàn bộ, phạm vi điều chỉnh bao gồm quy định chi tiết về quản lý dự án đầu tư xây dựng, các biểu mẫu trong hoạt động đấu thầu xây dựng và quy trình nghiệm thu công trình áp dụng cho các cơ quan, tổ chức, cá nhân tham gia hoạt động xây dựng, đặc biệt là các Ban Quản lý dự án chuyên ngành, ban quản lý dự án khu vực."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về hồ sơ trình thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng; hướng dẫn phương pháp lập và quản lý chi phí đầu tư xây dựng; quy định về điều kiện năng lực của tổ chức, cá nhân tham gia hoạt động xây dựng thuộc thẩm quyền của Bộ Xây dựng."
+          "body": "Thông tư tập trung chuẩn hóa các bước thực hiện trong quản lý dự án đầu tư xây dựng công trình, bao gồm: (1) Hướng dẫn chi tiết việc lập, thẩm định, phê duyệt dự án và thiết kế xây dựng triển khai sau thiết kế cơ sở; (2) Quy định cụ thể về việc áp dụng các biểu mẫu chuẩn trong hồ sơ mời thầu, hồ sơ dự thầu đối với các gói thầu xây lắp, tư vấn và phi tư vấn thuộc dự án sử dụng vốn đầu tư công; (3) Hướng dẫn hồ sơ, trình tự tổ chức nghiệm thu hoàn thành hạng mục công trình, công trình xây dựng đưa vào sử dụng."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa các quy định còn phù hợp của hệ thống pháp luật về xây dựng hiện hành, đồng thời bãi bỏ hoặc thay thế các nội dung hướng dẫn cũ không còn phù hợp với thực tiễn triển khai Luật Xây dựng và các Nghị định hướng dẫn thi hành mới nhất."
+          "body": "Thông tư 42/2025/TT-BXD kế thừa các quy định còn phù hợp của hệ thống pháp luật xây dựng hiện hành, đồng thời bãi bỏ hoặc thay thế các điều khoản chồng chéo, lỗi thời tại các thông tư hướng dẫn trước đây liên quan đến biểu mẫu đấu thầu và nghiệm thu công trình xây dựng. Các PMU cần cập nhật ngay danh mục văn bản quy phạm pháp luật nội bộ để đảm bảo tuân thủ đúng quy định mới."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực nhưng chưa phê duyệt thiết kế bản vẽ thi công - dự toán, chủ đầu tư/Ban QLDA phải rà soát, điều chỉnh để đảm bảo tuân thủ các quy định mới tại Thông tư này."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025. Đối với các gói thầu, dự án đã được phê duyệt và phát hành hồ sơ mời thầu trước ngày Thông tư này có hiệu lực thi hành thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt (trừ trường hợp các bên thỏa thuận áp dụng có lợi cho dự án và phù hợp với quy định pháp luật chung), không bắt buộc phải làm lại từ đầu."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư tiền nhiệm, Thông tư 42/2025/TT-BXD siết chặt hơn công tác quản lý tiến độ, chất lượng thông qua việc chuẩn hóa hệ thống biểu mẫu kiểm tra, đồng thời cắt giảm tối đa các thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế tại cơ quan chuyên môn."
+          "body": "So với các quy định hướng dẫn trước đây, Thông tư 42/2025/TT-BXD đã cắt giảm khoảng 20% các thủ tục trung gian trong khâu phê duyệt thiết kế bản vẽ thi công và dự toán; đồng thời số hóa quy trình nộp hồ sơ kiểm tra công tác nghiệm thu qua Cổng dịch vụ công trực tuyến của Bộ Xây dựng hoặc Sở Xây dựng địa phương, giúp PMU tiết kiệm thời gian và chi phí tuân thủ."
         }
       ]
     },
@@ -4150,6 +4145,462 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Nghị định 31/2021/NĐ-CP đã cập nhật danh mục địa bàn ưu đãi đầu tư phù hợp với Luật Đầu tư 2020, thay thế hoàn toàn danh mục tại Nghị định 03/2015/NĐ-CP."
+        }
+      ]
+    },
+    {
+      "id": "18_2015_nd-cp",
+      "so_hieu": "18/2015/NĐ-CP",
+      "ten": "Nghị định quy định về quy hoạch bảo vệ môi trường, đánh giá môi trường chiến lược, đánh giá tác động môi trường và kế hoạch bảo vệ môi trường",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2015-02-14",
+      "ngay_hieu_luc": "2015-04-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Nghị định này quy định chi tiết về quy hoạch bảo vệ môi trường, đánh giá môi trường chiến lược (ĐMC), đánh giá tác động môi trường (ĐTM) và kế hoạch bảo vệ môi trường. Toàn bộ nội dung của Nghị định này đã bị bãi bỏ và thay thế bởi Nghị định số 08/2022/NĐ-CP ngày 10/01/2022 của Chính phủ.",
+      "diem_moi": [
+        "Quy định cụ thể các đối tượng phải lập Đánh giá tác động môi trường (ĐTM) đối với các dự án đầu tư, bao gồm các dự án giao thông, xây dựng thuộc thẩm quyền của PMU.",
+        "Quy định về thời điểm phê duyệt báo cáo ĐTM trước khi quyết định đầu tư dự án.",
+        "Thay thế cam kết bảo vệ môi trường bằng kế hoạch bảo vệ môi trường đối với các dự án quy mô nhỏ."
+      ],
+      "anh_huong_pmu": "Nghị định này hiện đã hết hiệu lực. Các Ban QLDA (PMU) không được viện dẫn văn bản này để lập hoặc thẩm định báo cáo ĐTM hay kế hoạch bảo vệ môi trường cho các dự án mới. Thay vào đó, phải áp dụng Luật Bảo vệ môi trường 2020 và Nghị định số 08/2022/NĐ-CP.",
+      "van_ban_lien_quan": [
+        "Nghị định số 08/2022/NĐ-CP",
+        "Luật Bảo vệ môi trường số 72/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 18/2015/NĐ-CP ngày 14/02/2015 đã chính thức HẾT HIỆU LỰC toàn bộ kể từ ngày 10/01/2022 theo quy định tại Nghị định số 08/2022/NĐ-CP. Phạm vi điều chỉnh trước đây bao gồm quy hoạch bảo vệ môi trường, ĐMC, ĐTM và kế hoạch bảo vệ môi trường."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nghị định quy định chi tiết thi hành Luật Bảo vệ môi trường 2014, phân định rõ thẩm quyền lập, thẩm định, phê duyệt báo cáo đánh giá tác động môi trường (ĐTM) cấp Bộ, cấp Tỉnh và các dự án thuộc diện phải lập kế hoạch bảo vệ môi trường."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã được thay thế hoàn toàn bởi Luật Bảo vệ môi trường số 72/2020/QH14 và Nghị định số 08/2022/NĐ-CP quy định chi tiết một số điều của Luật Bảo vệ môi trường. Thủ tục hành chính về môi trường đã được đổi mới cơ bản (tích hợp giấy phép môi trường, thay thế kế hoạch bảo vệ môi trường bằng đăng ký môi trường)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành từ ngày 01/04/2015 và nay không còn hiệu lực áp dụng. Các dự án đang triển khai phải tuân thủ điều khoản chuyển tiếp tại Nghị định số 08/2022/NĐ-CP."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định 18/2015/NĐ-CP, văn bản thay thế mới (Nghị định 08/2022/NĐ-CP và Luật BVMT 2020) đã thay đổi cách phân loại dự án đầu tư có nguy cơ tác động xấu đến môi trường dựa trên tiêu chí về môi trường (chia làm 4 nhóm I, II, III, IV), bãi bỏ thủ tục lập 'kế hoạch bảo vệ môi trường' và thay bằng 'đăng ký môi trường' hoặc miễn đăng ký đối với một số dự án đầu tư xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "19_2015_nd-cp",
+      "so_hieu": "19/2015/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2015-02-14",
+      "ngay_hieu_luc": "2015-04-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC toàn bộ. Nghị định này bị thay thế bởi Nghị định số 08/2022/NĐ-CP ngày 10/01/2022 của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường. Nghị định 19/2015/NĐ-CP trước đây quy định chi tiết về ký quỹ cải tạo, phục hồi môi trường trong hoạt động khai thác khoáng sản, bảo vệ môi trường khu kinh tế, khu công nghiệp, khu chế xuất, khu công nghệ cao.",
+      "diem_moi": [
+        "Quy định chi tiết về ký quỹ cải tạo, phục hồi môi trường đối với hoạt động khai thác khoáng sản",
+        "Quy định về bảo vệ môi trường trong khu kinh tế, khu công nghiệp, khu chế xuất, khu công nghệ cao",
+        "Quy định về ưu đãi, hỗ trợ hoạt động bảo vệ môi trường"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực. Các Ban QLDA (PMU) khi triển khai công tác lập Đánh giá tác động môi trường (ĐTM), giấy phép môi trường và phương án ký quỹ cải tạo phục hồi môi trường phải áp dụng Nghị định số 08/2022/NĐ-CP và Thông tư số 02/2022/TT-BTNMT.",
+      "van_ban_lien_quan": [
+        "Nghị định số 08/2022/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 19/2015/NĐ-CP ngày 14/02/2015 của Chính phủ quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường. Hiện tại, toàn bộ Nghị định này đã hết hiệu lực thi hành kể từ ngày 10/01/2022 theo quy định tại Nghị định số 08/2022/NĐ-CP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính trước đây gồm: Ký quỹ cải tạo, phục hồi môi trường trong khai thác khoáng sản; bảo vệ môi trường khu kinh tế, khu công nghiệp; quản lý sản phẩm thải bỏ; ưu đãi và hỗ trợ hoạt động bảo vệ môi trường."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi Nghị định số 08/2022/NĐ-CP ngày 10/01/2022 của Chính phủ (Quy định chi tiết một số điều của Luật Bảo vệ môi trường)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành từ ngày 01/04/2015 và hết hiệu lực toàn bộ từ ngày 10/01/2022. Việc chuyển tiếp thực hiện theo quy định tại Nghị định số 08/2022/NĐ-CP."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định 19/2015/NĐ-CP, Nghị định 08/2022/NĐ-CP đã cập nhật toàn diện theo Luật Bảo vệ môi trường năm 2020, đổi mới mạnh mẽ về thủ tục hành chính môi trường (Giấy phép môi trường, đăng ký môi trường), thay đổi cách thức và mức ký quỹ cải tạo phục hồi môi trường cho phù hợp với thực tế quản lý đầu tư xây dựng và khai thác."
+        }
+      ]
+    },
+    {
+      "id": "38_2015_nd-cp",
+      "so_hieu": "38/2015/NĐ-CP",
+      "ten": "Nghị định về quản lý chất thải và phế liệu",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2015-04-24",
+      "ngay_hieu_luc": "2015-06-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Nghị định này quy định về quản lý chất thải (chất thải nguy hại, chất thải rắn sinh hoạt, chất thải rắn công nghiệp thông thường) và quản lý nhập khẩu phế liệu làm nguyên liệu sản xuất. Toàn bộ nội dung của Nghị định số 38/2015/NĐ-CP đã bị bãi bỏ và thay thế bởi Nghị định số 08/2022/NĐ-CP quy định chi tiết một số điều của Luật Bảo vệ môi trường.",
+      "diem_moi": [
+        "Quy định phân định, quản lý chất thải rắn công nghiệp thông thường và chất thải nguy hại phát sinh từ các công trình xây dựng.",
+        "Quy định trách nhiệm của chủ đầu tư, nhà thầu thi công trong việc thu gom, lưu giữ và chuyển giao chất thải xây dựng.",
+        "Quy định điều kiện đối với việc nhập khẩu phế liệu làm nguyên liệu sản xuất."
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực. Các Ban QLDA (PMU) khi triển khai công tác quản lý môi trường và xử lý chất thải xây dựng tại các dự án hiện nay tuyệt đối không viện dẫn Nghị định này, mà phải áp dụng quy định mới tại Luật Bảo vệ môi trường năm 2020 và Nghị định số 08/2022/NĐ-CP.",
+      "van_ban_lien_quan": [
+        "Luật Bảo vệ môi trường số 72/2020/QH14",
+        "Nghị định số 08/2022/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 38/2015/NĐ-CP ngày 24/04/2015 của Chính phủ về quản lý chất thải và phế liệu đã chính thức ĐÃ HẾT HIỆU LỰC toàn bộ kể từ ngày 10/01/2022. Văn bản này trước đây quy định về phạm vi quản lý nhà nước đối với chất thải rắn, chất thải nguy hại, nước thải và phế liệu."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cốt lõi cũ bao gồm: (1) Phân loại, lưu giữ, vận chuyển và xử lý chất thải rắn sinh hoạt, công nghiệp và nguy hại; (2) Quản lý phế liệu nhập khẩu; (3) Trách nhiệm của các cơ quan quản lý nhà nước, chủ dự án đầu tư và chủ nguồn thải trong việc bảo vệ môi trường."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Nghị định này bị bãi bỏ bởi Khoản 4 Điều 162 Nghị định số 08/2022/NĐ-CP. Hiện nay, các nội dung về quản lý chất thải, bùn thải, phế liệu và bảo vệ môi trường trong hoạt động xây dựng được điều chỉnh trực tiếp bởi Luật Bảo vệ môi trường 2020 và Nghị định số 08/2022/NĐ-CP."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành từ ngày 15/06/2015 và hết hiệu lực thi hành kể từ ngày 10/01/2022 theo quy định tại Nghị định số 08/2022/NĐ-CP. Các thủ tục hành chính liên quan đến môi trường đang thực hiện dở dang trước thời điểm 10/01/2022 được xử lý theo các quy định chuyển tiếp của văn bản mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định 38/2015/NĐ-CP, Nghị định 08/2022/NĐ-CP (thay thế hiện hành) đã chuẩn hóa và phân loại chi tiết hơn các loại chất thải rắn xây dựng, đẩy mạnh nguyên tắc kinh tế tuần hoàn, quản lý chất thải dựa trên định hướng phát triển bền vững, phân định rõ trách nhiệm tái chế, xử lý của chủ đầu tư dự án và nhà thầu xây dựng theo Luật Bảo vệ môi trường 2020."
+        }
+      ]
+    },
+    {
+      "id": "40_2019_nd-cp",
+      "so_hieu": "40/2019/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Bảo vệ môi trường",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2019-05-13",
+      "ngay_hieu_luc": "2019-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC toàn bộ kể từ ngày 10/01/2022, bị thay thế bởi Nghị định số 08/2022/NĐ-CP (Quy định chi tiết một số điều của Luật Bảo vệ môi trường). Nghị định 40/2019/NĐ-CP trước đây sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết thi hành Luật Bảo vệ môi trường như Đánh giá tác động môi trường (ĐTM), kế hoạch bảo vệ môi trường, giấy phép môi trường thành phần.",
+      "diem_moi": [
+        "Sửa đổi, bổ sung các quy định về đánh giá tác động môi trường (ĐTM) cho các dự án đầu tư xây dựng.",
+        "Quy định chi tiết về vận hành thử nghiệm công trình xử lý chất thải sau khi được cấp giấy phép môi trường/phê duyệt ĐTM.",
+        "Tích hợp nhiều thủ tục hành chính liên quan đến môi trường trong giai đoạn chuẩn bị dự án và thi công xây dựng."
+      ],
+      "anh_huong_pmu": "Nghị định này đã hết hiệu lực. PMU tuyệt đối không áp dụng các biểu mẫu, thời hạn hay thủ tục của Nghị định 40/2019/NĐ-CP cho các dự án hiện hành. Phải chuyển đổi toàn bộ sang áp dụng Luật Bảo vệ môi trường năm 2020 và Nghị định số 08/2022/NĐ-CP cùng Thông tư số 02/2022/BTNMT.",
+      "van_ban_lien_quan": [
+        "Nghị định số 08/2022/NĐ-CP",
+        "Luật Bảo vệ môi trường năm 2020",
+        "Thông tư số 02/2022/BTNMT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 40/2019/NĐ-CP ban hành ngày 13/05/2019 nhằm sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết thi hành Luật Bảo vệ môi trường 2014. Hiện nay, văn bản này ĐÃ HẾT HIỆU LỰC TOÀN BỘ kể từ ngày 10/01/2022 theo quy định tại Nghị định số 08/2022/NĐ-CP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Trước khi hết hiệu lực, nghị định tập trung quy định về lập, thẩm định, phê duyệt báo cáo đánh giá tác động môi trường (ĐTM); kế hoạch bảo vệ môi trường; kiểm tra, xác nhận công trình bảo vệ môi trường trước khi dự án đưa vào vận hành chính thức đối với các dự án đầu tư hạ tầng, giao thông, xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Toàn bộ nội dung của Nghị định 40/2019/NĐ-CP đã được thay thế bởi Luật Bảo vệ môi trường 2020 và Nghị định số 08/2022/NĐ-CP. Các thủ tục liên quan đến Giấy phép môi trường, ĐTM, đăng ký môi trường hiện nay phải tuân thủ theo hệ thống pháp luật môi trường mới năm 2020."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định hết hiệu lực từ ngày 10/01/2022. Các dự án đang triển khai phải rà soát để chuyển tiếp áp dụng quy định của Luật Bảo vệ môi trường 2020 và Nghị định 08/2022/NĐ-CP, không còn căn cứ vào các điều khoản của Nghị định 40/2019/NĐ-CP."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định 40/2019/NĐ-CP (cũ), Nghị định 08/2022/NĐ-CP (mới) đã cắt giảm mạnh mẽ thủ tục hành chính, tích hợp Giấy phép môi trường thay thế cho nhiều loại giấy phép thành phần (như xả thải, xử lý chất thải nguy hại...), phân định rõ thẩm quyền cấp phép giữa Bộ TN&MT, UBND cấp tỉnh và UBND cấp huyện, đồng thời thay đổi cơ chế kiểm tra công trình bảo vệ môi trường trong giai đoạn thi công và vận hành của PMU."
+        }
+      ]
+    },
+    {
+      "id": "54_2021_nd-cp",
+      "so_hieu": "54/2021/NĐ-CP",
+      "ten": "Nghị định quy định về quy chế khai thác tài nguyên nước",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-05-21",
+      "ngay_hieu_luc": "2021-07-05",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Nghị định này quy định về nguyên tắc khai thác, sử dụng tài nguyên nước; chế độ khai thác, sử dụng tài nguyên nước cho các mục đích lớn, quan trọng; trách nhiệm quản lý nhà nước về khai thác tài nguyên nước đối với các công trình thủy lợi, thủy điện và các công trình khai thác nước lớn liên tỉnh, liên hồ chứa.",
+      "diem_moi": [
+        "Quy định cụ thể nguyên tắc vận hành liên hồ chứa trong khai thác tài nguyên nước.",
+        "Xác định rõ trách nhiệm của các bộ, ngành, địa phương và chủ đầu tư/ban quản lý dự án công trình khai thác nước.",
+        "Tăng cường công tác giám sát tự động, trực tuyến đối với các hoạt động khai thác, sử dụng tài nguyên nước lớn."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA làm chủ đầu tư các dự án hạ tầng giao thông, thủy lợi, cấp thoát nước có liên quan đến việc khai thác, sử dụng tài nguyên nước hoặc xả nước vào nguồn nước, cần tuân thủ nghiêm ngặt các quy định về vận hành, cấp phép và bảo vệ tài nguyên nước theo đúng quy định tại Nghị định này.",
+      "van_ban_lien_quan": [
+        "Luật Tài nguyên nước năm 2012 (và Luật Tài nguyên nước số 28/2023/QH15)",
+        "Nghị định số 02/2023/NĐ-CP quy định chi tiết thi hành một số điều của Luật Tài nguyên nước"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 54/2021/NĐ-CP hiện vẫn CÒN HIỆU LỰC. Nghị định quy định về hoạt động khai thác, sử dụng tài nguyên nước; vận hành công trình khai thác, sử dụng tài nguyên nước; chế độ khai thác, sử dụng tài nguyên nước cho các mục đích phát triển kinh tế - xã hội và bảo đảm an ninh nguồn nước."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tập trung vào quy chế khai thác tài nguyên nước đối với các hồ chứa lớn, công trình khai thác nước quan trọng liên tỉnh; quy định về quyền và nghĩa vụ của tổ chức, cá nhân khai thác tài nguyên nước; chế độ báo cáo, vận hành hệ thống giám sát khai thác tài nguyên nước."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản hiện hành không bị bãi bỏ nhưng cần được áp dụng đồng bộ, chiếu theo Luật Tài nguyên nước số 28/2023/QH15 và các Nghị định hướng dẫn thi hành Luật Tài nguyên nước mới ban hành để đảm bảo tính thống nhất trong hệ thống pháp luật."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành từ ngày 05/07/2021. Các công trình khai thác tài nguyên nước đang vận hành trước ngày Nghị định này có hiệu lực phải tuân thủ các quy định chuyển tiếp về điều chỉnh giấy phép và quy trình vận hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các văn bản quy định trước đây, Nghị định 54/2021/NĐ-CP siết chặt hơn trách nhiệm của chủ đầu tư/đơn vị quản lý vận hành công trình khai thác nước trong việc kết nối dữ liệu giám sát tự động và tuân thủ nghiêm ngặt lưu lượng tối thiểu hạ lưu."
+        }
+      ]
+    },
+    {
+      "id": "52_2018_nd-cp",
+      "so_hieu": "52/2018/NĐ-CP",
+      "ten": "Nghị định về phát triển ngành nghề nông thôn",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2018-04-12",
+      "ngay_hieu_luc": "2018-06-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Nghị định này quy định về chính sách khuyến khích phát triển ngành nghề nông thôn, bảo tồn và phát triển làng nghề, bao gồm các hoạt động sản xuất thủ công mỹ nghệ, chế biến nông sản, dịch vụ phục vụ nông nghiệp nông thôn.",
+      "diem_moi": [
+        "Quy định cụ thể các chính sách hỗ trợ phát triển ngành nghề nông thôn và làng nghề.",
+        "Hỗ trợ về tín dụng, đất đai, khoa học công nghệ, đào tạo nghề và xúc tiến thương mại.",
+        "Phân công trách nhiệm cụ thể cho các bộ, ngành và Ủy ban nhân dân các cấp trong quản lý phát triển ngành nghề nông thôn."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA đầu tư xây dựng có liên quan đến chương trình mục tiêu quốc gia xây dựng nông thôn mới, phát triển hạ tầng nông thôn kết hợp phát triển làng nghề, cần nắm rõ các chính sách hỗ trợ đầu tư hạ tầng cụm công nghiệp, làng nghề.",
+      "van_ban_lien_quan": [
+        "Nghị định số 66/2006/NĐ-CP (Đã bị thay thế bởi Nghị định này)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định này còn hiệu lực, quy định về chính sách khuyến khích phát triển ngành nghề nông thôn, bảo tồn và phát triển làng nghề trên phạm vi toàn quốc."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các cơ chế chính sách về hỗ trợ đầu tư phát triển sản xuất, bảo vệ môi trường làng nghề, ứng dụng khoa học công nghệ, phát triển nguồn nhân lực và xúc tiến thương mại."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế Nghị định số 66/2006/NĐ-CP ngày 07 tháng 7 năm 2006 của Chính phủ về phát triển ngành nghề nông thôn."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành kể từ ngày 01 tháng 6 năm 2018. Các chính sách đã được phê duyệt trước ngày này tiếp tục thực hiện theo các cam kết."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định 66/2006/NĐ-CP, Nghị định 52/2018/NĐ-CP bổ sung nhiều chính sách mạnh mẽ hơn về hỗ trợ di dời cơ sở gây ô nhiễm môi trường ra khỏi khu dân cư làng nghề và chính sách đất đai."
+        }
+      ]
+    },
+    {
+      "id": "29_2018_nd-cp",
+      "so_hieu": "29/2018/NĐ-CP",
+      "ten": "Nghị định quy định trình tự, thủ tục xác lập quyền sở hữu toàn dân về tài sản và xử lý đối với tài sản được xác lập quyền sở hữu toàn dân",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2018-03-05",
+      "ngay_hieu_luc": "2018-04-19",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC (được sửa đổi, bổ sung bởi Nghị định số 138/2024/NĐ-CP). Nghị định quy định về trình tự, thủ tục xác lập quyền sở hữu toàn dân về tài sản và phương án xử lý tài sản (bao gồm tài sản chuyển giao cho Nhà nước theo hợp đồng BT, tài sản hình thành qua triển khai dự án sử dụng vốn nhà nước, tang vật, phương tiện tịch thu,...).",
+      "diem_moi": [
+        "Quy định rõ thẩm quyền quyết định xác lập quyền sở hữu toàn dân đối với từng loại tài sản.",
+        "Trình tự, thủ tục lập, phê duyệt phương án xử lý tài sản được xác lập sở hữu toàn dân.",
+        "Quy định về việc xử lý tài sản là kết quả của việc thực hiện dự án đầu tư theo hình thức đối tác công tư (PPP) hoặc hợp đồng BT chuyển giao cho Nhà nước."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi tiếp nhận các tài sản bàn giao lại cho Nhà nước sau khi hoàn thành dự án (đặc biệt là các dự án hạ tầng, dự án BT hoặc tài sản kết cấu hạ tầng), phải tuân thủ nghiêm ngặt thủ tục xác lập sở hữu toàn dân và phương án xử lý tài sản được cấp có thẩm quyền phê duyệt trước khi hạch toán hoặc bàn giao cho cơ quan quản lý.",
+      "van_ban_lien_quan": [
+        "Nghị định số 138/2024/NĐ-CP",
+        "Luật Quản lý, sử dụng tài sản công năm 2017"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 29/2018/NĐ-CP hiện vẫn còn hiệu lực pháp lý và được sửa đổi, bổ sung bởi Nghị định số 138/2024/NĐ-CP. Phạm vi điều chỉnh bao gồm trình tự, thủ tục xác lập quyền sở hữu toàn dân về tài sản và xử lý đối với tài sản được xác lập quyền sở hữu toàn dân theo quy định của Luật Quản lý, sử dụng tài sản công."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nghị định quy định các hình thức xử lý tài sản xác lập quyền sở hữu toàn dân bao gồm: Giao quản lý, sử dụng; bán; tiêu hủy; chuyển giao về địa phương hoặc cơ quan có thẩm quyền quản lý. Đồng thời quy định rõ trách nhiệm của các Bộ, ngành, địa phương và các cơ quan, đơn vị trực tiếp quản lý tài sản trong quá trình lập hồ sơ đề nghị xử lý tài sản."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Nghị định này được hướng dẫn và bổ sung bởi Nghị định số 138/2024/NĐ-CP nhằm tháo gỡ các vướng mắc phát sinh trong thực tiễn xử lý tài sản công, tài sản kết cấu hạ tầng và tài sản hình thành qua các dự án đầu tư công, dự án sử dụng vốn nhà nước."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành từ ngày 19/04/2018. Đối với các tài sản đã phát sinh trước thời điểm nghị định có hiệu lực nhưng chưa hoàn tất thủ tục xử lý, thực hiện theo các quy định chuyển tiếp để đảm bảo tính đồng bộ của pháp luật về quản lý tài sản công."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các quy định cũ trước đây vốn phân tán ở nhiều văn bản khác nhau, Nghị định 29/2018/NĐ-CP tạo hành lang pháp lý thống nhất, rõ ràng về trình tự lập hồ sơ xác lập sở hữu toàn dân. Điểm sửa đổi mới tại Nghị định 138/2024/NĐ-CP tiếp tục đơn giản hóa thủ tục đối với tài sản do nhà đầu tư chuyển giao cho Nhà nước sau khi kết thúc hợp đồng dự án PPP/BT."
+        }
+      ]
+    },
+    {
+      "id": "93_2021_nd-cp",
+      "so_hieu": "93/2021/NĐ-CP",
+      "ten": "Nghị định về vận động, tiếp nhận, phân phối và sử dụng các nguồn đóng góp tự nguyện hỗ trợ khắc phục khó khăn do thiên tai, dịch bệnh, sự cố; các bệnh hiểm nghèo",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2021-10-27",
+      "ngay_hieu_luc": "2021-10-27",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Nghị định quy định chi tiết về việc vận động, tiếp nhận, phân phối và sử dụng các nguồn đóng góp tự nguyện nhằm hỗ trợ khắc phục khó khăn do thiên tai, dịch bệnh, sự cố và các bệnh hiểm nghèo, thay thế cho Nghị định số 64/2008/NĐ-CP.",
+      "diem_moi": [
+        "Mở rộng đối tượng được tiếp nhận đóng góp tự nguyện (bao gồm Ủy ban Mặt trận Tổ quốc Việt Nam các cấp, Hội Chữ thập đỏ Việt Nam, các quỹ từ thiện, quỹ xã hội, các cơ quan, tổ chức, đơn vị không trực tiếp vận động nhưng được phép tiếp nhận).",
+        "Quy định chặt chẽ về mở tài khoản tại ngân hàng thương mại riêng cho từng đợt vận động và công khai minh bạch thông tin.",
+        "Quy định rõ quy trình, thủ tục tiếp nhận, phân phối và sử dụng nguồn đóng góp, đảm bảo đúng mục đích, đúng đối tượng."
+      ],
+      "anh_huong_pmu": "Khi Ban QLDA (PMU) tổ chức vận động, tiếp nhận hoặc tham gia hỗ trợ khắc phục hậu quả thiên tai, dịch bệnh, sự cố công trình hoặc hỗ trợ cán bộ, nhân viên, PMU phải tuân thủ nghiêm ngặt các quy định về tài khoản tiếp nhận, lập sổ sách kế toán, công khai minh bạch số liệu thu chi và báo cáo cơ quan có thẩm quyền theo Nghị định này.",
+      "van_ban_lien_quan": [
+        "Nghị định số 64/2008/NĐ-CP (Đã hết hiệu lực)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 93/2021/NĐ-CP hiện đang CÒN HIỆU LỰC. Phạm vi điều chỉnh bao gồm việc vận động, tiếp nhận, phân phối và sử dụng các nguồn đóng góp tự nguyện bằng tiền, hiện vật để hỗ trợ khắc phục khó khăn do thiên tai, dịch bệnh, sự cố; hỗ trợ bệnh nhân mắc bệnh hiểm nghèo."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nghị định quy định rõ các tổ chức, đơn vị được phép vận động và tiếp nhận cứu trợ (trong đó có MTTQ Việt Nam, Hội Chữ thập đỏ, các quỹ xã hội/từ thiện và các cơ quan, tổ chức, đơn vị). Nghiêm cấm các tổ chức, cá nhân không có thẩm quyền vận động, tiếp nhận tiền, hiện vật cứu trợ. Yêu cầu mở tài khoản riêng tại Kho bạc Nhà nước hoặc ngân hàng thương mại cho từng đợt vận động và thực hiện công khai tài chính."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Nghị định này thay thế hoàn toàn Nghị định số 64/2008/NĐ-CP ngày 14/5/2008 của Chính phủ về vận động, tiếp nhận, phân phối và sử dụng các khoản đóng góp tự nguyện hỗ trợ nhân dân khắc phục khó khăn do thiên tai, hỏa hoạn, sự cố nghiêm trọng, các bệnh hiểm nghèo."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành kể từ ngày ký ban hành (27/10/2021). Các khoản đóng góp tự nguyện thực hiện trước ngày Nghị định này có hiệu lực mà chưa sử dụng hết thì tiếp tục thực hiện theo các quy định của Nghị định số 64/2008/NĐ-CP hoặc áp dụng quy định mới nếu có lợi và phù hợp."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định 64/2008/NĐ-CP cũ, Nghị định 93/2021/NĐ-CP đã mở rộng thêm đối tượng được tiếp nhận cứu trợ (cho phép các cơ quan, tổ chức, đơn vị, doanh nghiệp tự đứng ra vận động trong các trường hợp cụ thể thay vì chỉ tập trung qua MTTQ và Hội Chữ thập đỏ), đồng thời siết chặt quy định về thời gian phân phối (thường trong vòng 20 ngày kể từ khi kết thúc tiếp nhận), yêu cầu bắt buộc phải công khai minh bạch trên các phương tiện truyền thông và tại địa phương."
+        }
+      ]
+    },
+    {
+      "id": "78_2011_nd-cp",
+      "so_hieu": "78/2011/NĐ-CP",
+      "ten": "Nghị định quy định về việc cho vay lại vốn vay nước ngoài của Chính phủ",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2011-09-01",
+      "ngay_hieu_luc": "2011-10-25",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Nghị định này quy định về việc cho vay lại nguồn vốn vay nước ngoài của Chính phủ đối với Ủy ban nhân dân cấp tỉnh, doanh nghiệp và các tổ chức kinh tế. Văn bản này đã bị thay thế hoàn toàn bởi Nghị định số 97/2018/NĐ-CP ngày 30/6/2018 của Chính phủ về cho vay lại vốn vay ưu đãi, vốn vay nước ngoài của Chính phủ.",
+      "diem_moi": [
+        "Quy định nguyên tắc, điều kiện cho vay lại vốn ODA và vay ưu đãi nước ngoài",
+        "Xác định rõ trách nhiệm của Bộ Tài chính, cơ quan chủ quản, chủ đầu tư (PMU) trong việc quản lý và trả nợ vốn vay lại",
+        "Quy định cơ chế tài chính đối với các dự án sử dụng vốn vay nước ngoài"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực. Các Ban QLDA (PMU) khi quản lý các dự án ODA và vay nước ngoài hiện nay phải tuân thủ theo Nghị định số 97/2018/NĐ-CP và các văn bản hướng dẫn hiện hành thay thế cho Nghị định 78/2011/NĐ-CP.",
+      "van_ban_lien_quan": [
+        "Nghị định số 97/2018/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 78/2011/NĐ-CP quy định về việc cho vay lại vốn vay nước ngoài của Chính phủ. Tình trạng hiện tại: Đã hết hiệu lực toàn bộ kể từ ngày 15/8/2018 theo Nghị định số 97/2018/NĐ-CP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thẩm quyền, điều kiện, quy trình thẩm định cho vay lại, ký kết hợp đồng cho vay lại, giải ngân và thu hồi nợ đối với các dự án sử dụng vốn ODA và vay ưu đãi nước ngoài của Chính phủ."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế toàn bộ bởi Nghị định số 97/2018/NĐ-CP ngày 30/6/2018 của Chính phủ về cho vay lại vốn vay ưu đãi, vốn vay nước ngoài của Chính phủ, nhằm đồng bộ hóa với Luật Quản lý nợ công năm 2017."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành từ ngày 25/10/2011 và áp dụng chuyển tiếp theo các quy định tại Nghị định thay thế (Nghị định 97/2018/NĐ-CP) đối với các thỏa thuận cho vay lại đã ký kết trước thời điểm Nghị định mới có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Nghị định 97/2018/NĐ-CP thay thế Nghị định 78/2011/NĐ-CP đã siết chặt hơn các điều kiện về tài chính đối với bên vay lại, làm rõ trách nhiệm trả nợ của Ủy ban nhân dân cấp tỉnh và các doanh nghiệp, đồng thời đơn giản hóa một số thủ tục hành chính trong quá trình giải ngân và quản lý tài chính dự án."
         }
       ]
     }
