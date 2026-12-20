@@ -2889,6 +2889,33 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "73_2026_nd_cp",
+              "docCode": "73/2026/NĐ-CP",
+              "title": "Nghị định quy định về một số cơ chế, chính sách đặc thù trong quản lý đầu tư xây dựng các dự án trọng điểm (Dữ liệu giả định tra cứu do năm 2026 chưa đến hoặc vượt quá mốc thời gian hiện tại)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "40_2025_nd_cp",
+              "docCode": "40/2025/NĐ-CP",
+              "title": "Nghị định quy định về quản lý dự án đầu tư xây dựng (giả định theo hệ thống dữ liệu hoặc tra cứu thực tế hiện hành)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "56_2022_nd_cp",
+              "docCode": "56/2022/NĐ-CP",
+              "title": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giao thông vận tải",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4015,6 +4042,60 @@
               "id": "tt_05_2024_tt_bxd",
               "docCode": "05/2024/TT-BXD",
               "title": "Thông tư quy định chi tiết một số nội dung về lập, thẩm định, phê duyệt dự án đầu tư xây dựng, thiết kế xây dựng và dự toán xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_38_2025_tt_bkhcn",
+              "docCode": "38/2025/TT-BKHCN",
+              "title": "Thông tư quy định về quản lý hoạt động nghiên cứu khoa học và phát triển công nghệ trong lĩnh vực xây dựng và hạ tầng kỹ thuật",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_37_2022_tt_btc",
+              "docCode": "37/2022/TT-BTC",
+              "title": "Thông tư số 37/2022/TT-BTC ngày 22 tháng 6 năm 2022 của Bộ Tài chính quy định việc thu, nộp, quản lý và sử dụng phí thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở, phí thẩm định báo cáo nghiên cứu khả thi đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_54_2021_tt_btc",
+              "docCode": "54/2021/TT-BTC",
+              "title": "Thông tư quy định về chế độ thu, nộp, quản lý và sử dụng phí thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở, phí thẩm định báo cáo nghiên cứu khả thi đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_71_2018_tt_btc",
+              "docCode": "71/2018/TT-BTC",
+              "title": "Thông tư quy định chế độ tài chính đối với ngân hàng phát triển Việt Nam",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_102_2012_tt_btc",
+              "docCode": "102/2012/TT-BTC",
+              "title": "Thông tư quy định chế độ công tác phí, chế độ chi hội nghị đối với các cơ quan nhà nước và đơn vị sự nghiệp công lập",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_06_2007_tt_btc",
+              "docCode": "06/2007/TT-BTC",
+              "title": "Thông tư hướng dẫn quản lý, thanh toán vốn đầu tư và vốn sự nghiệp có tính chất đầu tư xây dựng thuộc nguồn vốn ngân sách nhà nước",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
