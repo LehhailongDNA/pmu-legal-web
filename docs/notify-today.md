@@ -1,10 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-20 13:56 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-20 14:54 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **953** (mới so với khung trước: **1**)
-- Tổng văn bản khung cập nhật: **975** | Tạo mới: **1** | Nâng cấp toàn văn: **950** (7100 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **958** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **983** | Tạo mới: **0** | Nâng cấp toàn văn: **956** (7133 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực tại thời điểm ký kết hợp đồng và thực hiện giải ngân vốn đầu tư công.
-> **Lưu ý PMU:** Rà soát lại danh mục dự án thuộc diện phải thẩm duyệt thiết kế PCCC theo quy định mới tại Nghị định 50/2024/NĐ-CP.,Cập nhật ngay các biểu mẫu hồ sơ mời thầu qua mạng theo Thông tư 06/2024/TT-BKHĐT cho các gói thầu sắp phát hành.,Điều chỉnh quy trình phân cấp quản lý nhà nước trong lĩnh vực xây dựng theo Thông tư 01/2024/TT-BXD.
+> **Nguyên tắc áp dụng:** Đợt 10:44 ngày 20/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): nâng cấp toàn văn 100% Nghị định 115/2024/NĐ-CP (Luật Đấu thầu về lựa chọn nhà đầu tư dự án đầu tư có sử dụng đất — Nhóm 2, thay thế bản tóm tắt 5 điều trên kho 1.296 văn bản), trích trực tiếp từ PDF ký số 115-nd.signed.pdf trên datafiles.chinhphu.vn.
+> **Lưu ý PMU:** - Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 25/2020/NĐ-CP (hết hiệu lực, thay bởi NĐ 115/2024/NĐ-CP).
+- Lưu ý đồng bộ Drive: Gói 09:11 (`daily-2026-12-20-0911.json` — NĐ 103/2024 & NĐ 347/2025) và gói 10:44 (`daily-2026-12-20-1044.json` — NĐ 115/2024) đều đã nằm trên Drive và trong PMU-Sync-Manifest; cần xác nhận 1 lần quyền chia sẻ công khai để Bot GitHub tự kéo về.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
