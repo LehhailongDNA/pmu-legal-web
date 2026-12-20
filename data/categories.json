@@ -1154,6 +1154,24 @@
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "07_2022_qh15",
+              "docCode": "07/2022/QH15",
+              "title": "Luật Thi đua, khen thưởng",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "66_2006_qh11",
+              "docCode": "66/2006/QH11",
+              "title": "Luật Hàng không dân dụng Việt Nam",
+              "categoryId": "luat",
+              "categoryName": "Luật & Bộ Luật",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -2835,6 +2853,42 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "49_2026_nd_cp",
+              "docCode": "49/2026/NĐ-CP",
+              "title": "Nghị định quy định về quản lý dự án đầu tư xây dựng (Giả định năm tương lai cho hệ thống PMU)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "68_2025_nd_cp",
+              "docCode": "68/2025/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "16_2022_nd_cp",
+              "docCode": "16/2022/NĐ-CP",
+              "title": "Nghị định quy định xử phạt vi phạm hành chính về xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "09_2010_nd_cp",
+              "docCode": "09/2010/NĐ-CP",
+              "title": "Nghị định quy định về việc sửa đổi, bổ sung một số điều của Nghị định số 112/2009/NĐ-CP ngày 14 tháng 12 năm 2009 của Chính phủ về quản lý chi phí đầu tư xây dựng công trình",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -3934,6 +3988,33 @@
               "id": "tt_20_2019_tt_bxd",
               "docCode": "20/2019/TT-BXD",
               "title": "Thông tư quy định chi tiết một số nội dung về giám sát, đánh giá đầu tư đối với các dự án đầu tư xây dựng thuộc thẩm quyền quyết định của Bộ Xây dựng, Ủy ban nhân dân cấp tỉnh, cấp huyện",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_25_2024_tt_btnmt",
+              "docCode": "25/2024/TT-BTNMT",
+              "title": "Thông tư quy định về đánh giá tác động môi trường, giấy phép môi trường, đăng ký môi trường thuộc thẩm quyền quản lý của Bộ Tài nguyên và Môi trường",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_09_2024_tt_btnmt",
+              "docCode": "09/2024/TT-BTNMT",
+              "title": "Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 17
+            },
+            {
+              "id": "tt_05_2024_tt_bxd",
+              "docCode": "05/2024/TT-BXD",
+              "title": "Thông tư quy định chi tiết một số nội dung về lập, thẩm định, phê duyệt dự án đầu tư xây dựng, thiết kế xây dựng và dự toán xây dựng",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
