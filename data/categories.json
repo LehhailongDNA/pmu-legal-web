@@ -5623,6 +5623,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9888",
+              "docCode": "TCVN 9888:2013",
+              "title": "Thử nghiệm độ bền với lửa - Các bộ phận công trình xây dựng - Phần 1: Yêu cầu chung",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8402,6 +8411,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9359",
+              "docCode": "TCVN 9359:2012",
+              "title": "TCVN 9359:2012 - Bê tông nặng - Phương pháp xác định cường độ kéo khi bửa",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8860_4",
+              "docCode": "TCVN 8860-4:2011",
+              "title": "Bê tông nhựa - Phương pháp thử - Phần 4: Xác định độ ổn định, độ dẻo Marshall",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10241,6 +10268,24 @@
               "id": "tcvn_11229",
               "docCode": "TCVN 11229:2016",
               "title": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu công trình bê tông đầm lăn (RCC)",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9341_2024",
+              "docCode": "TCVN 9341:2024",
+              "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7958",
+              "docCode": "TCVN 7958:2008",
+              "title": "Bê tông - Trộn, vận chuyển và đổ bê tông khối lớn - Thi công và nghiệm thu",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -12489,6 +12534,42 @@
               "id": "tcvn_4474",
               "docCode": "TCVN 4474:1987",
               "title": "Thoát nước nội bộ - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_14383_2025",
+              "docCode": "TCVN 14383:2025",
+              "title": "Tiêu chuẩn quốc gia về TCVN 14383:2025 trong hoạt động đầu tư xây dựng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_14177_2",
+              "docCode": "TCVN 14177-2:2024",
+              "title": "Tiêu chuẩn quốc gia TCVN 14177-2:2024 về Công trình đường sắt - Phần 2: Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6396_20",
+              "docCode": "TCVN 6396-20:2009",
+              "title": "Yêu cầu an toàn về cấu tạo và lắp đặt thang máy - Thang máy chở hàng - Phần 20: Thang máy chở người và hàng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7628_1",
+              "docCode": "TCVN 7628-1:2007",
+              "title": "Đường sắt đô thị - Yêu cầu kỹ thuật đối với hệ thống cấp điện sức kéo - Phần 1: Quy định chung",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
