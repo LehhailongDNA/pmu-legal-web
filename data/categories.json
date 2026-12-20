@@ -8384,6 +8384,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6530_1",
+              "docCode": "TCVN 6530-1:1999",
+              "title": "Vật liệu chịu lửa - Phương pháp thử - Phần 1: Xác định độ bền nứt tế vi",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6530_3",
+              "docCode": "TCVN 6530-3:1999",
+              "title": "Phương pháp thử than và cốc - Phần 3: Xác định độ ẩm toàn phần",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10214,6 +10232,15 @@
               "id": "tcvn_11229_3",
               "docCode": "TCVN 11229-3:2016",
               "title": "Tiêu chuẩn quốc gia TCVN 11229-3:2016 về Cống bê tông cốt thép thoát nước - Phần 3: Yêu cầu kỹ thuật thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11229",
+              "docCode": "TCVN 11229:2016",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu công trình bê tông đầm lăn (RCC)",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -12408,6 +12435,60 @@
               "id": "tcvn_7497",
               "docCode": "TCVN 7497:2005",
               "title": "Chống sét cho các công trình xây dựng - Hướng dẫn thiết kế, kiểm tra và bảo trì hệ thống",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13711_3",
+              "docCode": "TCVN 13711-3:2023",
+              "title": "Tiêu chuẩn quốc gia TCVN 13711-3:2023 về Công trình ngầm đô thị - Phần 3: Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11236",
+              "docCode": "TCVN 11236:2016",
+              "title": "Cầu đường sắt - Yêu cầu chung về thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5671",
+              "docCode": "TCVN 5671:2012",
+              "title": "Hệ thống tiêu chuẩn thiết kế - Tài liệu thiết kế xây dựng",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9411",
+              "docCode": "TCVN 9411:2012",
+              "title": "Nhà ở liền kề - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7190_2",
+              "docCode": "TCVN 7190-2:2002",
+              "title": "Ghế ngồi khán đài - Phần 2: Phương pháp thử",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4474",
+              "docCode": "TCVN 4474:1987",
+              "title": "Thoát nước nội bộ - Tiêu chuẩn thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

@@ -5833,6 +5833,35 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_13711_3",
+      "so_hieu": "TCVN 13711-3:2023",
+      "ten": "Tiêu chuẩn quốc gia TCVN 13711-3:2023 về Công trình ngầm đô thị - Phần 3: Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-12-28",
+      "ngay_hieu_luc": "2024-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật cốt lõi trong thiết kế công trình ngầm đô thị, đảm bảo tính đồng bộ kết cấu hạ tầng kỹ thuật đô thị, an toàn vận hành, phòng chống ngập úng và kết nối với các công trình lân cận.",
+      "diem_moi": [
+        "Chuẩn hóa các yêu cầu thiết kế kỹ thuật cho công trình ngầm đô thị thế hệ mới",
+        "Đồng bộ hóa với hệ thống tiêu chuẩn thiết kế kết cấu, phòng cháy chữa cháy và bảo vệ môi trường hiện hành",
+        "Quy định chi tiết về hành lang kỹ thuật ngầm và khoảng cách an toàn giữa các công trình ngầm"
+      ],
+      "anh_huong_pmu": "PMU khi lập thiết kế bản vẽ thi công và dự toán các dự án có hạng mục ngầm đô thị phải tuân thủ nghiêm ngặt các yêu cầu về khoảng cách, tải trọng thiết kế và giải pháp chống thấm, thoát nước theo TCVN này.",
+      "van_ban_lien_quan": [
+        "TCVN 13711-1:2023",
+        "TCVN 13711-2:2023",
+        "QCVN 07:2023/BXD"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_05_2023_btnmt",
       "so_hieu": "QCVN 05:2023/BTNMT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về chất lượng không khí",
@@ -14179,6 +14208,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_11236",
+      "so_hieu": "TCVN 11236:2016",
+      "ten": "Cầu đường sắt - Yêu cầu chung về thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2016-03-16",
+      "ngay_hieu_luc": "2016-04-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện VẪN CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật chung trong thiết kế mới hoặc cải tạo, nâng cấp các công trình cầu đường sắt quốc gia, đường sắt chuyên dùng và đường sắt đô thị.",
+      "diem_moi": [
+        "Quy định rõ các tiêu chuẩn kỹ thuật hình học đối với khổ đường sắt khác nhau.",
+        "Xác định rõ tải trọng thiết kế, hệ số vượt tải và các tải trọng đặc biệt (tải trọng động, lực li tâm, lực hãm).",
+        "Yêu cầu về độ bền, độ cứng, tính ổn định và tuổi thọ của kết cấu nhịp và mố trụ cầu đường sắt."
+      ],
+      "anh_huong_pmu": "PMU và các tư vấn thiết kế, nhà thầu phải tuân thủ nghiêm ngặt các thông số về tải trọng đoàn tàu thiết kế, khẩu độ thoát nước và tĩnh không cầu đường sắt trong các dự án kết cấu hạ tầng giao thông đường sắt.",
+      "van_ban_lien_quan": [
+        "Luật Đường sắt số 06/2017/QH14",
+        "QCVN 08:2018/BGTVT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_10_2016_tt-bxd",
       "so_hieu": "10/2016/TT-BXD",
       "ten": "Thông tư quy định về cắm mốc giới và quản lý mốc giới theo quy hoạch đô thị",
@@ -14311,6 +14368,31 @@
         "TCVN 7161-1:2009",
         "TCVN 11229-1:2016"
       ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_11229",
+      "so_hieu": "TCVN 11229:2016",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu công trình bê tông đầm lăn (RCC)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2016-01-15",
+      "ngay_hieu_luc": "2016-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu kỹ thuật từ khâu thiết kế, lựa chọn vật liệu, thi công đến nghiệm thu đối với công trình bê tông đầm lăn (RCC) trong thủy lợi.",
+      "diem_moi": [
+        "Quy định chi tiết về thành phần cấp phối bê tông đầm lăn",
+        "Yêu cầu khắt khe về kiểm soát nhiệt độ và khe co giãn",
+        "Quy trình nghiệm thu đặc thù cho công trình thủy lợi RCC"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng để giám sát chất lượng vật liệu đầu vào và quy trình thi công lớp bê tông đầm lăn tại hiện trường, đảm bảo tuân thủ các tiêu chuẩn nghiệm thu chuyên ngành.",
+      "van_ban_lien_quan": [],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-21",
@@ -18112,30 +18194,30 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_5671_2012",
+      "id": "tcvn_5671",
       "so_hieu": "TCVN 5671:2012",
-      "ten": "Hệ thống tài liệu thiết kế xây dựng - Tài liệu thiết kế kiến trúc - Hồ sơ thiết kế kiến trúc",
+      "ten": "Hệ thống tiêu chuẩn thiết kế - Tài liệu thiết kế xây dựng",
       "loai": "TCVN",
       "categoryId": "tcvn-thiet-ke",
       "ngay_ban_hanh": "2012-12-28",
-      "ngay_hieu_luc": "2013-01-01",
+      "ngay_hieu_luc": "2013-06-01",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện còn hiệu lực. TCVN 5671:2012 quy định các yêu cầu đối với thành phần, nội dung và cách thức thể hiện của hồ sơ thiết kế kiến trúc trong các giai đoạn lập dự án đầu tư xây dựng công trình, thiết kế cơ sở, thiết kế kỹ thuật và thiết kế bản vẽ thi công.",
+      "tom_tat": "TCVN 5671:2012 quy định hệ thống tài liệu thiết kế xây dựng, áp dụng cho việc lập, trình duyệt và quản lý các hồ sơ thiết kế trong xây dựng công trình. Tình trạng hiệu lực: Còn hiệu lực.",
       "diem_moi": [
-        "Quy định rõ ràng thành phần hồ sơ thiết kế kiến trúc cho từng bước thiết kế.",
-        "Đảm bảo sự thống nhất trong hệ thống tài liệu thiết kế xây dựng theo tiêu chuẩn quốc gia.",
-        "Làm căn cứ để kiểm tra, thẩm định và nghiệm thu các hồ sơ thiết kế kiến trúc trong dự án đầu tư xây dựng."
+        "Quy định thống nhất hệ thống ký hiệu, khung tên, tỷ lệ bản vẽ trong thiết kế xây dựng.",
+        "Hướng dẫn về thành phần, nội dung của các bộ hồ sơ thiết kế (Thiết kế cơ sở, Thiết kế kỹ thuật, Thiết kế bản vẽ thi công).",
+        "Tương thích với các tiêu chuẩn quốc gia và quốc tế về lập hồ sơ thiết kế."
       ],
-      "anh_huong_pmu": "PMU cần yêu cầu đơn vị tư vấn thiết kế tuân thủ nghiêm ngặt các quy định về thành phần, nội dung hồ sơ thiết kế kiến trúc theo tiêu chuẩn này khi lập, thẩm định và phê duyệt thiết kế bản vẽ thi công - dự toán.",
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu các đơn vị tư vấn thiết kế tuân thủ nghiêm ngặt quy chuẩn về lập hồ sơ bản vẽ, khung tên, mã hiệu bản vẽ và thành phần hồ sơ theo TCVN 5671:2012 khi nghiệm thu thanh toán sản phẩm tư vấn.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13 và Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP về quản lý dự án đầu tư xây dựng"
+        "Luật Xây dựng số 50/2014/QH13",
+        "Nghị định số 15/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -18714,6 +18796,35 @@
       ],
       "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm soát chất lượng thi công các hạng mục bê tông thủy lợi, đảm bảo hồ sơ nghiệm thu đáp ứng các tiêu chuẩn kỹ thuật hiện hành.",
       "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9411",
+      "so_hieu": "TCVN 9411:2012",
+      "ten": "Nhà ở liền kề - Tiêu chuẩn thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-03-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật khi thiết kế xây dựng mới hoặc cải tạo nhà ở liền kề (nhà ở thấp tầng, nhà phố), áp dụng cho công tác lập dự án đầu tư xây dựng, thiết kế và thi công xây dựng.",
+      "diem_moi": [
+        "Quy định cụ thể về chỉ giới xây dựng, khoảng lùi và chiều cao công trình nhà ở liền kề.",
+        "Quy định về diện tích lô đất, chiều rộng mặt tiền tối thiểu và các yêu cầu thông thoáng.",
+        "Quy định về hệ thống hạ tầng kỹ thuật, phòng cháy chữa cháy và an toàn sinh mạng đối với nhà ở liền kề."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý khi quản lý các dự án khu đô thị, khu dân cư có các hạng mục nhà ở liền kề (nhà thương mại, nhà tái định cư); kiểm soát chặt chẽ thiết kế cơ sở và thiết kế bản vẽ thi công tuân thủ khoảng lùi, chiều cao và quy chuẩn PCCC áp dụng cho nhà liền kề.",
+      "van_ban_lien_quan": [
+        "QCVN 01:2021/BXD",
+        "QCVN 06:2022/BXD",
+        "Luật Xây dựng số 50/2014/QH13"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-21",
@@ -25700,6 +25811,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7190_2",
+      "so_hieu": "TCVN 7190-2:2002",
+      "ten": "Ghế ngồi khán đài - Phần 2: Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2002-12-31",
+      "ngay_hieu_luc": "2003-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các phương pháp thử để xác định độ bền và độ ổn định của ghế ngồi dùng cho khán đài trong các công trình thể thao và văn hóa.",
+      "diem_moi": [
+        "Quy định chi tiết phương pháp thử độ bền tĩnh",
+        "Quy định phương pháp thử độ bền va đập",
+        "Quy định phương pháp kiểm tra độ ổn định của ghế khán đài"
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu nhà thầu cung cấp và lắp đặt thiết bị nội thất khán đài (ghế ngồi) phải tuân thủ các phương pháp thử nghiệm đạt chuẩn TCVN 7190-2:2002 đối với các dự án xây dựng nhà thi đấu, sân vận động.",
+      "van_ban_lien_quan": [
+        "TCVN 7190-1:2002"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7026",
       "so_hieu": "TCVN 7026:2002",
       "ten": "Đường ống chính cấp nước - Yêu cầu kỹ thuật",
@@ -26296,6 +26434,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6530_1",
+      "so_hieu": "TCVN 6530-1:1999",
+      "ten": "Vật liệu chịu lửa - Phương pháp thử - Phần 1: Xác định độ bền nứt tế vi",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1999-12-31",
+      "ngay_hieu_luc": "2000-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (hoặc đang được rà soát áp dụng trong các công trình công nghiệp). Tiêu chuẩn quy định phương pháp xác định độ bền nứt tế vi của vật liệu chịu lửa.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thử nghiệm độ bền nứt tế vi của vật liệu chịu lửa.",
+        "Quy trình chuẩn bị mẫu thử và tiến hành thử nghiệm.",
+        "Công thức tính toán và phương pháp biểu thị kết quả thử nghiệm."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý khi nghiệm thu vật liệu chịu lửa sử dụng cho các hạng mục lò nung, kết cấu chịu nhiệt tại các dự án công nghiệp hoặc hạ tầng kỹ thuật đặc thù, yêu cầu nhà thầu cung cấp đầy đủ kết quả thử nghiệm theo đúng tiêu chuẩn.",
+      "van_ban_lien_quan": [
+        "Các tiêu chuẩn TCVN liên quan đến vật liệu chịu lửa khác"
+      ],
+      "link_tham_khao": "https://sokhcn.cantho.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6482",
       "so_hieu": "TCVN 6482:1999",
       "ten": "Cọc - Phương pháp thí nghiệm hiện nén tĩnh cọc khoan nhồi",
@@ -26320,6 +26485,31 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6530_3",
+      "so_hieu": "TCVN 6530-3:1999",
+      "ten": "Phương pháp thử than và cốc - Phần 3: Xác định độ ẩm toàn phần",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1999-01-01",
+      "ngay_hieu_luc": "1999-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định phương pháp xác định độ ẩm toàn phần của than và cốc bằng phương pháp sấy khô trong tủ sấy.",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ phòng thí nghiệm cần thiết",
+        "Quy trình lấy mẫu và chuẩn bị mẫu thử",
+        "Phương pháp tính toán kết quả độ ẩm toàn phần"
+      ],
+      "anh_huong_pmu": "Áp dụng trong công tác kiểm tra chất lượng vật liệu đầu vào (than, nhiên liệu) tại các dự án nhiệt điện hoặc công trình có sử dụng vật liệu liên quan.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -28423,29 +28613,30 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_4474_1987",
+      "id": "tcvn_4474",
       "so_hieu": "TCVN 4474:1987",
-      "ten": "Thoát nước bên trong - Tiêu chuẩn thiết kế",
+      "ten": "Thoát nước nội bộ - Tiêu chuẩn thiết kế",
       "loai": "TCVN",
       "categoryId": "tcvn-thiet-ke",
       "ngay_ban_hanh": "1987-01-01",
       "ngay_hieu_luc": "1987-01-01",
-      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "co_quan": "UB Khoa học Kỹ thuật Nhà nước",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 4474:2019 (Thoát nước bên trong - Tiêu chuẩn thiết kế). Nội dung cốt lõi quy định các yêu cầu kỹ thuật về thiết kế hệ thống thoát nước trong nhà cho các công trình dân dụng và công nghiệp.",
+      "tom_tat": "Văn bản TCVN 4474:1987 hiện ĐÃ HẾT HIỆU LỰC và được thay thế toàn bộ bởi TCVN 4474:2005. Tiêu chuẩn này quy định các yêu cầu thiết kế hệ thống thoát nước nội bộ cho các công trình xây dựng dân dụng và công nghiệp.",
       "diem_moi": [
-        "Quy định về tính toán lưu lượng thoát nước",
-        "Yêu cầu về lựa chọn vật liệu ống thoát nước",
-        "Quy định về lắp đặt thiết bị vệ sinh và hệ thống thông hơi"
+        "Quy định thiết kế hệ thống thoát nước bên trong nhà và công trình.",
+        "Xác định lưu lượng tính toán nước thải sinh hoạt và công nghiệp trong nội bộ công trình.",
+        "Quy định kỹ thuật về vật liệu ống, độ dốc, đường kính và thông khí hệ thống thoát nước."
       ],
-      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Phải áp dụng TCVN 4474:2019 để đảm bảo tính pháp lý và kỹ thuật hiện hành.",
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ thiết kế kỹ thuật/bản vẽ thi công, đảm bảo các bộ môn MEP áp dụng đúng phiên bản tiêu chuẩn hiện hành là TCVN 4474:2005 thay vì phiên bản cũ 1987.",
       "van_ban_lien_quan": [
-        "TCVN 4474:2019"
+        "TCVN 4474:2005",
+        "TCVN 4513:1988"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
