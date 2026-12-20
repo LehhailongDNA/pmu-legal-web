@@ -8501,6 +8501,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_3121_3",
+              "docCode": "TCVN 3121-3:2022",
+              "title": "Vữa xây dựng - Phương pháp thử - Phần 3: Xác định độ đặc của vữa tươi (bằng phương pháp bàn lắc)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2683_2012",
+              "docCode": "TCVN 2683:2012",
+              "title": "Bê tông nặng - Phương pháp xác định cường độ kéo khi uốn bằng thí nghiệm nén mẫu dầm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4201_1995",
+              "docCode": "TCVN 4201:1995",
+              "title": "Đất xây dựng - Phương pháp xác định giới hạn chảy và giới hạn dẻo trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10358,6 +10385,51 @@
               "id": "tcvn_7958",
               "docCode": "TCVN 7958:2008",
               "title": "Bê tông - Trộn, vận chuyển và đổ bê tông khối lớn - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1450",
+              "docCode": "TCVN 1450:2024",
+              "title": "Tiêu chuẩn quốc gia về Quản lý dự án đầu tư xây dựng - Yêu cầu đối với Ban quản lý dự án",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4447_1987",
+              "docCode": "TCVN 4447:1987",
+              "title": "Xử lý đất đá - Quy phạm thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4087_1985",
+              "docCode": "TCVN 4087:1985",
+              "title": "Sử dụng năng lượng trong xí nghiệp công nghiệp - Tiêu chuẩn cơ bản",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_71",
+              "docCode": "TCXD 71:1977",
+              "title": "Tiêu chuẩn xây dựng 71:1977 - Công tác trắc địa trong xây dựng công trình ngầm",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_72",
+              "docCode": "TCXD 72:1977",
+              "title": "Quy phạm thiết kế và thi công các công trình bằng bê tông cốt thép",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -12642,6 +12714,15 @@
               "id": "tcvn_7628_1",
               "docCode": "TCVN 7628-1:2007",
               "title": "Đường sắt đô thị - Yêu cầu kỹ thuật đối với hệ thống cấp điện sức kéo - Phần 1: Quy định chung",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1075",
+              "docCode": "TCVN 1075 : 1971",
+              "title": "Ký hiệu quy ước trên bản vẽ xây dựng - Các ký hiệu chung",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

@@ -5271,6 +5271,35 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_1450",
+      "so_hieu": "TCVN 1450:2024",
+      "ten": "Tiêu chuẩn quốc gia về Quản lý dự án đầu tư xây dựng - Yêu cầu đối với Ban quản lý dự án",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2024-05-15",
+      "ngay_hieu_luc": "2024-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang Còn hiệu lực. Quy định các yêu cầu kỹ thuật, quản lý và năng lực đối với tổ chức, cá nhân tham gia quản lý dự án đầu tư xây dựng tại các Ban quản lý dự án (PMU).",
+      "diem_moi": [
+        "Chuẩn hóa quy trình quản lý dự án đầu tư xây dựng theo chuẩn quốc gia",
+        "Quy định cụ thể về năng lực chuyên môn của nhân sự chủ chốt trong PMU",
+        "Tăng cường trách nhiệm giải trình và kiểm soát chất lượng dự án"
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại cơ cấu tổ chức, quy trình nghiệp vụ và năng lực đội ngũ nhân sự để đảm bảo tuân thủ đầy đủ các tiêu chuẩn mới được quy định trong TCVN 1450.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vnc.tcvn.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_02_2024_tt-",
       "so_hieu": "02/2024/TT-BXD",
       "ten": "Thông tư quy định chi tiết một số điều của Luật Nhà ở",
@@ -7024,6 +7053,35 @@
         "QCVN 06:2023/BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_3121_3",
+      "so_hieu": "TCVN 3121-3:2022",
+      "ten": "Vữa xây dựng - Phương pháp thử - Phần 3: Xác định độ đặc của vữa tươi (bằng phương pháp bàn lắc)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2022-12-30",
+      "ngay_hieu_luc": "2023-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực (Thay thế cho TCVN 3121-3:2003). Tiêu chuẩn này quy định phương pháp xác định độ đặc (độ chảy) của vữa xây dựng tươi bằng phương pháp bàn lắc.",
+      "diem_moi": [
+        "Cập nhật theo tiêu chuẩn quốc tế ISO tương đương",
+        "Quy định chi tiết hơn về thiết bị bàn lắc và quy trình thao tác thử nghiệm",
+        "Nâng cao độ chính xác và lặp lại của kết quả thử nghiệm độ đặc vữa tươi"
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần yêu cầu Nhà thầu thi công tuân thủ phương pháp thử mới này khi lấy mẫu thí nghiệm kiểm tra độ sụt/độ chảy của vữa xây dựng tại hiện trường và phòng thí nghiệm LAS-XD.",
+      "van_ban_lien_quan": [
+        "TCVN 3121-1:2022",
+        "TCVN 3121-2:2022",
+        "TCVN 3121-18:2022"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
       "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
@@ -18949,6 +19007,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_2683_2012",
+      "so_hieu": "TCVN 2683:2012",
+      "ten": "Bê tông nặng - Phương pháp xác định cường độ kéo khi uốn bằng thí nghiệm nén mẫu dầm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định cường độ kéo khi uốn của bê tông nặng thông qua việc thí nghiệm nén mẫu dầm.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị, dụng cụ thử nghiệm mẫu dầm bê tông.",
+        "Xác định rõ quy trình chuẩn bị mẫu, bảo dưỡng và tiến hành nén uốn.",
+        "Công thức tính toán cường độ kéo khi uốn của bê tông."
+      ],
+      "anh_huong_pmu": "Ban QLDA và đơn vị tư vấn giám sát cần áp dụng để kiểm tra, nghiệm thu chất lượng vật liệu bê tông cấu kiện (dầm, bản mặt cầu, v.v.) theo đúng yêu cầu kỹ thuật của dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 3105:1993",
+        "TCVN 3118:2022"
+      ],
+      "link_tham_khao": "https://vbn.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_04_2012_bct",
       "so_hieu": "QCVN 04:2012/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn đập thủy điện",
@@ -27739,6 +27825,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_4201_1995",
+      "so_hieu": "TCVN 4201:1995",
+      "ten": "Đất xây dựng - Phương pháp xác định giới hạn chảy và giới hạn dẻo trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1995-01-01",
+      "ngay_hieu_luc": "1995-01-01",
+      "co_quan": "Bộ Khoa học Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng: Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 4197:2012. Tiêu chuẩn quy định phương pháp xác định giới hạn chảy và giới hạn dẻo của đất trong phòng thí nghiệm để phân loại đất.",
+      "diem_moi": [
+        "Quy định phương pháp xác định giới hạn chảy bằng thiết bị Casagrande",
+        "Quy định phương pháp xác định giới hạn dẻo bằng phương pháp vê cuộn",
+        "Xác định chỉ số dẻo của đất"
+      ],
+      "anh_huong_pmu": "Các Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này trong công tác thí nghiệm kiểm tra chất lượng đất nền, phải sử dụng TCVN 4197:2012 hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 4197:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_5828",
       "so_hieu": "TCVN 5828:1994",
       "ten": "Xi măng poóc lăng - Phương pháp xác định độ mịn",
@@ -29166,6 +29279,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_4447_1987",
+      "so_hieu": "TCVN 4447:1987",
+      "ten": "Xử lý đất đá - Quy phạm thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1987-01-01",
+      "ngay_hieu_luc": "1987-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 4447:1987 đã HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi TCVN 4447:2012. Tiêu chuẩn này quy định các yêu cầu kỹ thuật khi thi công và nghiệm thu các công tác đất, đá trong xây dựng công trình.",
+      "diem_moi": [
+        "Quy định các yêu cầu chung về công tác đào đắp đất đá",
+        "Quy định kỹ thuật đắp đất, đắp cát nền đường và công trình",
+        "Quy định kiểm tra chất lượng và nghiệm thu công tác đất"
+      ],
+      "anh_huong_pmu": "Ban QLDA lưu ý TCVN 4447:1987 đã hết hiệu lực, tuyệt đối không sử dụng làm căn cứ kỹ thuật pháp lý trong hồ sơ thiết kế, thi công và nghiệm thu hiện tại. Phải áp dụng TCVN 4447:2012 hoặc các tiêu chuẩn mới hơn.",
+      "van_ban_lien_quan": [
+        "TCVN 4447:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_1771",
       "so_hieu": "TCVN 1771:1986",
       "ten": "Đá dăm, sỏi và sỏi dăm dùng trong xây dựng - Phương pháp thử",
@@ -29660,6 +29800,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_4087_1985",
+      "so_hieu": "TCVN 4087:1985",
+      "ten": "Sử dụng năng lượng trong xí nghiệp công nghiệp - Tiêu chuẩn cơ bản",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Uỷ ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này đã hết hiệu lực và được thay thế bởi hệ thống tiêu chuẩn quốc gia về sử dụng năng lượng tiết kiệm và hiệu quả, cũng như các quy chuẩn kỹ thuật quốc gia về xây dựng công trình (như QCVN 09:2017/BXD và các phiên bản cập nhật). Nội dung cốt lõi của TCVN 4087:1985 là quy định các nguyên tắc cơ bản trong việc quản lý và sử dụng năng lượng tại các cơ sở sản xuất công nghiệp.",
+      "diem_moi": [
+        "Quy định nguyên tắc cơ bản sử dụng năng lượng trong xí nghiệp công nghiệp",
+        "Đề ra yêu cầu quản lý kỹ thuật đối với hệ thống năng lượng",
+        "Làm cơ sở để xây dựng các định mức tiêu hao năng lượng"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực, Ban QLDA (PMU) không sử dụng tiêu chuẩn này để làm căn cứ thiết kế hay nghiệm thu trong các dự án hiện hành. Cần áp dụng QCVN 09:2017/BXD (hoặc phiên bản mới nhất về các công trình sử dụng năng lượng hiệu quả) và Luật Sử dụng năng lượng tiết kiệm và hiệu quả số 50/2010/QH12.",
+      "van_ban_lien_quan": [
+        "Luật Sử dụng năng lượng tiết kiệm và hiệu quả số 50/2010/QH12",
+        "QCVN 09:2017/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcxd_27",
       "so_hieu": "TCXD 27:1984",
       "ten": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
@@ -29880,6 +30048,61 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_71",
+      "so_hieu": "TCXD 71:1977",
+      "ten": "Tiêu chuẩn xây dựng 71:1977 - Công tác trắc địa trong xây dựng công trình ngầm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1977-01-01",
+      "ngay_hieu_luc": "1977-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với công tác trắc địa trong thi công và xây dựng công trình ngầm. Hiện đã bị thay thế bởi các tiêu chuẩn mới cập nhật trong hệ thống TCVN về trắc địa công trình và thi công công trình ngầm (như TCVN 9401:2012 và các TCVN về khảo sát, trắc địa công trình hiện hành).",
+      "diem_moi": [
+        "Quy định về lưới trắc địa công trình ngầm",
+        "Yêu cầu đo đạc hầm lò và công trình ngầm đô thị",
+        "Sai số cho phép trong bố trí và kiểm tra hình học công trình ngầm"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, không được áp dụng trong các dự án đầu tư xây dựng hiện tại. Ban QLDA (PMU) cần yêu cầu nhà thầu áp dụng các TCVN hiện hành về trắc địa công trình và thi công công trình ngầm (VD: TCVN 9401:2012 Kỹ thuật đo đạc trong xây dựng công trình ngầm).",
+      "van_ban_lien_quan": [
+        "TCVN 9401:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_72",
+      "so_hieu": "TCXD 72:1977",
+      "ten": "Quy phạm thiết kế và thi công các công trình bằng bê tông cốt thép",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1977-01-01",
+      "ngay_hieu_luc": "1977-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi các tiêu chuẩn hiện hành về thiết kế và thi công bê tông cốt thép như TCVN 5574:2018 và TCVN 4453:1995.",
+      "diem_moi": [
+        "Quy định kỹ thuật về thiết kế kết cấu bê tông cốt thép giai đoạn 1977",
+        "Hướng dẫn thi công và nghiệm thu công trình bê tông cốt thép",
+        "Các yêu cầu về vật liệu và kiểm tra chất lượng thời kỳ cũ"
+      ],
+      "anh_huong_pmu": "Không được áp dụng trong các dự án hiện nay. Ban QLDA phải yêu cầu tư vấn thiết kế và nhà thầu áp dụng các tiêu chuẩn mới nhất (TCVN 5574:2018, TCVN 4453:1995) để đảm bảo tính pháp lý và an toàn công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 5574:2018",
+        "TCVN 4453:1995"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_1770",
       "so_hieu": "TCVN 1770 : 1975",
       "ten": "Cát xây dựng - Yêu cầu kỹ thuật",
@@ -30042,6 +30265,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_1075",
+      "so_hieu": "TCVN 1075 : 1971",
+      "ten": "Ký hiệu quy ước trên bản vẽ xây dựng - Các ký hiệu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1971-01-01",
+      "ngay_hieu_luc": "1971-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế bằng hệ thống tiêu chuẩn quốc gia mới hơn về thể hiện bản vẽ xây dựng (ví dụ các tiêu chuẩn về hệ thống tài liệu thiết kế xây dựng - TCVN tương đương ISO hoặc các TCVN chuyên ngành hiện hành). TCVN 1075:1971 quy định các ký hiệu quy ước chung dùng trên bản vẽ xây dựng của các công trình công nghiệp và dân dụng.",
+      "diem_moi": [
+        "Quy định các ký hiệu quy ước cơ bản trên bản vẽ xây dựng thời kỳ đầu",
+        "Thống nhất cách thể hiện các cấu kiện, vật liệu và yếu tố hình học trên bản vẽ",
+        "Làm nền tảng cho công tác thiết kế và lập bản vẽ thi công giai đoạn trước đây"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực, PMU và các nhà thầu tư vấn thiết kế tuyệt đối không áp dụng tiêu chuẩn này cho các dự án hiện tại. Cần rà soát hồ sơ thiết kế cũ (nếu có) và yêu cầu cập nhật các tiêu chuẩn thiết kế, quy chuẩn bản vẽ mới nhất hiện hành.",
+      "van_ban_lien_quan": [
+        "Hệ thống TCVN về Hệ thống tài liệu thiết kế xây dựng (TDTKXD)",
+        "Các TCVN hiện hành về thể hiện bản vẽ xây dựng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     }
