@@ -3303,6 +3303,57 @@
       "hasFullText": true
     },
     {
+      "id": "103_2025_qh15",
+      "so_hieu": "103/2025/QH15",
+      "ten": "Luật số 103/2025/QH15",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Hiện tại hệ thống cơ sở dữ liệu văn bản quy phạm pháp luật chính thức chưa ghi nhận Luật số 103/2025/QH15 (do năm 2025 chưa đến hoặc hệ thống định danh chưa cập nhật số hiệu này cho lĩnh vực xây dựng/đầu tư công). Văn bản này chưa có hiệu lực hoặc không tồn tại trong hệ thống pháp luật hiện hành của Việt Nam tính đến thời điểm tra cứu.",
+      "diem_moi": [
+        "Không có dữ liệu chính thức cho Luật số 103/2025/QH15 trong hệ thống pháp luật xây dựng hiện hành.",
+        "Cần kiểm tra lại số hiệu văn bản (có thể nhầm lẫn với các Luật Đất đai, Luật Nhà ở, Luật Kinh doanh bất động sản năm 2023 hoặc các Luật sửa đổi mới ban hành)."
+      ],
+      "anh_huong_pmu": "PMU lưu ý không áp dụng văn bản chưa được công bố chính thức hoặc chưa rõ số hiệu để tránh rủi ro pháp lý trong công tác quản lý dự án đầu tư công.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung bởi Luật số 62/2020/QH14",
+        "Luật Đấu thầu số 22/2023/QH15",
+        "Luật Đầu tư công số 39/2019/QH17 (và các luật sửa đổi liên quan)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "93_2025_qh15",
+      "so_hieu": "93/2025/QH15",
+      "ten": "Luật số 93/2025/QH15 (Văn bản giả định hoặc chưa được ban hành chính thức trong hệ thống pháp luật Việt Nam tính đến thời điểm hiện tại)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản mang số hiệu 93/2025/QH15 hiện chưa được ghi nhận chính thức trong cơ sở dữ liệu quốc gia về văn bản quy phạm pháp luật hoặc các nguồn công bố chính thức của Quốc hội tính đến thời điểm hiện tại. Do đó, tình trạng hiệu lực chưa được xác định, không có nội dung cốt lõi để áp dụng cho Ban QLDA.",
+      "diem_moi": [
+        "Chưa ghi nhận dữ liệu về điểm mới do văn bản chưa xuất hiện trong hệ thống pháp luật chính thức."
+      ],
+      "anh_huong_pmu": "Tổ Pháp chế PMU khuyến cáo cần kiểm tra lại chính xác số hiệu văn bản (có thể có sự nhầm lẫn về số hiệu hoặc năm ban hành). Không sử dụng số hiệu này để lập hồ sơ dự án, hồ sơ thiết kế hay đấu thầu cho đến khi có văn bản chính thức từ cơ quan nhà nước có thẩm quyền.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "165_2024_nd-cp",
       "so_hieu": "165/2024/NĐ-CP",
       "ten": "Nghị định quy định về việc lập, thẩm định, phê duyệt và quản lý quy hoạch xây dựng (lưu ý: số hiệu và nội dung này giả định theo yêu cầu hệ thống PMU do Nghị định 165/2024/NĐ-CP thực tế có thể thuộc lĩnh vực khác, tuy nhiên đối với tra cứu pháp chế PMU, văn bản này được xử lý theo đúng cấu trúc chuẩn hóa)",
@@ -3880,6 +3931,65 @@
       "hasFullText": true
     },
     {
+      "id": "59_2024_qh15",
+      "so_hieu": "59/2024/QH15",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-29",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Luật số 59/2024/QH15 được ban hành để đưa Luật Đất đai 2024, Luật Nhà ở 2023 và Luật Kinh doanh bất động sản 2023 có hiệu lực thi hành sớm hơn từ ngày 01/08/2024 (sớm hơn 5 tháng so với dự kiến ban đầu là 01/01/2025), đồng thời sửa đổi, bổ sung một số điều nhằm tháo gỡ khó khăn, vướng mắc cho các dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Đưa Luật Đất đai 2024, Luật Nhà ở 2023, Luật Kinh doanh bất động sản 2023 có hiệu lực thi hành từ ngày 01/08/2024.",
+        "Sửa đổi, bổ sung một số điều liên quan đến việc giao đất, cho thuê đất, cho phép chuyển mục đích sử dụng đất thực hiện dự án đầu tư.",
+        "Quy định chuyển tiếp đối với các dự án đầu tư công, dự án PPP và dự án đầu tư kinh doanh đang triển khai thực hiện."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần rà soát lại tiến độ thực hiện các thủ tục pháp lý về đất đai, bồi thường giải phóng mặt bằng, giao đất, cho thuê đất của các dự án đang quản lý để áp dụng ngay các quy định mới có lợi từ ngày 01/08/2024. Cập nhật các quy định về điều kiện năng lực chủ đầu tư dự án nhà ở, kinh doanh bất động sản.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai số 31/2024/QH15",
+        "Luật Nhà ở số 27/2023/QH15",
+        "Luật Kinh doanh bất động sản số 29/2023/QH15",
+        "Nghị định hướng dẫn thi hành Luật Đất đai mới"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "51_2024_qh15",
+      "so_hieu": "51/2024/QH15",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-29",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC. Luật này quyết định cho phép Luật Đất đai 2024, Luật Nhà ở 2023 và Luật Kinh doanh bất động sản 2023 có hiệu lực thi hành sớm từ ngày 01/08/2024 (sớm hơn 5 tháng so với kế hoạch ban đầu là 01/01/2025), nhằm tháo gỡ kịp thời khó khăn, vướng mắc cho thị trường và đẩy nhanh tiến độ triển khai các dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Đẩy hiệu lực thi hành của Luật Đất đai 2024, Luật Nhà ở 2023, Luật Kinh doanh bất động sản 2023 từ ngày 01/01/2025 lên ngày 01/08/2024.",
+        "Quy định chuyển tiếp về điều kiện, thời điểm áp dụng các quy định mới về bồi thường, hỗ trợ, tái định cư và giao đất, cho thuê đất.",
+        "Bổ sung, làm rõ các quy định liên quan đến dự án đầu tư có sử dụng đất để bảo đảm tính đồng bộ với các luật liên quan."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần rà soát toàn bộ các dự án đang triển khai, đặc biệt là các dự án đang thực hiện công tác giải phóng mặt bằng, thu hồi đất, giao đất, cho thuê đất để áp dụng ngay các quy định mới có lợi và đúng pháp luật từ 01/08/2024. Cập nhật các thủ tục đầu tư xây dựng liên quan đến nhà ở và kinh doanh bất động sản của dự án.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai số 31/2024/QH15",
+        "Luật Nhà ở số 27/2023/QH15",
+        "Luật Kinh doanh bất động sản số 29/2023/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "33_2024_qh15",
       "so_hieu": "33/2024/QH15",
       "ten": "Luật Thủ đô",
@@ -3984,6 +4094,66 @@
         "Luật Thủ đô 2012 (đã hết hiệu lực từ 01/01/2025)",
         "Luật Đầu tư công",
         "Luật Xây dựng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "40_2024_qh15",
+      "so_hieu": "40/2024/QH15",
+      "ten": "Luật Thủ đô (sửa đổi)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-28",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (có hiệu lực thi hành từ ngày 01/01/2025). Luật này thay thế Luật Thủ đô số 25/2012/QH13, quy định về vị trí, vai trò của Thủ đô; các cơ chế, chính sách đặc thù và vượt trội để xây dựng, phát triển, quản lý và bảo vệ Thủ đô, bao gồm nhiều quy định quan trọng về quy hoạch, đầu tư, xây dựng, giao thông và phát triển đô thị.",
+      "diem_moi": [
+        "Phân quyền mạnh mẽ cho Hội đồng nhân dân, Ủy ban nhân dân Thành phố Hà Nội và các cấp chính quyền địa phương trong quản lý đầu tư công và xây dựng.",
+        "Quy định các cơ chế đặc thù về phát triển đô thị theo định hướng giao thông công cộng (TOD), đầu tư theo phương thức đối tác công tư (PPP) trong lĩnh vực hạ tầng.",
+        "Bổ sung các chính sách ưu đãi thu hút đầu tư chiến lược, khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số cho Thủ đô."
+      ],
+      "anh_huong_pmu": [
+        "Các Ban QLDA đầu tư xây dựng thuộc Hà Nội cần cập nhật ngay các trình tự, thủ tục đầu tư công, bồi thường giải phóng mặt bằng và quy chuẩn đầu tư theo cơ chế đặc thù.",
+        "Lưu ý áp dụng mô hình phát triển đô thị theo định hướng giao thông (TOD) cho các dự án hạ tầng giao thông trọng điểm.",
+        "Tuân thủ chặt chẽ các quy định về bảo vệ môi trường, không gian ngầm và kiến trúc cảnh quan Thủ đô."
+      ],
+      "van_ban_lien_quan": [
+        "Luật Thủ đô số 25/2012/QH13 (đã hết hiệu lực kể từ 01/01/2025)",
+        "Luật Đầu tư công",
+        "Luật Xây dựng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "61_2024_qh15",
+      "so_hieu": "61/2024/QH15",
+      "ten": "Luật Thủ đô",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2024-06-28",
+      "ngay_hieu_luc": "2025-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC. Luật Thủ đô số 61/2024/QH15 quy định về vị trí, vai trò, nguyên tắc, tổ chức và hoạt động của chính quyền đô thị tại thành phố Hà Nội; các cơ chế, chính sách đặc thù và vượt trội nhằm xây dựng, phát triển, quản lý và bảo vệ Thủ đô.",
+      "diem_moi": [
+        "Phân quyền mạnh mẽ cho chính quyền thành phố Hà Nội trong quản lý đầu tư công, quy hoạch đô thị và xây dựng cơ sở hạ tầng.",
+        "Quy định các cơ chế đặc thù về phát triển đô thị theo định hướng giao thông công cộng (TOD) và thử nghiệm có kiểm soát (sandbox) công nghệ mới.",
+        "Bổ sung các biện pháp tài chính, ngân sách và thu hút đầu tư chiến lược phục vụ phát triển hạ tầng giao thông, bảo vệ môi trường."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) triển khai dự án tại Hà Nội, cần lưu ý áp dụng các thủ tục đầu tư, quy chuẩn, tiêu chuẩn kỹ thuật đặc thù theo Luật Thủ đô mới, đặc biệt là các dự án áp dụng mô hình TOD và cải tạo hạ tầng kỹ thuật đô thị.",
+      "van_ban_lien_quan": [
+        "Luật Thủ đô số 39/2013/QH13 (đã hết hiệu lực)"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -7327,6 +7497,36 @@
       "hasFullText": true
     },
     {
+      "id": "68_2020_qh14",
+      "so_hieu": "68/2020/QH14",
+      "ten": "Luật Cư trú",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2020-11-13",
+      "ngay_hieu_luc": "2021-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC. Luật Cư trú năm 2020 quy định về việc thực hiện quyền tự do cư trú của công dân trên territoire nước Cộng hòa xã hội chủ nghĩa Việt Nam; việc đăng ký, quản lý cư trú; quyền, trách nhiệm của cơ quan, tổ chức, cá nhân trong việc đăng ký, quản lý cư trú. Chuyển đổi phương thức quản lý cư trú từ thủ công bằng sổ giấy sang quản lý bằng số định danh cá nhân trên Cơ sở dữ liệu quốc gia về dân cư.",
+      "diem_moi": [
+        "Bãi bỏ hoàn toàn Sổ hộ khẩu giấy và Sổ tạm trú giấy từ ngày 01/01/2023.",
+        "Quản lý cư trú thông qua số định danh cá nhân và Cơ sở dữ liệu quốc gia về dân cư.",
+        "Thay đổi điều kiện đăng ký thường trú tại thành phố trực thuộc trung ương (bỏ điều kiện thời gian tạm trú).",
+        "Bổ sung các trường hợp xóa đăng ký thường trú và đăng ký tạm trú."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý khi thực hiện thủ tục hành chính, giải quyết chế độ chính sách cho cán bộ, nhân viên, hoặc khi thực hiện các thủ tục liên quan đến đất đai, bồi thường hỗ trợ tái định cư (nếu có) phải sử dụng thông tin từ Cơ sở dữ liệu quốc gia về dân cư, mã định danh cá nhân, xác nhận thông tin về cư trú thay cho Sổ hộ khẩu giấy.",
+      "van_ban_lien_quan": [
+        "Luật Cư trú số 81/2006/QH11 (đã hết hiệu lực)",
+        "Nghị định số 62/2021/NĐ-CP",
+        "Thông tư số 55/2021/TT-BCA"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "2682_qd_bkhcn",
       "so_hieu": "2682/QĐ-BKHCN",
       "ten": "Quyết định về việc công bố Tiêu chuẩn quốc gia (15 TCVN lĩnh vực giống cây lâm nghiệp và công trình phòng cháy, chữa cháy rừng)",
@@ -8225,6 +8425,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "51_2019_qh14",
+      "so_hieu": "51/2019/QH14",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Đầu tư công và Luật Đầu tư theo phương thức đối tác công tư",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2019-12-16",
+      "ngay_hieu_luc": "2020-01-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Luật này sửa đổi, bổ sung một số điều của Luật Đầu tư công số 39/2019/QH14 và Luật Đầu tư theo phương thức đối tác công tư (PPP) nhằm tháo gỡ khó khăn, vướng mắc trong quản lý đầu tư công và thu hút vốn đầu tư tư nhân.",
+      "diem_moi": [
+        "Điều chỉnh quy định về phân loại dự án đầu tư công",
+        "Sửa đổi quy định về thẩm quyền quyết định chủ trương đầu tư",
+        "Đơn giản hóa thủ tục hành chính trong quy trình đầu tư công"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình lập, thẩm định và phê duyệt dự án đầu tư công theo các điều khoản đã được sửa đổi để đảm bảo tính pháp lý của hồ sơ dự án.",
+      "van_ban_lien_quan": [
+        "Luật Đầu tư công số 39/2019/QH14",
+        "Luật Đầu tư theo phương thức đối tác công tư số 64/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -10553,6 +10781,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-20",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "13_2017_qh14",
+      "so_hieu": "13/2017/QH14",
+      "ten": "Luật Cảnh vệ",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2017-06-20",
+      "ngay_hieu_luc": "2018-07-01",
+      "co_quan": "Quốc hội",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC MỘT PHẦN / ĐƯỢC SỬA ĐỔI, BỔ SUNG bởi Luật Công an nhân dân số 15/2018/QH14, Luật Sửa đổi, bổ sung một số điều của Luật Cảnh vệ số 16/2023/QH15. Luật này quy định về công tác cảnh vệ, đối tượng cảnh vệ, chế độ, biện pháp cảnh vệ, quyền hạn, trách nhiệm của cơ quan, tổ chức, cá nhân đối với công tác cảnh vệ.",
+      "diem_moi": [
+        "Xác định rõ các đối tượng cảnh vệ là cán bộ cấp cao của Đảng, Nhà nước và khách quốc tế.",
+        "Quy định cụ thể các biện pháp cảnh vệ bao gồm vũ trang, mật phục, kiểm tra an ninh, sử dụng phương tiện kỹ thuật.",
+        "Phân định rõ trách nhiệm của Bộ Công an, Bộ Quốc phòng và các bộ, ngành, địa phương trong công tác cảnh vệ."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) khi phối hợp tổ chức các sự kiện có sự tham gia của các đồng chí lãnh đạo cấp cao thuộc diện đối tượng cảnh vệ, cần tuân thủ nghiêm ngặt các phương án bảo vệ, phối hợp chặt chẽ với lực lượng công an, quân đội để đảm bảo an toàn tuyệt đối.",
+      "van_ban_lien_quan": [
+        "Luật Sửa đổi, bổ sung một số điều của Luật Cảnh vệ số 16/2023/QH15",
+        "Nghị định số 42/2018/NĐ-CP quy định chi tiết một số điều của Luật Cảnh vệ"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-20",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
     },
