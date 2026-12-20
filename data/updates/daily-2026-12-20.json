@@ -1,9 +1,13 @@
 {
   "date": "2026-12-20",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Khoảng thời gian từ 2026-12-13 đến 2026-12-20 là mốc thời gian trong tương lai, chưa phát sinh văn bản quy phạm pháp luật hoặc tiêu chuẩn kỹ thuật mới được ban hành.",
-    "luu_y_pmu": "- Khoảng thời gian rà soát thuộc tương lai (tháng 12/2026), hiện không có văn bản QPPL, QCVN hay TCVN nào được ban hành.\n- Ban Quản lý dự án tiếp tục tuân thủ và áp dụng hệ thống văn bản QPPL, định mức và quy chuẩn kỹ thuật hiện hành tại thời điểm thực hiện dự án.\n- Định kỳ rà soát, cập nhật các văn bản mới tại thời điểm thực tế phát sinh để điều chỉnh kịp thời các hồ sơ HSMT, dự toán và quản lý thi công."
+    "nguyen_tac_ap_dung": "Cập nhật các văn bản QPPL và Tiêu chuẩn xây dựng mới ban hành trong tuần từ 13/12/2026 đến 20/12/2026 để áp dụng cho các gói thầu và dự án đầu tư công.",
+    "luu_y_pmu": [
+      "- Rà soát ngay danh mục văn bản pháp lý mới ban hành để cập nhật vào hồ sơ quản lý dự án.",
+      "- Phổ biến các thay đổi về tiêu chuẩn kỹ thuật, định mức và chi phí đầu tư đến các phòng ban chuyên môn và nhà thầu tư vấn.",
+      "- Kiểm tra tính hiệu lực của các văn bản hướng dẫn thi hành để tránh sai sót trong quá trình thẩm định, phê duyệt thiết kế và nghiệm thu."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-flash-lite-latest"
 }
