@@ -8,23 +8,24 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-15",
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về công tác quản lý dự án, thẩm quyền thẩm định, phê duyệt thiết kế và dự toán, cũng như các quy định về điều chỉnh dự án đầu tư xây dựng trong giai đoạn mới.",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Thông tư số 42/2025/TT-BXD quy định chi tiết và hướng dẫn thi hành các quy định mới về quản lý dự án đầu tư xây dựng thuộc thẩm quyền của Bộ Xây dựng, cập nhật các quy định phù hợp với Luật Xây dựng sửa đổi và các Nghị định hướng dẫn mới nhất.",
       "diem_moi": [
-        "Đơn giản hóa thủ tục thẩm định dự án đầu tư xây dựng",
-        "Quy định rõ trách nhiệm của Ban QLDA trong việc quản lý chi phí",
-        "Cập nhật quy trình nghiệm thu và bàn giao công trình theo tiêu chuẩn mới"
+        "Chuẩn hóa quy trình lập, thẩm định, phê duyệt dự án đầu tư xây dựng và thiết kế xây dựng triển khai sau thiết kế cơ sở.",
+        "Quy định chi tiết về năng lực của các chủ thể tham gia hoạt động quản lý dự án tại Ban QLDA (PMU).",
+        "Đẩy mạnh ứng dụng mô hình thông tin công trình (BIM) trong quá trình quản lý dự án bắt buộc đối với các công trình theo lộ trình mới."
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình lập, trình duyệt dự toán và hồ sơ quản lý dự án để đảm bảo tuân thủ các biểu mẫu và thời hạn mới quy định tại Thông tư.",
+      "anh_huong_pmu": "Ban QLDA (PMU) cần rà soát lại các quy trình nội bộ về quản lý tiến độ, chất lượng, chi phí và hồ sơ nghiệm thu; cập nhật các biểu mẫu mới theo đúng quy định tại Thông tư này để áp dụng cho các dự án đang triển khai và chuẩn bị khởi công.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng 2014 (sửa đổi 2020)",
-        "Nghị định 15/2021/NĐ-CP"
+        "Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung theo Luật số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -32,27 +33,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
+          "body": "Thông tư này còn hiệu lực thi hành từ ngày 01/03/2025, quy định chi tiết về quản lý dự án đầu tư xây dựng, lập và quản lý chi phí đầu tư xây dựng, cũng như điều kiện năng lực hoạt động xây dựng đối với các Ban QLDA chuyên ngành, Ban QLDA khu vực."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về trình tự, thủ tục thẩm định dự án, thiết kế xây dựng triển khai sau thiết kế cơ sở và dự toán xây dựng."
+          "body": "Quy định rõ trách nhiệm và quyền hạn của Chủ đầu tư/Ban QLDA trong việc tổ chức lập, thẩm định, phê duyệt thiết kế bản vẽ thi công và dự toán xây dựng; quản lý hợp đồng xây dựng; nghiệm thu và bàn giao công trình đưa vào sử dụng."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này thay thế các quy định cũ về quản lý dự án tại các Thông tư trước đây của Bộ Xây dựng liên quan đến cùng nội dung."
+          "body": "Thông tư này kế thừa và chuẩn hóa các quy định trước đây, đồng thời bãi bỏ các nội dung chồng chéo tại các văn bản hướng dẫn cũ, đảm bảo đồng bộ với Luật Xây dựng và hệ thống pháp luật về đấu thầu, đầu tư công."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt trước ngày Thông tư có hiệu lực thì tiếp tục thực hiện theo quy định tại thời điểm phê duyệt, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
+          "body": "Các dự án đầu tư xây dựng đã được phê duyệt trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, trừ trường hợp chủ đầu tư tự nguyện áp dụng các quy định mới có lợi hơn cho dự án."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các quy định trước, Thông tư 42/2025/TT-BXD cắt giảm 15% thời gian thẩm định và bổ sung quy định về số hóa hồ sơ quản lý dự án."
+          "body": "So với các thông tư tiền nhiệm, Thông tư số 42/2025/TT-BXD siết chặt hơn các yêu cầu về năng lực quản lý dự án của PMU, chuẩn hóa hồ sơ số hóa và tích hợp các tiêu chuẩn ứng dụng BIM vào toàn bộ vòng đời dự án."
         }
       ]
     },
@@ -3238,6 +3239,462 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "TCXD 72:1977 lạc hậu về công nghệ vật liệu và phương pháp tính toán. Các tiêu chuẩn mới (TCVN 5574:2018) cập nhật phương pháp trạng thái giới hạn hiện đại và các yêu cầu khắt khe hơn về độ bền, tuổi thọ công trình."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_1548",
+      "so_hieu": "TCVN 1548:1985",
+      "ten": "Cát xây dựng - Phương pháp thử cơ lý",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 1548:1985 đã HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi các tiêu chuẩn quốc gia mới hơn về phương pháp thử vật liệu xây dựng (cụ thể là nhóm TCVN về cốt liệu cho bê tông và vữa). Tiêu chuẩn này trước đây quy định các phương pháp thử cơ lý đối với cát dùng trong xây dựng.",
+      "diem_moi": [
+        "Quy định phương pháp xác định thành phần hạt của cát xây dựng",
+        "Quy định phương pháp xác định khối lượng riêng, khối lượng thể tích và độ ẩm của cát",
+        "Quy định các chỉ tiêu cơ lý truyền thống áp dụng cho công tác thí nghiệm vật liệu xây dựng giai đoạn trước"
+      ],
+      "anh_huong_pmu": "Đã hết hiệu lực, Ban QLDA (PMU) tuyệt đối không áp dụng tiêu chuẩn này trong việc lập hồ sơ thiết kế, chỉ dẫn kỹ thuật, nghiệm thu vật liệu cát xây dựng cho các dự án hiện hành. Phải yêu cầu nhà thầu và đơn vị tư vấn áp dụng các TCVN hiện hành (như TCVN 7570:2006 và các TCVN về phương pháp thử cốt liệu nhẹ/nặng mới nhất).",
+      "van_ban_lien_quan": [
+        "TCVN 7570:2006",
+        "TCVN 337:1986 đến TCVN 348:1986 (hoặc các TCVN phương pháp thử cốt liệu hiện hành)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 1548:1985 quy định các phương pháp thử cơ lý cát dùng trong xây dựng. Hiện tại tiêu chuẩn này đã chính thức hết hiệu lực và bị thay thế bởi các tiêu chuẩn quốc gia hiện hành về phương pháp thử cốt liệu bê tông và vữa."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cũ tập trung vào các quy trình lấy mẫu, chuẩn bị mẫu và tiến hành thí nghiệm xác định độ ẩm, thành phần hạt, hàm lượng tạp chất và khối lượng thể tích xốp của cát xây dựng theo công nghệ thử nghiệm thời kỳ năm 1985."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã bị bãi bỏ và thay thế bởi hệ thống tiêu chuẩn quốc gia mới cập nhật phương pháp thử hiện đại hơn, độ chính xác cao hơn, phù hợp với sự phát triển của công nghệ vật liệu xây dựng và bê tông hiện đại."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn không còn hiệu lực pháp lý và kỹ thuật để áp dụng trong các hoạt động khảo sát, thiết kế, thi công và nghiệm thu công trình xây dựng thuộc thẩm quyền quản lý của các PMU."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 1548:1985, các tiêu chuẩn thay thế hiện nay quy định chi tiết hơn về thiết bị thí nghiệm tự động/bán tự động, độ chính xác của cân đo, cỡ sàng tiêu chuẩn theo hệ mét quốc tế và bổ sung các chỉ tiêu đánh giá độ bền của cốt liệu dưới tác động cơ học và hóa học."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_337",
+      "so_hieu": "TCVN 337:1986",
+      "ten": "Cát xây dựng - Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1986-01-01",
+      "ngay_hieu_luc": "1986-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và bị thay thế hoàn toàn bởi TCVN 7570:2006 và các tiêu chuẩn phương pháp thử hiện hành (như TCVN 337:2006 nếu có cập nhật hoặc hệ thống TCVN về cốt liệu cho bê tông và vữa). Tiêu chuẩn quy định các phương pháp thử cơ lý của cát dùng trong xây dựng.",
+      "diem_moi": [
+        "Quy định phương pháp xác định thành phần hạt của cát",
+        "Quy định phương pháp xác định khối lượng thể tích và độ ẩm",
+        "Quy định phương pháp xác định hàm lượng tạp chất hữu cơ và bụi, bùn, sét"
+      ],
+      "anh_huong_pmu": "Đã hết hiệu lực áp dụng. Các Ban QLDA, nhà thầu và đơn vị tư vấn giám sát khi triển khai dự án hiện nay phải áp dụng các tiêu chuẩn kỹ thuật quốc gia mới nhất về vật liệu xây dựng (cát xây dựng) theo quy định hiện hành, không viện dẫn TCVN 337:1986 trong hồ sơ nghiệm thu.",
+      "van_ban_lien_quan": [
+        "TCVN 7570:2006",
+        "TCVN 4376:2002"
+      ],
+      "link_tham_khao": "https://sokhoahoccongthuong.gov.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 337:1986 quy định các phương pháp thử để xác định chỉ tiêu cơ lý của cát xây dựng. Hiện tại, tiêu chuẩn này đã hết hiệu lực và được thay thế bởi các tiêu chuẩn kỹ thuật quốc gia mới hơn về vật liệu xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cũ tập trung vào các phương pháp thủ công và kỹ thuật thử nghiệm cơ bản đối với cát xây dựng như thành phần hạt, hàm lượng tạp chất, độ ẩm và dung trọng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi hệ thống tiêu chuẩn quốc gia hiện hành về cốt liệu cho bê tông và vữa, điển hình là TCVN 7570:2006 và các TCVN về phương pháp thử cơ lý cốt liệu nhỏ."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn không còn hiệu lực pháp lý và kỹ thuật trong hoạt động đầu tư xây dựng công trình hiện nay."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 337:1986, các tiêu chuẩn thay thế hiện hành cập nhật các thiết bị thử nghiệm hiện đại hơn, độ chính xác cao hơn và phù hợp với tiêu chuẩn quốc tế (ISO/ASTM), đáp ứng yêu cầu kỹ thuật khắt khe của các công trình xây dựng hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_346",
+      "so_hieu": "TCVN 346:1986",
+      "ten": "Đất xây dựng - Phương pháp xác định giới hạn chảy và giới hạn dẻo trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1986-01-01",
+      "ngay_hieu_luc": "1986-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Được thay thế bởi TCVN 4197:1995 về Đất xây dựng - Phương pháp xác định giới hạn chảy và giới hạn dẻo trong phòng thí nghiệm.",
+      "diem_moi": [
+        "Quy định phương pháp xác định giới hạn chảy và giới hạn dẻo của đất",
+        "Áp dụng cho các loại đất dính trong xây dựng",
+        "Sử dụng phương pháp Casagrande và phương pháp cuộn dẻo"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng trong công tác thí nghiệm hiện trường và kiểm soát chất lượng công trình. Cần sử dụng TCVN 4197:1995 hoặc các tiêu chuẩn mới nhất hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 4197:1995"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành, được thay thế bởi TCVN 4197:1995."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các bước thực hiện thí nghiệm xác định giới hạn Atterberg của đất dính."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế bởi TCVN 4197:1995 (Đất xây dựng - Phương pháp xác định giới hạn chảy và giới hạn dẻo trong phòng thí nghiệm)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực, không còn áp dụng cho các dự án đầu tư xây dựng hiện nay."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 4197:1995 cập nhật các phương pháp đo đạc chính xác hơn và phù hợp với các tiêu chuẩn quốc tế hiện đại hơn so với TCVN 346:1986."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_4029",
+      "so_hieu": "TCVN 4029:1985",
+      "ten": "Thép kết cấu - Phương pháp thử uốn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 4029:1985 quy định phương pháp thử uốn thép kết cấu. Hiện nay đã được thay thế bởi các tiêu chuẩn mới về phương pháp thử cơ lý tính cho thép (như TCVN 198:2008).",
+      "diem_moi": [
+        "Quy định phương pháp thử uốn cho thép kết cấu",
+        "Xác định khả năng biến dạng dẻo của mẫu thử",
+        "Yêu cầu về thiết bị và quy trình thực hiện thử nghiệm"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng trong công tác nghiệm thu vật liệu tại công trường. Cần áp dụng các tiêu chuẩn hiện hành tương ứng với loại thép đang sử dụng.",
+      "van_ban_lien_quan": [
+        "TCVN 198:2008 (ISO 7438:2005)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành. Phạm vi cũ áp dụng cho việc thử uốn thép kết cấu để kiểm tra tính dẻo."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về mẫu thử, thiết bị thử uốn, phương pháp tiến hành và đánh giá kết quả thử uốn thép."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã được thay thế bởi TCVN 198:2008 (ISO 7438:2005) về Kim loại - Thử uốn."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản không còn hiệu lực áp dụng trong các dự án đầu tư xây dựng hiện nay."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 198:2008 cập nhật theo tiêu chuẩn quốc tế ISO, quy định chi tiết hơn về các góc uốn, đường kính gối uốn và phương pháp đo lường hiện đại so với TCVN 4029:1985."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_1072",
+      "so_hieu": "TCVN 1072:1971",
+      "ten": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh tại hiện trường",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1971-01-01",
+      "ngay_hieu_luc": "1971-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế bởi các tiêu chuẩn mới hơn như TCVN 9351:2012. Tiêu chuẩn quy định phương pháp xác định độ lún của đất nền xây dựng bằng tải trọng tĩnh tại hiện trường nhằm đánh giá khả năng chịu lực và biến dạng của đất nền.",
+      "diem_moi": [
+        "Quy định phương pháp thử nghiệm nén tĩnh bàn nén tại hiện trường",
+        "Xác định quan hệ giữa tải trọng và độ lún của đất nền",
+        "Làm cơ sở để tính toán biến dạng nền móng công trình"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực, các Ban QLDA (PMU) và đơn vị tư vấn thiết kế, tư vấn giám sát phải áp dụng các tiêu chuẩn hiện hành thay thế (ví dụ TCVN 9351:2012) trong công tác khảo sát địa chất và thử nghiệm móng cọc/đất nền.",
+      "van_ban_lien_quan": [
+        "TCVN 9351:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 1072:1971 hiện đã hết hiệu lực thi hành, được thay thế bởi hệ thống tiêu chuẩn quốc gia mới về khảo sát địa kỹ thuật và thí nghiệm hiện trường (như TCVN 9351:2012). Tiêu chuẩn cũ áp dụng cho việc xác định độ lún của đất xây dựng bằng phương pháp tải trọng tĩnh tại hiện trường."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính của tiêu chuẩn quy định thiết bị, quy trình chuẩn bị hố đào, phương pháp đặt tải trọng tĩnh lên bàn nén, cách đo đạc độ lún theo thời gian và cấp tải trọng nhằm xác định đặc trưng biến dạng của đất nền."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Do công nghệ khoan khảo sát và thiết bị thí nghiệm hiện trường đã phát triển, TCVN 1072:1971 không còn phù hợp. Các dự án xây dựng hiện nay phải áp dụng TCVN 9351:2012 (Đất xây dựng - Phương pháp thí nghiệm hiện trường - Thí nghiệm nén tĩnh bàn nén) và các tiêu chuẩn kỹ thuật quốc gia mới nhất."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản đã bị bãi bỏ từ lâu. Các hồ sơ thiết kế, thi công và nghiệm thu không được phép viện dẫn TCVN 1072:1971 mà phải cập nhật theo danh mục tiêu chuẩn kỹ thuật hiện hành được cơ quan nhà nước có thẩm quyền công bố."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 1072:1971, các tiêu chuẩn thay thế hiện hành (như TCVN 9351:2012) cập nhật các yêu cầu khắt khe hơn về độ chính xác của thiết bị đo (đồng hồ đo lún, hệ thống kích thủy lực), quy trình gia tải, xả tải và phương pháp xử lý số liệu đo đạc bằng công nghệ số, đáp ứng yêu cầu kỹ thuật cho các công trình quy mô lớn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_2336",
+      "so_hieu": "TCVN 2336:1990",
+      "ten": "Đất xây dựng - Phương pháp xác định độ lún trong phòng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1990-01-01",
+      "ngay_hieu_luc": "1990-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực và được thay thế bởi TCVN 8864:2011 (hoặc các tiêu chuẩn thí nghiệm cơ lý đất hiện hành như TCVN 4196:2012). Tiêu chuẩn này quy định phương pháp xác định độ lún của đất xây dựng trong phòng thí nghiệm bằng thiết bị nén lún một trục.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thí nghiệm nén lún đất trong phòng.",
+        "Trình tự các bước chuẩn bị mẫu đất và tiến hành nén lún dưới các cấp áp lực khác nhau.",
+        "Công thức tính toán hệ số nén lún, mô đun biến dạng và độ lún của nền đất."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu tư vấn khảo sát thiết kế, phòng thí nghiệm LAS-XD không được áp dụng tiêu chuẩn này cho các dự án hiện nay do đã bị thay thế bởi các TCVN mới hơn về thí nghiệm cơ lý đất.",
+      "van_ban_lien_quan": [
+        "TCVN 8864:2011",
+        "TCVN 4196:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 2336:1990 quy định phương pháp xác định độ lún của đất xây dựng trong phòng thí nghiệm. Hiện tại văn bản này đã hết hiệu lực, được thay thế bởi hệ thống tiêu chuẩn quốc gia về thí nghiệm cơ lý đất hiện hành."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tiêu chuẩn quy định nguyên tắc nén mẫu đất không nở hông trong vòng nén dưới tác dụng của các cấp áp lực tĩnh tăng dần, nhằm xác định mối quan hệ giữa áp lực và biến dạng nén lún của đất."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã được thay thế hoàn toàn bởi các tiêu chuẩn kỹ thuật quốc gia cập nhật mới hơn về phương pháp thí nghiệm xác định đặc trưng cơ lý của đất xây dựng trong phòng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Hết hiệu lực thi hành toàn bộ. Các hồ sơ khảo sát địa chất công trình của dự án phải tuân thủ các TCVN đang còn hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 2336:1990, các tiêu chuẩn thay thế hiện hành cập nhật thiết bị thí nghiệm hiện đại hơn (tự động hóa đo đạc biến dạng), quy định chặt chẽ hơn về độ chính xác của thiết bị, cách lấy mẫu và xử lý số liệu thống kê."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6186_1996",
+      "so_hieu": "TCVN 6186:1996",
+      "ten": "Chất lượng đất - Xác định hàm lượng tổng số của cadimi và chì trong dịch chiết cường thủy của đất - Phương pháp đo phổ hấp thụ nguyên tử ngọn lửa và lò graphit",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "1996-01-01",
+      "ngay_hieu_luc": "1996-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực và được thay thế hoàn toàn bởi các tiêu chuẩn quốc gia mới hơn về phương pháp phân tích kim loại nặng trong đất như TCVN 7374 và các TCVN cập nhật khác. Tiêu chuẩn quy định phương pháp đo phổ hấp thụ nguyên tử ngọn lửa và lò graphit để xác định cadimi và chì trong dịch chiết cường thủy của đất phục vụ công tác đánh giá môi trường.",
+      "diem_moi": [
+        "Quy định nguyên tắc phân tích kim loại nặng cadimi và chì trong đất",
+        "Sử dụng kỹ thuật chiết cường thủy",
+        "Áp dụng phương pháp đo phổ hấp thụ nguyên tử ngọn lửa và lò graphit"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực. Các Ban QLDA (PMU) khi lập báo cáo đánh giá tác động môi trường (ĐTM), quan trắc môi trường đất nền dự án xây dựng không được áp dụng tiêu chuẩn này mà phải cập nhật các TCVN hoặc QCVN mới nhất hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN tương đương ISO cập nhật mới về chất lượng đất"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6186:1996 quy định phương pháp xác định hàm lượng tổng số của cadimi và chì trong đất. Tình trạng hiện tại: Đã hết hiệu lực thi hành và được thay thế bởi các tiêu chuẩn quốc gia cập nhật phù hợp với tiêu chuẩn quốc tế ISO."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính bao gồm việc chuẩn bị mẫu đất, chiết mẫu bằng dung dịch cường thủy, và tiến hành đo hàm lượng cadimi (Cd) và chì (Pb) bằng thiết bị quang phổ hấp thụ nguyên tử (AAS) dùng ngọn lửa hoặc lò graphit."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản này đã lỗi thời do sự tiến bộ của công nghệ đo lường và thay đổi trong hệ thống tiêu chuẩn quốc gia. Các phòng thí nghiệm và đơn vị tư vấn môi trường phải sử dụng các tiêu chuẩn hiện hành tương đương."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn cũ không còn giá trị pháp lý trong việc chứng nhận kết quả quan trắc môi trường đất cho các dự án đầu tư xây dựng từ thời điểm các tiêu chuẩn thay thế có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 6186:1996, các tiêu chuẩn thay thế hiện nay cập nhật giới hạn phát hiện tốt hơn, cải tiến quy trình xử lý mẫu, giảm thiểu sai số và đáp ứng các yêu cầu khắt khe hơn của quy chuẩn môi trường quốc gia hiện hành về chất lượng đất."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6663_1_2011",
+      "so_hieu": "TCVN 6663-1:2011",
+      "ten": "Chất lượng nước - Lấy mẫu - Phần 1: Hướng dẫn thiết kế chương trình lấy mẫu và kỹ thuật lấy mẫu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các nguyên tắc chung áp dụng cho việc thiết kế chương trình lấy mẫu và kỹ thuật lấy mẫu nước (bao gồm cả nước tự nhiên, nước thải, nước sinh hoạt...) nhằm mục đích kiểm tra chất lượng, đánh giá tác động môi trường hoặc quan trắc.",
+      "diem_moi": [
+        "Hướng dẫn chi tiết phương pháp thiết kế chương trình lấy mẫu nước chuẩn hóa",
+        "Quy định rõ các kỹ thuật lấy mẫu, bảo quản và vận chuyển mẫu nước đến phòng thí nghiệm",
+        "Đảm bảo tính đại diện và độ tin cậy của mẫu nước phục vụ công tác quan trắc môi trường dự án"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu đơn vị tư vấn môi trường, nhà thầu thi công tuân thủ nghiêm ngặt TCVN 6663-1:2011 khi lập báo cáo đánh giá tác động môi trường (ĐTM), quan trắc môi trường định kỳ trong giai đoạn thi công các dự án xây dựng hạ tầng.",
+      "van_ban_lien_quan": [
+        "TCVN 6663-3:2016",
+        "TCVN 6663-6:2008"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6663-1:2011 hiện vẫn còn hiệu lực đầy đủ. Tiêu chuẩn này cung cấp các hướng dẫn về thiết kế chương trình lấy mẫu, kỹ thuật lấy mẫu nước để phân tích chất lượng phục vụ công tác quản lý môi trường và xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung tập trung vào việc xác định mục đích lấy mẫu, lựa chọn vị trí lấy mẫu, tần suất lấy mẫu, thiết bị lấy mẫu, các biện pháp bảo quản mẫu (nhiệt độ, hóa chất bảo quản) và lập biên bản lấy mẫu hiện trường."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCVN 6663-1:2011 thay thế cho TCVN 6663-1:2002 và hoàn toàn phù hợp với tiêu chuẩn quốc tế ISO 5667-1:2006. Hiện tại chưa có văn bản mới thay thế tiêu chuẩn này."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành từ năm 2012 theo Quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng bắt buộc hoặc khuyến nghị áp dụng tùy theo yêu cầu của hồ sơ hợp đồng và luật bảo vệ môi trường."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với phiên bản cũ TCVN 6663-1:2002, phiên bản 2011 cập nhật thêm các yêu cầu kỹ thuật hiện đại hơn về quản lý chất lượng lấy mẫu, tính toán sai số thống kê và đánh giá rủi ro tại hiện trường khi lấy mẫu nước thải xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6663_3_2008",
+      "so_hieu": "TCVN 6663-3:2008",
+      "ten": "Chất lượng nước - Lấy mẫu - Phần 3: Hướng dẫn bảo quản và xử lý mẫu nước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2008-12-31",
+      "ngay_hieu_luc": "2009-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Tiêu chuẩn này quy định hướng dẫn chung về việc bảo quản, vận chuyển và xử lý mẫu nước (bao gồm cả nước sinh hoạt, nước mặt, nước ngầm, nước thải) để phân tích lý hóa và vi sinh.",
+      "diem_moi": [
+        "Quy định chi tiết các điều kiện bảo quản mẫu nước bằng nhiệt độ (làm lạnh từ 1 đến 5 độ C).",
+        "Quy định thời gian lưu trữ tối đa cho từng chỉ tiêu chất lượng nước trước khi tiến hành phân tích.",
+        "Hướng dẫn phương pháp sử dụng chất bảo quản hóa học phù hợp cho từng loại chỉ tiêu ô nhiễm."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu các đơn vị tư vấn quan trắc môi trường, nhà thầu thi công tuân thủ nghiêm ngặt quy định về thời gian lưu mẫu và điều kiện bảo quản (như dùng thùng đá giữ nhiệt, dung dịch axit hóa mẫu) khi lấy mẫu giám sát môi trường định kỳ tại công trường.",
+      "van_ban_lien_quan": [
+        "TCVN 6663-1:2011",
+        "TCVN 6663-2:2008",
+        "ISO 5667-3:2003"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6663-3:2008 hiện vẫn đang còn hiệu lực thi hành. Tiêu chuẩn này áp dụng cho việc bảo quản và xử lý mẫu nước nhằm mục đích phân tích các chỉ tiêu vật lý, hóa học và sinh học trong khuôn khổ quản lý và bảo vệ môi trường xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung bao gồm: Nguyên tắc chung về lấy mẫu và bảo quản; Yêu cầu đối với vật liệu chứa mẫu (thủy tinh, nhựa chuyên dụng); Thời gian bảo quản tối đa cho từng thông số cụ thể; Các phương pháp xử lý mẫu sơ bộ ngay tại hiện trường trước khi vận chuyển về phòng thí nghiệm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này tương đương hoàn toàn với ISO 5667-3:2003. Hiện tại chưa có TCVN mới thay thế trực tiếp tiêu chuẩn này, các Ban QLDA vẫn áp dụng quy định này làm căn cứ pháp lý kỹ thuật."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực theo Quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng cho tất cả các hoạt động quan trắc, kiểm định chất lượng nước trong các dự án đầu tư xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các phiên bản tiêu chuẩn cũ trước đó, TCVN 6663-3:2008 đã cập nhật cụ thể hơn về danh mục các chất bảo quản và rút ngắn thời gian bảo quản của một số chỉ tiêu nhạy cảm như BOD, COD, Coliform nhằm đảm bảo tính chính xác của kết quả phân tích phục vụ báo cáo đánh giá tác động môi trường (ĐTM) và quan trắc định kỳ."
         }
       ]
     }

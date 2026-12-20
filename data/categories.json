@@ -5641,6 +5641,33 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6663_1_2011",
+              "docCode": "TCVN 6663-1:2011",
+              "title": "Chất lượng nước - Lấy mẫu - Phần 1: Hướng dẫn thiết kế chương trình lấy mẫu và kỹ thuật lấy mẫu",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6663_3_2008",
+              "docCode": "TCVN 6663-3:2008",
+              "title": "Chất lượng nước - Lấy mẫu - Phần 3: Hướng dẫn bảo quản và xử lý mẫu nước",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6186_1996",
+              "docCode": "TCVN 6186:1996",
+              "title": "Chất lượng đất - Xác định hàm lượng tổng số của cadimi và chì trong dịch chiết cường thủy của đất - Phương pháp đo phổ hấp thụ nguyên tử ngọn lửa và lò graphit",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8528,6 +8555,51 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_2336",
+              "docCode": "TCVN 2336:1990",
+              "title": "Đất xây dựng - Phương pháp xác định độ lún trong phòng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_337",
+              "docCode": "TCVN 337:1986",
+              "title": "Cát xây dựng - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_346",
+              "docCode": "TCVN 346:1986",
+              "title": "Đất xây dựng - Phương pháp xác định giới hạn chảy và giới hạn dẻo trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4029",
+              "docCode": "TCVN 4029:1985",
+              "title": "Thép kết cấu - Phương pháp thử uốn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1548",
+              "docCode": "TCVN 1548:1985",
+              "title": "Cát xây dựng - Phương pháp thử cơ lý",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10430,6 +10502,15 @@
               "id": "tcxd_72",
               "docCode": "TCXD 72:1977",
               "title": "Quy phạm thiết kế và thi công các công trình bằng bê tông cốt thép",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1072",
+              "docCode": "TCVN 1072:1971",
+              "title": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh tại hiện trường",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
