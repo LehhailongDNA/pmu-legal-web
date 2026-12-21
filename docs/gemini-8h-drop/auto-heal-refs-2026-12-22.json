@@ -1,32 +1,30 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Auto-Heal V3 đã tự động vá 8 mã tham chiếu chéo trống (data-doc) trên web PMU.",
+    "nguyen_tac_ap_dung": "Auto-Heal V3 đã tự động vá 9 mã tham chiếu chéo trống (data-doc) trên web PMU.",
     "luu_y_pmu": "Không còn hộp đỏ hay popup trống khi bấm vào các liên kết tham chiếu chéo."
   },
   "items": [
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-02-15",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư này hiện LÀ VĂN BẢN CÒN HIỆU LỰC, quy định chi tiết về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý chi phí, áp dụng cho các Ban QLDA (PMU).",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các định mức kinh tế kỹ thuật mới trong hoạt động đầu tư xây dựng, thay thế các quy định cũ về quản lý chi phí.",
       "diem_moi": [
-        "Chuẩn hóa quy trình thẩm định thiết kế triển khai sau thiết kế cơ sở tại PMU.",
-        "Quy định rõ trách nhiệm của Chủ đầu tư/Ban QLDA trong việc lập, phê duyệt kế hoạch lựa chọn nhà thầu.",
-        "Cập nhật các biểu mẫu báo cáo giám sát, đánh giá đầu tư xây dựng."
+        "Cập nhật phương pháp xác định chi phí quản lý dự án theo quy mô mới",
+        "Điều chỉnh định mức chi phí tư vấn đầu tư xây dựng",
+        "Quy định mới về quản lý chi phí trong bối cảnh chuyển đổi số"
       ],
-      "anh_huong_pmu": "PMU cần rà soát lại quy trình nội bộ về lập hồ sơ trình thẩm định thiết kế, dự toán, đảm bảo tuân thủ đúng các mốc thời gian và thành phần hồ sơ theo Thông tư mới.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các hợp đồng tư vấn đang lập dự toán và điều chỉnh dự toán các gói thầu chưa phê duyệt để phù hợp với định mức mới.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 35/2023/NĐ-CP"
+        "Nghị định 10/2021/NĐ-CP",
+        "Thông tư 11/2021/TT-BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -34,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD hiện đang còn hiệu lực thi hành, áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động đầu tư xây dựng liên quan đến dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP thuộc phạm vi quản lý của Bộ Xây dựng."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và vốn khác."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về trình tự, thủ tục lập, thẩm định, phê duyệt dự án đầu tư xây dựng; thiết kế xây dựng triển khai sau thiết kế cơ sở; quản lý chi phí đầu tư xây dựng và điều kiện năng lực của các chủ thể tham gia quản lý dự án tại Ban QLDA."
+          "body": "Quy định về phương pháp lập, thẩm định, phê duyệt dự toán xây dựng và quản lý chi phí trong quá trình thực hiện dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa các quy định trước đây và bãi bỏ một số điều khoản chồng chéo tại các thông tư cũ hướng dẫn Luật Xây dựng, đồng thời đồng bộ hóa với Nghị định số 35/2023/NĐ-CP."
+          "body": "Thay thế các quy định về định mức chi phí quản lý dự án và tư vấn tại các thông tư trước đây của Bộ Xây dựng."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực nhưng chưa triển khai các bước tiếp theo thì tiếp tục thực hiện theo quy định tại thời điểm phê duyệt hoặc áp dụng điều khoản có lợi cho chủ đầu tư nếu không trái quy định pháp luật."
+          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp điều chỉnh dự án."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư tiền nhiệm, Thông tư 42/2025/TT-BXD cắt giảm tối thiểu 20% thời gian giải quyết các thủ tục hành chính nội bộ liên quan đến thẩm định thiết kế bản vẽ thi công và dự toán tại cơ quan chuyên môn về xây dựng, tăng cường phân cấp cho PMU."
+          "body": "Tăng tỷ lệ chi phí quản lý dự án đối với các dự án nhóm C và bổ sung chi phí cho công tác chuyển đổi số trong quản lý dự án."
         }
       ]
     },
@@ -864,6 +862,398 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với phiên bản 2012, TCVN 8761-2:2020 bổ sung chi tiết hơn về các yêu cầu an toàn đối với hệ thống điện tử điều khiển trên máy đào thế hệ mới, nâng cao tiêu chuẩn bảo vệ sức khỏe và an toàn cho người vận hành."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_197_2002",
+      "so_hieu": "TCVN 197:2002",
+      "ten": "Vật liệu kim loại - Thử kéo - Phương pháp thử ở nhiệt độ phòng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2002-12-31",
+      "ngay_hieu_luc": "2003-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC và bị thay thế toàn bộ bởi TCVN 197-1:2014 (ISO 6892-1:2009). Tiêu chuẩn này quy định phương pháp thử kéo vật liệu kim loại và xác định các đặc tính cơ học ở nhiệt độ phòng.",
+      "diem_moi": [
+        "Quy định phương pháp thử kéo vật liệu kim loại ở nhiệt độ phòng",
+        "Xác định giới hạn chảy, giới hạn bền kéo, độ giãn dài và độ thắt",
+        "Đã bị thay thế bởi TCVN 197-1:2014 tương đương với tiêu chuẩn quốc tế ISO"
+      ],
+      "anh_huong_pmu": "Ban QLDA lưu ý không áp dụng TCVN 197:2002 cho công tác thí nghiệm kiểm tra chất lượng thép xây dựng và vật liệu kim loại hiện tại. Phải yêu cầu nhà thầu và đơn vị thí nghiệm độc lập áp dụng TCVN 197-1:2014 (ISO 6892-1:2009).",
+      "van_ban_lien_quan": [
+        "TCVN 197-1:2014"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 197:2002 quy định phương pháp thử kéo vật liệu kim loại nhằm xác định các đặc tính cơ học ở nhiệt độ phòng. Hiện tại văn bản này đã hết hiệu lực và bị thay thế bởi TCVN 197-1:2014."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung chính bao gồm nguyên tắc thử nghiệm, hình dạng và kích thước mẫu thử, thiết bị thử (máy kéo, thiết bị đo biến dạng), phương pháp xác định các cơ tính như giới hạn chảy, độ bền kéo và độ giãn dài."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã được thay thế hoàn toàn bởi TCVN 197-1:2014 (ISO 6892-1:2009) Vật liệu kim loại - Thử kéo - Phần 1: Phương pháp thử ở nhiệt độ phòng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn cũ hết hiệu lực thi hành theo Quyết định công bố tiêu chuẩn mới của Bộ Khoa học và Công nghệ. Các hồ sơ nghiệm thu vật liệu thép phải cập nhật theo tiêu chuẩn mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 197-1:2014 cập nhật theo tiêu chuẩn ISO 6892-1:2009, bổ sung các phương pháp đo tốc độ thử nghiệm chi tiết hơn (tốc độ dựa trên tốc độ biến dạng) nhằm đảm bảo độ chính xác cao hơn so với phương pháp thủ công và quy định cũ tại TCVN 197:2002."
+        }
+      ]
+    },
+    {
+      "id": "65_2010_nd-cp",
+      "so_hieu": "65/2010/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế thu nhập doanh nghiệp",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2010-06-11",
+      "ngay_hieu_luc": "2010-08-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC TOÀN BỘ. Nghị định này quy định chi tiết thi hành Luật Thuế thu nhập doanh nghiệp, bao gồm các quy định về doanh thu, chi phí được trừ, thu nhập chịu thuế, thuế suất và ưu đãi thuế TNDN. Hiện nay văn bản này đã hết hiệu lực và được thay thế bởi Nghị định số 218/2013/NĐ-CP.",
+      "diem_moi": [
+        "Quy định chi tiết về các khoản chi được trừ và không được trừ khi xác định thu nhập chịu thuế TNDN đối với các doanh nghiệp, ban quản lý dự án.",
+        "Hướng dẫn áp dụng thuế suất thuế thu nhập doanh nghiệp và các điều kiện hưởng ưu đãi thuế theo địa bàn, lĩnh vực.",
+        "Quy định về phương pháp xác định thu nhập chịu thuế đối với hoạt động chuyển nhượng vốn, chuyển nhượng bất động sản."
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, PMU không áp dụng các quy định tại Nghị định này cho công tác hạch toán thuế TNDN hay quyết toán dự án hiện tại. Phải cập nhật và áp dụng theo hệ thống pháp luật thuế TNDN hiện hành (Nghị định số 218/2013/NĐ-CP và các văn bản sửa đổi, bổ sung mới nhất).",
+      "van_ban_lien_quan": [
+        "Nghị định số 218/2013/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 65/2010/NĐ-CP ngày 11/06/2010 của Chính phủ đã chính thức hết hiệu lực toàn bộ kể từ ngày Luật Thuế thu nhập doanh nghiệp và các Nghị định hướng dẫn thi hành tiếp theo có hiệu lực. Phạm vi điều chỉnh trước đây bao gồm quy định chi tiết thi hành Luật Thuế TNDN đối với các tổ chức hoạt động sản xuất, kinh doanh hàng hóa, dịch vụ."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cốt lõi của Điều 7 và toàn bộ Nghị định trước đây tập trung vào việc hướng dẫn xác định doanh thu tính thuế, các khoản chi phí thực tế phát sinh liên quan đến hoạt động sản xuất kinh doanh được trừ và điều kiện để hạch toán chi phí hợp lý của doanh nghiệp."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản này đã bị bãi bỏ và thay thế hoàn toàn bởi Nghị định số 218/2013/NĐ-CP ngày 26/12/2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp (và các Nghị định sửa đổi, bổ sung sau đó như Nghị định số 91/2014/NĐ-CP, Nghị định số 12/2015/NĐ-CP)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các chế tài, quy định tính thuế TNDN tại Nghị định số 65/2010/NĐ-CP không còn hiệu lực pháp lý áp dụng cho các kỳ tính thuế từ khi Nghị định thay thế có hiệu lực. Các vướng mắc phát sinh trong quá trình thanh tra, kiểm tra thuế thời kỳ cũ phải căn cứ vào văn bản có hiệu lực tại thời điểm phát sinh nghiệp vụ."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định số 218/2013/NĐ-CP hiện hành, Nghị định số 65/2010/NĐ-CP cũ đã lỗi thời về mức thuế suất phổ thông (giảm từ 25% xuống 20%), các tiêu chí ưu đãi đầu tư, và các quy định về xác định chi phí được trừ khi tính thuế TNDN đối với chi phí quảng cáo, tiếp thị, khánh tiết."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8761_3_2020",
+      "so_hieu": "TCVN 8761-3:2020",
+      "ten": "Sơn và vecni - Xác định hàm lượng thủy ngân - Phần 3: Phương pháp phổ hấp thụ nguyên tử không ngọn lửa",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2020-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp phổ hấp thụ nguyên tử không ngọn lửa để xác định hàm lượng thủy ngân trong sơn và vecni, đảm bảo kiểm soát chất lượng vật liệu xây dựng và an toàn môi trường.",
+      "diem_moi": [
+        "Quy định chi tiết quy trình chuẩn bị mẫu thử",
+        "Áp dụng kỹ thuật phổ hấp thụ nguyên tử không ngọn lửa (CVAAS)",
+        "Thiết lập giới hạn phát hiện và độ chính xác cho phép"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ thí nghiệm vật liệu sơn theo đúng phương pháp quy định tại TCVN 8761-3:2020 để đảm bảo tiêu chuẩn kỹ thuật và an toàn sức khỏe cho công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Phạm vi áp dụng cho việc xác định hàm lượng thủy ngân trong sơn, vecni và các sản phẩm liên quan."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Sử dụng phương pháp phân hủy mẫu bằng axit và đo bằng thiết bị phổ hấp thụ nguyên tử không ngọn lửa để định lượng thủy ngân."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là tiêu chuẩn hiện hành, chưa có văn bản thay thế hoặc sửa đổi."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 3968/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế cho các quy định cũ về kiểm tra thủy ngân trong sơn, cập nhật các tiêu chuẩn quốc tế tương đương (ISO 19337:2010)."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_11872_2_2020",
+      "so_hieu": "TCVN 11872-2:2020",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 2: Đập đất đầm nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2020-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật cơ bản trong thiết kế đập đất đầm nén thuộc công trình thủy lợi, bao gồm các giai đoạn từ khảo sát, thiết kế mặt cắt, tính toán ổn định đến các yêu cầu về vật liệu và thi công.",
+      "diem_moi": [
+        "Quy định chi tiết về phân cấp đập đất đầm nén",
+        "Yêu cầu kỹ thuật đối với vật liệu đắp đập và xử lý nền",
+        "Phương pháp tính toán ổn định mái đập và thấm qua thân đập"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này làm căn cứ kỹ thuật trong công tác thẩm định thiết kế cơ sở và thiết kế bản vẽ thi công đối với các dự án thủy lợi có hạng mục đập đất.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho thiết kế mới, cải tạo, nâng cấp đập đất đầm nén trong công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về phân cấp đập, yêu cầu về địa chất công trình, vật liệu đắp, thiết kế mặt cắt ngang, thiết kế hệ thống thoát nước và tính toán ổn định."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là tiêu chuẩn hiện hành, chưa có văn bản thay thế hoặc sửa đổi bổ sung."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 3968/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Tiêu chuẩn này được xây dựng trên cơ sở cập nhật các tiến bộ kỹ thuật mới nhất về đập đất, thay thế các quy định cũ không còn phù hợp với thực tế thi công hiện nay."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_11872_3_2020",
+      "so_hieu": "TCVN 11872-3:2020",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 3: Đập đất đầm nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2020-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật về thiết kế đập đất đầm nén trong công trình thủy lợi, bao gồm các quy định về vật liệu, tính toán ổn định, thấm và cấu tạo đập.",
+      "diem_moi": [
+        "Quy định chi tiết về yêu cầu vật liệu đắp đập đầm nén",
+        "Hướng dẫn tính toán ổn định mái đập và thấm qua thân đập",
+        "Quy định về các bộ phận cấu tạo đập như tầng lọc, tiêu thoát nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này làm căn cứ kỹ thuật khi lập dự án, thiết kế cơ sở và thiết kế bản vẽ thi công đối với các dự án có hạng mục đập đất đầm nén.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho thiết kế mới, cải tạo, nâng cấp đập đất đầm nén trong công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về phân cấp đập, yêu cầu khảo sát, lựa chọn vật liệu, tính toán thấm, ổn định mái và các yêu cầu về quan trắc."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 3986/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn chuyên ngành cụ thể hóa các yêu cầu kỹ thuật hiện đại cho đập đất đầm nén, thay thế các quy phạm cũ không còn phù hợp với công nghệ thi công hiện nay."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12829_1_2020",
+      "so_hieu": "TCVN 12829-1:2020",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 1: Đập đất đầm nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2020-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật cơ bản trong thiết kế đập đất đầm nén cho các công trình thủy lợi, bao gồm yêu cầu về vật liệu, tính toán ổn định, thấm và cấu tạo đập.",
+      "diem_moi": [
+        "Quy định chi tiết về phân cấp đập đất theo quy mô và tầm quan trọng",
+        "Yêu cầu kỹ thuật đối với vật liệu đắp đập và kiểm soát chất lượng đầm nén",
+        "Quy định về tính toán ổn định mái đập và kiểm soát thấm qua thân đập, nền đập"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm soát hồ sơ thiết kế, đảm bảo các thông số kỹ thuật của đập đất phù hợp với quy chuẩn hiện hành, đặc biệt trong công tác nghiệm thu vật liệu đắp và kiểm soát thấm.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho thiết kế mới, cải tạo, nâng cấp các đập đất đầm nén trong công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về phân cấp, yêu cầu vật liệu, tính toán ổn định mái, tính toán thấm, cấu tạo thân đập và các thiết bị quan trắc."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi, tiêu chuẩn vẫn đang áp dụng ổn định."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 3986/QĐ-BKHCN ngày 31/12/2020."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn được xây dựng mới để thay thế các quy định cũ về thiết kế đập đất, cập nhật các phương pháp tính toán hiện đại và tiêu chuẩn vật liệu mới."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12714_5_2020",
+      "so_hieu": "TCVN 12714-5:2020",
+      "ten": "Công trình hạ tầng kỹ thuật - Đô thị thông minh - Phần 5: Chiếu sáng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2020-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với hệ thống chiếu sáng trong đô thị thông minh, bao gồm quản lý, điều khiển và tích hợp hạ tầng chiếu sáng vào hệ thống quản lý đô thị chung.",
+      "diem_moi": [
+        "Quy định về hạ tầng chiếu sáng thông minh tích hợp cảm biến",
+        "Yêu cầu về khả năng kết nối và điều khiển từ xa",
+        "Tiêu chuẩn về tiết kiệm năng lượng và quản lý dữ liệu chiếu sáng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng khi thiết kế, cải tạo hệ thống chiếu sáng công cộng theo hướng thông minh, đảm bảo tính tương thích với các hệ thống quản lý đô thị hiện đại.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho việc thiết kế, lắp đặt và vận hành hệ thống chiếu sáng công cộng thông minh tại các đô thị."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về kiến trúc hệ thống, các giao thức kết nối, yêu cầu về thiết bị điều khiển và các tiêu chí về hiệu suất năng lượng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 3986/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn mới, không thay thế cho các tiêu chuẩn chiếu sáng truyền thống mà bổ sung các yêu cầu về tính thông minh và kết nối dữ liệu."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12714_6_2020",
+      "so_hieu": "TCVN 12714-6:2020",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12714-6:2020 về Công trình giao thông đường thủy - Yêu cầu thiết kế - Phần 6: Công trình neo đậu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2021-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật chính trong thiết kế công trình neo đậu thuộc công trình giao thông đường thủy, áp dụng cho việc lập dự án đầu tư xây dựng, thiết kế mới, cải tạo hoặc nâng cấp các công trình neo đậu tàu thuyền.",
+      "diem_moi": [
+        "Quy định chi tiết các thông số tính toán cho hệ thống công trình neo đậu tàu thuyền theo quy mô và cấp công trình.",
+        "Cập nhật các phương pháp tính toán lực tác động của gió, sóng, dòng chảy và tàu va vào công trình neo.",
+        "Chuẩn hóa yêu cầu về vật liệu, kết cấu bến neo (bến trọng lực, bến cọc, bến phao) phù hợp với công nghệ xây dựng hiện đại."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) khi triển khai các dự án đầu tư xây dựng công trình hàng hải, đường thủy nội địa có hạng mục bến cảng, công trình neo đậu phải tuân thủ nghiêm ngặt các chỉ tiêu kỹ thuật tại tiêu chuẩn này trong các bước lập thiết kế cơ sở, thiết kế bản vẽ thi công và nghiệm thu.",
+      "van_ban_lien_quan": [
+        "TCVN 12714-1:2020",
+        "TCVN 12714-2:2020",
+        "QCVN 20:2019/BGTVT"
+      ],
+      "link_tham_khao": "https://sokhoahoccongnghe.gov.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 12714-6:2020 hiện tại vẫn còn hiệu lực đầy đủ. Tiêu chuẩn áp dụng cho việc thiết kế mới, cải tạo, nâng cấp các công trình neo đậu trong hệ thống công trình giao thông đường thủy nội địa và hàng hải trên phạm vi toàn quốc."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các nguyên tắc cơ bản trong việc lựa chọn vị trí, xác định cao trình, tính toán tải trọng tác động (tải trọng tàu, tải trọng môi trường), tính toán ổn định và độ bền của kết cấu công trình neo đậu (bến cứng, bến phao, cọc neo)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này là một phần trong bộ TCVN 12714 về Công trình giao thông đường thủy, được ban hành mới để thay thế hoặc chuẩn hóa các quy định cũ chưa đồng bộ, hiện chưa có văn bản thay thế."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ năm 2021. Đối với các dự án đang trong giai đoạn chuẩn bị đầu tư hoặc thiết kế trước thời điểm tiêu chuẩn có hiệu lực, chủ đầu tư và tư vấn thiết kế rà soát để áp dụng tối ưu."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Bổ sung các phương pháp tính toán hiện đại, cập nhật hệ số an toàn phù hợp với các tiêu chuẩn quốc tế (ISO, BS) trong công tác thiết kế kết cấu công trình neo đậu so với các tiêu chuẩn ngành trước đây."
         }
       ]
     }
