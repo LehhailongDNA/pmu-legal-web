@@ -4370,6 +4370,15 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tt_28_2024_tt",
+              "docCode": "28/2024/TT-",
+              "title": "Thông tư quy định về việc sửa đổi, bổ sung một số điều của các thông tư trong lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -5790,6 +5799,15 @@
               "id": "tcvn_5373_2020",
               "docCode": "TCVN 5373:2020",
               "title": "Tiêu chuẩn quốc gia TCVN 5373:2020 về Cần trục - Quy tắc an toàn",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12714_8_2020",
+              "docCode": "TCVN 12714-8:2020",
+              "title": "Tiêu chuẩn quốc gia TCVN 12714-8:2020 Công trình ngầm đô thị - Phần 8: Bảo vệ môi trường và an toàn",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
@@ -11370,6 +11388,42 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_12714_7_2020",
+              "docCode": "TCVN 12714-7:2020",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu - Phần 7: Công trình cống",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12824_1_2020",
+              "docCode": "TCVN 12824-1:2020",
+              "title": "Tiêu chuẩn quốc gia TCVN 12824-1:2020 về Công trình giao thông - Xây dựng và nghiệm thu - Phần 1: Cầu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12824_2_2020",
+              "docCode": "TCVN 12824-2:2020",
+              "title": "Tiêu chuẩn quốc gia TCVN 12824-2:2020 về Công trình giao thông - Xây dựng đường sắt - Phần 2: Cầu đường sắt",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12824_3_2020",
+              "docCode": "TCVN 12824-3:2020",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu - Phần 3: Công trình đập đất",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -13938,6 +13992,33 @@
               "id": "tcvn_12714_6_2020",
               "docCode": "TCVN 12714-6:2020",
               "title": "Tiêu chuẩn quốc gia TCVN 12714-6:2020 về Công trình giao thông đường thủy - Yêu cầu thiết kế - Phần 6: Công trình neo đậu",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_14123_2",
+              "docCode": "TCVN 14123-2:2024",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế - Phần 2: Công trình trên kênh",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12829_2_2020",
+              "docCode": "TCVN 12829-2:2020",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 2: Đập đất đầm nén",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12714_9_2020",
+              "docCode": "TCVN 12714-9:2020",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế thiết bị cơ khí - Phần 9: Thiết bị đóng mở kiểu vít",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

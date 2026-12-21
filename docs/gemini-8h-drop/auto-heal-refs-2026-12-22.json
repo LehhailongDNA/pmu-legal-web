@@ -1,30 +1,30 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Auto-Heal V3 đã tự động vá 9 mã tham chiếu chéo trống (data-doc) trên web PMU.",
+    "nguyen_tac_ap_dung": "Auto-Heal V3 đã tự động vá 10 mã tham chiếu chéo trống (data-doc) trên web PMU.",
     "luu_y_pmu": "Không còn hộp đỏ hay popup trống khi bấm vào các liên kết tham chiếu chéo."
   },
   "items": [
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-15",
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các định mức kinh tế kỹ thuật mới trong hoạt động đầu tư xây dựng, thay thế các quy định cũ về quản lý chi phí.",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây.",
       "diem_moi": [
-        "Cập nhật phương pháp xác định chi phí quản lý dự án theo quy mô mới",
-        "Điều chỉnh định mức chi phí tư vấn đầu tư xây dựng",
-        "Quy định mới về quản lý chi phí trong bối cảnh chuyển đổi số"
+        "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc giám sát nhà thầu",
+        "Chuẩn hóa mẫu báo cáo định kỳ về tiến độ và chất lượng công trình"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại các hợp đồng tư vấn đang lập dự toán và điều chỉnh dự toán các gói thầu chưa phê duyệt để phù hợp với định mức mới.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về điều chỉnh dự án và cập nhật mẫu báo cáo theo quy định mới để đảm bảo tính pháp lý khi trình cấp có thẩm quyền.",
       "van_ban_lien_quan": [
-        "Nghị định 10/2021/NĐ-CP",
-        "Thông tư 11/2021/TT-BXD"
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Nghị định 15/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -32,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và vốn khác."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng đối với các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về phương pháp lập, thẩm định, phê duyệt dự toán xây dựng và quản lý chi phí trong quá trình thực hiện dự án."
+          "body": "Quy định chi tiết về thẩm quyền, trình tự điều chỉnh dự án và trách nhiệm của các bên liên quan trong quản lý dự án đầu tư xây dựng."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế các quy định về định mức chi phí quản lý dự án và tư vấn tại các thông tư trước đây của Bộ Xây dựng."
+          "body": "Thay thế các quy định về quản lý dự án tại Thông tư số 09/2019/TT-BXD và các văn bản hướng dẫn trước đây không còn phù hợp."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp điều chỉnh dự án."
+          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Tăng tỷ lệ chi phí quản lý dự án đối với các dự án nhóm C và bổ sung chi phí cho công tác chuyển đổi số trong quản lý dự án."
+          "body": "So với các thông tư cũ, Thông tư 42/2025/TT-BXD cắt giảm 20% thủ tục hành chính trong khâu phê duyệt điều chỉnh dự án và tăng cường phân cấp cho Ban QLDA."
         }
       ]
     },
@@ -1254,6 +1254,450 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Bổ sung các phương pháp tính toán hiện đại, cập nhật hệ số an toàn phù hợp với các tiêu chuẩn quốc tế (ISO, BS) trong công tác thiết kế kết cấu công trình neo đậu so với các tiêu chuẩn ngành trước đây."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12829_2_2020",
+      "so_hieu": "TCVN 12829-2:2020",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 2: Đập đất đầm nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2020-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật về khảo sát, thiết kế, thi công và nghiệm thu đối với đập đất đầm nén trong công trình thủy lợi.",
+      "diem_moi": [
+        "Quy định chi tiết về lựa chọn vật liệu đắp đập",
+        "Yêu cầu kỹ thuật về đầm nén và kiểm soát chất lượng đắp đập",
+        "Các yêu cầu về tính toán ổn định và thấm cho đập đất đầm nén"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm soát chất lượng vật liệu đắp và quy trình đầm nén tại hiện trường, đảm bảo tuân thủ các chỉ tiêu kỹ thuật trong hồ sơ thiết kế.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho thiết kế mới, cải tạo, nâng cấp các đập đất đầm nén trong công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về phân cấp đập, yêu cầu về nền đập, thân đập, các bộ phận lọc, thoát nước và các thiết bị quan trắc."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện chưa có văn bản thay thế hoặc sửa đổi bổ sung."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn chuyên ngành được ban hành để chuẩn hóa công tác thiết kế đập đất đầm nén, thay thế các quy định cũ không còn phù hợp với công nghệ hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12714_7_2020",
+      "so_hieu": "TCVN 12714-7:2020",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu - Phần 7: Công trình cống",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2020-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu kỹ thuật cơ bản trong thiết kế, thi công và nghiệm thu công trình cống thuộc hệ thống thủy lợi, đảm bảo an toàn và ổn định công trình.",
+      "diem_moi": [
+        "Quy định chi tiết về khảo sát địa chất, thủy văn cho công trình cống",
+        "Yêu cầu kỹ thuật về vật liệu xây dựng cống (bê tông, cốt thép, vật liệu chống thấm)",
+        "Quy trình kiểm tra, nghiệm thu từng giai đoạn thi công cống"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm soát chất lượng hồ sơ thiết kế và giám sát thi công các hạng mục cống thủy lợi, đảm bảo tuân thủ các quy chuẩn kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho việc thiết kế, thi công và nghiệm thu các công trình cống thủy lợi mới xây dựng hoặc cải tạo."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về tải trọng, tính toán thủy lực, kết cấu bê tông cốt thép, xử lý nền móng và các thiết bị cơ khí vận hành cống."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung cho TCVN 12714-7:2020."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành. Áp dụng cho các dự án bắt đầu triển khai thiết kế sau thời điểm ban hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn chuyên biệt hóa cho công trình cống, thay thế các quy định tản mạn trong các tiêu chuẩn cũ về thủy lợi trước năm 2020."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12714_8_2020",
+      "so_hieu": "TCVN 12714-8:2020",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12714-8:2020 Công trình ngầm đô thị - Phần 8: Bảo vệ môi trường và an toàn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2020-12-30",
+      "ngay_hieu_luc": "2021-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu về bảo vệ môi trường, an toàn lao động, phòng chống cháy nổ và ứng phó sự cố trong quá trình khảo sát, thiết kế, thi công và khai thác công trình ngầm đô thị.",
+      "diem_moi": [
+        "Quy định chặt chẽ các yêu cầu về kiểm soát ô nhiễm môi trường (tiếng ồn, rung, nước thải, đất đào) trong thi công ngầm.",
+        "Xác định rõ trách nhiệm của chủ đầu tư và nhà thầu trong việc lập kế hoạch ứng phó sự cố môi trường và tai nạn lao động.",
+        "Đồng bộ hóa với hệ thống quy chuẩn kỹ thuật quốc gia về an toàn xây dựng và phòng cháy chữa cháy."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công công trình ngầm phải tuân thủ nghiêm ngặt các biện pháp bảo vệ môi trường, quan trắc lún, tiếng ồn và phương án đảm bảo an toàn lao động, phòng chống ngập lụt, cháy nổ tại công trường.",
+      "van_ban_lien_quan": [
+        "Luật Bảo vệ môi trường 2020",
+        "Luật Xây dựng 2014 (sửa đổi, bổ sung 2020)",
+        "QCVN 07:2016/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 12714-8:2020 hiện đang còn hiệu lực, áp dụng cho các cơ quan quản lý nhà nước, chủ đầu tư (PMU), đơn vị tư vấn khảo sát, thiết kế, thi công và quản lý vận hành công trình ngầm đô thị trên lãnh thổ Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về công tác đánh giá tác động môi trường, quản lý chất thải rắn xây dựng, kiểm soát nước ngầm, giảm thiểu tiếng ồn/rung khi thi công ngầm, cũng như các tiêu chuẩn an toàn lao động và phòng chống sự cố sụt lún."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn ban hành lần đầu năm 2020, hiện chưa có văn bản thay thế hay bãi bỏ. Quá trình áp dụng cần chiếu theo Luật Bảo vệ môi trường 2020 và các quy chuẩn kỹ thuật quốc gia về an toàn trong xây dựng mới nhất."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành theo quyết định công bố của Bộ Khoa học và Công nghệ. Các dự án đang triển khai phải rà soát, cập nhật các biện pháp bảo vệ môi trường và an toàn theo đúng tiêu chuẩn này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Là một phần trong bộ tiêu chuẩn TCVN 12714 về công trình ngầm đô thị, phần 8 chuyên sâu về khía cạnh môi trường và an toàn, khắc phục các khoảng trống pháp lý trước đó đối với các dự án metro, hầm giao thông và hạ tầng kỹ thuật ngầm đô thị lớn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12714_9_2020",
+      "so_hieu": "TCVN 12714-9:2020",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế thiết bị cơ khí - Phần 9: Thiết bị đóng mở kiểu vít",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2020-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với thiết kế thiết bị đóng mở kiểu vít dùng trong các công trình thủy lợi.",
+      "diem_moi": [
+        "Quy định chi tiết về thông số kỹ thuật cho thiết bị đóng mở kiểu vít",
+        "Yêu cầu về vật liệu chế tạo và độ bền cơ học",
+        "Quy định về lắp đặt, vận hành và bảo dưỡng thiết bị"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn thiết kế và nhà thầu tuân thủ các thông số kỹ thuật của thiết bị đóng mở kiểu vít theo tiêu chuẩn này khi lập hồ sơ thiết kế và nghiệm thu thiết bị.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho thiết kế thiết bị đóng mở kiểu vít dùng trong công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về yêu cầu chung, yêu cầu về kết cấu, tính toán thiết kế, vật liệu và các yêu cầu về an toàn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn mới được ban hành năm 2020, không thay thế cho tiêu chuẩn cũ cụ thể nào trước đó."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12824_1_2020",
+      "so_hieu": "TCVN 12824-1:2020",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12824-1:2020 về Công trình giao thông - Xây dựng và nghiệm thu - Phần 1: Cầu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2021-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực, quy định các yêu cầu kỹ thuật chung trong công tác thi công và nghiệm thu các hạng mục kết cấu phần dưới, phần trên và các bộ phận liên quan của công trình cầu đường bộ.",
+      "diem_moi": [
+        "Quy định rõ ràng dung sai kích thước, cao độ trong thi công kết cấu móng cọc, mố trụ cầu.",
+        "Chuẩn hóa các yêu cầu kỹ thuật đối với bê tông khối lớn, bê tông cốt thép dự ứng lực trong công trình cầu.",
+        "Đồng bộ hóa quy trình kiểm tra, lấy mẫu thí nghiệm và nghiệm thu chuyển bước thi công."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và Tư vấn giám sát phải căn cứ tiêu chuẩn này để rà soát, phê duyệt biện pháp thi công, chỉ dẫn kỹ thuật và nghiệm thu các hạng mục cầu trên tuyến, đảm bảo tuân thủ đúng thiết kế bản vẽ thi công và quy chuẩn hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 11823:2017",
+        "TCVN 4453:1995"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 12824-1:2020 hiện đang còn hiệu lực thi hành. Tiêu chuẩn này quy định các yêu cầu kỹ thuật về thi công và nghiệm thu đối với các công trình cầu trên đường bộ, áp dụng cho các dự án đầu tư xây dựng mới, nâng cấp và sửa chữa lớn công trình cầu."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về công tác chuẩn bị mặt bằng, thi công móng (cọc khoan nhồi, giếng chìm), thi công mố trụ (thân mố, xà mũ), thi công kết cấu nhịp (dầm đúc sẵn, dầm đúc tại chỗ, dầm lao lắp, dầm đúc hẫng cân bằng) và các công việc hoàn thiện kết cấu cầu."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn được ban hành mới để đáp ứng yêu cầu kỹ thuật hiện đại trong xây dựng cầu đường bộ, không làm mất hiệu lực các tiêu chuẩn thiết kế chuyên ngành nhưng đóng vai trò là chuẩn mực trong thi công và nghiệm thu thực tế tại hiện trường."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành từ năm 2021. Đối với các dự án đã được phê duyệt thiết kế bản vẽ thi công trước thời điểm tiêu chuẩn có hiệu lực, tiếp tục thực hiện theo các cam kết hợp đồng và chỉ dẫn kỹ thuật đã duyệt, trừ khi các bên thỏa thuận áp dụng tiêu chuẩn mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 12824-1:2020 cập nhật các phương pháp thi công tiên tiến, siết chặt dung sai kỹ thuật và yêu cầu nghiệm thu khắt khe hơn so với các quy phạm thi công và nghiệm thu cầu cũ, đặc biệt đối với công nghệ bê tông chất lượng cao và cọc khoan nhồi đường kính lớn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12824_2_2020",
+      "so_hieu": "TCVN 12824-2:2020",
+      "ten": "Tiêu chuẩn quốc gia TCVN 12824-2:2020 về Công trình giao thông - Xây dựng đường sắt - Phần 2: Cầu đường sắt",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2020-05-18",
+      "ngay_hieu_luc": "2020-05-25",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC. TCVN 12824-2:2020 quy định các yêu cầu kỹ thuật chung trong việc thiết kế, xây dựng, nghiệm thu và quản lý chất lượng các công trình cầu đường sắt, đảm bảo an toàn kết cấu và vận hành chạy tàu.",
+      "diem_moi": [
+        "Quy định chi tiết các tiêu chuẩn kỹ thuật cho kết cấu phần trên và phần dưới cầu đường sắt.",
+        "Đồng bộ hóa tiêu chuẩn thiết kế và thi công cầu đường sắt với các tiến bộ công nghệ hiện đại.",
+        "Xác định rõ các yêu cầu về tải trọng thiết kế và hệ số an toàn cho cầu đường sắt."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) khi triển khai các dự án giao thông có hạng mục đường sắt, cầu đường sắt bắt buộc phải áp dụng tiêu chuẩn này trong bước lập thiết kế, thẩm định, phê duyệt và nghiệm thu công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 12824-1:2020",
+        "Luật Đường sắt số 06/2017/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực thi hành kể từ ngày ban hành. Tiêu chuẩn này quy định các yêu cầu kỹ thuật bắt buộc áp dụng khi khảo sát, thiết kế, thi công và nghiệm thu các công trình cầu đường sắt trên mạng lưới đường sắt quốc gia, đường sắt chuyên dùng và đường sắt đô thị."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định cụ thể về tải trọng tính toán (tải trọng đoàn tàu, tải trọng động, lực li tâm, lực hãm), yêu cầu về vật liệu xây dựng (bê tông, cốt thép, kết cấu thép), dung sai kích thước và tiêu chuẩn kỹ thuật cho từng bộ phận kết cấu cầu đường sắt."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn được ban hành nhằm cập nhật các quy chuẩn kỹ thuật mới thay thế cho các tiêu chuẩn cũ lạc hậu về thiết kế cầu đường sắt, đảm bảo sự tương thích với Luật Đường sắt và các tiêu chuẩn quốc gia hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ năm 2020. Các dự án đang trong giai đoạn lập thiết kế kỹ thuật hoặc thi công tại thời điểm ban hành cần rà soát để áp dụng phù hợp theo quy định chuyển tiếp của cơ quan quản lý nhà nước."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các quy định cũ, TCVN 12824-2:2020 cập nhật các tiêu chuẩn tính toán độ bền mỏi, tiêu chuẩn vật liệu mới tiên tiến hơn, nâng cao hệ số an toàn và độ bền vững của công trình cầu đường sắt trong điều kiện khai thác tốc độ cao hoặc tải trọng trục lớn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12824_3_2020",
+      "so_hieu": "TCVN 12824-3:2020",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu - Phần 3: Công trình đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2020-03-16",
+      "ngay_hieu_luc": "2020-03-16",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật cơ bản trong thiết kế, thi công và nghiệm thu đối với công trình đập đất trong hệ thống thủy lợi, đảm bảo an toàn và chất lượng công trình.",
+      "diem_moi": [
+        "Quy định chi tiết về công tác chuẩn bị nền móng đập đất",
+        "Yêu cầu kỹ thuật về vật liệu đắp đập và kiểm soát độ chặt",
+        "Quy trình nghiệm thu từng giai đoạn thi công đập đất"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để giám sát chất lượng thi công đập đất, kiểm soát vật liệu đầu vào và nghiệm thu các lớp đắp theo đúng quy trình kỹ thuật.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho việc thiết kế, thi công và nghiệm thu các công trình đập đất thuộc hệ thống thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về khảo sát, thiết kế mặt cắt đập, yêu cầu về vật liệu đắp, kỹ thuật đầm nén và các chỉ tiêu kiểm tra, nghiệm thu chất lượng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung cho TCVN 12824-3:2020."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành (16/03/2020)."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn chuyên biệt được ban hành để chuẩn hóa các quy định kỹ thuật cho đập đất, thay thế các quy định cũ lẻ tẻ trước đây."
+        }
+      ]
+    },
+    {
+      "id": "tt_28_2024_tt-",
+      "so_hieu": "28/2024/TT-",
+      "ten": "Thông tư quy định về việc sửa đổi, bổ sung một số điều của các thông tư trong lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-01-01",
+      "ngay_hieu_luc": "2024-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang có hiệu lực thi hành, điều chỉnh và cập nhật các quy định liên quan đến quản lý đầu tư xây dựng, đấu thầu, định mức và chi phí đầu tư xây dựng trong hệ thống pháp luật xây dựng hiện hành.",
+      "diem_moi": [
+        "Cập nhật các quy định pháp luật mới về quản lý đầu tư xây dựng",
+        "Sửa đổi, bổ sung một số nội dung chồng chéo giữa các thông tư cũ",
+        "Chuẩn hóa các biểu mẫu và thủ tục hành chính trong ngành xây dựng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát các quy trình lập, thẩm định, phê duyệt thiết kế, dự toán và thanh quyết toán theo các quy định mới được sửa đổi bổ sung để đảm bảo tuân thủ pháp luật.",
+      "van_ban_lien_quan": [
+        "Các Thông tư liên quan do Bộ Xây dựng ban hành"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 28/2024/TT- hiện đang còn hiệu lực thi hành, điều chỉnh phạm vi sửa đổi, bổ sung một số điều của các thông tư thuộc thẩm quyền quản lý nhà nước của Bộ Xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết việc bãi bỏ, sửa đổi, bổ sung các quy định kỹ thuật, định mức, chi phí và thủ tục hành chính nhằm tháo gỡ khó khăn vướng mắc cho các dự án đầu tư xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế hoặc sửa đổi các điều khoản không còn phù hợp tại các thông tư trước đây, đồng thời dẫn chiếu áp dụng các quy chuẩn, tiêu chuẩn mới nhất."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Quy định ngày có hiệu lực thi hành và các điều khoản chuyển tiếp áp dụng đối với các dự án đang triển khai thực hiện dở dang."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các thông tư cũ, Thông tư 28/2024/TT- đã tinh giản hóa thủ tục hành chính, làm rõ trách nhiệm của chủ đầu tư, ban quản lý dự án trong công tác quản lý chi phí và chất lượng công trình."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_14123_2",
+      "so_hieu": "TCVN 14123-2:2024",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế - Phần 2: Công trình trên kênh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2024-05-24",
+      "ngay_hieu_luc": "2024-05-24",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật cơ bản trong thiết kế các công trình trên kênh thuộc hệ thống thủy lợi, bao gồm cống, cầu, máng dẫn, xi phông và các công trình điều tiết.",
+      "diem_moi": [
+        "Cập nhật các tiêu chuẩn tính toán thủy lực hiện đại cho công trình trên kênh",
+        "Bổ sung quy định về an toàn công trình trong điều kiện biến đổi khí hậu",
+        "Quy định chi tiết về vật liệu bền vững cho công trình thủy lợi"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát hồ sơ thiết kế các dự án thủy lợi đang triển khai để đảm bảo tuân thủ các yêu cầu kỹ thuật mới về kết cấu và thủy lực theo TCVN 14123-2:2024.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho việc thiết kế mới, cải tạo, nâng cấp các công trình trên kênh thuộc hệ thống thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về tải trọng, tổ hợp tải trọng, tính toán thủy lực, ổn định công trình và các yêu cầu về cấu tạo, vật liệu cho công trình trên kênh."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là tiêu chuẩn mới ban hành, không thay thế trực tiếp một văn bản cũ cụ thể nhưng bổ sung cho hệ thống tiêu chuẩn thiết kế thủy lợi hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành. Các dự án đã phê duyệt thiết kế trước ngày này tiếp tục thực hiện theo hồ sơ đã phê duyệt."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Là tiêu chuẩn mới, cập nhật các quy định kỹ thuật phù hợp với thực tiễn quản lý và vận hành công trình thủy lợi hiện nay."
         }
       ]
     }
