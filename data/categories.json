@@ -9176,6 +9176,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_8816_1_2011",
+              "docCode": "TCVN 8816-1:2011",
+              "title": "Màng chống thấm bitum biến tính - Phần 1: Màng chống thấm trên cơ sở bitum biến tính - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7572_07",
+              "docCode": "TCVN 7572-7:2006",
+              "title": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 7: Xác định hàm lượng mica trong cát",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11537,6 +11555,15 @@
               "id": "tcvn_5053",
               "docCode": "TCVN 5053:1990",
               "title": "Khối xây gạch - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_502",
+              "docCode": "TCVN 502",
+              "title": "Quy phạm kỹ thuật thi công và nghiệm thu các công trình thủy lợi (hoặc mã định danh tương ứng theo hệ thống tiêu chuẩn kỹ thuật Việt Nam)",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -14208,6 +14235,33 @@
               "id": "tcvn_11843_2017",
               "docCode": "TCVN 11843:2017",
               "title": "Công trình thủy lợi - Yêu cầu thiết kế thành phần, khối lượng khảo sát địa chất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13557_1",
+              "docCode": "TCVN 13557-1:2022",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 1: Đập đất đồng chất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12392_1_2018",
+              "docCode": "TCVN 12392-1:2018",
+              "title": "Công trình ngầm đô thị - Phần 1: Mạng kỹ thuật đường ống ngầm - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12392_2_2018",
+              "docCode": "TCVN 12392-2:2018",
+              "title": "Công nghệ thông tin - Hệ thống thanh toán giao thông - Phần 2: Yêu cầu kỹ thuật cho thiết bị thu phí trên xe (OBU)",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

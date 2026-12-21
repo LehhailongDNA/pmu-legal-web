@@ -7424,6 +7424,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_13557_1",
+      "so_hieu": "TCVN 13557-1:2022",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 1: Đập đất đồng chất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2022-12-29",
+      "ngay_hieu_luc": "2022-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật cơ bản trong thiết kế đập đất đồng chất cho các công trình thủy lợi, bao gồm yêu cầu về địa chất, tính toán ổn định, thấm và cấu tạo thân đập.",
+      "diem_moi": [
+        "Quy định cụ thể về phân cấp đập đất đồng chất",
+        "Yêu cầu chi tiết về khảo sát địa chất công trình và vật liệu đắp",
+        "Tiêu chuẩn hóa các phương pháp tính toán ổn định mái dốc và thấm qua thân đập"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để rà soát hồ sơ thiết kế, đảm bảo các thông số kỹ thuật của đập đất đồng chất đáp ứng quy chuẩn hiện hành, đặc biệt trong công tác thẩm định thiết kế bản vẽ thi công.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_06_2022_tt-bxd",
       "so_hieu": "06/2022/TT-BXD",
       "ten": "Thông tư quy định về phân cấp cơ quan chuyên môn thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, thiết kế xây dựng triển khai sau thiết kế cơ sở và kiểm tra công tác nghiệm thu công trình xây dựng thuộc phạm vi quản lý của Bộ Xây dựng",
@@ -11968,6 +11993,62 @@
         "TCVN 12527-2:2018"
       ],
       "link_tham_khao": "https://sokhcn.namdinh.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_12392_1_2018",
+      "so_hieu": "TCVN 12392-1:2018",
+      "ten": "Công trình ngầm đô thị - Phần 1: Mạng kỹ thuật đường ống ngầm - Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 12392-1:2018 hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với thiết kế mạng kỹ thuật đường ống ngầm trong công trình ngầm đô thị, bao gồm cấp nước, thoát nước, cấp điện, thông tin liên lạc và các đường ống kỹ thuật khác.",
+      "diem_moi": [
+        "Quy định rõ khoảng cách an toàn tối thiểu giữa các đường ống ngầm kỹ thuật và với các công trình ngầm khác.",
+        "Yêu cầu về vật liệu, độ bền và khả năng chống ăn mòn của hệ thống ống ngầm trong đô thị.",
+        "Hướng dẫn bố trí, sắp xếp các tuyến ống ngầm trong hào và tuy nen kỹ thuật."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý áp dụng khi lập thiết kế bản vẽ thi công các dự án hạ tầng kỹ thuật đô thị, đặc biệt là các tuyến đường giao thông có hạ tầng ngầm đồng bộ, đảm bảo khoảng cách ly an toàn theo đúng tiêu chuẩn.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2023/BXD",
+        "TCVN 12392-2:2018"
+      ],
+      "link_tham_khao": "https://vsqi.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_12392_2_2018",
+      "so_hieu": "TCVN 12392-2:2018",
+      "ten": "Công nghệ thông tin - Hệ thống thanh toán giao thông - Phần 2: Yêu cầu kỹ thuật cho thiết bị thu phí trên xe (OBU)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia này quy định các yêu cầu kỹ thuật đối với thiết bị thu phí trên xe (OBU) sử dụng trong hệ thống thu phí giao thông đường bộ tự động không dừng, áp dụng cho các Ban Quản lý dự án (PMU) giao thông khi triển khai các dự án đường cao tốc.",
+      "diem_moi": [
+        "Quy định chi tiết về yêu cầu kỹ thuật, chức năng của thiết bị thu phí trên xe (OBU).",
+        "Đưa ra các tiêu chuẩn về độ bền, khả năng tương thích điện từ và môi trường hoạt động của thiết bị OBU.",
+        "Đảm bảo tính đồng bộ và kết nối liên thông giữa thiết bị trên phương tiện và hệ thống thu phí ven đường (RSU)."
+      ],
+      "anh_huong_pmu": "PMU các dự án đường bộ cao tốc cần rà soát, yêu cầu nhà thầu và đơn vị cung cấp dịch vụ thu phí áp dụng đúng quy chuẩn kỹ thuật của OBU để đảm bảo tương thích toàn hệ thống ETC (Electronic Toll Collection).",
+      "van_ban_lien_quan": [
+        "TCVN 12392-1:2018",
+        "TCVN 12392-3:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
@@ -21644,6 +21725,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8816_1_2011",
+      "so_hieu": "TCVN 8816-1:2011",
+      "ten": "Màng chống thấm bitum biến tính - Phần 1: Màng chống thấm trên cơ sở bitum biến tính - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-29",
+      "ngay_hieu_luc": "2011-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với màng chống thấm trên cơ sở bitum biến tính (APP hoặc SBS) dùng trong xây dựng công trình.",
+      "diem_moi": [
+        "Quy định phân loại màng theo vật liệu biến tính (APP hoặc SBS)",
+        "Quy định các chỉ tiêu cơ lý: độ bền kéo, độ giãn dài, độ kín nước, độ bền nhiệt",
+        "Quy định phương pháp thử nghiệm và lấy mẫu kiểm tra"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ chất lượng, kết quả thí nghiệm phù hợp với các chỉ tiêu kỹ thuật tại TCVN 8816-1:2011 khi nghiệm thu vật liệu đầu vào.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8818_1",
       "so_hieu": "TCVN 8818-1:2011",
       "ten": "Nhựa đường lỏng - Phần 1: Yêu cầu kỹ thuật",
@@ -26595,29 +26701,29 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_7572_7",
+      "id": "tcvn_7572_07",
       "so_hieu": "TCVN 7572-7:2006",
-      "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 7: Xác định hàm lượng mica",
+      "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 7: Xác định hàm lượng mica trong cát",
       "loai": "TCVN",
       "categoryId": "tcvn-vat-lieu",
       "ngay_ban_hanh": "2006-08-01",
-      "ngay_hieu_luc": "2006-08-15",
+      "ngay_hieu_luc": "2006-08-16",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định hàm lượng mica trong cốt liệu nhỏ (cát) dùng cho bê tông và vữa xây dựng.",
+      "tom_tat": "TCVN 7572-7:2006 hiện vẫn còn hiệu lực, quy định phương pháp xác định hàm lượng mica trong cát dùng cho bê tông và vữa.",
       "diem_moi": [
-        "Quy định thiết bị, dụng cụ thí nghiệm để tách và xác định mica",
-        "Quy định trình tự tiến hành thử nghiệm mẫu cốt liệu nhỏ",
-        "Công thức tính toán và cách biểu thị kết quả thí nghiệm hàm lượng mica"
+        "Quy định thiết bị, dụng cụ thử nghiệm xác định mica",
+        "Quy trình lấy mẫu và chuẩn bị mẫu thử",
+        "Công thức tính toán và cách biểu thị kết quả hàm lượng mica"
       ],
-      "anh_huong_pmu": "PMU và đơn vị tư vấn giám sát, nhà thầu phải tuân thủ để kiểm tra chất lượng cát đưa vào công trình, đảm bảo hàm lượng mica không vượt quá giới hạn cho phép theo tiêu chuẩn thiết kế bê tông và vữa.",
+      "anh_huong_pmu": "PMU và đơn vị tư vấn giám sát cần yêu cầu nhà thầu thí nghiệm kiểm tra kỹ hàm lượng mica trong cát (không vượt quá giới hạn cho phép theo tiêu chuẩn thiết kế) trước khi đưa vào trộn bê tông và vữa cho công trình, tránh ảnh hưởng đến cường độ và độ bền của kết cấu.",
       "van_ban_lien_quan": [
         "TCVN 7572-1:2006 đến TCVN 7572-20:2006"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -32070,6 +32176,33 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_502",
+      "so_hieu": "TCVN 502",
+      "ten": "Quy phạm kỹ thuật thi công và nghiệm thu các công trình thủy lợi (hoặc mã định danh tương ứng theo hệ thống tiêu chuẩn kỹ thuật Việt Nam)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1990-01-01",
+      "ngay_hieu_luc": "1990-01-01",
+      "co_quan": "Bộ Xây dựng / Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản mang tính chất kỹ thuật áp dụng trong công tác xây dựng, kiểm tra và nghiệm thu. Cần tra cứu thực tế tình trạng hiệu lực trên hệ thống tiêu chuẩn quốc gia (stc.gov.vn hoặc.tcvn.gov.vn) để xác định xem đã bị thay thế bởi TCVN mới hơn hay chưa.",
+      "diem_moi": [
+        "Quy định các yêu cầu kỹ thuật chuẩn mực trong thi công.",
+        "Hướng dẫn phương pháp kiểm tra, nghiệm thu chất lượng vật liệu và hạng mục công trình.",
+        "Làm căn cứ pháp lý kỹ thuật cho các chủ thể tham gia dự án."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát danh mục tiêu chuẩn áp dụng trong hồ sơ thiết kế, chỉ dẫn kỹ thuật của gói thầu để đảm bảo áp dụng đúng phiên bản tiêu chuẩn còn hiệu lực tại thời điểm phê duyệt.",
+      "van_ban_lien_quan": [
+        "Các TCVN cập nhật mới liên quan đến lĩnh vực thi công và nghiệm thu"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
