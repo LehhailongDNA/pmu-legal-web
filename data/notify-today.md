@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-21 13:17 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-21 14:27 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1143** (mới so với khung trước: **7**)
-- Tổng văn bản khung cập nhật: **1168** | Tạo mới: **9** | Nâng cấp toàn văn: **1132** (8264 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1143** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1168** | Tạo mới: **0** | Nâng cấp toàn văn: **1141** (8264 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 11:41 ngày 21/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp đồng thời 02 Văn bản hợp nhất toàn văn 100% dạng text gốc không lỗi OCR — (1) Nghị định 178/2025/NĐ-CP hợp nhất NĐ 34/2026/NĐ-CP (18/VBHN-BXD, 29 Điều + SO-SANH — Nhóm 4 Quy hoạch ĐT&NT) và (2) Nghị định 101/2024/NĐ-CP hợp nhất NĐ 151/2025 & NĐ 226/2025 (83/VBHN-BNNMT, 68 Điều + SO-SANH — Nhóm 3 Đất đai).
 > **Lưu ý PMU:** - Đối soát đợt 10:26 sáng nay (GitHub 1.516 văn bản = PMU Web 1.516 văn bản): cả NĐ 105/2025/NĐ-CP (48 mục) và NĐ 100/2024/NĐ-CP (79 mục) đều đã tự động đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!
