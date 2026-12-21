@@ -9131,6 +9131,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_2092",
+              "docCode": "TCVN 2092:2008",
+              "title": "Sơn - Phương pháp xác định độ bám dính của màng bằng phương pháp cắt",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11429,6 +11438,42 @@
               "id": "tcvn_12824_3_2020",
               "docCode": "TCVN 12824-3:2020",
               "title": "Công trình thủy lợi - Yêu cầu kỹ thuật về thiết kế, thi công và nghiệm thu - Phần 3: Công trình đập đất",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_10237_2",
+              "docCode": "TCVN 10237-2:2013",
+              "title": "Cầu đường sắt - Tải trọng thử nghiệm - Phần 2: Cầu thép",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9339_2012",
+              "docCode": "TCVN 9339:2012",
+              "title": "Công trình bê tông cốt thép - Thi công và nghiệm thu mối nối dập",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8863_2011",
+              "docCode": "TCVN 8863:2011",
+              "title": "Mặt đường láng nhựa nóng - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8222",
+              "docCode": "TCVN 8222:2009",
+              "title": "TCVN 8222:2009 về Công trình thủy lợi - Quy định chung về quản lý chất lượng xây dựng",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -14064,6 +14109,33 @@
               "id": "tcvn_5500",
               "docCode": "TCVN 5500:1991",
               "title": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu cơ bản trong thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_14524_2025",
+              "docCode": "TCVN 14524:2025",
+              "title": "Tiêu chuẩn quốc gia TCVN 14524:2025 về Công trình xây dựng - Yêu cầu chung",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9406",
+              "docCode": "TCVN 9406:2012",
+              "title": "Đường cáp treo - Yêu cầu an toàn về kết cấu",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_44270",
+              "docCode": "TCVN 4427:1987",
+              "title": "Máy xây dựng - Phân loại và hệ thống ký hiệu",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

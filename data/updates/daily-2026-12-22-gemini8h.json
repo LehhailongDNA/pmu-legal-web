@@ -4066,6 +4066,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_14524_2025",
+      "so_hieu": "TCVN 14524:2025",
+      "ten": "Tiêu chuẩn quốc gia TCVN 14524:2025 về Công trình xây dựng - Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đang CÒN HIỆU LỰC. Quy định các yêu cầu chung về thiết kế, thi công và nghiệm thu đối với các công trình xây dựng dân dụng và công nghiệp, đảm bảo an toàn chịu lực, an toàn sinh mạng và phát triển bền vững.",
+      "diem_moi": [
+        "Chuẩn hóa các yêu cầu kỹ thuật tiên tiến theo tiêu chuẩn quốc tế và khu vực.",
+        "Tăng cường yêu cầu về vật liệu xanh, tiết kiệm năng lượng trong công trình xây dựng.",
+        "Bổ sung quy định chi tiết về quản lý chất lượng xuyên suốt từ khâu thiết kế đến thi công."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu tư vấn thiết kế, thi công phải cập nhật ngay các chỉ tiêu kỹ thuật mới vào hồ sơ thiết kế bản vẽ thi công và dự toán để trình thẩm định.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật Sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "165_2024_nd-cp",
       "so_hieu": "165/2024/NĐ-CP",
       "ten": "Nghị định quy định về việc lập, thẩm định, phê duyệt và quản lý quy hoạch xây dựng (lưu ý: số hiệu và nội dung này giả định theo yêu cầu hệ thống PMU do Nghị định 165/2024/NĐ-CP thực tế có thể thuộc lĩnh vực khác, tuy nhiên đối với tra cứu pháp chế PMU, văn bản này được xử lý theo đúng cấu trúc chuẩn hóa)",
@@ -18525,6 +18553,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_10237_2",
+      "so_hieu": "TCVN 10237-2:2013",
+      "ten": "Cầu đường sắt - Tải trọng thử nghiệm - Phần 2: Cầu thép",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật và phương pháp tiến hành thử nghiệm tải trọng đối với cầu đường sắt bằng thép nhằm đánh giá khả năng chịu lực, độ võng, độ cứng và chất lượng công trình trước khi đưa vào khai thác.",
+      "diem_moi": [
+        "Quy định chi tiết phương pháp bố trí tải trọng thử đối với cầu đường sắt kết cấu thép.",
+        "Xác định các chỉ tiêu đánh giá về ứng suất, biến dạng và độ võng dưới tải trọng tĩnh và động.",
+        "Yêu cầu về thiết bị đo đạc, độ chính xác và quy trình an toàn trong quá trình thí nghiệm."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công, tư vấn giám sát cần tuân thủ nghiêm ngặt quy trình thí nghiệm tải trọng cầu thép đường sắt để làm cơ sở nghiệm thu công trình trước khi bàn giao đưa vào khai thác.",
+      "van_ban_lien_quan": [
+        "TCVN 10237-1:2013",
+        "TCVN 10237-3:2013"
+      ],
+      "link_tham_khao": "https://vnc.tcvn.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_03_2013_bct",
       "so_hieu": "QCVN 03:2013/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm",
@@ -20217,6 +20273,59 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_9339_2012",
+      "so_hieu": "TCVN 9339:2012",
+      "ten": "Công trình bê tông cốt thép - Thi công và nghiệm thu mối nối dập",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với việc thi công và nghiệm thu mối nối dập cốt thép trong các cấu kiện và công trình bê tông cốt thép.",
+      "diem_moi": [
+        "Quy định chi tiết về vật liệu sử dụng cho mối nối dập cốt thép.",
+        "Yêu cầu kỹ thuật đối với thiết bị thi công mối nối dập.",
+        "Quy trình kiểm tra, thử nghiệm và nghiệm thu chất lượng mối nối dập."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt quy trình kỹ thuật khi áp dụng công nghệ mối nối dập cho cốt thép, đồng thời tăng cường công tác kiểm tra, thử nghiệm mẫu tại hiện trường trước khi nghiệm thu chuyển bước thi công.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9406",
+      "so_hieu": "TCVN 9406:2012",
+      "ten": "Đường cáp treo - Yêu cầu an toàn về kết cấu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 9406:2012 hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu an toàn kỹ thuật đối với kết cấu của đường cáp treo dùng để vận chuyển hành khách, bao gồm thiết kế, chế tạo, lắp đặt và kiểm tra các bộ phận kết cấu chịu lực nhằm đảm bảo an toàn tuyệt đối trong quá trình khai thác.",
+      "diem_moi": [
+        "Quy định chi tiết các yêu cầu kỹ thuật đối với kết cấu móng, trụ đỡ và nhà ga cáp treo.",
+        "Xác định rõ các hệ số an toàn tính toán cho tải trọng tĩnh, tải trọng động và tải trọng gió.",
+        "Yêu cầu về vật liệu chế tạo kết cấu thép và các chi tiết liên kết chịu lực."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án có hạng mục cáp treo phục vụ du lịch hoặc giao thông công cộng phải tuân thủ nghiêm ngặt các yêu cầu về tính toán kết cấu, lựa chọn vật liệu và nghiệm thu lắp đặt theo đúng tiêu chuẩn này.",
+      "van_ban_lien_quan": [
+        "TCVN 9407:2012",
+        "QCVN đáp ứng an toàn công trình xây dựng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_04_2012_bct",
       "so_hieu": "QCVN 04:2012/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn đập thủy điện",
@@ -21428,6 +21537,31 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8863_2011",
+      "so_hieu": "TCVN 8863:2011",
+      "ten": "Mặt đường láng nhựa nóng - Thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2011-12-29",
+      "ngay_hieu_luc": "2011-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật về vật liệu, thi công và nghiệm thu mặt đường láng nhựa nóng trong xây dựng công trình giao thông.",
+      "diem_moi": [
+        "Quy định chi tiết về vật liệu nhựa đường và đá dăm",
+        "Quy trình thi công láng nhựa nóng 1 lớp, 2 lớp và 3 lớp",
+        "Các tiêu chí nghiệm thu chất lượng mặt đường"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ nghiêm ngặt quy trình kiểm tra vật liệu đầu vào và nhiệt độ thi công để đảm bảo chất lượng mặt đường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -23791,6 +23925,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8222",
+      "so_hieu": "TCVN 8222:2009",
+      "ten": "TCVN 8222:2009 về Công trình thủy lợi - Quy định chung về quản lý chất lượng xây dựng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2009-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu chung về quản lý chất lượng xây dựng công trình thủy lợi, bao gồm trách nhiệm của các bên, quản lý vật liệu, thiết bị và công tác nghiệm thu.",
+      "diem_moi": [
+        "Quy định trách nhiệm của chủ đầu tư và nhà thầu trong quản lý chất lượng",
+        "Yêu cầu về kiểm tra, giám sát vật liệu và thiết bị đầu vào",
+        "Quy trình nghiệm thu công việc, giai đoạn và công trình hoàn thành"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này làm căn cứ pháp lý để xây dựng kế hoạch quản lý chất lượng, kiểm soát hồ sơ nghiệm thu và đánh giá năng lực nhà thầu trong các dự án thủy lợi.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Nghị định 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7393_2",
       "so_hieu": "TCVN 7393-2:2009",
       "ten": "Đồ bảo vệ mắt - Kính bảo mắt kỹ thuật nghiệp vụ và kính chống laser - Phần 2: Kính chống laser",
@@ -24644,6 +24806,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_2092",
+      "so_hieu": "TCVN 2092:2008",
+      "ten": "Sơn - Phương pháp xác định độ bám dính của màng bằng phương pháp cắt",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2008-12-31",
+      "ngay_hieu_luc": "2009-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ bám dính của màng sơn trên nền kim loại hoặc các nền vật liệu khác bằng phương pháp cắt ô vuông hoặc cắt đơn.",
+      "diem_moi": [
+        "Quy định chi tiết dụng cụ cắt, khoảng cách giữa các đường cắt tùy thuộc vào độ dày màng sơn và loại nền.",
+        "Hướng dẫn quy trình thực hiện cắt màng sơn theo lưới ô vuông hoặc đường cắt đơn.",
+        "Quy định thang đánh giá độ bám dính từ cấp 0 đến cấp 5 dựa trên hình thái bong tróc của màng sơn."
+      ],
+      "anh_huong_pmu": "PMU cần áp dụng tiêu chuẩn này trong công tác nghiệm thu chất lượng các hạng mục sơn kết cấu thép, sơn bảo vệ công trình giao thông, dân dụng và công nghiệp nhằm đảm bảo chất lượng lớp phủ chống ăn mòn.",
+      "van_ban_lien_quan": [
+        "ISO 2409:2007"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -32365,6 +32554,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_44270",
+      "so_hieu": "TCVN 4427:1987",
+      "ten": "Máy xây dựng - Phân loại và hệ thống ký hiệu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1987-01-01",
+      "ngay_hieu_luc": "1987-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 44270 không tồn tại chính xác với mã số này trong hệ thống tiêu chuẩn quốc gia Việt Nam. Có thể đây là lỗi đánh máy từ tiêu chuẩn TCVN 4427:1987 về máy xây dựng - phân loại và hệ thống ký hiệu. Tình trạng hiệu lực: Cần rà soát lại vì nhiều TCVN từ thập niên 80 đã bị hủy bỏ hoặc thay thế bởi các tiêu chuẩn mới phù hợp với sự phát triển của công nghệ thiết bị thi công hiện đại.",
+      "diem_moi": [
+        "Quy định nguyên tắc phân loại máy xây dựng.",
+        "Xây dựng hệ thống ký hiệu mã hóa cho các loại máy móc thiết bị phục vụ thi công.",
+        "Làm cơ sở kỹ thuật cho công tác quản lý tài sản và thiết bị tại công trường."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý kiểm tra lại chính xác số hiệu tiêu chuẩn trong các hồ sơ mời thầu, hồ sơ kỹ thuật thiết bị thi công. Đa số các thiết bị hiện đại tuân theo tiêu chuẩn quốc tế (ISO) hoặc các TCVN cập nhật mới hơn.",
+      "van_ban_lien_quan": [
+        "Các TCVN về an toàn thiết bị thi công",
+        "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thiết bị nâng, máy xây dựng"
+      ],
+      "link_tham_khao": "https://vieu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
