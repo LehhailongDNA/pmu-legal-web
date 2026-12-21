@@ -1,13 +1,9 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Cập nhật các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật xây dựng mới ban hành trong tuần, áp dụng ngay theo hiệu lực pháp lý quy định tại từng văn bản để điều chỉnh công tác quản lý dự án.",
-    "luu_y_pmu": [
-      "- Rà soát toàn bộ danh mục văn bản mới để cập nhật vào hệ thống ISO và quy trình quản lý dự án của PMU.",
-      "- Phổ biến các nội dung thay đổi về định mức, đơn giá, tiêu chuẩn kỹ thuật đến các phòng chuyên môn và nhà thầu tư vấn, thi công.",
-      "- Kiểm tra hiệu lực thi hành để tránh áp dụng sai văn bản đối với các gói thầu đang triển khai lựa chọn nhà thầu hoặc chuẩn bị nghiệm thu."
-    ]
+    "nguyen_tac_ap_dung": "Trong khoảng thời gian từ 15/12/2026 đến 22/12/2026 không có văn bản quy phạm pháp luật hoặc quy chuẩn/tiêu chuẩn xây dựng mới nào được ban hành hoặc công bố.",
+    "luu_y_pmu": "Tiếp tục tuân thủ và áp dụng hệ thống văn bản quy phạm pháp luật, tiêu chuẩn, quy chuẩn kỹ thuật hiện hành; chủ động rà soát tiến độ thực hiện các dự án theo kế hoạch; duy trì việc theo dõi, cập nhật thông tin pháp luật định kỳ từ các cổng thông tin chính thức."
   },
   "items": [],
-  "note": "gemini:gemini-flash-lite-latest"
+  "note": "gemini:gemini-flash-latest"
 }
