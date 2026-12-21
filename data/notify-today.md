@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-21 09:57 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-21 10:11 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1110** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1135** | Tạo mới: **0** | Nâng cấp toàn văn: **1108** (7893 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1118** (mới so với khung trước: **8**)
+- Tổng văn bản khung cập nhật: **1143** | Tạo mới: **10** | Nâng cấp toàn văn: **1106** (7976 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 10:44 ngày 20/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): nâng cấp toàn văn 100% Nghị định 115/2024/NĐ-CP (Luật Đấu thầu về lựa chọn nhà đầu tư dự án đầu tư có sử dụng đất — Nhóm 2, thay thế bản tóm tắt 5 điều trên kho 1.296 văn bản), trích trực tiếp từ PDF ký số 115-nd.signed.pdf trên datafiles.chinhphu.vn.
-> **Lưu ý PMU:** - Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 25/2020/NĐ-CP (hết hiệu lực, thay bởi NĐ 115/2024/NĐ-CP).
-- Lưu ý đồng bộ Drive: Gói 09:11 (`daily-2026-12-20-0911.json` — NĐ 103/2024 & NĐ 347/2025) và gói 10:44 (`daily-2026-12-20-1044.json` — NĐ 115/2024) đều đã nằm trên Drive và trong PMU-Sync-Manifest; cần xác nhận 1 lần quyền chia sẻ công khai để Bot GitHub tự kéo về.
+> **Nguyên tắc áp dụng:** Đợt 09:53 ngày 21/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn 100% Nghị định 105/2025/NĐ-CP (47 Điều + SO-SANH — hướng dẫn Luật PCCC & CNCH 55/2024/QH15, Nhóm 4), trích trực tiếp từ PDF ký số 105-ndcp.signed.pdf trên datafiles.chinhphu.vn.
+> **Lưu ý PMU:** - Đối soát đợt trước (GitHub 1.497 văn bản = PMU Web 1.497 văn bản): toàn bộ 10 văn bản các đợt 19–20/12 (88/2024, 85/2025, 275/2025, 71/2024, 254/2025, 22/2026, 291/2025, 103/2024, 347/2025, 115/2024) đều đã đồng bộ đủ 100% toàn văn và mục SO-SANH trên cả GitHub lẫn PMU Web.
+- Cảnh báo văn bản hết hiệu lực trên web (Lớp 4): 04 Nghị định PCCC cũ hiện đang tồn tại bản tóm tắt 3–5 điều trên GitHub & PMU Web cần đánh dấu HẾT HIỆU LỰC từ 01/07/2025 (thay bằng NĐ 105/2025/NĐ-CP): 136/2020/NĐ-CP (136_2020_nd_cp), 50/2024/NĐ-CP (50_2024_nd_cp), 83/2017/NĐ-CP (83_2017_nd_cp), 78/2011/NĐ-CP (78_2011_nd_cp).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

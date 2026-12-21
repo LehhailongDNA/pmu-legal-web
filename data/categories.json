@@ -3069,6 +3069,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "105_2025_nd_cp",
+              "docCode": "105/2025/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 48
             }
           ]
         },
@@ -8618,6 +8627,60 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7571_1",
+              "docCode": "TCVN 7571-1:2019",
+              "title": "Cốt thép để bê tông cốt thép - Phần 1: Thép thanh vằn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7571_2",
+              "docCode": "TCVN 7571-2:2019",
+              "title": "Cốt thép bê tông cốt thép - Phần 2: Thép thanh vằn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7571_11",
+              "docCode": "TCVN 7571-11:2019",
+              "title": "Cáp thép - Phương pháp thử - Phần 11: Xác định độ bền uốn lặp lại",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7571_15",
+              "docCode": "TCVN 7571-15:2019",
+              "title": "Cửa sổ và cửa đi bằng hợp kim nhôm - Phần 15: Phương pháp xác định độ bền va đập",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7571_16",
+              "docCode": "TCVN 7571-16:2017",
+              "title": "Cáp thép - Phương pháp thử - Phần 16: Xác định độ bền mỏi uốn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11228_2",
+              "docCode": "TCVN 11228-2:2015",
+              "title": "Độ bền của kết cấu bê tông - Phần 2: Xác định độ sâu thâm nhập của nước chịu áp lực",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10565,6 +10628,15 @@
               "id": "tcxd_70",
               "docCode": "TCXD 70:1977",
               "title": "Tiêu chuẩn xây dựng TCXD 70:1977 về Công tác trắc địa trong xây dựng công trình ngầm",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6364",
+              "docCode": "TCVN 6364:2010",
+              "title": "Cần trục - Thử tải - Phương pháp và quy trình",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -12885,6 +12957,24 @@
               "id": "tcvn_2362",
               "docCode": "TCVN 2362:1993",
               "title": "Tiêu chuẩn thiết kế chiếu sáng tự nhiên và chiếu sáng nhân tạo trong công trình công nghiệp",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6523",
+              "docCode": "TCVN 6523:2018",
+              "title": "Đường ống dẫn chính bằng thép dùng cho hệ thống cung cấp khí đốt",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11228_1",
+              "docCode": "TCVN 11228-1:2015",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 1: Đập đất đầm nén",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

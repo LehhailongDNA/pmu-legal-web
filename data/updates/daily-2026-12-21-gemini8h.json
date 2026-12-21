@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 10:44 ngày 20/12/2026 chuẩn 4 lớp Bot V5 (tự động đồng bộ qua Google Drive PMU-Sync-Manifest): nâng cấp toàn văn 100% Nghị định 115/2024/NĐ-CP (Luật Đấu thầu về lựa chọn nhà đầu tư dự án đầu tư có sử dụng đất — Nhóm 2, thay thế bản tóm tắt 5 điều trên kho 1.296 văn bản), trích trực tiếp từ PDF ký số 115-nd.signed.pdf trên datafiles.chinhphu.vn.",
-    "luu_y_pmu": "- Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 25/2020/NĐ-CP (hết hiệu lực, thay bởi NĐ 115/2024/NĐ-CP).\n- Lưu ý đồng bộ Drive: Gói 09:11 (`daily-2026-12-20-0911.json` — NĐ 103/2024 & NĐ 347/2025) và gói 10:44 (`daily-2026-12-20-1044.json` — NĐ 115/2024) đều đã nằm trên Drive và trong PMU-Sync-Manifest; cần xác nhận 1 lần quyền chia sẻ công khai để Bot GitHub tự kéo về."
+    "nguyen_tac_ap_dung": "Đợt 09:53 ngày 21/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn 100% Nghị định 105/2025/NĐ-CP (47 Điều + SO-SANH — hướng dẫn Luật PCCC & CNCH 55/2024/QH15, Nhóm 4), trích trực tiếp từ PDF ký số 105-ndcp.signed.pdf trên datafiles.chinhphu.vn.",
+    "luu_y_pmu": "- Đối soát đợt trước (GitHub 1.497 văn bản = PMU Web 1.497 văn bản): toàn bộ 10 văn bản các đợt 19–20/12 (88/2024, 85/2025, 275/2025, 71/2024, 254/2025, 22/2026, 291/2025, 103/2024, 347/2025, 115/2024) đều đã đồng bộ đủ 100% toàn văn và mục SO-SANH trên cả GitHub lẫn PMU Web.\n- Cảnh báo văn bản hết hiệu lực trên web (Lớp 4): 04 Nghị định PCCC cũ hiện đang tồn tại bản tóm tắt 3–5 điều trên GitHub & PMU Web cần đánh dấu HẾT HIỆU LỰC từ 01/07/2025 (thay bằng NĐ 105/2025/NĐ-CP): 136/2020/NĐ-CP (136_2020_nd_cp), 50/2024/NĐ-CP (50_2024_nd_cp), 83/2017/NĐ-CP (83_2017_nd_cp), 78/2011/NĐ-CP (78_2011_nd_cp)."
   },
   "items": [
     {
@@ -2419,6 +2419,44 @@
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "105_2025_nd_cp",
+      "so_hieu": "105/2025/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-05-15",
+      "ngay_hieu_luc": "2025-07-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Phạm Minh Chính",
+      "linh_vuc": "pccc-cnch",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 47 Điều của Nghị định 105/2025/NĐ-CP (hiệu lực 01/07/2025) hướng dẫn thi hành Luật PCCC & CNCH 55/2024/QH15, thay thế toàn bộ NĐ 136/2020/NĐ-CP, NĐ 50/2024/NĐ-CP, NĐ 83/2017/NĐ-CP và NĐ 78/2011/NĐ-CP; quy định mới về thẩm định thiết kế và kiểm tra nghiệm thu PCCC phân tách giữa cơ quan chuyên môn về xây dựng và cơ quan Công an, cấp phép lưu thông phương tiện PCCC, cơ sở dữ liệu truyền tin báo cháy và sửa đổi trực tiếp NĐ 175/2024/NĐ-CP, NĐ 67/2023/NĐ-CP.",
+      "diem_moi": [
+        "Thay thế hoàn toàn 04 Nghị định cũ (136/2020/NĐ-CP, 50/2024/NĐ-CP, 83/2017/NĐ-CP, 78/2011/NĐ-CP) từ ngày 01/07/2025.",
+        "Chuyển cơ chế \"thẩm duyệt PCCC\" sang \"thẩm định thiết kế về PCCC\", phân định rõ nội dung thẩm định giữa cơ quan chuyên môn về xây dựng và cơ quan Công an (Điều 6–11).",
+        "Cho phép cơ quan chuyên môn về xây dựng chủ trì phối hợp Công an kiểm tra công tác nghiệm thu PCCC đồng thời với nghiệm thu công trình xây dựng (Điều 11).",
+        "Sửa đổi trực tiếp Nghị định 175/2024/NĐ-CP (quản lý hoạt động xây dựng) và Nghị định 67/2023/NĐ-CP (bảo hiểm cháy, nổ bắt buộc) tại Điều 44.",
+        "Chuyển từ kiểm định lô sang cấp phép lưu thông phương tiện PCCC (Điều 23); tem kiểm định PCCC cũ tiếp tục dùng đến hết 30/06/2026 (Điều 46 khoản 1)."
+      ],
+      "anh_huong_pmu": "Ban QLDA và Chủ đầu tư áp dụng bắt buộc cho toàn bộ hồ sơ thẩm định Báo cáo NCKT, Thiết kế triển khai sau TKCS và kiểm tra công tác nghiệm thu PCCC từ 01/07/2025; rà soát quy định chuyển tiếp tại Điều 46 đối với các dự án đã thẩm duyệt trước 01/07/2025, cập nhật điều khoản bảo hiểm cháy nổ bắt buộc (Điều 44) và lộ trình kết nối thiết bị truyền tin báo cháy (Điều 27).",
+      "van_ban_lien_quan": [
+        "55/2024/QH15",
+        "175/2024/NĐ-CP",
+        "67/2023/NĐ-CP",
+        "36/2025/TT-BCA",
+        "37/2025/TT-BCA",
+        "136/2020/NĐ-CP",
+        "50/2024/NĐ-CP",
+        "83/2017/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=213702",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/5/105-ndcp.signed.pdf",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1rTbEVR-x7g",
+      "articleCount": 48,
       "hasFullText": true
     },
     {
@@ -10068,6 +10106,116 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7571_1",
+      "so_hieu": "TCVN 7571-1:2019",
+      "ten": "Cốt thép để bê tông cốt thép - Phần 1: Thép thanh vằn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2020-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (Thay thế cho TCVN 7571-1:2006). Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với thép thanh vằn dùng làm cốt thép cho bê tông cốt thép.",
+      "diem_moi": [
+        "Quy định chi tiết về mác thép, thành phần hóa học và cơ tính của thép thanh vằn.",
+        "Cập nhật các phương pháp thử nghiệm cơ lý tính (kéo, uốn, uốn lại) phù hợp với tiêu chuẩn quốc tế hiện hành.",
+        "Quy định rõ về quy cách, kích thước, khối lượng 1 mét dài và dung sai cho phép."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công bắt buộc phải kiểm tra chứng chỉ chất lượng, kết quả thí nghiệm kéo/uốn của thép thanh vằn tại hiện trường phải tuân thủ nghiêm ngặt TCVN 7571-1:2019 trước khi nghiệm thu đưa vào kết cấu công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 7571-2:2019",
+        "TCVN 1651-2:2018"
+      ],
+      "link_tham_khao": "https://vqah.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7571_2",
+      "so_hieu": "TCVN 7571-2:2019",
+      "ten": "Cốt thép bê tông cốt thép - Phần 2: Thép thanh vằn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2020-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7571-2:2019 hiện đang Còn hiệu lực, thay thế cho TCVN 7571-2:2006. Tiêu chuẩn này quy định các yêu cầu kỹ thuật, phương pháp thử, quy định về ghi nhãn, bao gói, vận chuyển và bảo quản đối với thép thanh vằn dùng trong bê tông cốt thép.",
+      "diem_moi": [
+        "Quy định rõ các mác thép, giới hạn chảy, độ bền kéo và độ dãn dài tương đối theo tiêu chuẩn kỹ thuật hiện đại.",
+        "Bổ sung các yêu cầu kỹ thuật khắt khe hơn về dung sai kích thước và khối lượng của thanh thép.",
+        "Cập nhật phương pháp thử cơ tính, thử uốn và thử uốn lại phù hợp với tiêu chuẩn quốc tế (ISO)."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu nhà thầu xây lắp và đơn vị tư vấn giám sát kiểm soát chặt chẽ chứng chỉ chất lượng (CO/CQ), kết quả thí nghiệm độc lập tại hiện trường đối với thép thanh vằn sử dụng cho kết cấu công trình, đảm bảo đáp ứng nghiêm ngặt mức giới hạn cơ tính theo TCVN 7571-2:2019 trước khi nghiệm thu đưa vào công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 7571-1:2019",
+        "TCVN 7571-3:2019",
+        "TCVN 1651-2:2018"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7571_11",
+      "so_hieu": "TCVN 7571-11:2019",
+      "ten": "Cáp thép - Phương pháp thử - Phần 11: Xác định độ bền uốn lặp lại",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2020-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử xác định độ bền uốn lặp lại đối với cáp thép, áp dụng trong công tác kiểm định chất lượng vật liệu xây dựng tại các dự án do PMU quản lý.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị thử nghiệm uốn lặp lại đối với cáp thép.",
+        "Chuẩn hóa quy trình chuẩn bị mẫu thử và điều kiện thử nghiệm.",
+        "Công thức tính toán và phương pháp đánh giá kết quả độ bền uốn."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu nhà thầu và đơn vị thí nghiệm độc lập tuân thủ nghiêm ngặt phương pháp thử này khi kiểm định chất lượng cáp thép sử dụng cho cầu treo, cẩu tháp, và các kết cấu chịu lực tạm thời hoặc vĩnh cửu tại công trường.",
+      "van_ban_lien_quan": [
+        "TCVN 7571-1:2006",
+        "TCVN 7571-2:2006"
+      ],
+      "link_tham_khao": "https://sokhoahoc.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7571_15",
+      "so_hieu": "TCVN 7571-15:2019",
+      "ten": "Cửa sổ và cửa đi bằng hợp kim nhôm - Phần 15: Phương pháp xác định độ bền va đập",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2019-12-31",
+      "ngay_hieu_luc": "2019-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ bền va đập của cửa sổ và cửa đi bằng hợp kim nhôm, áp dụng trong công tác kiểm tra chất lượng vật liệu xây dựng tại các dự án.",
+      "diem_moi": [
+        "Quy định phương pháp thử nghiệm va đập bằng vật cứng",
+        "Xác định các tiêu chí đánh giá hư hỏng sau va đập",
+        "Đảm bảo tính đồng bộ với các tiêu chuẩn quốc tế ISO tương đương"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ thử nghiệm vật liệu cửa nhôm theo đúng phương pháp quy định tại TCVN 7571-15:2019 khi nghiệm thu đầu vào.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_08_2019_tt-bkh",
       "so_hieu": "08/2019/TT-BKHĐT",
       "ten": "Thông tư quy định chi tiết việc cung cấp, đăng tải thông tin về đấu thầu và lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia",
@@ -11020,6 +11168,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6523",
+      "so_hieu": "TCVN 6523:2018",
+      "ten": "Đường ống dẫn chính bằng thép dùng cho hệ thống cung cấp khí đốt",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 6523:2018 hiện ĐÃ CÒN HIỆU LỰC, thay thế cho TCVN 6523:1999. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với thiết kế, vật liệu, chế tạo, thi công, kiểm tra, thử nghiệm và vận hành hệ thống đường ống dẫn chính bằng thép dùng cho hệ thống cung cấp khí đốt.",
+      "diem_moi": [
+        "Cập nhật các tiêu chuẩn quốc tế ISO liên quan đến đường ống dẫn khí bằng thép.",
+        "Siết chặt các yêu cầu về vật liệu thép và lớp bọc chống ăn mòn cho ống dẫn.",
+        "Bổ sung quy định chi tiết về kiểm tra không phá hủy (NDT) trong quá trình thi công hàn."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án hạ tầng kỹ thuật có hạng mục đường ống cấp khí đốt phải tuân thủ nghiêm ngặt các yêu cầu về vật liệu thép, phương pháp hàn và thử áp lực theo đúng TCVN 6523:2018.",
+      "van_ban_lien_quan": [
+        "TCVN 6523:1999",
+        "QCVN 01:2021/BXD"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -12124,30 +12300,30 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_7571_16_2017",
+      "id": "tcvn_7571_16",
       "so_hieu": "TCVN 7571-16:2017",
-      "ten": "Cáp thép - Phương pháp thử - Phần 16: Xác định độ bền uốn lặp",
+      "ten": "Cáp thép - Phương pháp thử - Phần 16: Xác định độ bền mỏi uốn",
       "loai": "TCVN",
       "categoryId": "tcvn-vat-lieu",
       "ngay_ban_hanh": "2017-12-29",
       "ngay_hieu_luc": "2018-01-15",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử độ bền uốn lặp để xác định khả năng chịu uốn lặp của cáp thép dùng trong các công trình xây dựng, giao thông và công nghiệp.",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ bền mỏi uốn của cáp thép thông qua việc thử nghiệm uốn lặp liên tục cho đến khi đứt hoặc đạt số chu kỳ quy định, áp dụng trong kiểm định chất lượng vật liệu xây dựng, thiết bị nâng.",
       "diem_moi": [
-        "Quy định chi tiết thiết bị thử nghiệm độ bền uốn lặp cho cáp thép",
-        "Xác định rõ quy trình lấy mẫu, chuẩn bị mẫu thử và điều kiện thử nghiệm",
-        "Công thức tính toán và phương pháp đánh giá kết quả kiểm tra độ bền uốn lặp"
+        "Quy định rõ thiết bị thử nghiệm mỏi uốn cáp thép đảm bảo độ chính xác về bán kính uốn và lực căng.",
+        "Xác định chính xác số chu kỳ uốn đến khi sợi cáp bị đứt hoặc hỏng dưới tác dụng của tải trọng động.",
+        "Làm cơ sở kỹ thuật để nghiệm thu chất lượng cáp thép sử dụng cho cần trục, thiết bị nâng và kết cấu công trình."
       ],
-      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu nhà thầu thi công và đơn vị cung cấp vật liệu tuân thủ tiêu chuẩn này khi kiểm định chất lượng cáp thép sử dụng cho các kết cấu chịu lực, cầu, cảng, đảm bảo an toàn kết cấu trước khi đưa vào nghiệm thu.",
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ thí nghiệm độ bền mỏi uốn theo TCVN 7571-16:2017 đối với các loại cáp thép chịu lực quan trọng trong thi công xây dựng và thiết bị nâng hạ tại công trường.",
       "van_ban_lien_quan": [
-        "TCVN 7571-1:2006",
-        "TCVN 7571-15:2017"
+        "TCVN 7571-1:2006 đến TCVN 7571-15:2017",
+        "TCVN 4244:2005"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "link_tham_khao": "https://sokhoahoc.thuathienhue.gov.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -15097,30 +15273,27 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_11228_1_2015",
+      "id": "tcvn_11228_1",
       "so_hieu": "TCVN 11228-1:2015",
-      "ten": "Tiêu chuẩn quốc gia TCVN 11228-1:2015 (ISO 10848-1:2006) về Âm học - Phép đo trong phòng thí nghiệm sự truyền âm không khí và va chạm dọc và ngang giữa các phòng liền kề - Phần 1: Yêu cầu đóng khung",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 1: Đập đất đầm nén",
       "loai": "TCVN",
       "categoryId": "tcvn-thiet-ke",
       "ngay_ban_hanh": "2015-12-31",
-      "ngay_hieu_luc": "2016-01-15",
+      "ngay_hieu_luc": "2016-01-01",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu đóng khung và điều kiện phòng thí nghiệm để đo sự truyền âm không khí, âm va chạm dọc và ngang giữa các phòng liền kề trong các công trình xây dựng.",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật cơ bản trong thiết kế đập đất đầm nén, bao gồm khảo sát, tính toán ổn định, thấm và các yêu cầu về cấu tạo đập.",
       "diem_moi": [
-        "Quy định rõ các điều kiện phòng thí nghiệm để đo lường sự truyền âm.",
-        "Thiết lập yêu cầu đóng khung tiêu chuẩn cho các cấu kiện xây dựng liền kề.",
-        "Làm cơ sở để đánh giá hiệu quả cách âm giữa các không gian liền kề trong thiết kế công trình."
+        "Quy định chi tiết về phân cấp đập đất theo quy mô và tầm quan trọng",
+        "Yêu cầu về vật liệu đắp đập và kiểm soát chất lượng đầm nén",
+        "Phương pháp tính toán ổn định mái đập và kiểm soát thấm qua thân đập"
       ],
-      "anh_huong_pmu": "Ban QLDA cần lưu ý khi lựa chọn nhà thầu tư vấn thiết kế và thử nghiệm vật liệu cách âm, đảm bảo các phòng chức năng đặc thù tuân thủ đúng yêu cầu về tiêu chuẩn âm học.",
-      "van_ban_lien_quan": [
-        "TCVN 11228-2:2015",
-        "QCVN 06:2022/BXD"
-      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này làm căn cứ kỹ thuật khi lập dự án, thẩm định thiết kế cơ sở và thiết kế bản vẽ thi công đối với các công trình thủy lợi có hạng mục đập đất.",
+      "van_ban_lien_quan": [],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -15289,6 +15462,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_11228_2",
+      "so_hieu": "TCVN 11228-2:2015",
+      "ten": "Độ bền của kết cấu bê tông - Phần 2: Xác định độ sâu thâm nhập của nước chịu áp lực",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2015-12-31",
+      "ngay_hieu_luc": "2016-01-16",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 11228-2:2015 hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ sâu thâm nhập của nước dưới áp lực lên kết cấu bê tông, phục vụ công tác kiểm tra chất lượng bê tông chống thấm trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định rõ thiết bị và dụng cụ đo độ sâu thâm nhập của nước chịu áp lực.",
+        "Hướng dẫn chi tiết quy trình chuẩn bị mẫu thử bê tông (kích thước, bảo dưỡng, tuổi mẫu).",
+        "Quy định phương pháp tiến hành thí nghiệm áp lực nước và cách đo đạc, tính toán kết quả."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công và tư vấn giám sát áp dụng tiêu chuẩn này khi lấy mẫu thí nghiệm kiểm tra độ chống thấm của bê tông đối với các hạng mục công trình ngầm, bể chứa nước, hoặc kết cấu chịu áp lực nước.",
+      "van_ban_lien_quan": [
+        "ISO 1920-5:2005"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -21242,6 +21442,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6364",
+      "so_hieu": "TCVN 6364:2010",
+      "ten": "Cần trục - Thử tải - Phương pháp và quy trình",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2010-12-15",
+      "ngay_hieu_luc": "2011-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 6364:2010 quy định phương pháp và quy trình thử tải đối với các loại cần trục nhằm kiểm tra độ bền, độ cứng và ổn định của cần trục cũng như các cơ cấu và thiết bị mang tải trước khi đưa vào vận hành. Tình trạng hiệu lực: Vẫn còn hiệu lực áp dụng trong công tác kiểm định an toàn thiết bị nâng tại các công trường xây dựng thuộc PMU.",
+      "diem_moi": [
+        "Quy định chi tiết các bước thử tĩnh và thử động đối với cần trục.",
+        "Xác định rõ hệ số tải trọng thử cho từng loại cơ cấu (nâng hạ, đổi tầm, quay, di chuyển).",
+        "Yêu cầu về điều kiện môi trường và thiết bị đo trong quá trình thử tải."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu nhà thầu thi công và các đơn vị cho thuê thiết bị cung cấp biên bản kiểm định, thử tải của cần trục dựa trên TCVN này trước khi đưa thiết bị vào lắp đặt, vận hành tại công trường dự án.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2012/BLĐTBXH",
+        "Thông tư 36/2019/TT-BLĐTBXH"
+      ],
+      "link_tham_khao": "https://sokhoahoccongnghe.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
