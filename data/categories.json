@@ -9122,6 +9122,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_1453_1986",
+              "docCode": "TCVN 1453:1986",
+              "title": "Đất xây dựng - Phân loại đất",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -14023,6 +14032,42 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_13567_5_2024",
+              "docCode": "TCVN 13567-5:2024",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 5: Đập đất đầm nén bằng máy",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13606",
+              "docCode": "TCVN 13606:2023",
+              "title": "Tiêu chuẩn quốc gia TCVN 13606:2023 về Công trình ngầm đô thị - Mạng lưới đường ống kỹ thuật hạ tầng đô thị - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12527_1",
+              "docCode": "TCVN 12527-1:2018",
+              "title": "Cầu phao - Phần 1: Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5500",
+              "docCode": "TCVN 5500:1991",
+              "title": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu cơ bản trong thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -14764,6 +14809,42 @@
               "id": "tcxd_271_2002",
               "docCode": "TCXD 271:2002",
               "title": "Tiêu chuẩn xây dựng TCXD 271:2002: Phòng cháy chữa cháy - Nhà cao tầng - Yêu cầu thiết kế",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_29",
+              "docCode": "TCVN 7568-29:2023",
+              "title": "Hệ thống báo cháy - Phần 29: Đầu báo cháy khói kiểu điểm sử dụng tán xạ ánh sáng, truyền qua ánh sáng hoặc ion hóa",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_13",
+              "docCode": "TCVN 7568-13:2015",
+              "title": "Hệ thống báo cháy - Phần 13: Thiết bị chỉ báo và điều khiển",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7568_1_2006",
+              "docCode": "TCVN 7568-1:2006",
+              "title": "Hệ thống báo cháy - Phần 1: Quy định chung",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5041",
+              "docCode": "TCVN 5041:1990",
+              "title": "Phương tiện phòng cháy và chữa cháy - Phân loại, tên gọi và kỹ thuật cơ bản",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,

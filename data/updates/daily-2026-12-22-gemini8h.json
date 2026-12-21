@@ -5443,6 +5443,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_13567_5_2024",
+      "so_hieu": "TCVN 13567-5:2024",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 5: Đập đất đầm nén bằng máy",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2024-05-22",
+      "ngay_hieu_luc": "2024-05-22",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. TCVN 13567-5:2024 quy định các yêu cầu kỹ thuật về thiết kế đập đất đầm nén bằng máy trong công trình thủy lợi, bao gồm công tác chuẩn bị, quy trình đầm nén, kiểm tra chất lượng và nghiệm thu.",
+      "diem_moi": [
+        "Quy định chi tiết về thông số kỹ thuật cho thiết bị đầm nén hiện đại",
+        "Tiêu chuẩn hóa quy trình kiểm soát độ chặt của đất đắp",
+        "Bổ sung các yêu cầu về an toàn và bảo vệ môi trường trong thi công đập đất"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật hồ sơ thiết kế và chỉ dẫn kỹ thuật cho các gói thầu xây lắp đập đất, đảm bảo nhà thầu tuân thủ các tiêu chuẩn đầm nén mới nhất để đạt độ chặt thiết kế.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_1450",
       "so_hieu": "TCVN 1450:2024",
       "ten": "Tiêu chuẩn quốc gia về Quản lý dự án đầu tư xây dựng - Yêu cầu đối với Ban quản lý dự án",
@@ -5979,7 +6004,7 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_7568_29_2023",
+      "id": "tcvn_7568_29",
       "so_hieu": "TCVN 7568-29:2023",
       "ten": "Hệ thống báo cháy - Phần 29: Đầu báo cháy khói kiểu điểm sử dụng tán xạ ánh sáng, truyền qua ánh sáng hoặc ion hóa",
       "loai": "TCVN",
@@ -5988,21 +6013,20 @@
       "ngay_hieu_luc": "2023-12-29",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu, phương pháp thử và tiêu chí hoạt động đối với đầu báo cháy khói kiểu điểm sử dụng tán xạ ánh sáng, truyền qua ánh sáng hoặc ion hóa trong hệ thống báo cháy lắp đặt trong các công trình xây dựng.",
+      "tom_tat": "Văn bản còn hiệu lực. TCVN 7568-29:2023 quy định các yêu cầu, phương pháp thử và tiêu chí đánh giá đối với đầu báo cháy khói kiểu điểm sử dụng tán xạ ánh sáng, truyền qua ánh sáng hoặc ion hóa, thay thế cho TCVN 7568-7:2013 (ISO 7240-7:2011).",
       "diem_moi": [
-        "Cập nhật các yêu cầu kỹ thuật theo tiêu chuẩn quốc tế ISO 7240-7:2018",
-        "Bổ sung các phương pháp thử nghiệm khắt khe hơn về độ nhạy và độ ổn định",
-        "Quy định chi tiết về yêu cầu đối với các thành phần điện tử và phần mềm của đầu báo"
+        "Cập nhật các yêu cầu kỹ thuật theo tiêu chuẩn quốc tế ISO 7240-29:2017",
+        "Bổ sung các phương pháp thử nghiệm khắt khe hơn về độ nhạy và khả năng chống nhiễu",
+        "Quy định chi tiết về cấu tạo và yêu cầu chức năng cho các loại đầu báo khói hiện đại"
       ],
-      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp thiết bị báo cháy phải có chứng nhận hợp quy phù hợp với tiêu chuẩn này khi nghiệm thu hệ thống PCCC.",
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp thiết bị báo cháy phải có chứng nhận hợp quy phù hợp với TCVN 7568-29:2023 trong hồ sơ nghiệm thu thiết bị PCCC.",
       "van_ban_lien_quan": [
-        "TCVN 7568-1:2015",
-        "ISO 7240-7:2018"
+        "TCVN 7568-7:2013 (Đã bị thay thế)"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -6705,6 +6729,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_13606",
+      "so_hieu": "TCVN 13606:2023",
+      "ten": "Tiêu chuẩn quốc gia TCVN 13606:2023 về Công trình ngầm đô thị - Mạng lưới đường ống kỹ thuật hạ tầng đô thị - Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2023-06-30",
+      "ngay_hieu_luc": "2023-07-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 13606:2023 hiện TÌNH TRẠNG CÒN HIỆU LỰC. Tiêu chuẩn quy định các yêu cầu kỹ thuật chính khi thiết kế mạng lưới đường ống kỹ thuật hạ tầng đô thị đặt ngầm, bao gồm cấp nước, thoát nước, cấp điện, thông tin liên lạc và các đường ống kỹ thuật khác.",
+      "diem_moi": [
+        "Quy định cụ thể khoảng cách an toàn tối thiểu giữa các đường ống kỹ thuật ngầm và các công trình ngầm khác.",
+        "Đưa ra yêu cầu về vật liệu đường ống, độ bền và khả năng chống ăn mòn trong môi trường ngầm đô thị.",
+        "Hướng dẫn bố trí hào kỹ thuật, tuynel kỹ thuật và các tuyến ống đặt ngầm trực tiếp dưới lòng đường, vỉa hè."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng chuẩn xác khoảng cách an toàn giữa các tuyến ống kỹ thuật khi lập thiết kế bản vẽ thi công và dự toán các dự án hạ tầng đô thị, giao thông có hạng mục ngầm hóa.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2023/BXD",
+        "TCVN 4454:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -11868,6 +11920,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_12527_1",
+      "so_hieu": "TCVN 12527-1:2018",
+      "ten": "Cầu phao - Phần 1: Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia TCVN 12527-1:2018 quy định các yêu cầu kỹ thuật chung khi thiết kế cầu phao phục vụ giao thông đường bộ và các mục đích khác, đảm bảo an toàn chịu lực, ổn định và khai thác hiệu quả trong các dự án đầu tư xây dựng hạ tầng giao thông.",
+      "diem_moi": [
+        "Quy định cụ thể về tải trọng thiết kế cho cầu phao theo các cấp tải trọng đường bộ.",
+        "Yêu cầu kỹ thuật đối với cấu kiện phao, neo giữ, hệ thống dầm chủ và mặt cầu.",
+        "Quy định về tính toán ổn định chống lật, chống chìm và khả năng chịu sóng gió của công trình cầu phao."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các gói thầu xây dựng công trình giao thông có hạng mục cầu phao (đặc biệt trong công tác chuẩn bị thi công, đường tránh tạm, hoặc giao thông nông thôn vùng sâu vùng xa) phải tuân thủ nghiêm ngặt các yêu cầu thiết kế này. Hồ sơ thiết kế bản vẽ thi công và dự toán phải được thẩm định dựa trên chuẩn kỹ thuật của TCVN 12527-1:2018.",
+      "van_ban_lien_quan": [
+        "TCVN 12527-2:2018"
+      ],
+      "link_tham_khao": "https://sokhcn.namdinh.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_34_2018_bl",
       "so_hieu": "QCVN 34:2018/BLĐTBXH",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thang máy điện",
@@ -16078,7 +16157,7 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_7568_13_2015",
+      "id": "tcvn_7568_13",
       "so_hieu": "TCVN 7568-13:2015",
       "ten": "Hệ thống báo cháy - Phần 13: Thiết bị chỉ báo và điều khiển",
       "loai": "TCVN",
@@ -16087,21 +16166,20 @@
       "ngay_hieu_luc": "2015-12-31",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí thực hiện đối với thiết bị chỉ báo và điều khiển (CIE) dùng trong hệ thống báo cháy lắp đặt trong các tòa nhà.",
+      "tom_tat": "Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu, phương pháp thử và tiêu chí hoạt động đối với thiết bị chỉ báo và điều khiển (CIE) dùng trong hệ thống báo cháy lắp đặt trong các tòa nhà.",
       "diem_moi": [
         "Quy định chi tiết về cấu trúc và chức năng của thiết bị chỉ báo và điều khiển",
-        "Thiết lập các yêu cầu về độ tin cậy và khả năng chống chịu môi trường",
-        "Hướng dẫn phương pháp thử nghiệm cho các chức năng báo cháy và điều khiển thiết bị ngoại vi"
+        "Yêu cầu về khả năng chịu đựng các điều kiện môi trường",
+        "Yêu cầu về độ tin cậy và khả năng xử lý tín hiệu báo cháy"
       ],
-      "anh_huong_pmu": "Ban QLDA cần kiểm tra thiết bị báo cháy lắp đặt tại dự án phải đáp ứng tiêu chuẩn này để đảm bảo nghiệm thu PCCC.",
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra thiết bị báo cháy trong hồ sơ thiết kế và nghiệm thu phải tuân thủ các yêu cầu kỹ thuật của TCVN 7568-13 để đảm bảo tính đồng bộ và an toàn PCCC.",
       "van_ban_lien_quan": [
-        "TCVN 7568-1:2015",
-        "TCVN 7568-2:2013"
+        "TCVN 7568-1:2015"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -26304,6 +26382,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7568_1_2006",
+      "so_hieu": "TCVN 7568-1:2006",
+      "ten": "Hệ thống báo cháy - Phần 1: Quy định chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2006-06-26",
+      "ngay_hieu_luc": "2006-06-26",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi TCVN 7568-1:2010 (ISO 7240-1:2005). Nội dung quy định các yêu cầu chung đối với hệ thống báo cháy trong công trình.",
+      "diem_moi": [
+        "Quy định các thuật ngữ và định nghĩa cơ bản về hệ thống báo cháy",
+        "Thiết lập các yêu cầu chung về cấu trúc hệ thống",
+        "Phân loại các thành phần trong hệ thống báo cháy tự động"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn thay thế mới nhất (TCVN 7568-1:2010) trong công tác thiết kế, thẩm duyệt và nghiệm thu PCCC cho các dự án đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "TCVN 7568-1:2010"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7572",
       "so_hieu": "TCVN 7572:2006",
       "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử",
@@ -31402,6 +31507,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_5500",
+      "so_hieu": "TCVN 5500:1991",
+      "ten": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu cơ bản trong thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1991-01-01",
+      "ngay_hieu_luc": "1991-01-01",
+      "co_quan": "Ủy ban Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu cơ bản trong thiết kế công trình thủy lợi. Hiện nay đã được thay thế bởi hệ thống các tiêu chuẩn kỹ thuật mới về thiết kế công trình thủy lợi theo quy định của Bộ Nông nghiệp và Phát triển nông thôn.",
+      "diem_moi": [
+        "Quy định nguyên tắc chung thiết kế công trình thủy lợi",
+        "Yêu cầu về khảo sát và số liệu đầu vào",
+        "Yêu cầu về an toàn và độ bền công trình"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Cần rà soát danh mục tiêu chuẩn hiện hành theo QCVN 04-05:2012/BNNPTNT và các TCVN chuyên ngành thủy lợi đang có hiệu lực.",
+      "van_ban_lien_quan": [
+        "QCVN 04-05:2012/BNNPTNT",
+        "TCVN 8477:2010"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_5176_1990",
       "so_hieu": "TCVN 5176:1990",
       "ten": "Chiếu sáng nhân tạo - Phương pháp đo độ rọi",
@@ -31563,6 +31696,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_5041",
+      "so_hieu": "TCVN 5041:1990",
+      "ten": "Phương tiện phòng cháy và chữa cháy - Phân loại, tên gọi và kỹ thuật cơ bản",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "1990-01-01",
+      "ngay_hieu_luc": "1990-01-01",
+      "co_quan": "UB Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 5041:1990 quy định về phân loại, tên gọi và các thông số kỹ thuật cơ bản đối với các phương tiện phòng cháy và chữa cháy. Hiện nay, tiêu chuẩn này đã hết hiệu lực và được thay thế bởi các tiêu chuẩn quốc gia mới hơn về phương tiện PCCC như TCVN 3890, TCVN 7026, TCVN 7027 và hệ thống TCVN về PCCC hiện hành.",
+      "diem_moi": [
+        "Quy định hệ thống phân loại phương tiện PCCC",
+        "Quy định tên gọi chuẩn hóa cho các thiết bị phòng cháy chữa cháy",
+        "Xác định các yêu cầu kỹ thuật cơ bản ban đầu cho thiết bị PCCC tại thời điểm ban hành"
+      ],
+      "anh_huong_pmu": "Ban QLDA không áp dụng TCVN 5041:1990 cho các dự án đầu tư xây dựng hiện tại do đã hết hiệu lực. Cần yêu cầu nhà thầu thiết kế và thi công áp dụng hệ thống tiêu chuẩn PCCC mới nhất (TCVN 3890, TCVN 7336, QCVN 06:2022/BXD và các sửa đổi bổ sung).",
+      "van_ban_lien_quan": [
+        "TCVN 3890:2023",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -32534,6 +32695,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_1453_1986",
+      "so_hieu": "TCVN 1453:1986",
+      "ten": "Đất xây dựng - Phân loại đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1986-01-01",
+      "ngay_hieu_luc": "1986-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này đã ĐÃ HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi hệ thống tiêu chuẩn quốc gia mới về phân loại đất trong khảo sát xây dựng (như TCVN 9356:2012 và các tiêu chuẩn địa kỹ thuật hiện hành). TCVN 1453:1986 trước đây quy định các nguyên tắc và chỉ tiêu cơ bản để phân loại đất phục vụ cho thiết kế và thi công nền móng công trình xây dựng.",
+      "diem_moi": [
+        "Quy định nguyên tắc phân loại đất xây dựng theo thành phần hạt, trạng thái và đặc trưng cơ lý.",
+        "Làm cơ sở sơ bộ cho việc đánh giá tính chất chịu lực của nền đất trong giai đoạn đầu xây dựng công trình.",
+        "Đã lỗi thời do sự phát triển của công nghệ khảo sát địa chất và các tiêu chuẩn thiết kế nền móng hiện đại (Eurocode/TCVN hiện hành)."
+      ],
+      "anh_huong_pmu": "TCVN 1453:1986 đã hết hiệu lực. Ban QLDA (PMU) và đơn vị tư vấn khảo sát thiết kế tuyệt đối không sử dụng tiêu chuẩn này làm căn cứ pháp lý và kỹ thuật trong các hồ sơ khảo sát địa chất, thiết kế bản vẽ thi công và nghiệm thu hiện nay. Cần yêu cầu tư vấn áp dụng các TCVN hiện hành về khảo sát địa chất và phân loại đất (ví dụ TCVN 9356:2012 hoặc các tiêu chuẩn cơ học đất tương đương).",
+      "van_ban_lien_quan": [
+        "TCVN 9356:2012",
+        "Hệ thống tiêu chuẩn quốc gia về khảo sát địa kỹ thuật"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
