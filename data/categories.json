@@ -8969,6 +8969,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_344",
+              "docCode": "TCVN 344:1986",
+              "title": "Cát xây dựng - Phương pháp xác định hàm lượng tạp chất hữu cơ",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11177,6 +11186,15 @@
               "id": "tcvn_2102",
               "docCode": "TCVN 2102:1977",
               "title": "Đất xây dựng - Phương pháp xác định độ chặt tại hiện trường",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2094",
+              "docCode": "TCVN 2094:1993",
+              "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -13668,6 +13686,15 @@
               "id": "tcvn_2671",
               "docCode": "TCVN 2671:1978",
               "title": "Hệ thống tài liệu thiết kế xây dựng. Ký hiệu quy ước vật liệu xây dựng trên bản vẽ",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_80",
+              "docCode": "TCXDVN 80:2002",
+              "title": "Tiêu chuẩn xây dựng Việt Nam về quy hoạch xây dựng - Thuật ngữ và định nghĩa",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

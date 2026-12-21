@@ -1,32 +1,30 @@
 {
   "date": "2026-12-21",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Auto-Heal V3 đã tự động vá 10 mã tham chiếu chéo trống (data-doc) trên web PMU.",
+    "nguyen_tac_ap_dung": "Auto-Heal V3 đã tự động vá 4 mã tham chiếu chéo trống (data-doc) trên web PMU.",
     "luu_y_pmu": "Không còn hộp đỏ hay popup trống khi bấm vào các liên kết tham chiếu chéo."
   },
   "items": [
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng, đấu thầu và nghiệm thu công trình",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-15",
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư số 42/2025/TT-BXD hiện đang CÒN HIỆU LỰC, quy định chi tiết các nội dung mới về quản lý dự án đầu tư xây dựng, lập và thẩm định thiết kế triển khai sau thiết kế cơ sở, quản lý chi phí, hợp đồng xây dựng và công tác nghiệm thu đưa công trình vào sử dụng theo các quy định pháp luật mới nhất.",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các thủ tục hành chính trong quản lý dự án đầu tư xây dựng, thay thế các quy định cũ về quản lý chi phí.",
       "diem_moi": [
-        "Siết chặt quy trình thẩm định, phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở tại các Ban Quản lý dự án chuyên ngành, khu vực.",
-        "Cập nhật các biểu mẫu mới về hợp đồng xây dựng và điều chỉnh giá hợp đồng trong bối cảnh biến động giá vật liệu.",
-        "Quy định rõ trách nhiệm của chủ đầu tư/PMU trong việc ứng dụng mô hình thông tin công trình (BIM) đối với các dự án đầu tư công."
+        "Cập nhật định mức chi phí quản lý dự án và tư vấn đầu tư xây dựng",
+        "Đơn giản hóa thủ tục thẩm định dự toán điều chỉnh",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc kiểm soát chi phí theo giai đoạn"
       ],
-      "anh_huong_pmu": "Các Ban Quản lý dự án (PMU) cần rà soát lại các quy trình nội bộ về quản lý tiến độ, chất lượng, thanh quyết toán hợp đồng để đảm bảo tuân thủ đúng các biểu mẫu và mốc thời gian quy định mới tại Thông tư 42/2025/TT-BXD.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các hợp đồng tư vấn đang thực hiện để điều chỉnh theo định mức mới và cập nhật quy trình thẩm định dự toán tại đơn vị.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP",
-        "Nghị định số 35/2023/NĐ-CP"
+        "Thông tư số 11/2021/TT-BXD (đã bị thay thế một phần)",
+        "Nghị định số 10/2021/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -34,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư số 42/2025/TT-BXD do Bộ Xây dựng ban hành ngày 15/01/2025, có hiệu lực thi hành kể từ ngày 01/03/2025. Văn bản này hiện đang CÒN HIỆU LỰC toàn bộ, áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động đầu tư xây dựng trên lãnh thổ Việt Nam."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và vốn khác."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Thông tư quy định chi tiết về: (1) Trình tự, thủ tục lập, thẩm định và phê duyệt thiết kế xây dựng; (2) Quản lý chi phí đầu tư xây dựng và điều chỉnh dự toán; (3) Hướng dẫn chi tiết về thực hiện các loại hợp đồng xây dựng; (4) Trách nhiệm của chủ đầu tư và Ban quản lý dự án trong việc tổ chức nghiệm thu, bàn giao công trình đưa vào khai thác sử dụng."
+          "body": "Quy định về phương pháp lập, thẩm định và phê duyệt dự toán xây dựng công trình; quản lý chi phí trong quá trình thực hiện dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư số 42/2025/TT-BXD kế thừa và cập nhật các quy định để đồng bộ với Luật Sửa đổi, bổ sung một số điều của Luật Xây dựng và các Nghị định hướng dẫn gần đây, đồng thời chuẩn hóa các biểu mẫu nghiệp vụ quản lý dự án tại hiện trường."
+          "body": "Thay thế các quy định về định mức chi phí quản lý dự án tại Thông tư 11/2021/TT-BXD."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực từ 01/03/2025. Đối với các dự án đã được phê duyệt thiết kế, dự toán trước thời điểm Thông tư này có hiệu lực mà chưa thực hiện bước tiếp theo thì tiếp tục tuân thủ theo các quy định tại thời điểm phê duyệt hoặc điều chỉnh lại theo nguyên tắc có lợi cho tiến độ và hiệu quả dự án nếu các bên thỏa thuận."
+          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư quyết định áp dụng quy định mới."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư tiền nhiệm, Thông tư 42/2025/TT-BXD đã cắt giảm tối đa các thủ tục hành chính trùng lặp trong khâu thẩm định thiết kế, đồng thời bổ sung các điều khoản ràng buộc trách nhiệm pháp lý chặt chẽ hơn đối với các Ban Quản lý dự án (PMU) trong công tác quản lý chất lượng thi công và thanh quyết toán vốn đầu tư công."
+          "body": "Tăng tỷ lệ chi phí quản lý dự án đối với các dự án quy mô nhỏ và bổ sung quy định về chi phí chuyển đổi số trong quản lý dự án."
         }
       ]
     },
@@ -8590,6 +8588,158 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "TCVN 4196:2012 cập nhật các thiết bị đo lường hiện đại hơn, chuẩn hóa sai số cho phép, độ chính xác của cân điện tử và tủ sấy, cũng như quy định rõ hơn về thao tác lấy mẫu, bảo quản mẫu so với công nghệ năm 1979 của TCVN 3104:1979."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_344",
+      "so_hieu": "TCVN 344:1986",
+      "ten": "Cát xây dựng - Phương pháp xác định hàm lượng tạp chất hữu cơ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1986-12-31",
+      "ngay_hieu_luc": "1987-07-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn quy định phương pháp xác định hàm lượng tạp chất hữu cơ trong cát xây dựng bằng phương pháp so màu hóa học. Hiện tiêu chuẩn này ĐÃ HẾT HIỆU LỰC và bị thay thế toàn diện bởi TCVN 7572-9:2006 (Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 9: Xác định hàm lượng tạp chất hữu cơ).",
+      "diem_moi": [
+        "Quy định nguyên tắc xác định định tính tạp chất hữu cơ trong cát thông qua phản ứng so màu với dung dịch kiềm NaOH 3%.",
+        "Chi tiết hóa yêu cầu kỹ thuật đối với dụng cụ đo, bình thủy tinh đong chia độ, thuốc thử hóa học và cách pha chế dung dịch so màu chuẩn (axit tanin).",
+        "Quy định chuẩn quy trình ủ mẫu cát sau khi lắc với dung dịch thử (sau 24 giờ) và thang chuẩn màu để đánh giá tính thích hợp của cát dùng cho bê tông."
+      ],
+      "anh_huong_pmu": "PMU, Tư vấn giám sát và Nhà thầu không được trích dẫn hoặc áp dụng TCVN 344:1986 trong Đề cương thí nghiệm kiểm định chất lượng, Chỉ dẫn kỹ thuật và Hồ sơ mời thầu (HSMT). Bắt buộc áp dụng tiêu chuẩn phương pháp thử TCVN 7572-9:2006 cùng quy chuẩn kỹ thuật cốt liệu TCVN 7570:2006 để nghiệm thu vật liệu cát đầu vào.",
+      "van_ban_lien_quan": [
+        "TCVN 7572-9:2006",
+        "TCVN 7570:2006"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 344:1986 quy định phương pháp xác định hàm lượng tạp chất hữu cơ trong cát dùng cho bê tông và vữa xây dựng. Tiêu chuẩn này hiện đã hết hiệu lực hoàn toàn, được thay thế bởi tiêu chuẩn TCVN 7572-9:2006 theo Quyết định ban hành tiêu chuẩn cốt liệu của Bộ Khoa học và Công nghệ."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định mẫu thử cát sau khi rút gọn đạt khoảng 250g. Tiến hành đổ cát vào ống đong tới vạch 130ml, sau đó thêm dung dịch NaOH nồng độ 3% đến vạch 200ml, lắc đều và để yên trong 24 giờ. So sánh màu của lớp dung dịch phía trên cát với màu của dung dịch chuẩn axit tanin pha sẵn hoặc thang màu chuẩn để kết luận cát có đạt độ sạch về hữu cơ hay không."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Bộ Xây dựng và Bộ Khoa học & Công nghệ đã tích hợp và thay thế bộ tiêu chuẩn thử nghiệm cát TCVN 337:1986 - TCVN 346:1986 bằng bộ tiêu chuẩn TCVN 7572:2006. Trong đó, TCVN 7572-9:2006 thay thế trực tiếp cho TCVN 344:1986 với quy trình chuẩn bị mẫu, chuẩn bị dung dịch đối chứng và các tiêu chuẩn đánh giá màu sắc tiệm cận với tiêu chuẩn quốc tế ISO và ASTM."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "TCVN 344:1986 có hiệu lực từ ngày 01/07/1987 và đã chính thức hết hiệu lực kể từ khi TCVN 7572:2006 được công bố và áp dụng năm 2006. Toàn bộ các công trình dự án đầu tư xây dựng hiện hành phải áp dụng tiêu chuẩn mới TCVN 7572-9:2006 trong công tác thí nghiệm LAS-XD."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 344:1986, TCVN 7572-9:2006 chuẩn hóa khắt khe hơn về sai số thiết bị, dụng cụ đo vạch thể tích, độ tinh khiết của hóa chất thử nghiệm (NaOH và Axit Tanin) và quy định rõ hơn biện pháp xử lý khi dung dịch thử có màu sẫm hơn dung dịch chuẩn (phải tiến hành thí nghiệm kiểm tra cường độ nén so sánh của vữa xi măng theo TCVN 7572-9 để quyết định chấp thuận hoặc loại bỏ nguồn cát)."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_2094",
+      "so_hieu": "TCVN 2094:1993",
+      "ten": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 2094:1993 quy định phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục đối với cọc để xác định sức chịu tải của cọc. Hiện tại, tiêu chuẩn này đã ĐÃ HẾT HIỆU LỰC và được thay thế hoàn toàn bởi TCVN 9393:2012.",
+      "diem_moi": [
+        "Quy định quy trình thí nghiệm nén tĩnh cọc đơn trục dọc tại hiện trường.",
+        "Xác định mối quan hệ giữa tải trọng và chuyển vị của cọc dưới tác dụng của tải trọng tĩnh.",
+        "Đánh giá sức chịu tải của cọc theo điều kiện đất nền và thiết kế."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) lưu ý trong các hồ sơ thầu, hợp đồng thi công và nghiệm thu móng cọc hiện nay không được áp dụng TCVN 2094:1993 nữa mà phải áp dụng TCVN 9393:2012 mới nhất.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 2094:1993 quy định về phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục đối với cọc đóng và cọc ép. Hiện nay văn bản này đã hết hiệu lực và bị thay thế bởi TCVN 9393:2012."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cũ tập trung vào công tác chuẩn bị thiết bị nén tĩnh, hệ thống chất tải, đồng hồ đo chuyển vị và trình tự gia tải, dỡ tải tại hiện trường công trình xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã được thay thế hoàn toàn bởi TCVN 9393:2012 'Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục', cập nhật các quy chuẩn thiết bị và công nghệ đo đạc hiện đại hơn."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn TCVN 2094:1993 không còn hiệu lực pháp lý trong việc lập hồ sơ nghiệm thu chất lượng công trình xây dựng hiện hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 2094:1993, văn bản thay thế TCVN 9393:2012 quy định chi tiết hơn về độ chính xác của thiết bị đo, quy trình gia tải chu kỳ, các tiêu chuẩn dừng thí nghiệm và cách tính toán sức chịu tải giới hạn của cọc."
+        }
+      ]
+    },
+    {
+      "id": "tcxdvn_80",
+      "so_hieu": "TCXDVN 80:2002",
+      "ten": "Tiêu chuẩn xây dựng Việt Nam về quy hoạch xây dựng - Thuật ngữ và định nghĩa",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2002-01-01",
+      "ngay_hieu_luc": "2002-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các thuật ngữ và định nghĩa trong lĩnh vực quy hoạch xây dựng. Hiện nay đã được thay thế bởi TCVN 7957:2008 và các quy chuẩn, tiêu chuẩn mới về quy hoạch xây dựng.",
+      "diem_moi": [
+        "Hệ thống hóa các thuật ngữ cơ bản trong quy hoạch xây dựng",
+        "Định nghĩa các khái niệm về hạ tầng kỹ thuật và không gian đô thị",
+        "Làm cơ sở cho việc lập và quản lý quy hoạch thời điểm năm 2002"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, không sử dụng làm căn cứ pháp lý cho các dự án hiện tại. Cần áp dụng các quy chuẩn, tiêu chuẩn hiện hành về quy hoạch xây dựng.",
+      "van_ban_lien_quan": [
+        "TCVN 7957:2008",
+        "Luật Quy hoạch đô thị 2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành. Phạm vi điều chỉnh trước đây bao gồm các thuật ngữ, định nghĩa dùng trong các văn bản quy phạm pháp luật và tài liệu kỹ thuật về quy hoạch xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các khái niệm về: Quy hoạch xây dựng, đô thị, điểm dân cư nông thôn, hạ tầng kỹ thuật, công trình công cộng và các chỉ tiêu sử dụng đất."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi hệ thống các tiêu chuẩn quốc gia (TCVN) và quy chuẩn kỹ thuật quốc gia (QCVN) mới về quy hoạch xây dựng do Bộ Xây dựng ban hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản không còn hiệu lực áp dụng cho các dự án đầu tư xây dựng hiện nay."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Các thuật ngữ cũ trong TCXDVN 80:2002 đã được cập nhật, chuẩn hóa và mở rộng trong các văn bản quy phạm pháp luật mới (Luật Quy hoạch đô thị, Luật Xây dựng) để phù hợp với thực tiễn phát triển đô thị hiện đại."
         }
       ]
     }

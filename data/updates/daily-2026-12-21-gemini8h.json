@@ -27797,6 +27797,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcxdvn_80",
+      "so_hieu": "TCXDVN 80:2002",
+      "ten": "Tiêu chuẩn xây dựng Việt Nam về quy hoạch xây dựng - Thuật ngữ và định nghĩa",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2002-01-01",
+      "ngay_hieu_luc": "2002-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các thuật ngữ và định nghĩa trong lĩnh vực quy hoạch xây dựng. Hiện nay đã được thay thế bởi TCVN 7957:2008 và các quy chuẩn, tiêu chuẩn mới về quy hoạch xây dựng.",
+      "diem_moi": [
+        "Hệ thống hóa các thuật ngữ cơ bản trong quy hoạch xây dựng",
+        "Định nghĩa các khái niệm về hạ tầng kỹ thuật và không gian đô thị",
+        "Làm cơ sở cho việc lập và quản lý quy hoạch thời điểm năm 2002"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, không sử dụng làm căn cứ pháp lý cho các dự án hiện tại. Cần áp dụng các quy chuẩn, tiêu chuẩn hiện hành về quy hoạch xây dựng.",
+      "van_ban_lien_quan": [
+        "TCVN 7957:2008",
+        "Luật Quy hoạch đô thị 2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6909_2001",
       "so_hieu": "TCVN 6909:2001",
       "ten": "Chất lượng không khí - Không khí xung quanh - Xác định hàm lượng chì toàn phần bằng phương pháp quang phổ hấp thụ nguyên tử ngọn lửa (AAS)",
@@ -30185,6 +30213,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_2094",
+      "so_hieu": "TCVN 2094:1993",
+      "ten": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 2094:1993 quy định phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục đối với cọc để xác định sức chịu tải của cọc. Hiện tại, tiêu chuẩn này đã ĐÃ HẾT HIỆU LỰC và được thay thế hoàn toàn bởi TCVN 9393:2012.",
+      "diem_moi": [
+        "Quy định quy trình thí nghiệm nén tĩnh cọc đơn trục dọc tại hiện trường.",
+        "Xác định mối quan hệ giữa tải trọng và chuyển vị của cọc dưới tác dụng của tải trọng tĩnh.",
+        "Đánh giá sức chịu tải của cọc theo điều kiện đất nền và thiết kế."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) lưu ý trong các hồ sơ thầu, hợp đồng thi công và nghiệm thu móng cọc hiện nay không được áp dụng TCVN 2094:1993 nữa mà phải áp dụng TCVN 9393:2012 mới nhất.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_5670",
       "so_hieu": "TCVN 5670:1992",
       "ten": "Tiêu chuẩn Việt Nam về Công trình thủy lợi - Yêu cầu thiết kế",
@@ -31350,6 +31405,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_344",
+      "so_hieu": "TCVN 344:1986",
+      "ten": "Cát xây dựng - Phương pháp xác định hàm lượng tạp chất hữu cơ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1986-12-31",
+      "ngay_hieu_luc": "1987-07-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn quy định phương pháp xác định hàm lượng tạp chất hữu cơ trong cát xây dựng bằng phương pháp so màu hóa học. Hiện tiêu chuẩn này ĐÃ HẾT HIỆU LỰC và bị thay thế toàn diện bởi TCVN 7572-9:2006 (Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 9: Xác định hàm lượng tạp chất hữu cơ).",
+      "diem_moi": [
+        "Quy định nguyên tắc xác định định tính tạp chất hữu cơ trong cát thông qua phản ứng so màu với dung dịch kiềm NaOH 3%.",
+        "Chi tiết hóa yêu cầu kỹ thuật đối với dụng cụ đo, bình thủy tinh đong chia độ, thuốc thử hóa học và cách pha chế dung dịch so màu chuẩn (axit tanin).",
+        "Quy định chuẩn quy trình ủ mẫu cát sau khi lắc với dung dịch thử (sau 24 giờ) và thang chuẩn màu để đánh giá tính thích hợp của cát dùng cho bê tông."
+      ],
+      "anh_huong_pmu": "PMU, Tư vấn giám sát và Nhà thầu không được trích dẫn hoặc áp dụng TCVN 344:1986 trong Đề cương thí nghiệm kiểm định chất lượng, Chỉ dẫn kỹ thuật và Hồ sơ mời thầu (HSMT). Bắt buộc áp dụng tiêu chuẩn phương pháp thử TCVN 7572-9:2006 cùng quy chuẩn kỹ thuật cốt liệu TCVN 7570:2006 để nghiệm thu vật liệu cát đầu vào.",
+      "van_ban_lien_quan": [
+        "TCVN 7572-9:2006",
+        "TCVN 7570:2006"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_1771",
       "so_hieu": "TCVN 1771:1986",
       "ten": "Đá dăm, sỏi và sỏi dăm dùng trong xây dựng - Phương pháp thử",
@@ -31532,33 +31615,6 @@
       "anh_huong_pmu": "Không còn áp dụng trong công tác thí nghiệm hiện trường và kiểm soát chất lượng công trình. Cần sử dụng TCVN 4197:1995 hoặc các tiêu chuẩn mới nhất hiện hành.",
       "van_ban_lien_quan": [
         "TCVN 4197:1995"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "het_hieu_luc",
-      "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
-      "id": "tcvn_344_1986",
-      "so_hieu": "TCVN 344:1986",
-      "ten": "Cọc. Phương pháp thử tĩnh ép dọc trục",
-      "loai": "TCVN",
-      "categoryId": "tcvn-thi-cong-nghiem-thu",
-      "ngay_ban_hanh": "1986-01-01",
-      "ngay_hieu_luc": "1986-01-01",
-      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản TCVN 344:1986 ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn này quy định phương pháp thử tĩnh ép dọc trục đối với cọc đóng và cọc ép trong xây dựng. Hiện tại văn bản này đã bị bãi bỏ và thay thế hoàn toàn bởi TCVN 9393:2012.",
-      "diem_moi": [
-        "Quy định quy trình kỹ thuật thử nghiệm cọc bằng phương pháp ép tĩnh dọc trục để xác định sức chịu tải.",
-        "Xác định độ lún của cọc dưới tác dụng của tải trọng tĩnh.",
-        "Yêu cầu về trang thiết bị, thiết bị đo đạc và sơ đồ bố trí thí nghiệm tại hiện trường."
-      ],
-      "anh_huong_pmu": "Ban QLDA tuyệt đối không sử dụng TCVN 344:1986 làm căn cứ pháp lý và kỹ thuật cho các gói thầu thi công móng cọc hiện tại. Cần yêu cầu nhà thầu, đơn vị tư vấn thiết kế và tư vấn giám sát áp dụng tiêu chuẩn hiện hành là TCVN 9393:2012 trong hồ sơ nghiệm thu và chỉ dẫn kỹ thuật.",
-      "van_ban_lien_quan": [
-        "TCVN 9393:2012"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
