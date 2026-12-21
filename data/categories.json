@@ -5668,6 +5668,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6283_2",
+              "docCode": "TCVN 6283-2:1997",
+              "title": "Cần cẩu và máy nâng vận chuyển liên tục - An toàn - Phần 2: Cần cẩu",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8600,6 +8609,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6415_3_2005",
+              "docCode": "TCVN 6415-3:2005",
+              "title": "Gạch gốm ốp lát - Phần 3: Xác định độ hút nước, độ xốp biểu kiến, khối lượng riêng hút nước và khối lượng riêng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10511,6 +10529,42 @@
               "id": "tcvn_1072",
               "docCode": "TCVN 1072:1971",
               "title": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh tại hiện trường",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9390_2012",
+              "docCode": "TCVN 9390:2012",
+              "title": "Khảo sát xây dựng - Dốc dẫn và cọc khoan nhồi - Kiểm tra độ thẳng đứng, độ lệch tâm và vị trí mặt bằng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2101_2008",
+              "docCode": "TCVN 2101:2008",
+              "title": "Cần trục - Thử và kiểm tra kỹ thuật",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4453_87",
+              "docCode": "TCVN 4453:1987",
+              "title": "Kết cấu bê tông và bê tông cốt thép toàn khối - Quy phạm thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_70",
+              "docCode": "TCXD 70:1977",
+              "title": "Tiêu chuẩn xây dựng TCXD 70:1977 về Công tác trắc địa trong xây dựng công trình ngầm",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -12804,6 +12858,33 @@
               "id": "tcvn_1075",
               "docCode": "TCVN 1075 : 1971",
               "title": "Ký hiệu quy ước trên bản vẽ xây dựng - Các ký hiệu chung",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5017_1",
+              "docCode": "TCVN 5017-1:2010",
+              "title": "Tài liệu kỹ thuật sản phẩm - Biểu diễn các phần tử lò xo - Phần 1: Lò xo trụ xoắn",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6283_1",
+              "docCode": "TCVN 6283-1:1997",
+              "title": "Thiết bị nâng - Phân loại - Phần 1: Tổng quát",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2362",
+              "docCode": "TCVN 2362:1993",
+              "title": "Tiêu chuẩn thiết kế chiếu sáng tự nhiên và chiếu sáng nhân tạo trong công trình công nghiệp",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
