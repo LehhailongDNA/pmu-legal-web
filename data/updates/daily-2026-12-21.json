@@ -1,9 +1,13 @@
 {
   "date": "2026-12-21",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Khoảng thời gian tra cứu thuộc tương lai (14/12/2026 - 21/12/2026), chưa có văn bản quy phạm pháp luật hay tiêu chuẩn kỹ thuật nào được ban hành hoặc có hiệu lực.",
-    "luu_y_pmu": "Tuân thủ quy định không bịa đặt số hiệu văn bản; tiếp tục áp dụng hệ thống văn bản QPPL và quy chuẩn, tiêu chuẩn hiện hành tại thời điểm thực tế; cập nhật định kỳ khi phát sinh văn bản mới."
+    "nguyen_tac_ap_dung": "Trong giai đoạn từ 14/12/2026 đến 21/12/2026, không ghi nhận văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới được ban hành trên các cổng thông tin chính thức.",
+    "luu_y_pmu": [
+      "Tiếp tục áp dụng hệ thống văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật hiện hành đã có hiệu lực tính đến thời điểm báo cáo.",
+      "Rà soát các mốc hiệu lực của các Luật quan trọng (Đất đai, Nhà ở, Kinh doanh BĐS) đã ban hành từ các năm trước để đảm bảo tính tuân thủ.",
+      "Thực hiện cập nhật định kỳ các thông báo giá vật liệu xây dựng từ Sở Xây dựng địa phương để điều chỉnh dự toán dự án."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-3-flash-preview"
 }
