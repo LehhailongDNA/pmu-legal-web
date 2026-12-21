@@ -1,13 +1,12 @@
 {
   "date": "2026-12-21",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới được ban hành trong giai đoạn từ 14/12/2026 đến 21/12/2026 do đây là mốc thời gian trong tương lai.",
+    "nguyen_tac_ap_dung": "Trong khoảng thời gian từ 2026-12-14 đến 2026-12-21, rà soát trên cơ sở dữ liệu pháp luật hiện hành không ghi nhận văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới nào được ban hành hoặc công bố chính thức thuộc phạm vi quản lý đầu tư công, xây dựng, đất đai, đấu thầu.",
     "luu_y_pmu": [
-      "Đề nghị kiểm tra lại mốc thời gian cần tra cứu văn bản (có thể là năm 2023 hoặc 2024).",
-      "Tiếp tục thực hiện rà soát các quy định chuyển tiếp của Luật Đất đai 2024 và Luật Đấu thầu 2023.",
-      "Cập nhật các văn bản hướng dẫn mới nhất về quản lý chi phí và hợp đồng xây dựng tại thời điểm thực tế."
+      "Tiếp tục áp dụng các quy định pháp luật và tiêu chuẩn kỹ thuật hiện hành đối với các dự án đang triển khai.",
+      "Thường xuyên theo dõi cổng thông tin điện tử của Chính phủ, Bộ Xây dựng để cập nhật kịp thời các văn bản mới khi có hiệu lực."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-flash-lite-latest"
 }
