@@ -8870,6 +8870,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9114_2012",
+              "docCode": "TCVN 9114:2012",
+              "title": "Tiêu chuẩn quốc gia TCVN 9114:2012 về Sữa tươi nguyên liệu",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10889,6 +10898,42 @@
               "id": "tcvn_3117_1993",
               "docCode": "TCVN 3117:1993",
               "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_10303_2104",
+              "docCode": "TCVN 10303:2014",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thi công và nghiệm thu bê tông và bê tông cốt thép",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9115_2012",
+              "docCode": "TCVN 9115:2012",
+              "title": "Thiết kế và thi công lớp bê tông nhựa nóng - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_329_2004",
+              "docCode": "TCXDVN 329:2004",
+              "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_344_1986",
+              "docCode": "TCVN 344:1986",
+              "title": "Cọc. Phương pháp thử tĩnh ép dọc trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -13299,6 +13344,42 @@
               "id": "tcvn_7590_2",
               "docCode": "TCVN 7590-2:2006",
               "title": "Thiết bị đóng cắt và điều khiển hạ áp - Phần 2: Cần đẩy của thiết bị điều khiển - Kích thước",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7131_2002",
+              "docCode": "TCVN 7131:2002",
+              "title": "Đường ống chính và mạng lưới phân phối khí đốt - Yêu cầu chung về thiết kế, xây dựng và khai thác",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6284_3_1997",
+              "docCode": "TCVN 6284-3:1997",
+              "title": "Tai liệu kỹ thuật sản phẩm - Bản vẽ kỹ thuật - Ghi kích thước và dung sai - Phần 3: Dung sai kích thước giới hạn",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6284_31_1997",
+              "docCode": "TCVN 6284-31:1997",
+              "title": "Bản vẽ kỹ thuật - Hệ thống tài liệu thiết kế xây dựng - Phần 31: Bản vẽ kết cấu bê tông cốt thép",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5117_1990",
+              "docCode": "TCVN 5117:1990",
+              "title": "Đường sắt đô thị. Khổ đường",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
