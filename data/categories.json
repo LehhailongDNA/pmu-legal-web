@@ -8951,6 +8951,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6084_1995",
+              "docCode": "TCVN 6084:1995",
+              "title": "Sơn - Phương pháp xác định độ bền mài mòn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3104",
+              "docCode": "TCVN 3104:1979",
+              "title": "Đất xây dựng - Phương pháp xác định độ ẩm trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11114,6 +11132,51 @@
               "id": "tcvn_341",
               "docCode": "TCVN 341:1986",
               "title": "Cọc. Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_294",
+              "docCode": "TCXDVN 294:2003",
+              "title": "Cọc khoan nhồi - Phương pháp thí nghiệm bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4030",
+              "docCode": "TCVN 4030:2003",
+              "title": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_239_2000",
+              "docCode": "TCXD 239:2000",
+              "title": "Bê tông cốt thép - Cọc khoan nhồi - Phương pháp thí nghiệm siêu âm kiểm tra tính đồng nhất của bê tông",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_171_1989",
+              "docCode": "TCXD 171:1989",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng khô tại hiện trường",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2102",
+              "docCode": "TCVN 2102:1977",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt tại hiện trường",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -14341,6 +14404,15 @@
               "id": "tcvn_13521_2022",
               "docCode": "TCVN 13521:2022",
               "title": "Tiêu chuẩn quốc gia TCVN 13521:2022 về Nhà và công trình - Phòng cháy chữa cháy - Phương pháp thử tính chịu lửa của các bộ phận kết cấu",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_271_2002",
+              "docCode": "TCXD 271:2002",
+              "title": "Tiêu chuẩn xây dựng TCXD 271:2002: Phòng cháy chữa cháy - Nhà cao tầng - Yêu cầu thiết kế",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
