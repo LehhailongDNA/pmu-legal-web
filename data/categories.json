@@ -8978,6 +8978,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6260_1997",
+              "docCode": "TCVN 6260:1997",
+              "title": "Xi măng poóc lăng hỗn hợp - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11195,6 +11204,15 @@
               "id": "tcvn_2094",
               "docCode": "TCVN 2094:1993",
               "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_238",
+              "docCode": "TCXD 238:1999",
+              "title": "Cọc khoan nhồi - Kiểm tra chất lượng bằng phương pháp siêu âm",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -13695,6 +13713,15 @@
               "id": "tcxdvn_80",
               "docCode": "TCXDVN 80:2002",
               "title": "Tiêu chuẩn xây dựng Việt Nam về quy hoạch xây dựng - Thuật ngữ và định nghĩa",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_199_1997",
+              "docCode": "TCXD 199:1997",
+              "title": "Nhà cao tầng - Yêu cầu thiết kế tải trọng gió",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

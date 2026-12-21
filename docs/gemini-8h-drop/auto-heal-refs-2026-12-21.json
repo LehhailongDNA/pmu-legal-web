@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Auto-Heal V3 đã tự động vá 4 mã tham chiếu chéo trống (data-doc) trên web PMU.",
+    "nguyen_tac_ap_dung": "Auto-Heal V3 đã tự động vá 3 mã tham chiếu chéo trống (data-doc) trên web PMU.",
     "luu_y_pmu": "Không còn hộp đỏ hay popup trống khi bấm vào các liên kết tham chiếu chéo."
   },
   "items": [
@@ -8740,6 +8740,157 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Các thuật ngữ cũ trong TCXDVN 80:2002 đã được cập nhật, chuẩn hóa và mở rộng trong các văn bản quy phạm pháp luật mới (Luật Quy hoạch đô thị, Luật Xây dựng) để phù hợp với thực tiễn phát triển đô thị hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tcxd_238",
+      "so_hieu": "TCXD 238:1999",
+      "ten": "Cọc khoan nhồi - Kiểm tra chất lượng bằng phương pháp siêu âm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1999-01-01",
+      "ngay_hieu_luc": "1999-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCXD 238:1999 hiện ĐÃ HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi TCVN 9395:2012 (Cọc khoan nhồi - Thi công và nghiệm thu) và các tiêu chuẩn liên quan đến kiểm tra không phá hủy cọc khoan nhồi như TCVN 9396:2012.",
+      "diem_moi": [
+        "Quy định phương pháp siêu âm để kiểm tra tính đồng nhất và khuyết tật của bê tông cọc khoan nhồi",
+        "Yêu cầu về thiết bị đo, lắp đặt ống siêu âm dọc theo thân cọc",
+        "Trình tự thực hiện đo đạc, xử lý số liệu và đánh giá kết quả kiểm tra chất lượng"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn TCXD 238:1999 đã hết hiệu lực. PMU và đơn vị tư vấn giám sát, nhà thầu thi công KHÔNG được áp dụng tiêu chuẩn này vào hồ sơ nghiệm thu kỹ thuật. Phải sử dụng TCVN 9395:2012 và TCVN 9396:2012 hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 9395:2012",
+        "TCVN 9396:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCXD 238:1999 đã hết hiệu lực pháp lý và được thay thế bởi hệ thống tiêu chuẩn quốc gia (TCVN) mới hơn trong lĩnh vực thi công và nghiệm thu cọc khoan nhồi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các yêu cầu kỹ thuật đối với việc đặt ống siêu âm, thiết bị phát/thu sóng siêu âm, cách thức đo truyền sóng siêu âm qua bê tông cọc để phát hiện các khuyết tật như rỗng, phân tầng, xốp hoặc lẫn đất bùn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi TCVN 9395:2012 (Cọc khoan nhồi - Thi công và nghiệm thu) và TCVN 9396:2012 (Cọc khoan nhồi - Kiểm tra tính toàn vẹn của bê tông bằng phương pháp xung siêu âm)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các dự án đầu tư xây dựng hiện nay khi thực hiện kiểm tra siêu âm cọc khoan nhồi bắt buộc phải tuân thủ TCVN 9395:2012 và TCVN 9396:2012, không viện dẫn TCXD 238:1999."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCXD 238:1999, các tiêu chuẩn thay thế (TCVN 9395:2012 và TCVN 9396:2012) cập nhật công nghệ thiết bị đo hiện đại hơn, chuẩn hóa quy trình xử lý tín hiệu số, quy định chi tiết hơn về tiêu chí đánh giá khuyết tật và phân loại cấp độ chất lượng bê tông cọc khoan nhồi."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6260_1997",
+      "so_hieu": "TCVN 6260:1997",
+      "ten": "Xi măng poóc lăng hỗn hợp - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1997-01-01",
+      "ngay_hieu_luc": "1997-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 6260:2009. Quy định các yêu cầu kỹ thuật đối với xi măng poóc lăng hỗn hợp dùng trong xây dựng.",
+      "diem_moi": [
+        "Quy định thành phần và yêu cầu kỹ thuật cho xi măng poóc lăng hỗn hợp",
+        "Phương pháp thử nghiệm các chỉ tiêu cơ lý",
+        "Yêu cầu về bao gói, ghi nhãn, vận chuyển và bảo quản"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này trong công tác nghiệm thu vật liệu đầu vào. Phải sử dụng TCVN 6260:2009 hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 6260:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực, bị thay thế bởi TCVN 6260:2009. Phạm vi điều chỉnh là các yêu cầu kỹ thuật cho xi măng poóc lăng hỗn hợp."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về phân loại, chỉ tiêu kỹ thuật (độ mịn, thời gian đông kết, cường độ nén) và phương pháp thử."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế hoàn toàn bởi TCVN 6260:2009 với các cập nhật về phương pháp thử và tiêu chuẩn viện dẫn mới."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực thi hành từ thời điểm TCVN 6260:2009 có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 6260:2009 cập nhật các tiêu chuẩn viện dẫn về phương pháp thử phù hợp với tiêu chuẩn quốc tế hiện đại hơn so với phiên bản 1997."
+        }
+      ]
+    },
+    {
+      "id": "tcxd_199_1997",
+      "so_hieu": "TCXD 199:1997",
+      "ten": "Nhà cao tầng - Yêu cầu thiết kế tải trọng gió",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1997-01-01",
+      "ngay_hieu_luc": "1997-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 2737:2023 (Tải trọng và tác động - Tiêu chuẩn thiết kế).",
+      "diem_moi": [
+        "Quy định về phương pháp xác định tải trọng gió cho nhà cao tầng",
+        "Xác định áp lực gió theo độ cao và dạng địa hình",
+        "Tính toán thành phần động của tải trọng gió"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng cho các dự án mới. Ban QLDA phải yêu cầu đơn vị tư vấn thiết kế áp dụng TCVN 2737:2023 để đảm bảo tính pháp lý và an toàn công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 2737:2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành, được thay thế bởi TCVN 2737:2023. Phạm vi cũ tập trung vào yêu cầu thiết kế tải trọng gió cho nhà cao tầng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các thông số về áp lực gió, hệ số khí động và phương pháp tính toán dao động của công trình cao tầng dưới tác động của gió."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi TCVN 2737:2023. Các phương pháp tính toán trong TCVN 2737:2023 đã cập nhật các số liệu khí hậu và mô hình tính toán hiện đại hơn."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản không còn hiệu lực, các dự án đang triển khai cần rà soát lại hồ sơ thiết kế theo tiêu chuẩn hiện hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 2737:2023 mở rộng phạm vi áp dụng cho nhiều loại công trình hơn, cập nhật bản đồ phân vùng áp lực gió mới nhất và cải tiến công thức tính thành phần động so với TCXD 199:1997."
         }
       ]
     }
