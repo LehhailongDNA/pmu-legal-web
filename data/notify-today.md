@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-21 17:03 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-21 17:21 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1159** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1185** | Tạo mới: **0** | Nâng cấp toàn văn: **1156** (8250 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1168** (mới so với khung trước: **8**)
+- Tổng văn bản khung cập nhật: **1193** | Tạo mới: **9** | Nâng cấp toàn văn: **1157** (8389 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 10:26 ngày 21/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% Nghị định 100/2024/NĐ-CP (78 Điều + SO-SANH — phát triển và quản lý nhà ở xã hội, thay thế bản tóm tắt 5 điều `100_2024_nd_cp` trên web), trích trực tiếp từ PDF ký số 100-2024-cp.signed.pdf trên datafiles.chinhphu.vn.
-> **Lưu ý PMU:** - Đối soát đợt 09:53 sáng nay (GitHub 1.507 văn bản = PMU Web 1.507 văn bản): Nghị định 105/2025/NĐ-CP (47 Điều + SO-SANH = 48 mục) vừa đẩy lúc 09:53 qua thư mục PMU-Auto-Sync đã tự động lên đủ 100% trên cả GitHub lẫn PMU Web!
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 100/2015/NĐ-CP, NĐ 49/2021/NĐ-CP, Điều 6 & khoản 4 Điều 16 NĐ 35/2023/NĐ-CP đã hết hiệu lực từ 01/08/2024 (thay bởi NĐ 100/2024/NĐ-CP).
+> **Nguyên tắc áp dụng:** Đợt 11:41 ngày 21/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp đồng thời 02 Văn bản hợp nhất toàn văn 100% dạng text gốc không lỗi OCR — (1) Nghị định 178/2025/NĐ-CP hợp nhất NĐ 34/2026/NĐ-CP (18/VBHN-BXD, 29 Điều + SO-SANH — Nhóm 4 Quy hoạch ĐT&NT) và (2) Nghị định 101/2024/NĐ-CP hợp nhất NĐ 151/2025 & NĐ 226/2025 (83/VBHN-BNNMT, 68 Điều + SO-SANH — Nhóm 3 Đất đai).
+> **Lưu ý PMU:** - Đối soát đợt 10:26 sáng nay (GitHub 1.516 văn bản = PMU Web 1.516 văn bản): cả NĐ 105/2025/NĐ-CP (48 mục) và NĐ 100/2024/NĐ-CP (79 mục) đều đã tự động đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): Quy hoạch cũ (37/2010/NĐ-CP, 44/2015/NĐ-CP, 72/2019/NĐ-CP, Điều 1–2 NĐ 35/2023/NĐ-CP) hết hiệu lực từ 01/07/2025; Đất đai cũ (43/2014/NĐ-CP, 01/2017/NĐ-CP, 148/2020/NĐ-CP, 10/2023/NĐ-CP) hết hiệu lực từ 01/08/2024.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

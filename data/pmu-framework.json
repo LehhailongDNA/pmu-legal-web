@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-21 17:03 VN (Gemini V5 Fulltext Auto)",
-  "total": 1185,
+  "updated_vn": "2026-12-21 17:21 VN (Gemini V5 Fulltext Auto)",
+  "total": 1193,
   "by_linh_vuc": {
     "xay-dung": [
       "N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -114,7 +114,6 @@
       "111/2024/NĐ-CP — Nghị định quy định về một số cơ chế, chính sách đặc thù phát triển tỉnh Nghệ An",
       "25/2024/TT-BTNMT — Thông tư quy định về đánh giá tác động môi trường, giấy phép môi trường, đăng ký môi trường thuộc thẩm quyền quản lý của Bộ Tài nguyên và Môi trường",
       "05/2024/TT-BXD — Thông tư quy định chi tiết một số nội dung về lập, thẩm định, phê duyệt dự án đầu tư xây dựng, thiết kế xây dựng và dự toán xây dựng",
-      "101/2024/NĐ-CP — Nghị định quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin quốc gia về đất đai",
       "98/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Nhà ở về cải tạo, xây dựng lại nhà chung cư",
       "96/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Kinh doanh bất động sản",
       "95/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Nhà ở",
@@ -648,6 +647,7 @@
       "TCVN 9390:2012 — Khảo sát xây dựng - Dốc dẫn và cọc khoan nhồi - Kiểm tra độ thẳng đứng, độ lệch tâm và vị trí mặt bằng",
       "TCVN 8727:2012 — Cọc - Phương pháp thử nghiệm hiện trường: Thí nghiệm nén tĩnh cọc bằng tải trọng trọng lực",
       "TCVN 9114:2012 — Tiêu chuẩn quốc gia TCVN 9114:2012 về Sữa tươi nguyên liệu",
+      "TCVN 9398:2012 — Công tác trắc đạc trong xây dựng công trình - Yêu cầu chung",
       "QCVN 04:2012/BCT — Quy chuẩn kỹ thuật quốc gia về an toàn đập thủy điện",
       "QCVN 02:2012/BCT — Quy chuẩn kỹ thuật quốc gia về an toàn điện",
       "QCVN 10:2012/BL — Quy chuẩn kỹ thuật quốc gia về xây dựng công trình đảm bảo người khuyết tật tiếp cận sử dụng",
@@ -917,11 +917,11 @@
       "TCVN 7435-1:2004 — ISO 14020:2000 Nhãn và công bố môi trường - Nhãn môi trường loại I - Nguyên tắc và thủ tục",
       "TCVN 7452-1:2004 — Kính xây dựng - Kính dán và kính dán an toàn - Phần 1: Định nghĩa và phân loại",
       "TCXDVN 329:2004 — Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+      "TCVN 7452-6:2004 — Kính xây dựng - Kính tấm gương - Phần 6: Phương pháp thử độ bền với sương muối",
       "TCVN 7452-2:2004 — Kính xây dựng - Kính dán và kính dán an toàn - Phần 2: Phương pháp thử",
       "TCVN 7452-3:2004 — Kính xây dựng - Kính dán và kính dán an toàn - Phần 3: Thử nghiệm độ bền va đập con lắc",
       "TCXDVN 325 : 2004 — Đất xây dựng - Phương pháp xác định độ chặt trong phòng bằng đầm nén Proctor",
       "TCVN 7456:2004 — Tiêu chuẩn quốc gia TCVN 7456:2004 về Phòng cháy chữa cháy - Hệ thống phun nước tự động - Yêu cầu thiết kế và lắp đặt",
-      "TCVN 7452-6:2004 — Phương tiện phòng cháy và chữa cháy - Vòi hút - Phần 6: Vòi hút bằng cao su và nhựa dùng cho xe chữa cháy",
       "110/2004/NĐ-CP — Nghị định về công tác văn thư",
       "TCXDVN 313:2004 — Lắp đặt trang thiết bị bên trong công trình - Phần 1: Quy phạm thi công và nghiệm thu",
       "TCXDVN 305:2004 — Bê tông khối lớn - Thi công và nghiệm thu",
@@ -956,6 +956,8 @@
       "973/2001/TT-TC — Thông tư số 973/2001/TT-TC ngày 20 tháng 12 năm 2001 của Bộ Tài chính về việc hướng dẫn chế độ quản lý tài chính và kế toán áp dụng cho các Ban quản lý dự án đầu tư xây dựng",
       "TCVN 6834-3:2001 — Độ chính xác (độ đúng và độ chụm) của phương pháp đo và kết quả đo - Phần 3: Các thước đo trung gian về độ chụm của một phương pháp đo tiêu chuẩn",
       "TCXD 259:2001 — Tiêu chuẩn xây dựng Việt Nam về Nhà cao tầng - Tiêu chuẩn thiết kế thi công và nghiệm thu",
+      "TCXD 247:2001 — Tiêu chuẩn xây dựng Việt Nam về thiết kế, thi công và nghiệm thu đường dây tải điện trên không",
+      "TCXD 254:2001 — Cọc khoan nhồi - Kiểm tra chất lượng khuyết tật bằng phương pháp siêu âm",
       "TCVN 6719:2000 — Mật mã khóa công khai - Các cơ chế phân phối khóa sử dụng kỹ thuật mật mã khóa công khai",
       "TCVN 6700-1:2000 — Kiểm tra trình độ thợ hàn - Hàn nóng chảy - Phần 1: Thép",
       "TCVN 3223:2000 — Cốt thép bê tông cốt thép - Hàn và nghiệm thu mối nối hàn",
@@ -1038,6 +1040,8 @@
       "TCVN 5400:1991 — Đánh giá chất lượng công trình xây dựng. Các nguyên tắc cơ bản",
       "TCXD 25:1991 — Đặt đường ống dẫn nước và thoát nước trong nhà - Tiêu chuẩn thiết kế",
       "TCVN 5403:1991 — Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
+      "TCXD 25 : 1991 — Đặt ống dẫn nước và thoát nước - Thi công và nghiệm thu",
+      "TCVN 2683:1991 — Đất xây dựng - Phương pháp lấy mẫu, bao gói, vận chuyển và bảo quản mẫu",
       "TCVN 5176:1990 — Chiếu sáng nhân tạo - Phương pháp đo độ rọi",
       "TCVN 5279:1990 — Bê tông nặng - Phương pháp xác định cường độ lăng trụ và mô đun đàn hồi khi nén tĩnh",
       "TCVN 5053:1990 — Cọc móng - Gỗ - Yêu cầu thiết kế",
@@ -1072,6 +1076,8 @@
       "TCVN 337:1986 — Cát xây dựng - Phương pháp thử",
       "TCVN 346:1986 — Đất xây dựng - Phương pháp xác định giới hạn chảy và giới hạn dẻo trong phòng thí nghiệm",
       "TCVN 344:1986 — Cọc. Phương pháp thử tĩnh ép dọc trục",
+      "TCXD 21:1986 — Tiêu chuẩn xây dựng TCXD 21:1986 về Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng khô tại hiện trường",
+      "TCXD 159:1986 — Đất xây dựng - Phương pháp xác định độ chặt bằng phương pháp rót cát trong phòng thí nghiệm",
       "TCVN 197:1985 — Kim loại - Phương pháp thử kéo",
       "TCVN 4091:1985 — Tiêu chuẩn quốc gia TCVN 4091:1985 về Nghiệm thu các công trình thi công",
       "TCVN 4086:1985 — An toàn điện trong xây dựng - Yêu cầu chung",
@@ -1087,6 +1093,7 @@
       "TCVN 3992:1985 — Đất xây dựng - Phân loại",
       "TCVN 4087:1985 — Sử dụng năng lượng trong xí nghiệp công nghiệp - Tiêu chuẩn cơ bản",
       "TCVN 1548:1985 — Cát xây dựng - Phương pháp thử cơ lý",
+      "TCVN 3972:1985 — Công tác trắc địa trong xây dựng - Yêu cầu chung",
       "TCXD 27:1984 — Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
       "TCXD 85 : 1981 — Quy phạm thi công và nghiệm thu các công tác nền móng",
       "TCVN 3290:1980 — Đất xây dựng - Phương pháp xác định độ chặt trong phòng thí nghiệm",
@@ -1198,6 +1205,7 @@
     "dat-dai-gpmb": [
       "291/2025/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 103/2024/NĐ-CP quy định về tiền sử dụng đất, tiền thuê đất và Nghị định số 104/2024/NĐ-CP quy định về Quỹ phát triển đất",
       "103/2024/NĐ-CP — Nghị định quy định về tiền sử dụng đất, tiền thuê đất",
+      "101/2024/NĐ-CP — Nghị định quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin đất đai (VBHN 83/VBHN-BNNMT ngày 09/12/2025)",
       "88/2024/NĐ-CP — Nghị định quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất",
       "71/2024/NĐ-CP — Nghị định quy định về giá đất"
     ],
@@ -5912,31 +5920,39 @@
       "hasFullText": true
     },
     {
-      "id": "101_2024_nd-cp",
+      "id": "101_2024_nd_cp",
       "so_hieu": "101/2024/NĐ-CP",
-      "ten": "Nghị định quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin quốc gia về đất đai",
+      "ten": "Nghị định quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin đất đai (VBHN 83/VBHN-BNNMT ngày 09/12/2025)",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-07-29",
       "ngay_hieu_luc": "2024-08-01",
       "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Nghị định này quy định chi tiết thi hành Luật Đất đai năm 2024 về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất; xây dựng, quản lý, vận hành và khai thác Hệ thống thông tin quốc gia về đất đai.",
+      "linh_vuc": "dat-dai-gpmb",
+      "tom_tat": "Toàn văn nguyên văn 68 Điều của Nghị định 101/2024/NĐ-CP (hợp nhất với NĐ 151/2025/NĐ-CP và NĐ 226/2025/NĐ-CP tại 83/VBHN-BNNMT ngày 09/12/2025) quy định về điều tra cơ bản đất đai, đăng ký biến động, cấp Giấy chứng nhận QSDĐ và Hệ thống thông tin đất đai theo Luật Đất đai 31/2024/QH15.",
       "diem_moi": [
-        "Quy định chi tiết trình tự, thủ tục đăng ký đất đai, tài sản gắn liền với đất, cấp Giấy chứng nhận theo quy định mới của Luật Đất đai 2024.",
-        "Quy định cụ thể về hồ sơ địa chính, cơ sở dữ liệu quốc gia về đất đai và việc kết nối, chia sẻ thông tin.",
-        "Làm rõ trách nhiệm của các cơ quan nhà nước, Văn phòng đăng ký đất đai trong việc giải quyết thủ tục hành chính về đất đai cho các tổ chức, dự án đầu tư."
+        "Hợp nhất đầy đủ quy định phân cấp chính quyền địa phương 02 cấp theo NĐ 151/2025/NĐ-CP (hiệu lực 01/07/2025) và sửa đổi của NĐ 226/2025/NĐ-CP (hiệu lực 15/08/2025).",
+        "Thay thế hoàn toàn 04 Nghị định cũ (43/2014/NĐ-CP, 01/2017/NĐ-CP, 148/2020/NĐ-CP, 10/2023/NĐ-CP) từ 01/08/2024 (Điều 67).",
+        "Chuẩn hóa thời gian giải quyết thủ tục đăng ký đất đai, cấp Giấy chứng nhận và cho phép thực hiện đồng thời nhiều thủ tục đăng ký đất đai (Điều 22).",
+        "Quy định chi tiết vận hành Hệ thống thông tin quốc gia về đất đai phục vụ giao đất, cho thuê đất và thu hồi đất dự án."
       ],
-      "anh_huong_pmu": "PMU cần nắm vững các quy định về thu hồi đất, bồi thường, hỗ trợ, tái định cư và thủ tục giao đất, thuê đất, đăng ký biến động đất đai phục vụ triển khai các dự án đầu tư công, đảm bảo tiến độ giải phóng mặt bằng và pháp lý dự án.",
+      "anh_huong_pmu": "Ban QLDA sử dụng trực tiếp trong công tác đo đạc, trích đo địa chính phục vụ GPMB, đăng ký biến động thu hồi đất, giao đất, cấp Giấy chứng nhận QSDĐ dự án và áp dụng thẩm quyền chính quyền địa phương 02 cấp mới nhất.",
       "van_ban_lien_quan": [
-        "Luật Đất đai năm 2024",
-        "Nghị định số 102/2024/NĐ-CP"
+        "31/2024/QH15",
+        "151/2025/NĐ-CP",
+        "226/2025/NĐ-CP",
+        "83/VBHN-BNNMT",
+        "102/2024/NĐ-CP",
+        "88/2024/NĐ-CP",
+        "43/2014/NĐ-CP"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210791",
+      "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
-      "articleCount": 5,
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=19AIxduyzka",
+      "nguoi_ky": "Nguyễn Thị Phương Hoa (Xác thực VBHN)",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/83-vbhn-bnnmt.pdf",
+      "articleCount": 69,
       "hasFullText": true
     },
     {
@@ -21349,6 +21365,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_9398_2012",
+      "so_hieu": "TCVN 9398:2012",
+      "ten": "Công tác trắc đạc trong xây dựng công trình - Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2012-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu chung đối với công tác trắc đạc trong quá trình khảo sát, thiết kế, thi công và quan trắc biến dạng công trình xây dựng.",
+      "diem_moi": [
+        "Quy định về độ chính xác của các phép đo trắc đạc",
+        "Yêu cầu về thiết bị đo đạc và kiểm định thiết bị",
+        "Quy trình lập lưới khống chế trắc đạc và bố trí công trình"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công lập phương án trắc đạc phù hợp với tiêu chuẩn này, đảm bảo thiết bị đo đạc có giấy chứng nhận kiểm định còn hiệu lực.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_04_2012_bct",
       "so_hieu": "QCVN 04:2012/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn đập thủy điện",
@@ -28687,6 +28728,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7452_6",
+      "so_hieu": "TCVN 7452-6:2004",
+      "ten": "Kính xây dựng - Kính tấm gương - Phần 6: Phương pháp thử độ bền với sương muối",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2004-12-28",
+      "ngay_hieu_luc": "2005-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử độ bền với sương muối đối với kính tấm gương dùng trong xây dựng.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thử nghiệm độ bền sương muối cho kính tấm gương.",
+        "Quy định chuẩn bị mẫu thử và điều kiện tiến hành thử nghiệm.",
+        "Phương pháp đánh giá và biểu thị kết quả thử nghiệm."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý yêu cầu kỹ thuật và phương pháp thử nghiệm này khi kiểm tra chất lượng vật liệu kính tấm gương sử dụng cho các gói thầu xây dựng, đặc biệt là các công trình vùng ven biển hoặc có yêu cầu chống ăn mòn cao.",
+      "van_ban_lien_quan": [
+        "TCVN 7452-1:2004",
+        "TCVN 7452-2:2004"
+      ],
+      "link_tham_khao": "https://vbn.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7452_2_2004",
       "so_hieu": "TCVN 7452-2:2004",
       "ten": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 2: Phương pháp thử",
@@ -28792,33 +28861,6 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
-      "id": "tcvn_7452_6_2004",
-      "so_hieu": "TCVN 7452-6:2004",
-      "ten": "Phương tiện phòng cháy và chữa cháy - Vòi hút - Phần 6: Vòi hút bằng cao su và nhựa dùng cho xe chữa cháy",
-      "loai": "TCVN",
-      "categoryId": "tcvn-pccc",
-      "ngay_ban_hanh": "2004-11-23",
-      "ngay_hieu_luc": "2004-12-15",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản TCVN 7452-6:2004 hiện ĐÃ HẾT HIỆU LỰC và được thay thế toàn bộ bởi TCVN 7452-6:2013. Tiêu chuẩn này quy định các yêu cầu kỹ thuật và phương pháp thử đối với vòi hút bằng cao su và nhựa sử dụng cho xe chữa cháy, đảm bảo khả năng hút nước và hóa chất chữa cháy trong công tác PCCC.",
-      "diem_moi": [
-        "Quy định rõ vật liệu chế tạo vòi hút bằng cao su và nhựa tổng hợp.",
-        "Quy định các chỉ tiêu kỹ thuật về áp suất làm việc, bán kính uốn cong và độ bền cơ học.",
-        "Quy định phương pháp thử nghiệm độ bền, khả năng chịu áp suất âm và áp suất dương của vòi hút."
-      ],
-      "anh_huong_pmu": "PMU và nhà thầu thi công, lắp đặt hệ thống PCCC, cung cấp thiết bị phòng cháy chữa cháy tuyệt đối không áp dụng TCVN 7452-6:2004 để nghiệm thu thiết bị cho các dự án hiện nay, mà phải áp dụng phiên bản hiện hành thay thế là TCVN 7452-6:2013.",
-      "van_ban_lien_quan": [
-        "TCVN 7452-6:2013"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "het_hieu_luc",
-      "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -29777,6 +29819,60 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_247",
+      "so_hieu": "TCXD 247:2001",
+      "ten": "Tiêu chuẩn xây dựng Việt Nam về thiết kế, thi công và nghiệm thu đường dây tải điện trên không",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2001-01-01",
+      "ngay_hieu_luc": "2001-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 11848:2017 (Đường dây tải điện trên không - Thiết kế, thi công và nghiệm thu).",
+      "diem_moi": [
+        "Quy định kỹ thuật về thiết kế đường dây tải điện trên không",
+        "Quy định về công tác thi công lắp đặt cột, dây dẫn và phụ kiện",
+        "Quy định về công tác nghiệm thu công trình điện"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Phải sử dụng TCVN 11848:2017 để đảm bảo tính pháp lý và kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 11848:2017"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_254_2001",
+      "so_hieu": "TCXD 254:2001",
+      "ten": "Cọc khoan nhồi - Kiểm tra chất lượng khuyết tật bằng phương pháp siêu âm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2001-01-01",
+      "ngay_hieu_luc": "2001-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Văn bản này đã bị thay thế bởi TCVN 9395:2012 (Cọc khoan nhồi - Thi công và nghiệm thu). Tiêu chuẩn TCXD 254:2001 quy định phương pháp siêu âm để kiểm tra chất lượng và phát hiện khuyết tật của cọc khoan nhồi bê tông trong công trình xây dựng.",
+      "diem_moi": [
+        "Quy định phương pháp kiểm tra không phá hủy bằng siêu âm cho cọc khoan nhồi.",
+        "Yêu cầu về thiết bị đo, đầu dò, tần số và quy trình thực hiện thí nghiệm ngoài hiện trường.",
+        "Phương pháp xử lý số liệu, đánh giá tính đồng nhất và phát hiện khuyết tật của bê tông cọc."
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực và được thay thế bằng TCVN 9395:2012. Ban QLDA (PMU) và tư vấn giám sát không được áp dụng tiêu chuẩn TCXD 254:2001 này vào các hồ sơ kỹ thuật, chỉ dẫn kỹ thuật hoặc nghiệm thu hiện hành; phải yêu cầu nhà thầu tuân thủ TCVN 9395:2012 và các tiêu chuẩn viện dẫn hiện hành liên quan.",
+      "van_ban_lien_quan": [
+        "TCVN 9395:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -32005,6 +32101,62 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_25",
+      "so_hieu": "TCXD 25 : 1991",
+      "ten": "Đặt ống dẫn nước và thoát nước - Thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1991-01-01",
+      "ngay_hieu_luc": "1991-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực và được thay thế bởi TCVN 4453:1995 cùng các quy chuẩn kỹ thuật quốc gia hiện hành về xây dựng hệ thống thoát nước và cấp nước. Văn bản quy định các yêu cầu kỹ thuật trong công tác thi công và nghiệm thu đặt ống dẫn nước, thoát nước.",
+      "diem_moi": [
+        "Quy định về công tác chuẩn bị thi công hệ thống ống dẫn nước và thoát nước.",
+        "Yêu cầu kỹ thuật khi lắp đặt, trải ống và nối ống trên công trường.",
+        "Quy định kiểm tra chất lượng, thử áp lực và nghiệm thu công trình ngầm."
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực. Ban QLDA (PMU) không được áp dụng làm căn cứ pháp lý để nghiệm thu kỹ thuật thi công hiện nay. Phải rà soát và áp dụng các TCVN, QCVN hiện hành tương ứng.",
+      "van_ban_lien_quan": [
+        "TCVN 4453:1995",
+        "QCVN 07:2016/BXD",
+        "QCVN 07:2023/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_2683",
+      "so_hieu": "TCVN 2683:1991",
+      "ten": "Đất xây dựng - Phương pháp lấy mẫu, bao gói, vận chuyển và bảo quản mẫu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1991-01-01",
+      "ngay_hieu_luc": "1991-01-01",
+      "co_quan": "Ủy ban Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định phương pháp lấy mẫu, bao gói, vận chuyển và bảo quản mẫu đất dùng cho các thí nghiệm trong phòng. Hiện nay đã được thay thế bởi TCVN 8728:2012.",
+      "diem_moi": [
+        "Quy định quy trình lấy mẫu đất tại hiện trường",
+        "Hướng dẫn kỹ thuật bao gói để giữ nguyên trạng thái tự nhiên của mẫu",
+        "Quy định điều kiện vận chuyển và bảo quản mẫu đất trước khi thí nghiệm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý các đơn vị tư vấn giám sát và nhà thầu thi công phải áp dụng tiêu chuẩn hiện hành TCVN 8728:2012 thay vì tiêu chuẩn cũ này trong công tác khảo sát địa chất và kiểm tra chất lượng nền móng.",
+      "van_ban_lien_quan": [
+        "TCVN 8728:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_5176_1990",
       "so_hieu": "TCVN 5176:1990",
       "ten": "Chiếu sáng nhân tạo - Phương pháp đo độ rọi",
@@ -32944,6 +33096,62 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_21_1986",
+      "so_hieu": "TCXD 21:1986",
+      "ten": "Tiêu chuẩn xây dựng TCXD 21:1986 về Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng khô tại hiện trường",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1986-01-01",
+      "ngay_hieu_luc": "1986-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn này quy định phương pháp xác định dung trọng khô của đất tại hiện trường để kiểm tra độ chặt của nền đường, móng công trình. Văn bản đã bị thay thế hoàn toàn bởi các tiêu chuẩn quốc gia (TCVN) mới hơn về thí nghiệm kiểm tra độ chặt nền móng tại hiện trường (như TCVN 8864:2011, TCVN 8865:2011 hoặc các TCVN tương đương về phương pháp rót cát, dao đai).",
+      "diem_moi": [
+        "Quy định nguyên tắc xác định dung trọng khô của đất tại hiện trường.",
+        "Hướng dẫn dụng cụ và trình tự lấy mẫu kiểm tra độ chặt nền đất công trình xây dựng.",
+        "Công thức tính toán độ chặt K dựa trên dung trọng khô thực tế và dung trọng khô lớn nhất trong phòng thí nghiệm."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công, tư vấn giám sát không được áp dụng tiêu chuẩn TCXD 21:1986 này trong hồ sơ nghiệm thu hiện tại do đã hết hiệu lực. Cần rà soát chỉ dẫn kỹ thuật của dự án để áp dụng đúng các TCVN hiện hành tương ứng về thí nghiệm kiểm tra độ chặt nền móng.",
+      "van_ban_lien_quan": [
+        "TCVN 8864:2011",
+        "TCVN 8865:2011",
+        "Các TCVN hiện hành về thí nghiệm kiểm tra độ chặt đất tại hiện trường"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_159_1986",
+      "so_hieu": "TCXD 159:1986",
+      "ten": "Đất xây dựng - Phương pháp xác định độ chặt bằng phương pháp rót cát trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1986-01-01",
+      "ngay_hieu_luc": "1986-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCXD 159:1986 ĐÃ HẾT HIỆU LỰC và đã được thay thế bởi các tiêu chuẩn quốc gia mới hơn về phương pháp thí nghiệm xác định khối lượng thể tích khô của đất tại hiện trường (như TCVN 8864:2011 hoặc các tiêu chuẩn thí nghiệm hiện hành áp dụng cho công trình giao thông và xây dựng). Tiêu chuẩn này quy định quy trình kỹ thuật xác định độ chặt của đất nền, đắp nền đường, móng công trình bằng phương pháp rót cát trong phòng thí nghiệm.",
+      "diem_moi": [
+        "Quy định phương pháp xác định độ chặt nền móng công trình xây dựng bằng phương pháp rót cát.",
+        "Thiết lập công thức tính toán khối lượng thể tích khô và hệ số đầm nén yêu cầu.",
+        "Đưa ra các yêu cầu về dụng cụ, thiết bị thí nghiệm cơ bản (cát chuẩn, phễu rót cát)."
+      ],
+      "anh_huong_pmu": "Ban QLDA lưu ý các phòng thí nghiệm LAS-XD và nhà thầu thi công không được áp dụng TCXD 159:1986 vì tiêu chuẩn này đã hết hiệu lực. Cần yêu cầu tư vấn giám sát và nhà thầu cập nhật áp dụng các TCVN hiện hành (ví dụ TCVN 8864:2011 hoặc các tiêu chuẩn tương đương) trong công tác kiểm tra chất lượng đất đắp nền công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 8864:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_197",
       "so_hieu": "TCVN 197:1985",
       "ten": "Kim loại - Phương pháp thử kéo",
@@ -33349,6 +33557,33 @@
       "van_ban_lien_quan": [
         "TCVN 7570:2006",
         "TCVN 337:1986 đến TCVN 348:1986 (hoặc các TCVN phương pháp thử cốt liệu hiện hành)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_3972_1985",
+      "so_hieu": "TCVN 3972:1985",
+      "ten": "Công tác trắc địa trong xây dựng - Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 3972:1985 hiện đã HẾT HIỆU LỰC và được thay thế hoàn toàn bởi TCVN 9398:2012. Tiêu chuẩn này quy định các yêu cầu chung về công tác trắc địa trong xây dựng các công trình dân dụng, công nghiệp và hạ tầng kỹ thuật.",
+      "diem_moi": [
+        "Quy định nguyên tắc chung về công tác trắc địa trong xây dựng",
+        "Yêu cầu về độ chính xác và sai số cho phép trong quá trình đo đạc",
+        "Trách nhiệm của các bên trong việc lập lưới khống chế và quan trắc"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hợp đồng tư vấn khảo sát, thiết kế và thi công để áp dụng đúng tiêu chuẩn hiện hành là TCVN 9398:2012 thay cho TCVN 3972:1985 đã hết hiệu lực, tránh vi phạm quy chuẩn kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 9398:2012"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",

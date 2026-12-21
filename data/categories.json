@@ -8879,6 +8879,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7452_6",
+              "docCode": "TCVN 7452-6:2004",
+              "title": "Kính xây dựng - Kính tấm gương - Phần 6: Phương pháp thử độ bền với sương muối",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10934,6 +10943,78 @@
               "id": "tcvn_344_1986",
               "docCode": "TCVN 344:1986",
               "title": "Cọc. Phương pháp thử tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9398_2012",
+              "docCode": "TCVN 9398:2012",
+              "title": "Công tác trắc đạc trong xây dựng công trình - Yêu cầu chung",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_247",
+              "docCode": "TCXD 247:2001",
+              "title": "Tiêu chuẩn xây dựng Việt Nam về thiết kế, thi công và nghiệm thu đường dây tải điện trên không",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_254_2001",
+              "docCode": "TCXD 254:2001",
+              "title": "Cọc khoan nhồi - Kiểm tra chất lượng khuyết tật bằng phương pháp siêu âm",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_25",
+              "docCode": "TCXD 25 : 1991",
+              "title": "Đặt ống dẫn nước và thoát nước - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2683",
+              "docCode": "TCVN 2683:1991",
+              "title": "Đất xây dựng - Phương pháp lấy mẫu, bao gói, vận chuyển và bảo quản mẫu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_21_1986",
+              "docCode": "TCXD 21:1986",
+              "title": "Tiêu chuẩn xây dựng TCXD 21:1986 về Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng khô tại hiện trường",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_159_1986",
+              "docCode": "TCXD 159:1986",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng phương pháp rót cát trong phòng thí nghiệm",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3972_1985",
+              "docCode": "TCVN 3972:1985",
+              "title": "Công tác trắc địa trong xây dựng - Yêu cầu chung",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
