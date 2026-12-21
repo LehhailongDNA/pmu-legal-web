@@ -1,9 +1,13 @@
 {
   "date": "2026-12-21",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không ghi nhận văn bản QPPL hoặc tiêu chuẩn/quy chuẩn kỹ thuật xây dựng mới ban hành trong khoảng thời gian từ ngày 2026-12-14 đến ngày 2026-12-21.",
-    "luu_y_pmu": "Tiếp tục rà soát, áp dụng hệ thống văn bản QPPL, QCVN, TCVN hiện hành có hiệu lực cho các dự án đang triển khai; Định kỳ theo dõi Cổng thông tin điện tử Chính phủ (vanban.chinhphu.vn) và Bộ Xây dựng (moc.gov.vn) để cập nhật văn bản mới."
+    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng nào được ban hành trong khoảng thời gian từ 14/12/2026 đến 21/12/2026 do đây là mốc thời gian trong tương lai.",
+    "luu_y_pmu": [
+      "Kiểm tra lại mốc thời gian cần tra cứu để đảm bảo tính chính xác (có thể nhầm lẫn với năm 2023 hoặc 2024).",
+      "Tiếp tục cập nhật và áp dụng các văn bản quy phạm pháp luật hiện hành tại thời điểm thực tế.",
+      "Theo dõi các dự thảo Luật và Nghị định đang trong quá trình lấy ý kiến để chuẩn bị kế hoạch thực hiện."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-3-flash-preview"
 }
