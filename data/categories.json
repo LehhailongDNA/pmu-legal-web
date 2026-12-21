@@ -3087,6 +3087,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 30
+            },
+            {
+              "id": "95_2017_nd_cp",
+              "docCode": "95/2017/NĐ-CP",
+              "title": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -4312,6 +4321,42 @@
               "id": "tt_02_2024_tt",
               "docCode": "02/2024/TT-BXD",
               "title": "Thông tư quy định chi tiết một số điều của Luật Nhà ở",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_60_2025_tt_bxd",
+              "docCode": "60/2025/TT-BXD",
+              "title": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_28_2024_tt_btnmt",
+              "docCode": "28/2024/TT-BTNMT",
+              "title": "Thông tư số 28/2024/TT-BTNMT quy định Định mức kinh tế - kỹ thuật lập nhiệm vụ quy hoạch, lập, điều chỉnh quy hoạch tổng hợp lưu vực sông liên tỉnh, nguồn nước liên tỉnh",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_14_2023_tt_bxd",
+              "docCode": "14/2023/TT-BXD",
+              "title": "Thông tư quy định về việc sửa đổi, bổ sung một số điều của Thông tư số 11/2021/TT-BXD hướng dẫn một số nội dung xác định và quản lý chi phí đầu tư xây dựng",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tt_11_2021_tt_bxd",
+              "docCode": "11/2021/TT-BXD",
+              "title": "Thông tư quy định một số nội dung về xác định và quản lý chi phí đầu tư xây dựng",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
@@ -5718,6 +5763,24 @@
               "id": "tcvn_3146",
               "docCode": "TCVN 3146:1986",
               "title": "Công việc hàn - Yêu cầu chung về an toàn",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8761_2_2020",
+              "docCode": "TCVN 8761-2:2020",
+              "title": "Tiêu chuẩn quốc gia TCVN 8761-2:2020 về Máy xây dựng - An toàn - Phần 2: Máy đào",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5373_2020",
+              "docCode": "TCVN 5373:2020",
+              "title": "Tiêu chuẩn quốc gia TCVN 5373:2020 về Cần trục - Quy tắc an toàn",
               "categoryId": "tcvn-an-toan-bvmt",
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,

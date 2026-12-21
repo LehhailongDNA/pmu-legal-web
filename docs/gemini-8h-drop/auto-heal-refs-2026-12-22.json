@@ -1,31 +1,32 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Auto-Heal V3 đã tự động vá 10 mã tham chiếu chéo trống (data-doc) trên web PMU.",
+    "nguyen_tac_ap_dung": "Auto-Heal V3 đã tự động vá 8 mã tham chiếu chéo trống (data-doc) trên web PMU.",
     "luu_y_pmu": "Không còn hộp đỏ hay popup trống khi bấm vào các liên kết tham chiếu chéo."
   },
   "items": [
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng do Bộ Xây dựng ban hành",
+      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-15",
-      "ngay_hieu_luc": "2025-03-01",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-02-15",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC, quy định chi tiết và hướng dẫn thi hành các quy định mới về quản lý dự án đầu tư xây dựng, thẩm định, phê duyệt thiết kế và dự toán, quản lý hợp đồng xây dựng áp dụng cho các Ban Quản lý dự án (PMU).",
+      "tom_tat": "Thông tư này hiện LÀ VĂN BẢN CÒN HIỆU LỰC, quy định chi tiết về quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý chi phí, áp dụng cho các Ban QLDA (PMU).",
       "diem_moi": [
-        "Chuẩn hóa và số hóa quy trình thẩm định báo cáo nghiên cứu khả thi đầu tư xây dựng.",
-        "Quy định rõ trách nhiệm của chủ đầu tư, Ban QLDA trong việc quản lý chi phí và tiến độ dự án.",
-        "Cập nhật các biểu mẫu mới về hồ sơ thanh toán, quyết toán vốn đầu tư xây dựng công trình."
+        "Chuẩn hóa quy trình thẩm định thiết kế triển khai sau thiết kế cơ sở tại PMU.",
+        "Quy định rõ trách nhiệm của Chủ đầu tư/Ban QLDA trong việc lập, phê duyệt kế hoạch lựa chọn nhà thầu.",
+        "Cập nhật các biểu mẫu báo cáo giám sát, đánh giá đầu tư xây dựng."
       ],
-      "anh_huong_pmu": "Các PMU cần rà soát lại quy trình nội bộ về lập, thẩm định hồ sơ thiết kế - dự toán và quản lý hợp đồng để đảm bảo tuân thủ đúng các biểu mẫu và mốc thời gian mới quy định tại Thông tư.",
+      "anh_huong_pmu": "PMU cần rà soát lại quy trình nội bộ về lập hồ sơ trình thẩm định thiết kế, dự toán, đảm bảo tuân thủ đúng các mốc thời gian và thành phần hồ sơ theo Thông tư mới.",
       "van_ban_lien_quan": [
         "Luật Xây dựng số 50/2014/QH13",
         "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP"
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -33,27 +34,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư này còn hiệu lực pháp luật, áp dụng đối với các cơ quan, tổ chức, cá nhân trong nước và nước ngoài tham gia hoạt động đầu tư xây dựng trên lãnh thổ Việt Nam, đặc biệt là các Chủ đầu tư, Ban Quản lý dự án chuyên ngành, Ban Quản lý dự án khu vực."
+          "body": "Thông tư số 42/2025/TT-BXD hiện đang còn hiệu lực thi hành, áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động đầu tư xây dựng liên quan đến dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP thuộc phạm vi quản lý của Bộ Xây dựng."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về trình tự, thủ tục lập, thẩm định, phê duyệt dự án đầu tư xây dựng; thiết kế xây dựng triển khai sau thiết kế cơ sở; dự toán xây dựng công trình và các quy định về quản lý hợp đồng trong hoạt động xây dựng."
+          "body": "Quy định chi tiết về trình tự, thủ tục lập, thẩm định, phê duyệt dự án đầu tư xây dựng; thiết kế xây dựng triển khai sau thiết kế cơ sở; quản lý chi phí đầu tư xây dựng và điều kiện năng lực của các chủ thể tham gia quản lý dự án tại Ban QLDA."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa và thay thế một số quy định trước đây không còn phù hợp, đồng thời đồng bộ hóa với Luật Sửa đổi, bổ sung một số điều của Luật Xây dựng và các Nghị định hướng dẫn thi hành mới nhất."
+          "body": "Thông tư này kế thừa các quy định trước đây và bãi bỏ một số điều khoản chồng chéo tại các thông tư cũ hướng dẫn Luật Xây dựng, đồng thời đồng bộ hóa với Nghị định số 35/2023/NĐ-CP."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành từ ngày 01/3/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư có hiệu lực nhưng chưa triển khai các bước tiếp theo, chủ đầu tư rà soát để áp dụng linh hoạt đảm bảo không làm gián đoạn tiến độ."
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư này có hiệu lực nhưng chưa triển khai các bước tiếp theo thì tiếp tục thực hiện theo quy định tại thời điểm phê duyệt hoặc áp dụng điều khoản có lợi cho chủ đầu tư nếu không trái quy định pháp luật."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư tiền nhiệm, Thông tư số 42/2025/TT-BXD đã cắt giảm tối thiểu 20% thời gian thực hiện thủ tục hành chính trong khâu thẩm định thiết kế bản vẽ thi công và dự toán tại cơ quan chuyên môn về xây dựng; đồng thời đẩy mạnh phân cấp, phân quyền cho Ban Quản lý dự án."
+          "body": "So với các thông tư tiền nhiệm, Thông tư 42/2025/TT-BXD cắt giảm tối thiểu 20% thời gian giải quyết các thủ tục hành chính nội bộ liên quan đến thẩm định thiết kế bản vẽ thi công và dự toán tại cơ quan chuyên môn về xây dựng, tăng cường phân cấp cho PMU."
         }
       ]
     },
@@ -507,6 +508,362 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "TCVN 9335:2012 bổ sung phương pháp kết hợp (siêu âm và bật nẩy) giúp tăng độ chính xác so với phương pháp đơn lẻ trong TCVN 5402:1991."
+        }
+      ]
+    },
+    {
+      "id": "tt_11_2021_tt-bxd",
+      "so_hieu": "11/2021/TT-BXD",
+      "ten": "Thông tư quy định một số nội dung về xác định và quản lý chi phí đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2021-08-31",
+      "ngay_hieu_luc": "2021-10-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Thông tư 11/2021/TT-BXD CÒN HIỆU LỰC, hướng dẫn chi tiết Nghị định số 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng. Quy định về phương pháp lập tổng mức đầu tư, dự toán xây dựng, giá gói thầu, dự toán gói thầu, định mức, giá ca máy, chỉ số giá xây dựng và quản lý chi phí.",
+      "diem_moi": [
+        "Hướng dẫn cụ thể phương pháp lập và quản lý chi phí đầu tư xây dựng thay thế cho các thông tư cũ (Thông tư 09/2019/TT-BXD, Thông tư 10/2019/TT-BXD,...).",
+        "Quy định rõ cách xác định chi phí dự phòng, chi phí quản lý dự án và tư vấn đầu tư xây dựng.",
+        "Cập nhật phương pháp xác định giá ca máy và thiết bị thi công phù hợp với cơ chế thị trường."
+      ],
+      "anh_huong_pmu": "PMU và các Ban QLDA bắt buộc phải áp dụng để lập, thẩm định và phê duyệt tổng mức đầu tư, dự toán xây dựng, hồ sơ mời thầu và thanh quyết toán các gói thầu xây dựng thuộc dự án đầu tư công.",
+      "van_ban_lien_quan": [
+        "Nghị định số 10/2021/NĐ-CP",
+        "Thông tư số 14/2023/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư này hướng dẫn xác định và quản lý chi phí đầu tư xây dựng gồm: tổng mức đầu tư xây dựng, dự toán xây dựng, mô hình thông tin công trình (BIM), định mức xây dựng, giá xây dựng công trình, giá ca máy và thiết bị thi công, chỉ số giá xây dựng, suất vốn đầu tư, chi phí khảo sát, thiết kế và các chi phí khác. Tình trạng hiện tại: Còn hiệu lực thi hành, được sửa đổi bổ sung một phần bởi Thông tư 14/2023/TT-BXD."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định phương pháp lập tổng mức đầu tư xây dựng (phương pháp từ khối lượng thiết kế cơ sở, phương pháp suất vốn đầu tư); phương pháp lập dự toán xây dựng công trình; xác định chi phí quản lý dự án, tư vấn, và các khoản mục chi phí khác trong tổng mức đầu tư và dự toán."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư 11/2021/TT-BXD thay thế toàn bộ hệ thống thông tư cũ về quản lý chi phí thời kỳ trước (như Thông tư 09/2019/TT-BXD, Thông tư 10/2019/TT-BXD, Thông tư 15/2019/TT-BXD). Một số nội dung về định mức và giá ca máy đã được bổ sung, cập nhật bởi Thông tư 14/2023/TT-BXD của Bộ Xây dựng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15 tháng 10 năm 2021. Các dự án đã được phê duyệt tổng mức đầu tư trước thời điểm Thông tư có hiệu lực thì không bắt buộc phải lập lại, trừ khi có điều chỉnh dự án theo quy định của pháp luật về quản lý dự án đầu tư xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các Thông tư năm 2019, Thông tư 11/2021/TT-BXD gắn kết chặt chẽ hơn với Nghị định 10/2021/NĐ-CP, làm rõ hơn việc xác định chi phí trong điều kiện có sự biến động lớn về giá vật liệu xây dựng (thép, cát, đá, xi măng). Bổ sung các quy định cụ thể về chi phí lập, thẩm định BCNKKT và Dự án đầu tư xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "tt_14_2023_tt-bxd",
+      "so_hieu": "14/2023/TT-BXD",
+      "ten": "Thông tư quy định về việc sửa đổi, bổ sung một số điều của Thông tư số 11/2021/TT-BXD hướng dẫn một số nội dung xác định và quản lý chi phí đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2023-12-29",
+      "ngay_hieu_luc": "2024-02-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư này sửa đổi, bổ sung một số quy định tại Thông tư 11/2021/TT-BXD nhằm tháo gỡ vướng mắc trong việc xác định chi phí đầu tư xây dựng, đặc biệt là các quy định về định mức, giá nhân công, giá ca máy và chi phí tư vấn.",
+      "diem_moi": [
+        "Sửa đổi, bổ sung phương pháp xác định chi phí quản lý dự án và tư vấn đầu tư xây dựng.",
+        "Điều chỉnh quy định về xác định chi phí nhân công, giá ca máy và thiết bị thi công phù hợp với thực tế thị trường.",
+        "Bổ sung, làm rõ các nội dung về lập và quản lý chi phí đối với các dự án có tính chất đặc thù."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật ngay các phương pháp tính toán chi phí trong dự toán, tổng mức đầu tư và hồ sơ thanh quyết toán theo các công thức mới để đảm bảo tính pháp lý và tránh sai sót khi kiểm toán.",
+      "van_ban_lien_quan": [
+        "Thông tư 11/2021/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư còn hiệu lực, phạm vi điều chỉnh là sửa đổi, bổ sung Thông tư 11/2021/TT-BXD về quản lý chi phí đầu tư xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tập trung vào việc điều chỉnh các hệ số chi phí tư vấn, phương pháp xác định giá nhân công và giá ca máy trong điều kiện thị trường biến động."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Sửa đổi trực tiếp các phụ lục và điều khoản trong Thông tư 11/2021/TT-BXD. Không thay thế toàn bộ mà chỉ sửa đổi các điểm chưa phù hợp."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ 15/02/2024. Đối với các dự án đã phê duyệt trước ngày này thì thực hiện theo quy định tại thời điểm phê duyệt hoặc áp dụng chuyển tiếp theo hướng dẫn của Bộ Xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Thông tư 11/2021/TT-BXD, Thông tư 14/2023/TT-BXD linh hoạt hơn trong việc áp dụng định mức chi phí tư vấn và cập nhật giá nhân công, giúp giảm bớt khó khăn cho các Ban QLDA trong việc lập dự toán."
+        }
+      ]
+    },
+    {
+      "id": "tt_60_2025_tt-bxd",
+      "so_hieu": "60/2025/TT-BXD",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-02-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Phụ lục V quy định về mẫu báo cáo giám sát, đánh giá đầu tư và các biểu mẫu quản lý chi phí, tiến độ dự án dành cho Ban QLDA.",
+      "diem_moi": [
+        "Chuẩn hóa biểu mẫu báo cáo định kỳ cho PMU",
+        "Quy định chi tiết về hồ sơ quản lý chi phí dự án",
+        "Hướng dẫn cập nhật dữ liệu lên hệ thống thông tin quốc gia về đầu tư xây dựng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật các biểu mẫu báo cáo theo Phụ lục V để đảm bảo tính pháp lý khi trình cấp có thẩm quyền phê duyệt.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Nghị định 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư có hiệu lực từ ngày 15/02/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Phụ lục V quy định chi tiết các mẫu biểu báo cáo giám sát, đánh giá đầu tư, báo cáo tình hình thực hiện dự án hàng quý/năm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản này thay thế các quy định về biểu mẫu báo cáo tại các Thông tư trước đây liên quan đến quản lý dự án."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các dự án đã phê duyệt trước ngày Thông tư có hiệu lực được tiếp tục thực hiện theo quy định cũ hoặc áp dụng quy định mới nếu thuận lợi hơn."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Phụ lục V mới tinh giản 30% số lượng biểu mẫu so với quy định cũ, tập trung vào số hóa dữ liệu báo cáo."
+        }
+      ]
+    },
+    {
+      "id": "tt_28_2024_tt-btnmt",
+      "so_hieu": "28/2024/TT-BTNMT",
+      "ten": "Thông tư số 28/2024/TT-BTNMT quy định Định mức kinh tế - kỹ thuật lập nhiệm vụ quy hoạch, lập, điều chỉnh quy hoạch tổng hợp lưu vực sông liên tỉnh, nguồn nước liên tỉnh",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-12-31",
+      "ngay_hieu_luc": "2025-02-15",
+      "co_quan": "Bộ Tài nguyên và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Đang có hiệu lực (ban hành ngày 31/12/2024, có hiệu lực thi hành từ ngày 15/02/2025), thay thế Thông tư số 57/2017/TT-BTNMT. Văn bản quy định hệ thống định mức kinh tế - kỹ thuật về lao động, máy móc thiết bị, dụng cụ và vật liệu phục vụ công tác lập nhiệm vụ quy hoạch, lập và điều chỉnh quy hoạch tổng hợp lưu vực sông liên tỉnh, nguồn nước liên tỉnh phù hợp với Luật Tài nguyên nước số 28/2023/QH15 và Luật Quy hoạch 2017.",
+      "diem_moi": [
+        "Chuẩn hóa và đồng bộ định mức kinh tế - kỹ thuật với quy định mới của Luật Tài nguyên nước 2023 và Luật Quy hoạch, đảm bảo cơ sở lập dự toán ngân sách chính xác cho công tác quy hoạch tài nguyên nước.",
+        "Cập nhật định mức hao phí nhân công, công nghệ thông tin, ứng dụng mô hình toán và phần mềm mô phỏng dòng chảy, cân bằng nước hiện đại phục vụ tính toán quy hoạch lưu vực sông.",
+        "Quy định rõ ràng cơ cấu định mức cho từng giai đoạn: lập nhiệm vụ quy hoạch, khảo sát thu thập số liệu, xây dựng phương án khai thác sử dụng và bảo vệ tài nguyên nước, tổ chức hội thảo tham vấn và hoàn thiện hồ sơ trình thẩm định."
+      ],
+      "anh_huong_pmu": "Đối với các Ban Quản lý dự án chuyên ngành nông nghiệp, hạ tầng thủy lợi, giao thông thủy và các dự án có liên quan đến khai thác, sử dụng hoặc tác động đến nguồn nước lưu vực sông liên tỉnh: Thông tư là căn cứ bắt buộc để lập, thẩm tra, phê duyệt dự toán kinh phí cho các gói thầu tư vấn khảo sát, lập nhiệm vụ và lập đồ án quy hoạch tổng hợp lưu vực sông; quản lý chi phí đầu tư công và kiểm soát hợp đồng tư vấn theo đúng định mức chuyên ngành của Bộ TN&MT.",
+      "van_ban_lien_quan": [
+        "Luật Tài nguyên nước số 28/2023/QH15",
+        "Luật Quy hoạch số 21/2017/QH14",
+        "Thông tư số 57/2017/TT-BTNMT ngày 05/12/2017 của Bộ Tài nguyên và Môi trường (bị thay thế)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư số 28/2024/TT-BTNMT được Bộ trưởng Bộ Tài nguyên và Môi trường ban hành ngày 31/12/2024, chính thức có hiệu lực thi hành từ ngày 15/02/2025 và thay thế Thông tư số 57/2017/TT-BTNMT. Phạm vi điều chỉnh quy định định mức kinh tế - kỹ thuật cho các hoạt động: lập nhiệm vụ quy hoạch; lập quy hoạch tổng hợp lưu vực sông liên tỉnh, nguồn nước liên tỉnh; điều chỉnh quy hoạch tổng hợp lưu vực sông liên tỉnh, nguồn nước liên tỉnh trên phạm vi cả nước."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung Thông tư bao gồm các định mức chi tiết: (1) Định mức hao phí lao động trực tiếp (chuyên gia, kỹ sư các ngạch bậc) và lao động gián tiếp; (2) Định mức hao phí máy móc, trang thiết bị chuyên dùng, phần mềm mô hình thủy văn - thủy lực, phần mềm GIS; (3) Định mức sử dụng vật liệu, dụng cụ văn phòng, in ấn bản đồ; (4) Khung định mức phân chia theo các nhóm lưu vực sông lớn (như sông Hồng - Thái Bình, sông Mê Công, sông Đồng Nai, sông Vu Gia - Thu Bồn...) dựa trên diện tích, độ phức tạp địa hình và hiện trạng khai thác sử dụng tài nguyên nước."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư 28/2024/TT-BTNMT thay thế toàn diện Thông tư số 57/2017/TT-BTNMT ngày 05/12/2017. Các sửa đổi căn bản bao gồm việc loại bỏ các bước công việc rườm rà không còn phù hợp với Luật Tài nguyên nước 2023; bổ sung định mức cho công tác số hóa dữ liệu tài nguyên nước, tích hợp cơ sở dữ liệu quy hoạch vào Hệ thống thông tin cơ sở dữ liệu tài nguyên nước quốc gia; điều chỉnh cấp bậc kỹ thuật nhân công theo danh mục nghề nghiệp mới."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực kể từ ngày 15/02/2025. Quy định chuyển tiếp: Đối với các nhiệm vụ quy hoạch, dự án lập hoặc điều chỉnh quy hoạch tổng hợp lưu vực sông đã được cơ quan nhà nước có thẩm quyền phê duyệt dự toán trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo dự toán đã duyệt. Trường hợp chưa phê duyệt dự toán hoặc đang trong quá trình điều chỉnh dự toán thì phải rà soát, áp dụng định mức theo quy định tại Thông tư 28/2024/TT-BTNMT."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So sánh giữa Thông tư 28/2024/TT-BTNMT và Thông tư 57/2017/TT-BTNMT:\n1. Cơ sở pháp lý: Thông tư 28/2024 xây dựng trên nền tảng Luật Tài nguyên nước 2023 (thay thế Luật 2012) và Luật Quy hoạch 2017, đảm bảo tính liên kết đồng bộ giữa quy hoạch tài nguyên nước với các quy hoạch ngành quốc gia.\n2. Công nghệ và phương pháp: Thay thế các phương pháp tính toán thủ công bằng việc chuẩn hóa định mức ca máy cho các mô hình thủy văn phân bố, mô hình cân bằng nước tự động và phần mềm GIS không gian hiện đại.\n3. Thành phần công việc: Bổ sung định mức cho nội dung phân vùng chức năng nguồn nước, kịch bản biến đổi khí hậu, đánh giá dòng chảy tối thiểu và tích hợp dữ liệu vào nền tảng số quốc gia, giúp chủ đầu tư/PMU lập dự toán sát với yêu cầu kỹ thuật hiện nay."
+        }
+      ]
+    },
+    {
+      "id": "95_2017_nd-cp",
+      "so_hieu": "95/2017/NĐ-CP",
+      "ten": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2017-08-16",
+      "ngay_hieu_luc": "2017-08-16",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Nghị định số 28/2023/NĐ-CP ngày 02/06/2023 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ.",
+      "diem_moi": [
+        "Quy định chức năng quản lý nhà nước về khoa học và công nghệ",
+        "Quy định cơ cấu tổ chức bộ máy của Bộ Khoa học và Công nghệ",
+        "Phân định nhiệm vụ, quyền hạn của Bộ đối với các lĩnh vực khoa học, công nghệ, đổi mới sáng tạo"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, không còn áp dụng cho các thủ tục hành chính hoặc công tác quản lý dự án liên quan đến Bộ Khoa học và Công nghệ. Cần cập nhật theo Nghị định 28/2023/NĐ-CP.",
+      "van_ban_lien_quan": [
+        "Nghị định 28/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định đã hết hiệu lực toàn bộ kể từ ngày 23/07/2023 theo quy định tại Nghị định 28/2023/NĐ-CP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về vị trí, chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ trong giai đoạn 2017-2023."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi Nghị định số 28/2023/NĐ-CP ngày 02/06/2023."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực từ ngày ký (16/08/2017) và đã chấm dứt hiệu lực theo quy định tại Điều 4 Nghị định 28/2023/NĐ-CP."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Nghị định 28/2023/NĐ-CP cập nhật lại cơ cấu tổ chức, tinh gọn bộ máy và điều chỉnh nhiệm vụ phù hợp với yêu cầu quản lý nhà nước mới về đổi mới sáng tạo."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_5373_2020",
+      "so_hieu": "TCVN 5373:2020",
+      "ten": "Tiêu chuẩn quốc gia TCVN 5373:2020 về Cần trục - Quy tắc an toàn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2020-12-30",
+      "ngay_hieu_luc": "2021-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang Còn hiệu lực. TCVN 5373:2020 quy định các quy tắc an toàn trong thiết kế, lắp đặt, vận hành, kiểm tra và bảo dưỡng đối với các loại cần trục nhằm đảm bảo an toàn lao động tại các công trình xây dựng và công trường dự án.",
+      "diem_moi": [
+        "Quy định chặt chẽ hơn về các yêu cầu an toàn kỹ thuật đối với kết cấu thép và cơ cấu truyền động của cần trục.",
+        "Cập nhật các tiêu chuẩn viện dẫn quốc tế phù hợp với công nghệ thiết bị nâng hạ hiện đại.",
+        "Bổ sung trách nhiệm cụ thể của chủ đầu tư, nhà thầu thi công và đơn vị vận hành thiết bị trong việc kiểm định an toàn."
+      ],
+      "anh_huong_pmu": "PMU và các Ban QLDA cần rà soát nhà thầu thi công, yêu cầu cung cấp hồ sơ kiểm định an toàn thiết bị nâng (cần trục) theo đúng TCVN 5373:2020 trước khi đưa vào vận hành tại công trường. Tăng cường công tác kiểm tra đột xuất thiết bị nâng.",
+      "van_ban_lien_quan": [
+        "TCVN 4244:2005",
+        "QCVN 07:2018/BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 5373:2020 hiện đang CÒN HIỆU LỰC. Tiêu chuẩn này quy định các quy tắc an toàn chung đối với việc thiết kế, chế tạo, lắp đặt, vận hành, bảo dưỡng và kiểm tra định kỳ các loại cần trục sử dụng trong xây dựng và công nghiệp."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về giới hạn tải trọng làm việc an toàn, hệ thống phanh, thiết bị hạn chế hành trình, tín hiệu cảnh báo, cũng như các yêu cầu kỹ thuật đối với người vận hành cần trục để đảm bảo không xảy ra tai nạn lao động."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCVN 5373:2020 thay thế cho tiêu chuẩn cũ TCVN 5373:1993, nâng cao các mức độ an toàn và cập nhật công nghệ thiết bị nâng hạ tiên tiến hơn."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực từ đầu năm 2021. Các thiết bị nâng hạ đang sử dụng tại công trường phải được rà soát, điều chỉnh hoặc kiểm định lại để đáp ứng các yêu cầu kỹ thuật mới của TCVN 5373:2020."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 5373:1993, phiên bản 2020 đã chuẩn hóa lại các thuật ngữ kỹ thuật theo tiêu chuẩn ISO, bổ sung các yêu cầu kiểm định an toàn nghiêm ngặt hơn đối với cần trục tháp và cần trục bánh lốp tại các công trường xây dựng quy mô lớn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8761_2_2020",
+      "so_hieu": "TCVN 8761-2:2020",
+      "ten": "Tiêu chuẩn quốc gia TCVN 8761-2:2020 về Máy xây dựng - An toàn - Phần 2: Máy đào",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2020-12-31",
+      "ngay_hieu_luc": "2021-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu an toàn đối với máy đào (máy xúc) sử dụng trong xây dựng, nhằm phòng ngừa rủi ro tai nạn lao động và đảm bảo vận hành an toàn tại công trường.",
+      "diem_moi": [
+        "Quy định chi tiết các yêu cầu kỹ thuật an toàn đối với kết cấu máy đào",
+        "Bổ sung các tiêu chuẩn về hệ thống điều khiển, cabin và thiết bị bảo vệ người vận hành",
+        "Yêu cầu kiểm định và thử nghiệm an toàn đối với máy đào trước khi đưa vào khai thác tại công trường"
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công cần kiểm tra chặt chẽ hồ sơ an toàn, giấy chứng nhận kiểm định của các loại máy đào huy động vào công trường xây dựng, tuân thủ nghiêm ngặt quy định về an toàn máy xây dựng.",
+      "van_ban_lien_quan": [
+        "TCVN 8761-1:2020",
+        "Luật Chất lượng sản phẩm, hàng hóa"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn hiện đang còn hiệu lực, áp dụng cho việc thiết kế, chế tạo, kiểm tra và vận hành an toàn đối với các loại máy đào (máy xúc thủy lực, máy xúc cáp...) hoạt động trong lĩnh vực xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định cụ thể về độ ổn định của máy, hệ thống thủy lực, kết cấu cần và gầu xúc, hệ thống cảnh báo quá tải, cũng như các tiêu chuẩn bảo vệ cho người lái (ROPS/FOPS) chống lật và vật thể rơi."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế cho TCVN 8761-2:2012 trước đây, cập nhật thêm nhiều tiêu chuẩn kỹ thuật an toàn hiện đại phù hợp với tiêu chuẩn quốc tế ISO."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành theo Quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng bắt buộc trong việc đánh giá sự phù hợp và kiểm định an toàn thiết bị thi công."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với phiên bản 2012, TCVN 8761-2:2020 bổ sung chi tiết hơn về các yêu cầu an toàn đối với hệ thống điện tử điều khiển trên máy đào thế hệ mới, nâng cao tiêu chuẩn bảo vệ sức khỏe và an toàn cho người vận hành."
         }
       ]
     }
