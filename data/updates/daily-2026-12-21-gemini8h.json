@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 10:26 ngày 21/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% Nghị định 100/2024/NĐ-CP (78 Điều + SO-SANH — phát triển và quản lý nhà ở xã hội, thay thế bản tóm tắt 5 điều `100_2024_nd_cp` trên web), trích trực tiếp từ PDF ký số 100-2024-cp.signed.pdf trên datafiles.chinhphu.vn.",
-    "luu_y_pmu": "- Đối soát đợt 09:53 sáng nay (GitHub 1.507 văn bản = PMU Web 1.507 văn bản): Nghị định 105/2025/NĐ-CP (47 Điều + SO-SANH = 48 mục) vừa đẩy lúc 09:53 qua thư mục PMU-Auto-Sync đã tự động lên đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 100/2015/NĐ-CP, NĐ 49/2021/NĐ-CP, Điều 6 & khoản 4 Điều 16 NĐ 35/2023/NĐ-CP đã hết hiệu lực từ 01/08/2024 (thay bởi NĐ 100/2024/NĐ-CP)."
+    "nguyen_tac_ap_dung": "Đợt 11:41 ngày 21/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp đồng thời 02 Văn bản hợp nhất toàn văn 100% dạng text gốc không lỗi OCR — (1) Nghị định 178/2025/NĐ-CP hợp nhất NĐ 34/2026/NĐ-CP (18/VBHN-BXD, 29 Điều + SO-SANH — Nhóm 4 Quy hoạch ĐT&NT) và (2) Nghị định 101/2024/NĐ-CP hợp nhất NĐ 151/2025 & NĐ 226/2025 (83/VBHN-BNNMT, 68 Điều + SO-SANH — Nhóm 3 Đất đai).",
+    "luu_y_pmu": "- Đối soát đợt 10:26 sáng nay (GitHub 1.516 văn bản = PMU Web 1.516 văn bản): cả NĐ 105/2025/NĐ-CP (48 mục) và NĐ 100/2024/NĐ-CP (79 mục) đều đã tự động đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Quy hoạch cũ (37/2010/NĐ-CP, 44/2015/NĐ-CP, 72/2019/NĐ-CP, Điều 1–2 NĐ 35/2023/NĐ-CP) hết hiệu lực từ 01/07/2025; Đất đai cũ (43/2014/NĐ-CP, 01/2017/NĐ-CP, 148/2020/NĐ-CP, 10/2023/NĐ-CP) hết hiệu lực từ 01/08/2024."
   },
   "items": [
     {
@@ -2193,6 +2193,42 @@
       "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/34-vbhn-bnnmt.pdf",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1K_q5fPTpha",
+      "articleCount": 30,
+      "hasFullText": true
+    },
+    {
+      "id": "178_2025_nd_cp",
+      "so_hieu": "178/2025/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn (Văn bản hợp nhất 18/VBHN-BXD ngày 24/03/2026 hợp nhất NĐ 34/2026/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2025-07-01",
+      "ngay_hieu_luc": "2025-07-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Nguyễn Tường Văn (Xác thực VBHN)",
+      "linh_vuc": "quy-hoach-xay-dung",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 29 Điều của Nghị định 178/2025/NĐ-CP (hợp nhất với NĐ 34/2026/NĐ-CP tại 18/VBHN-BXD ngày 24/03/2026) hướng dẫn thi hành Luật Quy hoạch đô thị và nông thôn 47/2024/QH15 (sửa đổi bởi Luật 144/2025/QH15); thay thế toàn bộ NĐ 37/2010/NĐ-CP, NĐ 44/2015/NĐ-CP, NĐ 72/2019/NĐ-CP.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ sửa đổi mới nhất của Nghị định 34/2026/NĐ-CP (hiệu lực 22/01/2026) vào Nghị định 178/2025/NĐ-CP.",
+        "Bãi bỏ NĐ 37/2010/NĐ-CP, NĐ 44/2015/NĐ-CP, NĐ 72/2019/NĐ-CP và Điều 1–2 NĐ 35/2023/NĐ-CP từ 01/07/2025 (Điều 29).",
+        "Quy định rõ cơ chế xử lý mâu thuẫn quy hoạch cùng cấp độ và thời hạn chấp thuận quy hoạch tổng mặt bằng trong giai đoạn chuẩn bị dự án (tối đa 15 ngày).",
+        "Chuẩn hóa thời gian lập, thẩm định, phê duyệt đồ án quy hoạch đô thị và nông thôn cùng điều kiện chuyển tiếp (Điều 26)."
+      ],
+      "anh_huong_pmu": "Ban QLDA áp dụng trực tiếp khi lập quy hoạch tổng mặt bằng trong giai đoạn chuẩn bị dự án đầu tư xây dựng, kiểm tra sự phù hợp quy hoạch đô thị & nông thôn, lựa chọn tư vấn lập quy hoạch và xử lý mâu thuẫn quy hoạch cùng cấp độ.",
+      "van_ban_lien_quan": [
+        "47/2024/QH15",
+        "144/2025/QH15",
+        "34/2026/NĐ-CP",
+        "18/VBHN-BXD",
+        "37/2010/NĐ-CP",
+        "44/2015/NĐ-CP",
+        "72/2019/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=214327",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/18-vbhn-bxd.pdf",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=19AIxduyzka",
       "articleCount": 30,
       "hasFullText": true
     },
@@ -4403,31 +4439,39 @@
       "hasFullText": true
     },
     {
-      "id": "101_2024_nd-cp",
+      "id": "101_2024_nd_cp",
       "so_hieu": "101/2024/NĐ-CP",
-      "ten": "Nghị định quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin quốc gia về đất đai",
+      "ten": "Nghị định quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin đất đai (VBHN 83/VBHN-BNNMT ngày 09/12/2025)",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-07-29",
       "ngay_hieu_luc": "2024-08-01",
       "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Nghị định này quy định chi tiết thi hành Luật Đất đai năm 2024 về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất; xây dựng, quản lý, vận hành và khai thác Hệ thống thông tin quốc gia về đất đai.",
+      "linh_vuc": "dat-dai-gpmb",
+      "tom_tat": "Toàn văn nguyên văn 68 Điều của Nghị định 101/2024/NĐ-CP (hợp nhất với NĐ 151/2025/NĐ-CP và NĐ 226/2025/NĐ-CP tại 83/VBHN-BNNMT ngày 09/12/2025) quy định về điều tra cơ bản đất đai, đăng ký biến động, cấp Giấy chứng nhận QSDĐ và Hệ thống thông tin đất đai theo Luật Đất đai 31/2024/QH15.",
       "diem_moi": [
-        "Quy định chi tiết trình tự, thủ tục đăng ký đất đai, tài sản gắn liền với đất, cấp Giấy chứng nhận theo quy định mới của Luật Đất đai 2024.",
-        "Quy định cụ thể về hồ sơ địa chính, cơ sở dữ liệu quốc gia về đất đai và việc kết nối, chia sẻ thông tin.",
-        "Làm rõ trách nhiệm của các cơ quan nhà nước, Văn phòng đăng ký đất đai trong việc giải quyết thủ tục hành chính về đất đai cho các tổ chức, dự án đầu tư."
+        "Hợp nhất đầy đủ quy định phân cấp chính quyền địa phương 02 cấp theo NĐ 151/2025/NĐ-CP (hiệu lực 01/07/2025) và sửa đổi của NĐ 226/2025/NĐ-CP (hiệu lực 15/08/2025).",
+        "Thay thế hoàn toàn 04 Nghị định cũ (43/2014/NĐ-CP, 01/2017/NĐ-CP, 148/2020/NĐ-CP, 10/2023/NĐ-CP) từ 01/08/2024 (Điều 67).",
+        "Chuẩn hóa thời gian giải quyết thủ tục đăng ký đất đai, cấp Giấy chứng nhận và cho phép thực hiện đồng thời nhiều thủ tục đăng ký đất đai (Điều 22).",
+        "Quy định chi tiết vận hành Hệ thống thông tin quốc gia về đất đai phục vụ giao đất, cho thuê đất và thu hồi đất dự án."
       ],
-      "anh_huong_pmu": "PMU cần nắm vững các quy định về thu hồi đất, bồi thường, hỗ trợ, tái định cư và thủ tục giao đất, thuê đất, đăng ký biến động đất đai phục vụ triển khai các dự án đầu tư công, đảm bảo tiến độ giải phóng mặt bằng và pháp lý dự án.",
+      "anh_huong_pmu": "Ban QLDA sử dụng trực tiếp trong công tác đo đạc, trích đo địa chính phục vụ GPMB, đăng ký biến động thu hồi đất, giao đất, cấp Giấy chứng nhận QSDĐ dự án và áp dụng thẩm quyền chính quyền địa phương 02 cấp mới nhất.",
       "van_ban_lien_quan": [
-        "Luật Đất đai năm 2024",
-        "Nghị định số 102/2024/NĐ-CP"
+        "31/2024/QH15",
+        "151/2025/NĐ-CP",
+        "226/2025/NĐ-CP",
+        "83/VBHN-BNNMT",
+        "102/2024/NĐ-CP",
+        "88/2024/NĐ-CP",
+        "43/2014/NĐ-CP"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210791",
+      "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
-      "articleCount": 5,
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=19AIxduyzka",
+      "nguoi_ky": "Nguyễn Thị Phương Hoa (Xác thực VBHN)",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/83-vbhn-bnnmt.pdf",
+      "articleCount": 69,
       "hasFullText": true
     },
     {
