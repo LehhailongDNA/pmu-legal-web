@@ -1,5 +1,5 @@
 {
-  "updated_vn": "2026-12-21 10:21 VN",
+  "updated_vn": "2026-12-21 10:58 VN (Gemini V5 Fulltext Auto)",
   "total": 1143,
   "by_linh_vuc": {
     "xay-dung": [
@@ -115,7 +115,6 @@
       "25/2024/TT-BTNMT — Thông tư quy định về đánh giá tác động môi trường, giấy phép môi trường, đăng ký môi trường thuộc thẩm quyền quản lý của Bộ Tài nguyên và Môi trường",
       "05/2024/TT-BXD — Thông tư quy định chi tiết một số nội dung về lập, thẩm định, phê duyệt dự án đầu tư xây dựng, thiết kế xây dựng và dự toán xây dựng",
       "101/2024/NĐ-CP — Nghị định quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất và Hệ thống thông tin quốc gia về đất đai",
-      "100/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội",
       "98/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Nhà ở về cải tạo, xây dựng lại nhà chung cư",
       "96/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Kinh doanh bất động sản",
       "95/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Nhà ở",
@@ -1163,6 +1162,9 @@
     ],
     "pccc-cnch": [
       "105/2025/NĐ-CP — Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ"
+    ],
+    "nha-o-xa-hoi": [
+      "100/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội"
     ],
     "pccc": [
       "50/2024/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
@@ -5858,7 +5860,7 @@
       "hasFullText": true
     },
     {
-      "id": "100_2024_nd-cp",
+      "id": "100_2024_nd_cp",
       "so_hieu": "100/2024/NĐ-CP",
       "ten": "Nghị định quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội",
       "loai": "Nghị định",
@@ -5866,23 +5868,31 @@
       "ngay_ban_hanh": "2024-07-26",
       "ngay_hieu_luc": "2024-08-01",
       "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Khoản 5 Điều 54 Nghị định số 100/2024/NĐ-CP quy định về việc xác định giá thuê mua, giá thuê nhà ở xã hội đầu tư xây dựng không bằng nguồn vốn đầu tư công, nguồn tài chính công đoàn.",
+      "linh_vuc": "nha-o-xa-hoi",
+      "tom_tat": "Toàn văn nguyên văn 78 Điều của Nghị định 100/2024/NĐ-CP (hiệu lực 01/08/2024) hướng dẫn thi hành Luật Nhà ở 27/2023/QH15 về phát triển và quản lý nhà ở xã hội, nhà lưu trú công nhân trong khu công nghiệp và nhà ở cho lực lượng vũ trang nhân dân; thay thế NĐ 100/2015/NĐ-CP, NĐ 49/2021/NĐ-CP và một phần NĐ 35/2023/NĐ-CP.",
       "diem_moi": [
-        "Quy định chi tiết phương pháp xác định giá thuê mua, giá thuê nhà ở xã hội.",
-        "Xác định rõ căn cứ tính toán chi phí đầu tư xây dựng, chi phí bảo trì và lợi nhuận định mức của chủ đầu tư.",
-        "Phù hợp với các quy định mới của Luật Nhà ở 2023."
+        "Thay thế toàn bộ NĐ 100/2015/NĐ-CP, NĐ 49/2021/NĐ-CP, Điều 6 & khoản 4 Điều 16 NĐ 35/2023/NĐ-CP từ 01/08/2024 (Điều 77).",
+        "Cho phép thực hiện nghĩa vụ quỹ đất 20% nhà ở xã hội linh hoạt bằng 3 hình thức: trong dự án, quỹ đất vị trí khác hoặc đóng tiền tương đương (Điều 16–19).",
+        "Bỏ điều kiện cư trú và nâng ngưỡng thu nhập mua/thuê mua nhà ở xã hội lên 15 triệu đồng/tháng (độc thân) và 30 triệu đồng/tháng (vợ chồng) (Điều 29–30).",
+        "Quy định riêng cơ chế phát triển nhà lưu trú công nhân trong KCN và nhà ở cho lực lượng vũ trang nhân dân (Điều 55–68).",
+        "Làm rõ quy định chuyển tiếp đối với nghĩa vụ đóng tiền 20% quỹ đất của dự án thương mại dưới 10 ha và dự án BT (Điều 78)."
       ],
-      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) tham gia quản lý hoặc làm chủ đầu tư dự án nhà ở xã hội, cần tuân thủ nghiêm ngặt phương pháp tính giá thuê mua, giá thuê tại Khoản 5 Điều 54 khi trình cơ quan nhà nước có thẩm quyền thẩm định và phê duyệt giá.",
+      "anh_huong_pmu": "Ban QLDA và Chủ đầu tư dự án khu đô thị, nhà ở thương mại, nhà ở xã hội và KCN áp dụng trực tiếp khi lập quy hoạch quỹ đất 20%, lựa chọn chủ đầu tư, tính toán giá bán/thuê mua, hạch toán lợi nhuận định mức 10% và xử lý chuyển tiếp nghĩa vụ nhà ở xã hội (Điều 78).",
       "van_ban_lien_quan": [
-        "Luật Nhà ở số 27/2023/QH15",
-        "Nghị định số 35/2023/NĐ-CP"
+        "27/2023/QH15",
+        "95/2024/NĐ-CP",
+        "100/2015/NĐ-CP",
+        "49/2021/NĐ-CP",
+        "35/2023/NĐ-CP",
+        "31/2024/QH15"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210760",
+      "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
-      "articleCount": 5,
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1_1DAE0NGzT",
+      "nguoi_ky": "Trần Hồng Hà",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/100-2024-cp.signed.pdf",
+      "articleCount": 79,
       "hasFullText": true
     },
     {
