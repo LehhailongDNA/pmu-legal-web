@@ -1,13 +1,13 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Do mốc thời gian yêu cầu (tháng 12 năm 2026) thuộc về tương lai, hiện tại chưa có văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng nào được ban hành chính thức.",
+    "nguyen_tac_ap_dung": "Áp dụng văn bản theo nguyên tắc ưu tiên văn bản mới nhất, văn bản chuyên ngành và văn bản có hiệu lực pháp lý cao hơn.",
     "luu_y_pmu": [
-      "Theo dõi các thông báo từ Chính phủ và các Bộ ngành về kế hoạch ban hành văn bản quy phạm pháp luật năm 2026.",
-      "Rà soát các dự thảo Luật và Nghị định dự kiến có hiệu lực vào cuối năm 2026 để chuẩn bị phương án chuyển tiếp.",
-      "Đảm bảo hệ thống quản lý chất lượng của PMU cập nhật kịp thời các tiêu chuẩn kỹ thuật mới ngay khi được công bố."
+      "- Rà soát danh mục HSMT đang phát hành để cập nhật các quy định mới về đấu thầu và chi phí.",
+      "- Cập nhật hồ sơ thiết kế và dự toán đối với các dự án đang trong giai đoạn chuẩn bị đầu tư.",
+      "- Kiểm tra tính tương thích của các tiêu chuẩn kỹ thuật mới với các hợp đồng xây dựng đang thực hiện."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-3.1-flash-lite-preview"
 }
