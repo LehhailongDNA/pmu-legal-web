@@ -19955,6 +19955,36 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_9155",
+      "so_hieu": "TCVN 9155:2012",
+      "ten": "Công trình thủy lợi - Thi công và nghiệm thu màng chống thấm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-07-26",
+      "ngay_hieu_luc": "2012-08-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật về thi công và nghiệm thu lớp màng chống thấm (thường là màng HDPE) sử dụng trong các công trình thủy lợi, hồ chứa nước, kênh mương, bãi chôn lấp rác.",
+      "diem_moi": [
+        "Quy định chi tiết công tác chuẩn bị mặt nền trước khi rải màng chống thấm",
+        "Yêu cầu kỹ thuật và phương pháp hàn màng chống thấm (hàn kép, hàn đùn)",
+        "Quy định cụ thể các thí nghiệm kiểm tra chất lượng đường hàn tại hiện trường và trong phòng thí nghiệm",
+        "Quy trình nghiệm thu màng chống thấm qua các giai đoạn thi công"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ nghiêm ngặt quy trình kiểm tra mẫu đường hàn (thử bóc, thử cắt trượt) trước và trong quá trình thi công màng chống thấm tại các công trình hồ chứa, kênh tưới hoặc bãi thải thuộc dự án thủy lợi/hạ tầng.",
+      "van_ban_lien_quan": [
+        "TCVN 8298:2012",
+        "TCVN 8299:2012",
+        "TCVN 8477:2010"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_9335_2012",
       "so_hieu": "TCVN 9335:2012",
       "ten": "Công trình beton và beton cốt thép - Thi công và nghiệm thu cấu kiện đúc sẵn",
@@ -20398,6 +20428,34 @@
       ],
       "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ quy trình này khi nghiệm thu cọc khoan nhồi để đảm bảo chất lượng nền móng công trình.",
       "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9153",
+      "so_hieu": "TCVN 9153:2012",
+      "ten": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-01-01",
+      "ngay_hieu_luc": "2012-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật cơ bản trong công tác thiết kế đập đất cho các công trình thủy lợi, bao gồm khảo sát, tính toán ổn định, thấm và cấu tạo đập.",
+      "diem_moi": [
+        "Quy định chi tiết về phân cấp đập đất theo quy mô công trình",
+        "Yêu cầu về tính toán ổn định mái đập và thấm qua thân đập",
+        "Quy định về vật liệu đắp đập và các biện pháp xử lý nền"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm soát chất lượng hồ sơ thiết kế, đảm bảo các thông số kỹ thuật của đập đất đáp ứng yêu cầu an toàn công trình thủy lợi.",
+      "van_ban_lien_quan": [
+        "TCVN 4118:2012",
+        "TCVN 8215:2009"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-21",
@@ -23250,6 +23308,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8217",
+      "so_hieu": "TCVN 8217:2009",
+      "ten": "Cọc ống bê tông ly tâm ứng suất trước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2009-12-24",
+      "ngay_hieu_luc": "2010-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định về yêu cầu kỹ thuật, phương pháp thử, quy định về nghiệm thu, vận chuyển và bảo quản đối với cọc ống bê tông ly tâm ứng suất trước (PHC) dùng cho các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định rõ các chỉ tiêu kỹ thuật của vật liệu (bê tông, cốt thép, thép ứng suất trước) dùng cho cọc ống PHC.",
+        "Xác định rõ các dung sai về kích thước, độ thẳng, độ dày thành cọc và khuyết tật ngoại quan cho phép.",
+        "Quy định phương pháp kiểm tra cường độ bê tông, khả năng chịu lực của cọc và phương pháp thử uốn."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần chỉ đạo nhà thầu thi công, tư vấn giám sát kiểm tra chặt chẽ chứng chỉ chất lượng, mác bê tông, chiều dày thành cọc và các kết quả thí nghiệm xuất xưởng của cọc ống PHC trước khi đưa vào công trường đóng/ép cọc.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012",
+        "TCVN 7888:2014"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8216_2009",
       "so_hieu": "TCVN 8216:2009",
       "ten": "Công trình thủy lợi - Thiết kế đập đất đầm nén",
@@ -24346,6 +24432,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6612",
+      "so_hieu": "TCVN 6612:2007",
+      "ten": "Cáp điện - Dây dẫn của cáp cách điện",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-12-28",
+      "ngay_hieu_luc": "2008-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Tiêu chuẩn này quy định các đặc trưng cơ bản (bao gồm số sợi, đường kính, điện trở suất lớn nhất) của các loại dây dẫn đồng, nhôm và hợp kim nhôm trong cáp điện cách điện dùng cho các lắp đặt cố định hoặc cáp mềm.",
+      "diem_moi": [
+        "Quy định 4 cấp độ của dây dẫn từ Cấp 1 đến Cấp 6 ứng với độ mềm dẻo khác nhau.",
+        "Quy định giới hạn điện trở suất lớn nhất của dây dẫn ở 20 độ C.",
+        "Áp dụng cho các loại dây đơn, dây bện, dây mềm làm từ đồng nung, đồng không nung, nhôm và hợp kim nhôm."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp vật tư thiết bị điện (cáp điện lực, cáp chiếu sáng, cáp động lực) phải trình chứng chỉ chất lượng (CO/CQ) chứng minh dây dẫn đạt tiêu chuẩn TCVN 6612:2007 (tương đương IEC 60228) về tiết diện, số sợi và điện trở suất trước khi lắp đặt vào công trình.",
+      "van_ban_lien_quan": [
+        "IEC 60228",
+        "TCVN 5935-1:2013"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7737_2007",
       "so_hieu": "TCVN 7737:2007",
       "ten": "Tiêu chuẩn quốc gia về Cọc khoan nhồi - Thi công và nghiệm thu",
@@ -25062,6 +25176,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7590_2",
+      "so_hieu": "TCVN 7590-2:2006",
+      "ten": "Thiết bị đóng cắt và điều khiển hạ áp - Phần 2: Cần đẩy của thiết bị điều khiển - Kích thước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2006-12-28",
+      "ngay_hieu_luc": "2007-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các kích thước của cần đẩy hình trụ và hình côn dùng cho thiết bị đóng cắt và điều khiển hạ áp, đảm bảo tính tương thích và đồng bộ của các thiết bị trong hệ thống điện hạ thế.",
+      "diem_moi": [
+        "Quy định kích thước chuẩn cho cần đẩy hình trụ",
+        "Quy định kích thước chuẩn cho cần đẩy hình côn",
+        "Áp dụng cho thiết bị đóng cắt và điều khiển hạ áp"
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu cơ điện (M&E) cần rà soát thông số kỹ thuật của thiết bị đóng cắt và điều khiển hạ áp trong hồ sơ thiết kế thi công, đảm bảo tuân thủ kích thước cần đẩy theo TCVN 7590-2:2006 để tương thích khi lắp đặt vận hành.",
+      "van_ban_lien_quan": [
+        "IEC 60947-2",
+        "TCVN 7590-1"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7572_1",
       "so_hieu": "TCVN 7572-1:2006",
       "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 1: Lấy mẫu",
@@ -25333,6 +25475,87 @@
         "TCVN 7572-1:2006 đến TCVN 7572-20:2006"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7572_7",
+      "so_hieu": "TCVN 7572-7:2006",
+      "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 7: Xác định hàm lượng mica",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2006-08-01",
+      "ngay_hieu_luc": "2006-08-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định hàm lượng mica trong cốt liệu nhỏ (cát) dùng cho bê tông và vữa xây dựng.",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ thí nghiệm để tách và xác định mica",
+        "Quy định trình tự tiến hành thử nghiệm mẫu cốt liệu nhỏ",
+        "Công thức tính toán và cách biểu thị kết quả thí nghiệm hàm lượng mica"
+      ],
+      "anh_huong_pmu": "PMU và đơn vị tư vấn giám sát, nhà thầu phải tuân thủ để kiểm tra chất lượng cát đưa vào công trình, đảm bảo hàm lượng mica không vượt quá giới hạn cho phép theo tiêu chuẩn thiết kế bê tông và vữa.",
+      "van_ban_lien_quan": [
+        "TCVN 7572-1:2006 đến TCVN 7572-20:2006"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7572_9",
+      "so_hieu": "TCVN 7572-9:2006",
+      "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 9: Xác định độ hút nước và khối lượng riêng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2006-08-01",
+      "ngay_hieu_luc": "2006-08-16",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7572-9:2006 hiện vẫn đang còn hiệu lực, quy định phương pháp xác định độ hút nước và khối lượng riêng của cốt liệu lớn và nhỏ dùng cho bê tông và vữa.",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ thí nghiệm xác định độ hút nước và khối lượng riêng của cốt liệu.",
+        "Hướng dẫn chi tiết quy trình lấy mẫu, chuẩn bị mẫu và tiến hành thử nghiệm trong phòng thí nghiệm.",
+        "Công thức tính toán kết quả và quy định độ chính xác của phép thử."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công và đơn vị thí nghiệm độc lập tuân thủ nghiêm ngặt tiêu chuẩn này khi kiểm tra chất lượng cốt liệu đầu vào cho các hạng mục bê tông và vữa của dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 7572-1:2006 đến TCVN 7572-20:2006"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7572_15",
+      "so_hieu": "TCVN 7572-15:2006",
+      "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 15: Xác định hàm lượng mica trong cốt liệu nhỏ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2006-08-01",
+      "ngay_hieu_luc": "2006-08-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7572-15:2006 quy định phương pháp xác định hàm lượng mica trong cốt liệu nhỏ (cát tự nhiên) dùng cho bê tông và vữa. Tình trạng hiệu lực: Vẫn còn hiệu lực áp dụng trong công tác thí nghiệm vật liệu xây dựng.",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ và hóa chất dùng để xác định hàm lượng mica",
+        "Trình tự các bước chuẩn bị mẫu và tiến hành thử nghiệm trong phòng thí nghiệm",
+        "Công thức tính toán và cách biểu thị kết quả thử nghiệm hàm lượng mica"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công và tư vấn giám sát tuân thủ việc kiểm tra chỉ tiêu hàm lượng mica trong cát xây dựng trước khi đưa vào trộn bê tông và vữa, đảm bảo chất lượng công trình theo đúng thiết kế.",
+      "van_ban_lien_quan": [
+        "TCVN 7572-1:2006 đến TCVN 7572-20:2006"
+      ],
+      "link_tham_khao": "https://suckhoedoisong.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
@@ -29469,6 +29692,33 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_3117_1993",
+      "so_hieu": "TCVN 3117:1993",
+      "ten": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "UB Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn này quy định phương pháp thí nghiệm nén tĩnh cọc đơn bằng tải trọng tĩnh dọc trục ngoài hiện trường để xác định sức chịu tải của cọc. Tiêu chuẩn này đã bị thay thế hoàn toàn bởi TCVN 269:2016.",
+      "diem_moi": [
+        "Quy định quy trình thí nghiệm nén tĩnh cọc bằng tải trọng tĩnh ngoài hiện trường",
+        "Xác định sức chịu tải của cọc dựa trên kết quả đo chuyển dịch của cọc theo cấp tải trọng",
+        "Làm cơ sở để kiểm tra chất lượng thi công cọc móng công trình xây dựng"
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát lưu ý KHÔNG áp dụng TCVN 3117:1993 trong các dự án hiện nay. Phải yêu cầu nhà thầu và đơn vị thí nghiệm áp dụng TCVN 269:2016 (hoặc các tiêu chuẩn mới hơn tùy thời điểm) trong hồ sơ thiết kế móng cọc và nghiệm thu chất lượng công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 269:2016"
+      ],
+      "link_tham_khao": "https://vbn.gov.vn/",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
