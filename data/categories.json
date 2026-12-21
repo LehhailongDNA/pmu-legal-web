@@ -8699,6 +8699,69 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6014_1_2015",
+              "docCode": "TCVN 6014-1:2015",
+              "title": "Tiêu chuẩn quốc gia về Giấy và các tông - Xác định độ bền nén - Phần 1: Phương pháp nén cạnh (không hỗ trợ)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7569_2007",
+              "docCode": "TCVN 7569:2007",
+              "title": "Cốt thép bê tông ứng lực trước - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7572_6_2006",
+              "docCode": "TCVN 7572-6:2006",
+              "title": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 6: Xác định khối lượng riêng và khối lượng thể tích của cát",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6220",
+              "docCode": "TCVN 6220:1997",
+              "title": "Cốt thép bê tông ứng suất trước - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3290",
+              "docCode": "TCVN 3290:1980",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2298",
+              "docCode": "TCVN 2298:1978",
+              "title": "Thép. Phương pháp thử uốn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2305",
+              "docCode": "TCVN 2305:1978",
+              "title": "Đất xây dựng - Phương pháp xác định độ lún trong phòng (thí nghiệm nén lún một trục)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10691,6 +10754,15 @@
               "id": "tcxdvn_314_2005",
               "docCode": "TCXDVN 314:2005",
               "title": "Tiêu chuẩn xây dựng Việt Nam về Ứng dụng chỉ dẫn kỹ thuật thiết kế, thi công và nghiệm thu bê tông cốt sợi thép",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8726",
+              "docCode": "TCVN 8726:2012",
+              "title": "Cọc ống thép - Thi công và nghiệm thu",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -13056,6 +13128,15 @@
               "id": "tcvn_5574_91",
               "docCode": "TCVN 5574:1991",
               "title": "Tiêu chuẩn Việt Nam TCVN 5574:1991: Kết cấu bê tông và bê tông cốt thép - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6719",
+              "docCode": "TCVN 6719:2000",
+              "title": "Mật mã khóa công khai - Các cơ chế phân phối khóa sử dụng kỹ thuật mật mã khóa công khai",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
