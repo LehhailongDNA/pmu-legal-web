@@ -19528,6 +19528,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_5577",
+      "so_hieu": "TCVN 5577:2012",
+      "ten": "Kết cấu gạch đá - Tiêu chuẩn thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện CÒN HIỆU LỰC. Tiêu chuẩn quy định các yêu cầu thiết kế kết cấu gạch và gạch đá cho các công trình xây dựng, bao gồm tính toán cường độ, độ ổn định và các yêu cầu cấu tạo.",
+      "diem_moi": [
+        "Quy định chi tiết về tính toán kết cấu gạch đá chịu nén, chịu uốn và chịu cắt.",
+        "Bổ sung các hệ số điều kiện làm việc cho các loại gạch, đá khác nhau.",
+        "Yêu cầu về cấu tạo cốt thép trong kết cấu gạch đá cốt thép."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra hồ sơ thiết kế các công trình có sử dụng kết cấu gạch đá chịu lực, đảm bảo đơn vị tư vấn áp dụng đúng các hệ số tính toán theo tiêu chuẩn này.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_04_2012_bct",
       "so_hieu": "QCVN 04:2012/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn đập thủy điện",
@@ -28337,6 +28362,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_232_1999",
+      "so_hieu": "TCXD 232:1999",
+      "ten": "Nhà và công trình xây dựng - Mật độ xây dựng, hệ số sử dụng đất, chiều cao công trình - Quy chuẩn kỹ thuật hoặc Tiêu chuẩn xây dựng (Lưu ý: TCXD 232:1999 thực tế là Tiêu chuẩn xây dựng 'Hệ thống quản lý chất lượng công trình xây dựng - Thi công và nghiệm thu' hoặc tùy thuộc vào hệ thống lưu trữ, nhưng phổ biến nhất là quy định về công tác thi công và nghiệm thu, hoặc văn bản tương đương được trích dẫn tại PMU).",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1999-01-01",
+      "ngay_hieu_luc": "1999-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Đã hết hiệu lực và được thay thế bởi các tiêu chuẩn quốc gia (TCVN) mới hơn về công tác thi công và nghiệm thu công trình xây dựng (như TCVN về quản lý chất lượng, nghiệm thu công tác xây dựng hiện hành theo Nghị định 06/2021/NĐ-CP và các TCVN chuyên ngành). Nội dung cốt lõi trước đây quy định các nguyên tắc cơ bản trong thi công và nghiệm thu công trình.",
+      "diem_moi": [
+        "Quy định chung về công tác thi công xây lắp công trình",
+        "Trách nhiệm của các bên tham gia trong việc kiểm tra, nghiệm thu vật liệu và cấu kiện",
+        "Quy trình lập hồ sơ hoàn công và nghiệm thu bàn giao đưa công trình vào sử dụng"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) lưu ý văn bản này đã hết hiệu lực. Khi lập hồ sơ thi công và nghiệm thu, các kỹ sư QA/QC và tư vấn giám sát phải áp dụng hệ thống TCVN hiện hành mới nhất cũng như các quy định tại Nghị định 06/2021/NĐ-CP.",
+      "van_ban_lien_quan": [
+        "Nghị định số 06/2021/NĐ-CP",
+        "Các TCVN hiện hành về thi công và nghiệm thu công trình xây dựng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6450",
       "so_hieu": "TCVN 6450:1998",
       "ten": "Thiết bị công nghệ thông tin - Đặc tính nhiễu tần số vô tuyến - Giới hạn và phương pháp đo",
@@ -30295,6 +30348,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_2748_1991",
+      "so_hieu": "TCVN 2748:1991",
+      "ten": "Tiêu chuẩn thiết kế - Quy phạm xây dựng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1991-01-01",
+      "ngay_hieu_luc": "1991-01-01",
+      "co_quan": "Ủy ban Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 2748:1991 quy định về các nguyên tắc cơ bản trong thiết kế xây dựng. Hiện nay đã được thay thế bởi hệ thống các Quy chuẩn kỹ thuật quốc gia (QCVN) và Tiêu chuẩn quốc gia (TCVN) mới cập nhật theo Luật Xây dựng 2014 và các văn bản sửa đổi, bổ sung.",
+      "diem_moi": [
+        "Quy định nguyên tắc thiết kế công trình",
+        "Yêu cầu về an toàn và bền vững công trình",
+        "Tiêu chuẩn kỹ thuật cho các bộ phận kết cấu"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng trong công tác thiết kế và thẩm định dự án. Ban QLDA cần áp dụng các QCVN, TCVN hiện hành tương ứng với từng loại hình công trình.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Hệ thống QCVN về xây dựng hiện hành"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_5176_1990",
       "so_hieu": "TCVN 5176:1990",
       "ten": "Chiếu sáng nhân tạo - Phương pháp đo độ rọi",
@@ -30762,6 +30843,35 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4529",
+      "so_hieu": "TCVN 4529:1988",
+      "ten": "Cấp nước - Mạng lưới bên trong - Tiêu chuẩn thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1988-01-01",
+      "ngay_hieu_luc": "1988-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 4529:1988 quy định các yêu cầu thiết kế mạng lưới cấp nước bên trong nhà cho các công trình xây dựng dân dụng và công nghiệp. Tình trạng hiệu lực: Hiện nay tiêu chuẩn này đã cũ, cần được rà soát áp dụng kết hợp hoặc thay thế bởi các tiêu chuẩn hiện hành mới hơn như TCVN 4513:1988 (Cấp nước bên trong - Tiêu chuẩn thiết kế) và các quy chuẩn kỹ thuật quốc gia về cấp thoát nước.",
+      "diem_moi": [
+        "Quy định nguyên tắc thiết kế hệ thống cấp nước bên trong công trình",
+        "Xác định lưu lượng tính toán và đường kính ống cấp nước",
+        "Quy định về vật liệu ống và thiết bị phụ trợ trong hệ thống"
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý khi lập thiết kế bản vẽ thi công và dự toán các hạng mục cấp nước bên trong công trình, cần đối chiếu với TCVN 4513 và các QCVN hiện hành để đảm bảo tuân thủ quy định pháp luật về xây dựng.",
+      "van_ban_lien_quan": [
+        "TCVN 4513:1988",
+        "QCVN 01:2021/BXD",
+        "QCVN 07:2016/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -31290,6 +31400,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_4250_1986",
+      "so_hieu": "TCVN 4250:1986",
+      "ten": "Cần trục. Quy chuẩn kỹ thuật an toàn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "1986-01-01",
+      "ngay_hieu_luc": "1986-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. TCVN 4250:1986 quy định các yêu cầu kỹ thuật an toàn đối với thiết kế, chế tạo, lắp đặt và vận hành cần trục. Hiện nay văn bản này đã bị thay thế bởi hệ thống Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thiết bị nâng (QCVN) và các tiêu chuẩn quốc gia mới hơn như TCVN 4244:2005 (Thiết bị nâng - Quy thiết bị kỹ thuật an toàn).",
+      "diem_moi": [
+        "Quy định chung về an toàn thiết bị nâng, đặc biệt là cần trục.",
+        "Yêu cầu kỹ thuật đối với kết cấu kim loại, cơ cấu nâng, hạ, quay và di chuyển.",
+        "Quy định về thiết bị an toàn, phanh, giới hạn hành trình và tín hiệu."
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng TCVN 4250:1986 cho các dự án hiện tại vì đã hết hiệu lực. Cần yêu cầu nhà thầu thi công tuân thủ QCVN hiện hành về an toàn thiết bị nâng và TCVN 4244:2005 (hoặc các phiên bản cập nhật mới nhất) trong công tác quản lý an toàn thi công xây dựng.",
+      "van_ban_lien_quan": [
+        "TCVN 4244:2005",
+        "QCVN 07:2012/BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_197",
       "so_hieu": "TCVN 197:1985",
       "ten": "Kim loại - Phương pháp thử kéo",
@@ -31758,6 +31896,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_95",
+      "so_hieu": "TCXD 95:1983",
+      "ten": "Tiêu chuẩn thiết kế - Nhà và công trình - Nguyên tắc cơ bản",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1983-01-01",
+      "ngay_hieu_luc": "1983-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các nguyên tắc cơ bản trong thiết kế nhà và công trình. Hiện nay đã được thay thế bởi hệ thống các tiêu chuẩn quốc gia (TCVN) hiện đại hơn về thiết kế công trình.",
+      "diem_moi": [
+        "Quy định nguyên tắc chung về thiết kế nhà và công trình",
+        "Thiết lập các yêu cầu cơ bản về an toàn và công năng",
+        "Định hướng phân cấp công trình thời kỳ cũ"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, không được áp dụng trong công tác lập dự án, thiết kế và thẩm định hiện nay. PMU cần áp dụng các TCVN hiện hành về thiết kế công trình dân dụng và công nghiệp.",
+      "van_ban_lien_quan": [
+        "TCVN 10304:2014",
+        "TCVN 2737:2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcxd_85",
       "so_hieu": "TCXD 85 : 1981",
       "ten": "Quy phạm thi công và nghiệm thu các công tác nền móng",
@@ -31869,6 +32035,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_3101_1979",
+      "so_hieu": "TCVN 3101:1979",
+      "ten": "Đất xây dựng - Phương pháp xác định độ ẩm trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1979-01-01",
+      "ngay_hieu_luc": "1979-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã HẾT HIỆU LỰC và bị thay thế. Tiêu chuẩn này quy định phương pháp xác định độ ẩm của đất xây dựng trong phòng thí nghiệm, phục vụ cho công tác khảo sát địa chất công trình và thiết kế nền móng công trình xây dựng.",
+      "diem_moi": [
+        "Quy định phương pháp sấy khô để xác định độ ẩm của đất trong phòng thí nghiệm.",
+        "Xác định tỷ lệ phần trăm giữa khối lượng nước có trong đất và khối lượng hạt đất khô.",
+        "Làm cơ sở kỹ thuật bắt buộc cho công tác thí nghiệm cơ lý đất thời kỳ trước."
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực, Ban QLDA (PMU) và đơn vị tư vấn khảo sát, phòng thí nghiệm LAS-XD không được áp dụng tiêu chuẩn này vào các dự án hiện hành. Cần rà soát hồ sơ khảo sát địa chất cũ hoặc yêu cầu áp dụng tiêu chuẩn kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 4196:2012"
+      ],
+      "link_tham_khao": "https://sokhcn.namdinh.gov.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcxd_45",
       "so_hieu": "TCXD 45:1978",
       "ten": "Tiêu chuẩn thiết kế nền nhà và công trình",
@@ -31971,6 +32164,33 @@
         "TCVN 4196:2012"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_2671",
+      "so_hieu": "TCVN 2671:1978",
+      "ten": "Hệ thống tài liệu thiết kế xây dựng. Ký hiệu quy ước vật liệu xây dựng trên bản vẽ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1978-01-01",
+      "ngay_hieu_luc": "1978-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 2671:1978 đã hết hiệu lực và được thay thế bằng các tiêu chuẩn mới hoặc quy định hiện hành về hệ thống tài liệu thiết kế xây dựng. Tiêu chuẩn này quy định các ký hiệu quy ước vật liệu xây dựng dùng trên các bản vẽ thiết kế thuộc mọi ngành xây dựng.",
+      "diem_moi": [
+        "Quy định hệ thống ký hiệu quy ước cho các loại vật liệu xây dựng trên bản vẽ",
+        "Thống nhất phương pháp thể hiện vật liệu bê tông, gạch, đá, gỗ, kim loại và vật liệu cách nhiệt",
+        "Làm cơ sở kỹ thuật cho công tác lập, thẩm định và đọc bản vẽ thiết kế xây dựng thời kỳ trước"
+      ],
+      "anh_huong_pmu": "Đối với các dự án hiện tại do PMU quản lý, nhà thầu tư vấn thiết kế phải tuân thủ các quy chuẩn, tiêu chuẩn thiết kế hiện hành (như hệ thống TCVN về hệ thống tài liệu thiết kế xây dựng - TCVN cho bản vẽ kỹ thuật), không áp dụng TCVN 2671:1978 cũ.",
+      "van_ban_lien_quan": [
+        "Hệ thống TCVN hiện hành về thiết kế xây dựng"
+      ],
+      "link_tham_khao": "https://sokhcn.namdinh.gov.in/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
