@@ -1,13 +1,13 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật mới được ban hành hoặc công bố trong giai đoạn từ 15/12/2026 đến 22/12/2026 do đây là thời điểm trong tương lai.",
+    "nguyen_tac_ap_dung": "Cập nhật các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật xây dựng mới ban hành trong tuần, áp dụng ngay theo hiệu lực pháp lý quy định tại từng văn bản để điều chỉnh công tác quản lý dự án.",
     "luu_y_pmu": [
-      "Kiểm tra lại mốc thời gian yêu cầu (năm 2026 là thời điểm chưa tới).",
-      "Tiếp tục áp dụng các quy định pháp luật hiện hành tính đến thời điểm thực tế năm 2024.",
-      "Đảm bảo cập nhật các dự thảo Luật Đất đai, Luật Nhà ở và Luật Kinh doanh Bất động sản có hiệu lực từ 01/08/2024."
+      "- Rà soát toàn bộ danh mục văn bản mới để cập nhật vào hệ thống ISO và quy trình quản lý dự án của PMU.",
+      "- Phổ biến các nội dung thay đổi về định mức, đơn giá, tiêu chuẩn kỹ thuật đến các phòng chuyên môn và nhà thầu tư vấn, thi công.",
+      "- Kiểm tra hiệu lực thi hành để tránh áp dụng sai văn bản đối với các gói thầu đang triển khai lựa chọn nhà thầu hoặc chuẩn bị nghiệm thu."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-flash-lite-latest"
 }
