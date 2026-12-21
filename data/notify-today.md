@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-21 10:58 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-21 11:17 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1118** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1143** | Tạo mới: **0** | Nâng cấp toàn văn: **1116** (8050 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1126** (mới so với khung trước: **8**)
+- Tổng văn bản khung cập nhật: **1151** | Tạo mới: **9** | Nâng cấp toàn văn: **1115** (8090 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 10:26 ngày 21/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% Nghị định 100/2024/NĐ-CP (78 Điều + SO-SANH — phát triển và quản lý nhà ở xã hội, thay thế bản tóm tắt 5 điều `100_2024_nd_cp` trên web), trích trực tiếp từ PDF ký số 100-2024-cp.signed.pdf trên datafiles.chinhphu.vn.
 > **Lưu ý PMU:** - Đối soát đợt 09:53 sáng nay (GitHub 1.507 văn bản = PMU Web 1.507 văn bản): Nghị định 105/2025/NĐ-CP (47 Điều + SO-SANH = 48 mục) vừa đẩy lúc 09:53 qua thư mục PMU-Auto-Sync đã tự động lên đủ 100% trên cả GitHub lẫn PMU Web!

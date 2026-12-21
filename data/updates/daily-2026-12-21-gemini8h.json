@@ -7135,6 +7135,35 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_13521_2022",
+      "so_hieu": "TCVN 13521:2022",
+      "ten": "Tiêu chuẩn quốc gia TCVN 13521:2022 về Nhà và công trình - Phòng cháy chữa cháy - Phương pháp thử tính chịu lửa của các bộ phận kết cấu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2022-12-30",
+      "ngay_hieu_luc": "2023-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. TCVN 13521:2022 quy định phương pháp thử nghiệm tính chịu lửa đối với các bộ phận kết cấu của nhà và công trình (như tường, vách ngăn, sàn, mái, cột, dầm, cầu thang...), làm cơ sở để đánh giá giới hạn chịu lửa phục vụ thiết kế và thẩm duyệt PCCC trong các dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết các điều kiện thử nghiệm chịu lửa cho từng loại kết cấu công trình chịu lực và bao che.",
+        "Đồng bộ hóa phương pháp thử nghiệm với các tiêu chuẩn quốc tế (ISO) về phòng cháy chữa cháy trong xây dựng.",
+        "Làm căn cứ kỹ thuật bắt buộc để xác định giới hạn chịu lửa của vật liệu và cấu kiện theo quy chuẩn QCVN 06:2022/BXD và các sửa đổi tiếp theo."
+      ],
+      "anh_huong_pmu": "PMU và các đơn vị tư vấn thiết kế, nhà thầu phải căn cứ vào kết quả thử nghiệm theo TCVN 13521:2022 để lựa chọn vật liệu, cấu kiện chống cháy cho công trình, đảm bảo điều kiện nghiệm thu PCCC với cơ quan chức năng.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2022/BXD",
+        "QCVN 06:2023/BXD",
+        "TCVN 9311:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_06_2022_tt-bxd",
       "so_hieu": "06/2022/TT-BXD",
       "ten": "Thông tư quy định về phân cấp cơ quan chuyên môn thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, thiết kế xây dựng triển khai sau thiết kế cơ sở và kiểm tra công tác nghiệm thu công trình xây dựng thuộc phạm vi quản lý của Bộ Xây dựng",
@@ -14376,6 +14405,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_11372",
+      "so_hieu": "TCVN 11372:2016",
+      "ten": "Cọc - Phương pháp thí nghiệm nén tĩnh cọc chịu tải trọng dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2016-06-29",
+      "ngay_hieu_luc": "2016-06-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thí nghiệm nén tĩnh xác định sức chịu tải của cọc (cọc đóng, cọc ép, cọc khoan nhồi) dưới tác dụng của tải trọng dọc trục (nén) tại hiện trường, áp dụng cho các công trình xây dựng dân dụng, công nghiệp và giao thông.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị thí nghiệm, hệ thống neo hoặc tải trọng đối trọng",
+        "Quy trình gia tải, dỡ tải và chu kỳ đọc số liệu lún",
+        "Phương pháp xử lý số liệu thực nghiệm để xác định sức chịu tải của cọc theo điều kiện đất nền và thiết kế"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu Nhà thầu thi công và đơn vị tư vấn giám sát tuân thủ nghiêm ngặt quy trình thí nghiệm nén tĩnh cọc theo TCVN 11372:2016 khi lập đề cương thí nghiệm móng cọc cho các gói thầu xây lắp.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012",
+        "TCVN 205:1998"
+      ],
+      "link_tham_khao": "https://vbn.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6415_11",
       "so_hieu": "TCVN 6415-11:2016",
       "ten": "Gạch gốm ốp lát - Phương pháp thử - Phần 11: Xác định độ bền mài mòn bề mặt đối với gạch men",
@@ -16347,6 +16404,31 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9986_3_2014",
+      "so_hieu": "TCVN 9986-3:2014",
+      "ten": "Tiêu chuẩn quốc gia TCVN 9986-3:2014 về Xếp hạng tín dụng - Phần 3: Phương pháp và quy trình xếp hạng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2014-12-31",
+      "ngay_hieu_luc": "2015-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp và quy trình xếp hạng tín dụng đối với các tổ chức, doanh nghiệp, làm cơ sở cho việc đánh giá năng lực tài chính và uy tín tín dụng trong các hoạt động đầu tư xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết phương pháp luận trong việc đánh giá và xếp hạng tín dụng.",
+        "Xác lập quy trình chuẩn hóa gồm các bước thu thập thông tin, phân tích tài chính và phi tài chính.",
+        "Làm căn cứ để các Ban QLDA (PMU) tham khảo khi đánh giá năng lực nhà thầu, tư vấn tham gia dự án."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý tham khảo các tiêu chí đánh giá tài chính khi thẩm định năng lực nhà thầu, nhà đầu tư trong các gói thầu xây dựng nếu yêu cầu về xếp hạng tín dụng độc lập được áp dụng.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -19271,6 +19353,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8727",
+      "so_hieu": "TCVN 8727:2012",
+      "ten": "Cọc - Phương pháp thử nghiệm hiện trường: Thí nghiệm nén tĩnh cọc bằng tải trọng trọng lực",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia TCVN 8727:2012 quy định phương pháp thử nghiệm hiện trường để xác định sức chịu tải và độ lún của cọc (cọc khoan nhồi, cọc đóng, cọc ép) dưới tác dụng của tải trọng tĩnh dọc trục bằng phương pháp chất tải trọng lực (dùng đối trọng) tại hiện trường công trình xây dựng.",
+      "diem_moi": [
+        "Quy định rõ ràng thiết bị chất tải, hệ thống neo hoặc dầm truyền lực.",
+        "Yêu cầu về độ chính xác của thiết bị đo chuyển vị (đồng hồ so, cảm biến hành trình) và lực tác dụng (kích thủy lực, tải trọng đối trọng).",
+        "Quy trình gia tải, duy trì tải trọng và dỡ tải theo các cấp tải chuẩn trong thiết kế kỹ thuật."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và tư vấn giám sát cần áp dụng tiêu chuẩn này để nghiệm thu móng cọc các công trình giao thông, dân dụng, công nghiệp; kiểm tra chặt chẽ biểu đồ quan trắc độ lún và thời gian duy trì tải trọng của nhà thầu thi công.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012",
+        "TCVN 205:1998"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_04_2012_bct",
       "so_hieu": "QCVN 04:2012/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn đập thủy điện",
@@ -20142,6 +20252,31 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8725",
+      "so_hieu": "TCVN 8725:2012",
+      "ten": "Cọc khoan nhồi - Phương pháp kiểm tra độ thẳng đứng bằng thiết bị siêu âm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-01-19",
+      "ngay_hieu_luc": "2012-01-19",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định phương pháp kiểm tra độ thẳng đứng của cọc khoan nhồi bằng thiết bị siêu âm, áp dụng trong công tác nghiệm thu chất lượng cọc.",
+      "diem_moi": [
+        "Quy định thiết bị đo siêu âm chuyên dụng",
+        "Quy trình thực hiện đo đạc tại hiện trường",
+        "Phương pháp xử lý số liệu và đánh giá kết quả"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ quy trình này khi nghiệm thu cọc khoan nhồi để đảm bảo chất lượng nền móng công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -21874,6 +22009,35 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7447",
+      "so_hieu": "TCVN 7447",
+      "ten": "Hệ thống lắp đặt điện hạ áp (IEC 60364)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2010-01-01",
+      "ngay_hieu_luc": "2010-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7447 (tương đương bộ tiêu chuẩn quốc tế IEC 60364) gồm nhiều phần quy định về thiết kế, lắp đặt và kiểm tra hệ thống lắp đặt điện hạ áp. Tình trạng hiệu lực: Đang áp dụng (một số phần được soát xét, cập nhật phiên bản mới như TCVN 7447-5-54:2015, v.v.), là tiêu chuẩn kỹ thuật bắt buộc áp dụng trong thiết kế hệ thống điện công trình xây dựng thuộc quản lý của PMU.",
+      "diem_moi": [
+        "Quy định toàn diện về bảo vệ an toàn điện, chọn lựa và lắp đặt thiết bị điện hạ áp",
+        "Đảm bảo an toàn chống điện giật, bảo vệ chống quá dòng và quá áp trong công trình",
+        "Phù hợp với tiêu chuẩn quốc tế IEC 60364, đồng bộ hóa với hệ thống lưới điện và hạ tầng kỹ thuật"
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn thiết kế phải tuân thủ nghiêm ngặt khi lập thiết kế bản vẽ thi công hệ thống điện (màu dây, tiếp địa, thiết bị đóng cắt). Tư vấn giám sát phải kiểm tra kỹ các biên bản thí nghiệm hiệu chỉnh, kiểm tra cách ly và điện trở nối đất trước khi nghiệm thu đưa vào sử dụng.",
+      "van_ban_lien_quan": [
+        "IEC 60364",
+        "QCVN 12:2014/BXD",
+        "TCVN 9206:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_08",
       "so_hieu": "QCVN 08:2009/BXD",
       "ten": "Quy chuẩn kỹ thuật quốc gia về công trình hạ tầng kỹ thuật đô thị - Công trình cấp nước",
@@ -22620,6 +22784,33 @@
       "van_ban_lien_quan": [],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7722_1_2009",
+      "so_hieu": "TCVN 7722-1:2009",
+      "ten": "Đèn điện - Phần 1: Yêu cầu chung và thử nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2010-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 7722-1:2009 hiện ĐÃ HẾT HIỆU LỰC TOÀN BỘ và được thay thế hoàn toàn bởi TCVN 7722-1:2017 (IEC 60598-1:2014). Tiêu chuẩn này quy định các yêu cầu chung đối với đèn điện, bao gồm phân loại, đánh dấu, kết cấu, điện trở cách điện và dòng điện rò, độ bền điện, v.v.",
+      "diem_moi": [
+        "Quy định các yêu cầu chung về phân loại và đánh dấu đèn điện",
+        "Quy định chi tiết về kết cấu cơ khí và điện của thiết bị chiếu sáng",
+        "Quy định phương pháp thử nghiệm điện trở cách điện, dòng điện rò và độ bền điện"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ thiết kế và nghiệm thu vật liệu đầu vào đối với hạng mục thiết bị chiếu sáng, đảm bảo nhà thầu áp dụng tiêu chuẩn mới nhất là TCVN 7722-1:2017 thay vì TCVN 7722-1:2009 đã hết hiệu lực.",
+      "van_ban_lien_quan": [
+        "TCVN 7722-1:2017"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
@@ -25838,6 +26029,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcxdvn_314_2005",
+      "so_hieu": "TCXDVN 314:2005",
+      "ten": "Tiêu chuẩn xây dựng Việt Nam về Ứng dụng chỉ dẫn kỹ thuật thiết kế, thi công và nghiệm thu bê tông cốt sợi thép",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2005-01-01",
+      "ngay_hieu_luc": "2005-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Nội dung quy định về thiết kế, thi công và nghiệm thu bê tông cốt sợi thép. Hiện nay đã được thay thế bởi các tiêu chuẩn quốc gia (TCVN) mới hơn về bê tông cốt sợi.",
+      "diem_moi": [
+        "Quy định về thành phần và tính chất của bê tông cốt sợi thép",
+        "Hướng dẫn tính toán thiết kế kết cấu bê tông cốt sợi thép",
+        "Quy trình thi công và kiểm tra nghiệm thu tại công trường"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Cần rà soát và áp dụng các TCVN hiện hành về bê tông cốt sợi (như TCVN 10305:2014 hoặc các tiêu chuẩn liên quan) để đảm bảo tính pháp lý và kỹ thuật.",
+      "van_ban_lien_quan": [
+        "TCVN 10305:2014"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6415_7",
       "so_hieu": "TCVN 6415-7:2005",
       "ten": "Gạch gốm ốp lát - Phần 7: Phương pháp xác định độ bền chống va đập",
@@ -28932,30 +29150,30 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_5574_1991",
+      "id": "tcvn_5574_91",
       "so_hieu": "TCVN 5574:1991",
-      "ten": "Tiêu chuẩn Quốc gia TCVN 5574:1991 về Kết cấu bê tông và bê tông cốt thép - Tiêu chuẩn thiết kế",
+      "ten": "Tiêu chuẩn Việt Nam TCVN 5574:1991: Kết cấu bê tông và bê tông cốt thép - Tiêu chuẩn thiết kế",
       "loai": "TCVN",
       "categoryId": "tcvn-thiet-ke",
       "ngay_ban_hanh": "1991-01-01",
       "ngay_hieu_luc": "1991-01-01",
-      "co_quan": "UB Khoa học Nhà nước (nay là Bộ Khoa học và Công nghệ)",
+      "co_quan": "UB Khoa học Nhà nước ban hành",
       "linh_vuc": "xay-dung",
-      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn này quy định những yêu cầu chung về thiết kế kết cấu bê tông và bê tông cốt thép của các công trình xây dựng dân dụng và công nghiệp. Văn bản này đã bị thay thế hoàn toàn bởi các thế hệ tiêu chuẩn mới hơn như TCVN 5574:2012 và hiện hành là TCVN 5574:2018.",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: ĐÃ HẾT HIỆU LỰC hoàn toàn. Tiêu chuẩn này đã bị thay thế bởi TCVN 5574:2012, và hiện nay TCVN 5574:2012 cũng đã được thay thế bởi TCVN 5574:2018. Tiêu chuẩn cũ quy định các nguyên tắc tính toán và thiết kế kết cấu bê tông và bê tông cốt thép theo phương pháp trạng thái giới hạn.",
       "diem_moi": [
-        "Quy định nguyên tắc cơ bản tính toán kết cấu bê tông và bê tông cốt thép theo trạng thái giới hạn thứ nhất và thứ hai.",
-        "Quy định các chỉ tiêu cơ lý của vật liệu bê tông và cốt thép sử dụng trong thiết kế thời kỳ năm 1991.",
-        "Hướng dẫn tính toán cấu kiện chịu nén, chịu uốn, chịu kéo và chịu cắt theo phương pháp truyền thống."
+        "Quy định tính toán kết cấu bê tông và bê tông cốt thép theo phương pháp trạng thái giới hạn.",
+        "Áp dụng cho các công trình xây dựng dân dụng và công nghiệp phổ biến trong giai đoạn trước.",
+        "Sử dụng hệ thống ký hiệu và tiêu chuẩn vật liệu cũ (mác bê tông, nhóm cốt thép theo tiêu chuẩn cũ)."
       ],
-      "anh_huong_pmu": "Ban QLDA (PMU) lưu ý: Tuyệt đối không sử dụng TCVN 5574:1991 để lập hồ sơ thiết kế kỹ thuật, thiết kế bản vẽ thi công và thẩm định các dự án xây dựng hiện nay. Các đơn vị tư vấn thiết kế phải tuân thủ TCVN 5574:2018 (hoặc các tiêu chuẩn cập nhật mới nhất).",
+      "anh_huong_pmu": "Ban QLDA và đơn vị tư vấn thiết kế tuyệt đối KHÔNG được áp dụng TCVN 5574:1991 cho các dự án đang triển khai. Cần kiểm tra kỹ các hồ sơ thiết kế cũ hoặc các dự án chuyển tiếp để đảm bảo tuân thủ tiêu chuẩn hiện hành mới nhất (TCVN 5574:2018).",
       "van_ban_lien_quan": [
         "TCVN 5574:2012",
         "TCVN 5574:2018"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "link_tham_khao": "https://vusta.vn/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
