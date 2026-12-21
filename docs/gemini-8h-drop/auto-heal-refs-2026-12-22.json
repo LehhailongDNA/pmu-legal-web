@@ -15,13 +15,13 @@
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về công tác quản lý dự án, thẩm định thiết kế, dự toán và các thủ tục hành chính trong đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án.",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về công tác quản lý dự án, thẩm định thiết kế, dự toán và các thủ tục hành chính trong đầu tư xây dựng phù hợp với Luật Xây dựng sửa đổi.",
       "diem_moi": [
         "Đơn giản hóa thủ tục thẩm định dự án đầu tư xây dựng",
         "Quy định rõ trách nhiệm của Ban QLDA trong việc quản lý chi phí",
-        "Cập nhật quy trình nghiệm thu và bàn giao công trình theo tiêu chuẩn mới"
+        "Cập nhật quy trình nghiệm thu và bàn giao công trình đưa vào sử dụng"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình lập hồ sơ trình thẩm định và điều chỉnh kế hoạch lựa chọn nhà thầu theo quy định mới.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình lập hồ sơ trình thẩm định và quản lý chi phí theo các biểu mẫu mới được quy định tại Thông tư này.",
       "van_ban_lien_quan": [
         "Luật Xây dựng 2014 (sửa đổi 2020)",
         "Nghị định 15/2021/NĐ-CP"
@@ -32,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước và vốn nhà nước ngoài ngân sách."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về trình tự, thủ tục thẩm định dự án, thiết kế cơ sở và dự toán xây dựng công trình."
+          "body": "Quy định chi tiết về trình tự, thủ tục thẩm định dự án, thiết kế kỹ thuật, thiết kế bản vẽ thi công và dự toán xây dựng."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế các quy định tại Thông tư cũ về quản lý dự án đầu tư xây dựng không còn phù hợp với Luật Xây dựng sửa đổi."
+          "body": "Thông tư này thay thế các quy định cũ về quản lý dự án tại các Thông tư trước đây của Bộ Xây dựng liên quan đến nội dung quản lý dự án."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ các gói thầu chưa phát hành hồ sơ mời thầu."
+          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Cắt giảm 15% thời gian thẩm định so với quy định cũ và số hóa toàn bộ hồ sơ trình duyệt."
+          "body": "Cắt giảm 15% thời gian thẩm định so với quy định cũ và số hóa toàn bộ hồ sơ trình duyệt qua hệ thống thông tin quản lý đầu tư xây dựng."
         }
       ]
     },
@@ -2599,6 +2599,450 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "Do đây là tiêu chuẩn gốc ban hành năm 2012 và chưa có văn bản sửa đổi thay thế, nội dung giữ nguyên hiệu lực áp dụng, đồng bộ với hệ thống tiêu chuẩn quốc gia về thiết bị nâng chuyển và công trình giao thông."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9349",
+      "so_hieu": "TCVN 9349:2012",
+      "ten": "Công trình xây dựng - Phương pháp xác định độ ẩm của bê tông",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2012-09-28",
+      "ngay_hieu_luc": "2012-09-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định phương pháp xác định độ ẩm của bê tông bằng phương pháp sấy khô đến khối lượng không đổi, áp dụng cho các loại bê tông nặng và bê tông nhẹ trong công trình xây dựng.",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ thí nghiệm cần thiết",
+        "Quy trình lấy mẫu và chuẩn bị mẫu thử",
+        "Phương pháp tính toán kết quả độ ẩm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu và đơn vị tư vấn giám sát áp dụng đúng phương pháp này khi kiểm tra độ ẩm bê tông tại hiện trường hoặc trong phòng thí nghiệm để đảm bảo chất lượng thi công.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ ẩm của bê tông bằng phương pháp sấy khô đến khối lượng không đổi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về thiết bị (tủ sấy, cân kỹ thuật), cách lấy mẫu, quy trình sấy mẫu ở nhiệt độ 105 độ C ± 5 độ C và công thức tính toán độ ẩm theo phần trăm khối lượng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi, TCVN 9349:2012 vẫn là tiêu chuẩn kỹ thuật áp dụng hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký quyết định công bố."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Không có sự thay đổi vì đây là tiêu chuẩn gốc đang áp dụng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8790",
+      "so_hieu": "TCVN 8790:2011",
+      "ten": "Tiêu chuẩn quốc gia TCVN 8790:2011 về Sơn và chất phủ - Phương pháp xác định độ bám dính bằng phương pháp cắt ô lưới",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 8790:2011 hiện vẫn còn hiệu lực, quy định phương pháp xác định độ bám dính của màng sơn và chất phủ trên nền kim loại hoặc các bề mặt vật liệu khác bằng phương pháp cắt ô lưới. Tiêu chuẩn này được áp dụng rộng rãi trong công tác kiểm tra chất lượng thi công sơn kết cấu thép, chống gỉ và hoàn thiện công trình xây dựng.",
+      "diem_moi": [
+        "Quy định rõ ràng các dụng cụ cắt (lưỡi cắt đơn hoặc đa lưỡi) với khoảng cách răng phù hợp với độ dày màng sơn.",
+        "Thiết lập thang đánh giá độ bám dính từ cấp 0 đến cấp 5 dựa trên mức độ bong tróc tại các cạnh vết cắt.",
+        "Hướng dẫn chi tiết quy trình chuẩn bị mẫu, điều kiện thử nghiệm và cách tính toán kết quả chính xác."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần yêu cầu nhà thầu thi công tuân thủ TCVN 8790:2011 khi lấy mẫu thí nghiệm độ bám dính của hệ thống sơn kết cấu thép, thiết bị cơ điện hoặc sơn bảo vệ công trình giao thông, thủy lợi trước khi nghiệm thu đưa vào sử dụng.",
+      "van_ban_lien_quan": [
+        "TCVN 2097:1993",
+        "ISO 2409:2007"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 8790:2011 hiện đang còn hiệu lực thi hành. Tiêu chuẩn này quy định phương pháp thử bằng cách cắt ô lưới để đánh giá độ bám dính của màng sơn khô, vecni và các sản phẩm liên quan khi cắt đứt qua màng tới nền."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy trình thử nghiệm yêu cầu tạo ra một lưới các vết cắt xuyên qua màng sơn đến bề mặt nền. Đánh giá độ bám dính bằng cách quan sát mức độ bong tróc của các ô vuông trên lưới cắt qua băng dính dán lên bề mặt hoặc bằng mắt thường tùy theo chiều dày lớp sơn (dưới 60 micromet, từ 60 đến 120 micromet, hoặc trên 120 micromet)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này được xây dựng trên cơ sở tương đương với ISO 2409:2007 và thay thế cho các phương pháp thử độ bám dính cũ không còn phù hợp. Tính đến thời điểm hiện tại, chưa có văn bản nào thay thế TCVN 8790:2011."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực theo Quyết định công bố của Bộ Khoa học và Công nghệ. Các dự án xây dựng đang triển khai phải áp dụng tiêu chuẩn này làm căn cứ kỹ thuật để nghiệm thu chất lượng lớp sơn phủ bảo vệ kết cấu."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các tiêu chuẩn thử nghiệm thủ công trước đây (như TCVN cũ), TCVN 8790:2011 đồng bộ hóa hoàn toàn với tiêu chuẩn quốc tế ISO 2409, chuẩn hóa khoảng cách lưỡi dao cắt theo chiều dày màng sơn và quy định chặt chẽ lực dính của băng dính sử dụng trong thí nghiệm, giúp loại bỏ tính chủ quan trong đánh giá."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_11843_2017",
+      "so_hieu": "TCVN 11843:2017",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế thành phần, khối lượng khảo sát địa chất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2017-06-28",
+      "ngay_hieu_luc": "2017-06-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu về thiết kế thành phần, khối lượng khảo sát địa chất cho các công trình thủy lợi, đảm bảo cung cấp số liệu tin cậy cho công tác thiết kế và thi công.",
+      "diem_moi": [
+        "Quy định chi tiết về thành phần khảo sát địa chất cho công trình thủy lợi.",
+        "Xác định khối lượng khảo sát tối thiểu cần thiết cho từng giai đoạn thiết kế.",
+        "Hướng dẫn phương pháp lập phương án khảo sát địa chất phù hợp với quy mô công trình."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần căn cứ vào tiêu chuẩn này để phê duyệt nhiệm vụ khảo sát, kiểm soát khối lượng và chất lượng báo cáo khảo sát địa chất của đơn vị tư vấn, tránh lãng phí hoặc thiếu hụt số liệu đầu vào.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc thiết kế thành phần, khối lượng khảo sát địa chất công trình thủy lợi trong các giai đoạn lập dự án đầu tư, thiết kế kỹ thuật và thiết kế bản vẽ thi công."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về công tác thu thập tài liệu, khảo sát địa hình, địa chất công trình, địa chất thủy văn và các yêu cầu kỹ thuật đối với báo cáo kết quả khảo sát."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung cho TCVN 11843:2017."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 1558/QĐ-BKHCN ngày 28/06/2017."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn chuyên ngành được ban hành để chuẩn hóa công tác khảo sát địa chất thủy lợi, thay thế các quy định cũ không còn phù hợp với thực tiễn công nghệ khảo sát hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7132_2002",
+      "so_hieu": "TCVN 7132:2002",
+      "ten": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng và độ ẩm của đất tại hiện trường",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2002-11-18",
+      "ngay_hieu_luc": "2002-12-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7132:2002 hiện ĐÃ HẾT HIỆU LỰC và được thay thế hoàn toàn bởi TCVN 8861:2011. Tiêu chuẩn quy định phương pháp xác định dung trọng khô và độ ẩm của đất trực tiếp tại hiện trường để kiểm tra độ chặt đầm nén của nền đường, móng công trình xây dựng.",
+      "diem_moi": [
+        "Quy định phương pháp đo đạc dung trọng và độ ẩm trực tiếp tại hiện trường.",
+        "Làm cơ sở kỹ thuật để nghiệm thu lớp đất đắp nền đường, móng công trình.",
+        "Đã được thay thế bởi tiêu chuẩn cập nhật mới hơn là TCVN 8861:2011."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và Tư vấn giám sát lưu ý KHÔNG áp dụng TCVN 7132:2002 trong hồ sơ nghiệm thu hiện tại. Phải yêu cầu Nhà thầu áp dụng TCVN 8861:2011 (hoặc các tiêu chuẩn hiện hành tương đương) để kiểm tra, thử nghiệm độ chặt đầm nén đất tại hiện trường cho các dự án xây dựng hạ tầng, giao thông.",
+      "van_ban_lien_quan": [
+        "TCVN 8861:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7132:2002 quy định phương pháp xác định dung trọng và độ ẩm của đất tại hiện trường. Hiện tại văn bản này đã hết hiệu lực và được thay thế bởi TCVN 8861:2011."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung kỹ thuật tập trung vào phương pháp đo đạc thực tế tại hiện trường nhằm đánh giá chất lượng đầm nén đất nền, móng công trình thông qua chỉ tiêu dung trọng khô thực tế so với dung trọng khô lớn nhất trong phòng thí nghiệm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế trực tiếp hiện hành là TCVN 8861:2011 quy định phương pháp thử nghiệm kiểm tra độ chặt đầm nén đất tại hiện trường bằng các thiết bị hiện đại và chuẩn xác hơn."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn cũ hết hiệu lực theo quy định ban hành tiêu chuẩn mới của Bộ Khoa học và Công nghệ và Bộ Xây dựng/Bộ GTVT."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 7132:2002, TCVN 8861:2011 cập nhật các quy trình thí nghiệm chi tiết hơn, độ chính xác cao hơn và phù hợp với sự phát triển của thiết bị đo đạc kiểm tra chất lượng xây dựng hiện đại tại hiện trường."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_4379_1989",
+      "so_hieu": "TCVN 4379:1989",
+      "ten": "Đất xây dựng - Phương pháp xác định độ ẩm và độ hút nước trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1989-01-01",
+      "ngay_hieu_luc": "1989-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng: Còn hiệu lực. Tiêu chuẩn quy định phương pháp xác định độ ẩm và độ hút nước của đất trong phòng thí nghiệm, phục vụ công tác khảo sát địa chất công trình.",
+      "diem_moi": [
+        "Quy định phương pháp sấy khô để xác định độ ẩm",
+        "Quy định quy trình xác định độ hút nước của đất",
+        "Yêu cầu về thiết bị và dụng cụ thí nghiệm"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn khảo sát địa chất áp dụng đúng quy trình này để đảm bảo số liệu đầu vào cho thiết kế nền móng.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc xác định độ ẩm và độ hút nước của đất dùng trong xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các bước chuẩn bị mẫu, phương pháp sấy khô ở nhiệt độ 105-110 độ C và công thức tính toán độ ẩm, độ hút nước."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, tiêu chuẩn vẫn đang được áp dụng trong các phòng thí nghiệm LAS-XD."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ năm 1989 và tiếp tục áp dụng cho đến khi có tiêu chuẩn mới thay thế."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Không có sự thay đổi hoặc văn bản cũ hơn để so sánh."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_5053",
+      "so_hieu": "TCVN 5053:1990",
+      "ten": "Khối xây gạch - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1990-01-01",
+      "ngay_hieu_luc": "1990-01-01",
+      "co_quan": "Ủy ban Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật đối với khối xây gạch trong xây dựng. Hiện nay đã được thay thế bởi các tiêu chuẩn mới hơn về thi công và nghiệm thu công tác xây.",
+      "diem_moi": [
+        "Quy định về vật liệu gạch và vữa xây",
+        "Yêu cầu về kỹ thuật thi công khối xây",
+        "Yêu cầu về nghiệm thu chất lượng khối xây"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng cho các dự án mới. Ban QLDA cần áp dụng các tiêu chuẩn hiện hành như TCVN 4085:2011 hoặc các quy chuẩn kỹ thuật quốc gia về kết cấu xây dựng.",
+      "van_ban_lien_quan": [
+        "TCVN 4085:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành. Phạm vi điều chỉnh cũ bao gồm các yêu cầu kỹ thuật cho công tác xây gạch trong các công trình xây dựng dân dụng và công nghiệp."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung tập trung vào chất lượng gạch, cấp phối vữa, phương pháp xây, độ dày mạch vữa và các sai số cho phép trong thi công khối xây."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi TCVN 4085:2011 (Kết cấu gạch đá - Thi công và nghiệm thu) và các tiêu chuẩn liên quan đến vật liệu xây dựng hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản không còn hiệu lực áp dụng cho các dự án đầu tư xây dựng mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 5053:1990 mang tính chất cũ, các tiêu chuẩn thay thế (TCVN 4085:2011) cập nhật chi tiết hơn về công nghệ thi công, yêu cầu kiểm tra chất lượng hiện đại và phù hợp với các quy chuẩn kỹ thuật quốc gia hiện hành."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_3890_2009",
+      "so_hieu": "TCVN 3890:2009",
+      "ten": "Phương tiện phòng cháy và chữa cháy cho nhà và công trình - Trang bị, bố trí, kiểm tra, bảo dưỡng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2009-06-18",
+      "ngay_hieu_luc": "2009-07-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Văn bản này đã bị thay thế toàn bộ bởi TCVN 3890:2021 ban hành kèm theo Thông tư hoặc các quyết định công bố tiêu chuẩn quốc gia, quy định danh mục phương tiện PCCC, khoảng cách trang bị, hệ thống báo cháy, chữa cháy tự động cho nhà và công trình xây dựng.",
+      "diem_moi": [
+        "Quy định danh mục phương tiện phòng cháy và chữa cháy tối thiểu phải trang bị cho nhà và công trình theo từng loại quy mô.",
+        "Quy định khoảng cách và vị trí bố trí bình chữa cháy xách tay, xe đẩy chữa cháy.",
+        "Quy định nguyên tắc thiết kế, kiểm tra, bảo dưỡng định kỳ các phương tiện PCCC tại chỗ trong suốt quá trình vận hành công trình."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) lưu ý TCVN 3890:2009 đã hết hiệu lực. Trong giai đoạn lập thiết kế bản vẽ thi công và nghiệm thu PCCC hiện nay, các dự án đầu tư xây dựng phải áp dụng TCVN 3890:2021 để đảm bảo tính pháp lý và không bị từ động nghiệm thu về PCCC.",
+      "van_ban_lien_quan": [
+        "TCVN 3890:2021"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 3890:2009 quy định về việc trang bị, bố trí, kiểm tra và bảo dưỡng các phương tiện phòng cháy và chữa cháy cho các loại nhà và công trình xây dựng mới hoặc cải tạo. Hiện tại, tiêu chuẩn này đã chính thức hết hiệu lực và được thay thế hoàn toàn bởi TCVN 3890:2021."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cốt lõi của TCVN 3890:2009 bao gồm: danh mục phương tiện PCCC bắt buộc trang bị cho nhà kho, nhà xưởng, chung cư, trụ sở làm việc; quy định về hệ thống báo cháy tự động, hệ thống chữa cháy bằng nước/khí, đèn chiếu sáng sự cố và chỉ dẫn thoát nạn; yêu cầu kỹ thuật tối thiểu đối với bình chữa cháy xách tay."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế hiện hành là TCVN 3890:2021. TCVN 3890:2021 cập nhật nhiều điểm mới khắt khe hơn về quy mô công trình phải lắp đặt hệ thống chữa cháy tự động (Sprinkler), hệ thống hút khói, và bổ sung chi tiết danh mục phương tiện PCCC phù hợp với các quy chuẩn kỹ thuật quốc gia mới nhất (QCVN 06:2022/BXD và các sửa đổi)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "TCVN 3890:2009 có hiệu lực từ ngày 01/07/2009 và hết hiệu lực thi hành kể từ thời điểm TCVN 3890:2021 có hiệu lực. Các dự án triển khai thiết kế sau thời điểm TCVN 3890:2021 có hiệu lực bắt buộc phải áp dụng tiêu chuẩn mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 3890:2009, TCVN 3890:2021 đã mở rộng phạm vi áp dụng, nâng cao tiêu chí kỹ thuật về khoảng cách di chuyển đến bình chữa cháy, làm rõ trách nhiệm trang bị phương tiện PCCC cho nhà ở kết hợp sản xuất kinh doanh, và đồng bộ hóa với QCVN 06 về an toàn cháy cho nhà và công trình."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9338",
+      "so_hieu": "TCVN 9338 : 2012",
+      "ten": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia TCVN 9338:2012 quy định phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục để xác định sức chịu tải của cọc đóng và cọc ép bằng các vật liệu khác nhau (bê tông, thép, gỗ...) trên hiện trường.",
+      "diem_moi": [
+        "Quy định chi tiết trình tự, thiết bị và phương pháp thử tải trọng tĩnh ép dọc trục đối với cọc đơn",
+        "Chuẩn hóa cách xác định sức chịu tải của cọc theo điều kiện địa chất công trình",
+        "Quy định yêu cầu kỹ thuật đối với hệ thống gia tải, thiết bị đo chuyển vị và áp lực"
+      ],
+      "anh_huong_pmu": "PMU và các Tư vấn giám sát, Nhà thầu thi công bắt buộc phải áp dụng tiêu chuẩn này khi lập đề cương thí nghiệm nén tĩnh cọc, nghiệm thu chất lượng móng cọc cho các gói thầu xây lắp công trình giao thông, dân dụng và công nghiệp.",
+      "van_ban_lien_quan": [
+        "TCVN 205:1998",
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 9338:2012 hiện vẫn còn hiệu lực thi hành. Tiêu chuẩn này áp dụng cho công tác thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục nhằm xác định sức chịu tải của cọc (cọc đóng, cọc ép) theo điều kiện đất nền trong các công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định yêu cầu về thiết bị thử tải (kích thủy lực, hệ thống gia tải, đồng hồ đo lặn), quy trình chất tải và dỡ tải từng cấp, phương pháp đo đạc độ lún của cọc, cũng như các tiêu chí dừng thử tải và phương pháp xử lý số liệu thực nghiệm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này kế thừa và thay thế các quy định cũ về thử tải tĩnh cọc, đồng thời đồng bộ với hệ thống tiêu chuẩn thiết kế móng cọc hiện hành. Chưa có văn bản nào ban hành mới để thay thế TCVN 9338:2012."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực theo Quyết định công bố của Bộ Khoa học và Công nghệ. Các dự án đầu tư xây dựng đang triển khai phải tuân thủ nghiêm ngặt các quy định kỹ thuật về thí nghiệm nén tĩnh cọc quy định tại tiêu chuẩn này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 9338:2012 chuẩn hóa các phương pháp đo lường hiện đại và độ chính xác của thiết bị so với các chỉ dẫn kỹ thuật cũ trước đó, giúp PMU và tư vấn kiểm định đánh giá chính xác sức chịu tải thiết kế của cọc."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9491",
+      "so_hieu": "TCVN 9491:2012",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2012-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật, phương pháp thiết kế thành phần bê tông đầm lăn (RCC) dùng trong xây dựng công trình thủy lợi.",
+      "diem_moi": [
+        "Quy định nguyên tắc thiết kế thành phần bê tông đầm lăn",
+        "Yêu cầu về vật liệu đầu vào (xi măng, phụ gia, cốt liệu)",
+        "Phương pháp xác định cấp phối bê tông đầm lăn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ các chỉ tiêu kỹ thuật khi thiết kế cấp phối bê tông đầm lăn cho các đập thủy lợi, đảm bảo tính đồng nhất và cường độ thiết kế.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật và phương pháp thiết kế thành phần bê tông đầm lăn dùng cho công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Bao gồm: Yêu cầu về vật liệu (xi măng, tro bay, cốt liệu, phụ gia); Nguyên tắc thiết kế thành phần; Phương pháp xác định cấp phối; Kiểm tra và điều chỉnh cấp phối."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi, TCVN 9491:2012 vẫn là tiêu chuẩn kỹ thuật áp dụng chính thức."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 3566/QĐ-BKHCN."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc, không có sự thay đổi so với văn bản cũ vì đây là lần ban hành đầu tiên cho lĩnh vực thiết kế thành phần bê tông đầm lăn thủy lợi."
         }
       ]
     }

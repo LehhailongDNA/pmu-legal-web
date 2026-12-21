@@ -9140,6 +9140,42 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9491",
+              "docCode": "TCVN 9491:2012",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9349",
+              "docCode": "TCVN 9349:2012",
+              "title": "Công trình xây dựng - Phương pháp xác định độ ẩm của bê tông",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8790",
+              "docCode": "TCVN 8790:2011",
+              "title": "Tiêu chuẩn quốc gia TCVN 8790:2011 về Sơn và chất phủ - Phương pháp xác định độ bám dính bằng phương pháp cắt ô lưới",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4379_1989",
+              "docCode": "TCVN 4379:1989",
+              "title": "Đất xây dựng - Phương pháp xác định độ ẩm và độ hút nước trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11474,6 +11510,33 @@
               "id": "tcvn_8222",
               "docCode": "TCVN 8222:2009",
               "title": "TCVN 8222:2009 về Công trình thủy lợi - Quy định chung về quản lý chất lượng xây dựng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9338",
+              "docCode": "TCVN 9338 : 2012",
+              "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7132_2002",
+              "docCode": "TCVN 7132:2002",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng và độ ẩm của đất tại hiện trường",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5053",
+              "docCode": "TCVN 5053:1990",
+              "title": "Khối xây gạch - Yêu cầu kỹ thuật",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -14140,6 +14203,15 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_11843_2017",
+              "docCode": "TCVN 11843:2017",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế thành phần, khối lượng khảo sát địa chất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -14917,6 +14989,15 @@
               "id": "tcvn_5041",
               "docCode": "TCVN 5041:1990",
               "title": "Phương tiện phòng cháy và chữa cháy - Phân loại, tên gọi và kỹ thuật cơ bản",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3890_2009",
+              "docCode": "TCVN 3890:2009",
+              "title": "Phương tiện phòng cháy và chữa cháy cho nhà và công trình - Trang bị, bố trí, kiểm tra, bảo dưỡng",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
