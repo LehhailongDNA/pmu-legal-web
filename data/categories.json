@@ -5704,6 +5704,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6196_3",
+              "docCode": "TCVN 6196-3:2000",
+              "title": "Chất lượng đất - Lấy mẫu - Phần 3: Hướng dẫn an toàn",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -8906,6 +8915,42 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7131",
+              "docCode": "TCVN 7131:2002",
+              "title": "Đất xây dựng - Phương pháp xác định độ trương nở tự do của đất hạt mịn trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6884",
+              "docCode": "TCVN 6884:2001",
+              "title": "Thép cốt bê tông ứng lực trước - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6074",
+              "docCode": "TCVN 6074:1995",
+              "title": "Cống bê tông cốt thép thoát nước. Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4340",
+              "docCode": "TCVN 4340:1994",
+              "title": "Đất xây dựng - Phân loại",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11042,6 +11087,33 @@
               "id": "tcxd_232_1999",
               "docCode": "TCXD 232:1999",
               "title": "Nhà và công trình xây dựng - Mật độ xây dựng, hệ số sử dụng đất, chiều cao công trình - Quy chuẩn kỹ thuật hoặc Tiêu chuẩn xây dựng (Lưu ý: TCXD 232:1999 thực tế là Tiêu chuẩn xây dựng 'Hệ thống quản lý chất lượng công trình xây dựng - Thi công và nghiệm thu' hoặc tùy thuộc vào hệ thống lưu trữ, nhưng phổ biến nhất là quy định về công tác thi công và nghiệm thu, hoặc văn bản tương đương được trích dẫn tại PMU).",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6883",
+              "docCode": "TCVN 6883:2001",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng thí nghiệm Proctor nặng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_162_1987",
+              "docCode": "TCXD 162-1987",
+              "title": "Đất xây dựng - Phương pháp xác định độ lún bằng thiết bị bàn nén hiện trường",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_341",
+              "docCode": "TCVN 341:1986",
+              "title": "Cọc. Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,

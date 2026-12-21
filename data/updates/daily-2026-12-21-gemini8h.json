@@ -27576,6 +27576,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7131",
+      "so_hieu": "TCVN 7131:2002",
+      "ten": "Đất xây dựng - Phương pháp xác định độ trương nở tự do của đất hạt mịn trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2002-12-31",
+      "ngay_hieu_luc": "2003-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 7131:2002 quy định phương pháp xác định độ trương nở tự do của đất hạt mịn trong phòng thí nghiệm nhằm phục vụ công tác khảo sát địa chất công trình cho các dự án xây dựng. Văn bản hiện ĐÃ HẾT HIỆU LỰC và được thay thế hoàn toàn bởi TCVN 8868:2011.",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ thí nghiệm xác định độ trương nở tự do.",
+        "Trình tự các bước tiến hành thí nghiệm trên mẫu đất hạt mịn ở trạng thái tự nhiên hoặc nguyên mẫu.",
+        "Công thức tính toán và cách biểu thị kết quả độ trương nở tự do."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) và tư vấn khảo sát thiết kế không được áp dụng TCVN 7131:2002 cho các hồ sơ khảo sát địa chất hiện hành. Cần yêu cầu đơn vị tư vấn và phòng thí nghiệm LAS-XD áp dụng tiêu chuẩn thay thế hiện hành là TCVN 8868:2011.",
+      "van_ban_lien_quan": [
+        "TCVN 8868:2011"
+      ],
+      "link_tham_khao": "https://sokhoahoccongnghe.namdinh.gov.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7026",
       "so_hieu": "TCVN 7026:2002",
       "ten": "Đường ống chính cấp nước - Yêu cầu kỹ thuật",
@@ -27713,34 +27740,6 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_7131_2002",
-      "so_hieu": "TCVN 7131:2002",
-      "ten": "Đường ống chính và mạng lưới phân phối khí đốt - Yêu cầu chung về thiết kế, xây dựng và khai thác",
-      "loai": "TCVN",
-      "categoryId": "tcvn-thiet-ke",
-      "ngay_ban_hanh": "2002-01-01",
-      "ngay_hieu_luc": "2002-01-01",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế toàn bộ. Tiêu chuẩn này quy định các yêu cầu chung về thiết kế, xây dựng và khai thác hệ thống đường ống chính và mạng lưới phân phối khí đốt. Hiện nay đã được thay thế bởi các quy chuẩn kỹ thuật quốc gia và tiêu chuẩn mới cập nhật hơn về an toàn hạ tầng kỹ thuật và năng lượng.",
-      "diem_moi": [
-        "Quy định yêu cầu chung đối với thiết kế hệ thống đường ống dẫn khí đốt",
-        "Quy chuẩn kỹ thuật về xây dựng và lắp đặt mạng lưới phân phối khí",
-        "Nguyên tắc vận hành, khai thác và đảm bảo an toàn trong hệ thống khí đốt"
-      ],
-      "anh_huong_pmu": "Ban QLDA không được áp dụng TCVN 7131:2002 cho các dự án mới hiện hành do đã hết hiệu lực. Cần rà soát các dự án hạ tầng kỹ thuật đô thị có hạng mục cấp thoát khí đốt để áp dụng các TCVN, QCVN hiện hành tương ứng.",
-      "van_ban_lien_quan": [
-        "QCVN 07:2016/BXD",
-        "QCVN 07:2023/BXD"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "het_hieu_luc",
-      "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
       "id": "tcvn_6909_2001",
       "so_hieu": "TCVN 6909:2001",
       "ten": "Chất lượng không khí - Không khí xung quanh - Xác định hàm lượng chì toàn phần bằng phương pháp quang phổ hấp thụ nguyên tử ngọn lửa (AAS)",
@@ -27849,57 +27848,56 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_6884_2001",
+      "id": "tcvn_6884",
       "so_hieu": "TCVN 6884:2001",
-      "ten": "Đất xây dựng - Phân loại đất",
+      "ten": "Thép cốt bê tông ứng lực trước - Phương pháp thử",
       "loai": "TCVN",
       "categoryId": "tcvn-vat-lieu",
       "ngay_ban_hanh": "2001-12-28",
-      "ngay_hieu_luc": "2002-01-15",
-      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "ngay_hieu_luc": "2002-01-12",
+      "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC (bị thay thế hoàn toàn bởi TCVN 9153:2012 hoặc các tiêu chuẩn khảo sát địa chất công trình hiện hành liên quan đến phân loại đất xây dựng). Nội dung cốt lõi quy định các nguyên tắc, chỉ tiêu cơ bản để phân loại đất phục vụ cho công tác khảo sát, thiết kế và thi công nền móng công trình xây dựng.",
+      "tom_tat": "TCVN 6884:2001 quy định phương pháp thử nghiệm đối với thép cốt bê tông ứng lực trước. Tình trạng hiệu lực: Theo hệ thống tiêu chuẩn quốc gia, TCVN 6884:2001 hiện đã bị thay thế bởi TCVN 6884:2016.",
       "diem_moi": [
-        "Quy định nguyên tắc phân loại đất dùng trong xây dựng dựa trên đặc điểm thành phần hạt, chỉ tiêu cơ lý.",
-        "Phân chia các loại đất đá làm nền móng công trình thành các nhóm rõ rệt.",
-        "Làm cơ sở kỹ thuật cho công tác thiết kế kết cấu móng và tính toán ổn định nền đất."
+        "Quy định phương pháp thử kéo, thử uốn và thử uốn lặp cho thép ứng lực trước.",
+        "Quy định yêu cầu về thiết bị đo, dung sai và quy trình lấy mẫu.",
+        "Xác định các chỉ tiêu cơ lý của thép cốt bê tông ứng lực trước phục vụ công tác nghiệm thu vật liệu xây dựng."
       ],
-      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực. Ban QLDA (PMU) cần chỉ đạo các đơn vị tư vấn khảo sát, thiết kế cập nhật và áp dụng các tiêu chuẩn mới hiện hành (như TCVN 9153:2012 hoặc các tiêu chuẩn khảo sát địa chất mới nhất) trong quá trình lập hồ sơ thiết kế và dự toán công trình.",
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ vật liệu đầu vào đối với các gói thầu sử dụng cấu kiện bê tông ứng lực trước. Phải áp dụng phiên bản mới nhất là TCVN 6884:2016 thay vì TCVN 6884:2001 khi lấy mẫu thí nghiệm và kiểm định chất lượng.",
       "van_ban_lien_quan": [
-        "TCVN 9153:2012"
+        "TCVN 6884:2016"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "link_tham_khao": "https://vbn.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
     {
-      "id": "tcvn_6883_2001",
+      "id": "tcvn_6883",
       "so_hieu": "TCVN 6883:2001",
-      "ten": "Đất xây dựng - Phân loại đất",
+      "ten": "Đất xây dựng - Phương pháp xác định độ chặt bằng thí nghiệm Proctor nặng",
       "loai": "TCVN",
-      "categoryId": "tcvn-vat-lieu",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
       "ngay_ban_hanh": "2001-12-28",
-      "ngay_hieu_luc": "2002-01-15",
-      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường (nay là Bộ Khoa học và Công nghệ)",
+      "ngay_hieu_luc": "2002-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định việc phân loại các loại đất xây dựng dựa trên các chỉ tiêu cơ lý, phục vụ cho công tác khảo sát, thiết kế và thi công nền móng công trình xây dựng.",
+      "tom_tat": "Văn bản TCVN 6883:2001 ĐÃ HẾT HIỆU LỰC, bị thay thế toàn bộ bởi TCVN 12267:2018. Tiêu chuẩn này quy định phương pháp xác định mối quan hệ giữa độ ẩm và khối lượng thể tích khô của đất trong phòng thí nghiệm bằng đầm nén Proctor nặng dùng cho đất xây dựng.",
       "diem_moi": [
-        "Quy định hệ thống phân loại đất xây dựng theo thành phần hạt, trạng thái và các đặc trưng cơ lý.",
-        "Làm cơ sở kỹ thuật cho việc xác định tải trọng và tính toán thiết kế nền móng công trình.",
-        "Áp dụng cho các công trình dân dụng, công nghiệp, giao thông và thủy lợi trong giai đoạn khảo sát địa chất."
+        "Quy định quy trình chuẩn bị mẫu đất thí nghiệm Proctor nặng",
+        "Quy định thiết bị đầm nén, khuôn đầm và năng lượng đầm nén tiêu chuẩn",
+        "Xác định đường cong đầm nén để tìm độ ẩm tối ưu và khối lượng thể tích khô lớn nhất"
       ],
-      "anh_huong_pmu": "Ban QLDA cần yêu cầu các nhà thầu khảo sát địa chất, đơn vị tư vấn thiết kế áp dụng chính xác TCVN 6883:2001 để phân loại đất, từ đó đưa ra giải pháp thiết kế móng (móng cọc, móng nông) chuẩn xác, tránh phát sinh tranh chấp hoặc sự cố lún nứt công trình.",
+      "anh_huong_pmu": "PMU và các nhà thầu thi công, tư vấn giám sát không được áp dụng TCVN 6883:2001 trong các hồ sơ nghiệm thu mới. Cần rà soát hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật của dự án để đảm bảo áp dụng đúng tiêu chuẩn hiện hành thay thế là TCVN 12267:2018.",
       "van_ban_lien_quan": [
-        "TCVN 9363:2012",
-        "TCVN 4419:1987"
+        "TCVN 12267:2018"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -28224,6 +28222,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6196_3",
+      "so_hieu": "TCVN 6196-3:2000",
+      "ten": "Chất lượng đất - Lấy mẫu - Phần 3: Hướng dẫn an toàn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2000-01-01",
+      "ngay_hieu_luc": "2000-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 6196-3:2000 hiện VẪN CÒN HIỆU LỰC, quy định các hướng dẫn về an toàn trong việc lấy mẫu chất lượng đất phục vụ công tác khảo sát, đánh giá môi trường đất tại các dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Quy định các mối nguy hiểm chính liên quan đến việc lấy mẫu đất (sinh học, hóa học, vật lý).",
+        "Hướng dẫn các biện pháp phòng ngừa và trang bị bảo hộ cá nhân khi thực hiện lấy mẫu tại hiện trường.",
+        "Quy định về sơ cứu và an toàn chung trong quá trình vận chuyển mẫu."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn khảo sát địa chất và môi trường tuân thủ nghiêm ngặt các quy định an toàn tại TCVN 6196-3:2000 khi thực hiện khoan lấy mẫu đất tại công trường.",
+      "van_ban_lien_quan": [
+        "TCVN 6196-1:2000",
+        "TCVN 6196-2:2000"
+      ],
+      "link_tham_khao": "https://sokhoahoccongnghe.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -29339,29 +29365,29 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_6074_1995",
+      "id": "tcvn_6074",
       "so_hieu": "TCVN 6074:1995",
-      "ten": "Thiết bị nâng. Cáp thép. Yêu cầu kỹ thuật",
+      "ten": "Cống bê tông cốt thép thoát nước. Yêu cầu kỹ thuật",
       "loai": "TCVN",
-      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "categoryId": "tcvn-vat-lieu",
       "ngay_ban_hanh": "1995-01-01",
       "ngay_hieu_luc": "1995-01-01",
       "co_quan": "Tiêu chuẩn Việt Nam",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản này đã hết hiệu lực và được thay thế bằng các tiêu chuẩn mới hơn về cáp thép dùng cho thiết bị nâng như TCVN 2053 hoặc các tiêu chuẩn kỹ thuật quốc gia hiện hành về an toàn thiết bị nâng. Nội dung cốt lõi quy định các yêu cầu kỹ thuật đối với cáp thép sử dụng trong các loại thiết bị nâng.",
+      "tom_tat": "Văn bản TCVN 6074:1995 quy định các yêu cầu kỹ thuật đối với cống bê tông cốt thép thoát nước. Hiện tại tiêu chuẩn này đã bị hết hiệu lực và được thay thế bởi TCVN 9113:2012 (Ống bê tông cốt thép thoát nước) cùng các tiêu chuẩn quốc gia mới hơn về vật liệu xây dựng và cấu kiện bê tông cốt thép.",
       "diem_moi": [
-        "Quy định các chỉ tiêu kỹ thuật cơ bản của cáp thép dùng cho thiết bị nâng",
-        "Yêu cầu về kiểm tra chất lượng, cấu trúc và đặc tính cơ học của cáp",
-        "Quy định điều kiện loại bỏ cáp thép không đảm bảo an toàn trong quá trình sử dụng"
+        "Quy định chung về yêu cầu kỹ thuật đối với cống bê tông cốt thép thoát nước",
+        "Quy định về vật liệu chế tạo, kích thước và dung sai",
+        "Yêu cầu về phương pháp thử và quy định giao nhận"
       ],
-      "anh_huong_pmu": "PMU và các nhà thầu thi công không được áp dụng TCVN 6074:1995 để nghiệm thu hiện tại do đã hết hiệu lực. Cần rà soát hợp đồng và chỉ dẫn kỹ thuật để áp dụng các tiêu chuẩn mới nhất tương đương (như TCVN về thiết bị nâng và cáp thép hiện hành).",
+      "anh_huong_pmu": "Đối với các dự án PMU đang triển khai, tuyệt đối không áp dụng TCVN 6074:1995 vào hồ thiết kế, chỉ dẫn kỹ thuật hay nghiệm thu vật liệu. Cần rà soát và cập nhật sang sử dụng TCVN 9113:2012 hoặc các quy chuẩn, tiêu chuẩn hiện hành tương đương.",
       "van_ban_lien_quan": [
-        "Các TCVN hiện hành về thiết bị nâng và cáp thép"
+        "TCVN 9113:2012"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -29471,6 +29497,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-21",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4340",
+      "so_hieu": "TCVN 4340:1994",
+      "ten": "Đất xây dựng - Phân loại",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1994-01-01",
+      "ngay_hieu_luc": "1994-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. TCVN 4340:1994 quy định về việc phân loại đất xây dựng phục vụ cho công tác khảo sát, thiết kế và thi công các công trình xây dựng. Tiêu chuẩn này hiện đã bị thay thế bởi hệ thống tiêu chuẩn quốc gia mới hơn về phân loại đất và khảo sát xây dựng (như TCVN 9363:2012 và các tiêu chuẩn khảo sát địa chất công trình hiện hành).",
+      "diem_moi": [
+        "Quy định nguyên tắc chung trong phân loại đất xây dựng",
+        "Làm cơ sở cho việc đánh giá tính chất cơ lý của nền đất phục vụ thiết kế móng",
+        "Đã lỗi thời và được thay thế bằng các TCVN khảo sát địa chất và phân loại đất hiện đại hơn"
+      ],
+      "anh_huong_pmu": "Ban QLDA và Tư vấn thiết kế, nhà thầu khảo sát tuyệt đối không áp dụng TCVN 4340:1994 trong các dự án hiện nay. Phải sử dụng các tiêu chuẩn mới về khảo sát địa chất và phân loại đất theo quy định hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 9363:2012",
+        "Các tiêu chuẩn quốc gia về khảo sát xây dựng hiện hành"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -31126,6 +31180,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_162_1987",
+      "so_hieu": "TCXD 162-1987",
+      "ten": "Đất xây dựng - Phương pháp xác định độ lún bằng thiết bị bàn nén hiện trường",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1987-01-01",
+      "ngay_hieu_luc": "1987-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCXD 162-1987 ĐÃ HẾT HIỆU LỰC và đã bị thay thế bởi các tiêu chuẩn hiện hành về khảo sát địa kỹ thuật và thử nghiệm hiện trường (như TCVN 9153:2012 hoặc các tiêu chuẩn TCVN tương đương về thí nghiệm bàn nén hiện trường). Tiêu chuẩn này quy định phương pháp xác định độ lún của đất nền bằng bàn nén tại hiện trường để phục vụ thiết kế nền móng công trình xây dựng.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thí nghiệm bàn nén hiện trường",
+        "Quy trình tiến hành nén tĩnh đất nền tại hiện trường",
+        "Phương pháp xử lý số liệu để xác định module biến dạng và dự báo độ lún"
+      ],
+      "anh_huong_pmu": "Ban QLDA lưu ý TCXD 162-1987 đã hết hiệu lực. Trong các dự án hiện nay, tư vấn thiết kế và nhà thầu khảo sát phải tuân thủ các TCVN hiện hành (ví dụ TCVN về khảo sát xây dựng, thí nghiệm hiện trường). Không sử dụng tiêu chuẩn này làm căn cứ nghiệm thu kỹ thuật.",
+      "van_ban_lien_quan": [
+        "TCVN 9153:2012",
+        "Các tiêu chuẩn quốc gia về khảo sát địa kỹ thuật hiện hành"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_1771",
       "so_hieu": "TCVN 1771:1986",
       "ten": "Đá dăm, sỏi và sỏi dăm dùng trong xây dựng - Phương pháp thử",
@@ -31419,6 +31501,33 @@
       "van_ban_lien_quan": [
         "TCVN 4244:2005",
         "QCVN 07:2012/BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-21",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_341",
+      "so_hieu": "TCVN 341:1986",
+      "ten": "Cọc. Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1986-01-01",
+      "ngay_hieu_luc": "1986-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 341:1986 ĐÃ HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi các tiêu chuẩn mới cập nhật hơn trong công tác thử nghiệm cọc (như TCVN 9393:2012). Tiêu chuẩn này trước đây quy định phương pháp thử nghiệm cọc bằng tải trọng tĩnh ngoài hiện trường để xác định sức chịu tải của cọc theo đất nền.",
+      "diem_moi": [
+        "Quy định phương pháp nén tĩnh cọc đơn trục thẳng đứng",
+        "Xác định mối quan hệ giữa tải trọng và độ lún của cọc",
+        "Làm cơ sở đánh giá sức chịu tải của cọc so với thiết kế"
+      ],
+      "anh_huong_pmu": "TCVN 341:1986 đã hết hiệu lực. PMU và nhà thầu thi công, tư vấn giám sát tuyệt đối không áp dụng tiêu chuẩn này cho các dự án hiện hành. Phải áp dụng TCVN 9393:2012 (Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục) hoặc các tiêu chuẩn hiện hành tương ứng.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
