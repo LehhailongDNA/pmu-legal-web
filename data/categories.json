@@ -8762,6 +8762,69 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7452_1_2021",
+              "docCode": "TCVN 7452-1:2021",
+              "title": "Kính xây dựng - Kính phẳng tôi nhiệt - Phần 1: Kính tấm lớn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7572_4",
+              "docCode": "TCVN 7572-4 : 2006",
+              "title": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 4: Xác định thành phần hạt",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7572_1",
+              "docCode": "TCVN 7572-1:2006",
+              "title": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 1: Lấy mẫu",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7572_6",
+              "docCode": "TCVN 7572-6:2006",
+              "title": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 6: Xác định độ hút nước và khối lượng riêng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7572_3",
+              "docCode": "TCVN 7572-3:2006",
+              "title": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 3: Xác định thành phần hạt",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7572_5",
+              "docCode": "TCVN 7572-5:2006",
+              "title": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 5: Xác định khối lượng riêng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7572_2",
+              "docCode": "TCVN 7572-2:2006",
+              "title": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 2: Xác định thành phần hạt",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -13137,6 +13200,24 @@
               "id": "tcvn_6719",
               "docCode": "TCVN 6719:2000",
               "title": "Mật mã khóa công khai - Các cơ chế phân phối khóa sử dụng kỹ thuật mật mã khóa công khai",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6165_1996",
+              "docCode": "TCVN 6165:1996",
+              "title": "Độ chính xác trong xây dựng. Các nguyên tắc cơ bản",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4088",
+              "docCode": "TCVN 4088:1995",
+              "title": "Số liệu khí hậu dùng trong thiết kế xây dựng",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
