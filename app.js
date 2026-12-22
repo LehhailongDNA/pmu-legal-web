@@ -273,10 +273,16 @@ document.addEventListener("DOMContentLoaded", () => {
 
       // Scroll to target article / clause / point if requested
       if (targetArticleId) {
+        if (typeof ActiveDocumentPin !== "undefined") {
+          ActiveDocumentPin.setViewerDoc(currentDoc, targetArticleId, targetClause, targetPoint);
+        }
         setTimeout(() => {
           scrollToArticle(targetArticleId, targetClause, targetPoint);
         }, 150);
       } else {
+        if (typeof ActiveDocumentPin !== "undefined") {
+          ActiveDocumentPin.setViewerDoc(currentDoc, null, null, null);
+        }
         docViewerContainer.scrollTop = 0;
       }
 
@@ -849,6 +855,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const data = await fetchReference(docId, article, clause, point);
 
     if (data) {
+      if (typeof ActiveDocumentPin !== "undefined") {
+        ActiveDocumentPin.setModalReference(data, clickedText);
+      }
       modalDocCode.textContent = data.docCode;
       modalSub.innerHTML = `Văn bản: <strong>${data.docTitle}</strong>`;
 
@@ -885,6 +894,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function scrollToArticle(articleId, clauseNum = null, pointLetter = null) {
     if (!articleId) return;
+    if (typeof ActiveDocumentPin !== "undefined" && currentDoc) {
+      ActiveDocumentPin.setViewerArticle(currentDoc, articleId, clauseNum, pointLetter);
+    }
     const cleanNum = articleId.toString().replace(/^(dieu|sec|muc)[-_]/i, "").trim().toLowerCase();
     const hyphenNum = cleanNum.replace(/\./g, "-");
 
@@ -1053,8 +1065,64 @@ document.addEventListener("DOMContentLoaded", () => {
     "liên quan đến", "như thế nào"
   ]);
 
+  const DEFAULT_QUERY_EXPANSION_MAP = {
+    "đội vốn": ["điều chỉnh tổng mức đầu tư", "điều chỉnh dự toán xây dựng", "chi phí dự phòng", "vượt tổng mức đầu tư"],
+    "vượt dự toán": ["điều chỉnh dự toán xây dựng", "điều chỉnh tổng mức đầu tư", "sử dụng chi phí dự phòng"],
+    "vượt tổng mức": ["điều chỉnh dự án", "điều chỉnh chủ trương đầu tư", "điều chỉnh tổng mức đầu tư"],
+    "sửa thiết kế": ["điều chỉnh thiết kế xây dựng", "thẩm định thiết kế xây dựng điều chỉnh", "thay đổi thiết kế"],
+    "thay đổi thiết kế": ["điều chỉnh thiết kế xây dựng", "thẩm định thiết kế xây dựng điều chỉnh", "phê duyệt thiết kế điều chỉnh"],
+    "cài cắm thầu": ["hành vi bị cấm trong đấu thầu", "hạn chế sự tham gia của nhà thầu", "cạnh tranh không bình đẳng", "lập hồ sơ mời thầu"],
+    "cài cắm": ["hành vi bị cấm trong đấu thầu", "hạn chế cạnh tranh", "tiêu chuẩn đánh giá hồ sơ mời thầu"],
+    "thông thầu": ["hành vi bị cấm trong đấu thầu", "thông thầu", "gian lận trong đấu thầu"],
+    "chia nhỏ gói thầu": ["hành vi bị cấm trong đấu thầu", "chia dự án thành các gói thầu", "hạn mức chỉ định thầu"],
+    "hết hạn hợp đồng": ["gia hạn thời gian thực hiện hợp đồng", "điều chỉnh tiến độ thực hiện hợp đồng", "thời gian thực hiện hợp đồng"],
+    "gia hạn hợp đồng": ["điều chỉnh tiến độ thực hiện hợp đồng", "thời gian thực hiện hợp đồng", "sửa đổi hợp đồng"],
+    "chậm tiến độ": ["điều chỉnh tiến độ thực hiện hợp đồng", "phạt vi phạm hợp đồng", "bồi thường thiệt hại", "tạm dừng hợp đồng"],
+    "phạt hợp đồng": ["thưởng hợp đồng phạt vi phạm hợp đồng", "bồi thường thiệt hại", "vi phạm hợp đồng xây dựng"],
+    "cắt hợp đồng": ["chấm dứt hợp đồng xây dựng", "tạm dừng hợp đồng xây dựng", "thu hồi tạm ứng"],
+    "làm rõ hồ sơ": ["làm rõ hồ sơ dự thầu", "bổ sung tài liệu chứng minh năng lực kinh nghiệm", "đánh giá hồ sơ dự thầu"],
+    "thiếu tài liệu": ["làm rõ hồ sơ dự thầu", "bổ sung tài liệu", "nhân sự chủ chốt", "thiết bị thi công"],
+    "đổi nhân sự": ["thay thế nhân sự chủ chốt", "làm rõ hồ sơ dự thầu", "kê khai không trung thực"],
+    "ủy quyền hãng": ["giấy phép bán hàng", "giấy ủy quyền của nhà sản xuất", "hàng hóa thông dụng"],
+    "nhãn hiệu": ["nêu nhãn hiệu xuất xứ cụ thể", "hoặc tương đương", "hạn chế cạnh tranh"],
+    "tận thu": ["thu hồi khoáng sản", "tiền cấp quyền khai thác khoáng sản", "khoáng sản làm vật liệu xây dựng thông thường"],
+    "đất đá thừa": ["thu hồi khoáng sản", "san gạt mặt bằng", "điều phối đất đá", "bãi đổ thải"],
+    "khởi công": ["điều kiện khởi công xây dựng công trình", "thông báo khởi công", "bàn giao mặt bằng"],
+    "nghiệm thu khống": ["nghiệm thu công việc xây dựng", "xử phạt vi phạm hành chính", "trách nhiệm của tư vấn giám sát"],
+    "hồ sơ hoàn công": ["bản vẽ hoàn công", "hồ sơ hoàn thành công trình", "hồ sơ quản lý chất lượng thi công"],
+    "áp dụng bim": ["mô hình thông tin công trình", "hệ thống thông tin cơ sở dữ liệu quốc gia", "thiết kế xây dựng"],
+    "tạm ứng": ["tạm ứng vốn đầu tư công", "bảo lãnh tạm ứng", "thu hồi vốn tạm ứng"],
+    "quyết toán": ["quyết toán vốn đầu tư công dự án hoàn thành", "thời hạn quyết toán", "biểu mẫu quyết toán"],
+    "phát sinh khối lượng": ["điều chỉnh hợp đồng xây dựng", "khối lượng phát sinh ngoài hợp đồng", "chi phí dự phòng"]
+  };
+
+  function expandVietnameseQuery(rawQuery) {
+    if (!rawQuery || typeof rawQuery !== "string") return { expandedPhrases: [], expandedQuery: rawQuery || "" };
+    const qLower = rawQuery.toLowerCase();
+    const activeMap = (typeof skillsConfigCache !== "undefined" && skillsConfigCache && skillsConfigCache.queryExpansionMap)
+      ? skillsConfigCache.queryExpansionMap
+      : DEFAULT_QUERY_EXPANSION_MAP;
+
+    const expandedSet = new Set();
+    for (const [colloquialKey, legalTerms] of Object.entries(activeMap)) {
+      if (colloquialKey && qLower.includes(colloquialKey.toLowerCase()) && Array.isArray(legalTerms)) {
+        legalTerms.forEach(term => {
+          if (term) expandedSet.add(term.toLowerCase().trim());
+        });
+      }
+    }
+    const expandedPhrases = Array.from(expandedSet);
+    const expandedQuery = expandedPhrases.length > 0
+      ? `${rawQuery} ${expandedPhrases.join(" ")}`
+      : rawQuery;
+    return { expandedPhrases, expandedQuery };
+  }
+
   function extractSearchFeatures(query) {
     let clean = (query || "").toLowerCase().replace(/[?,.:;!"'()\[\]{}]/g, " ").replace(/\s+/g, " ").trim();
+    // Semantic Query Expansion: map everyday colloquial terms to 2026 statutory terms
+    const { expandedPhrases } = expandVietnameseQuery(clean);
+
     // Normalize digit numbers to statutory terms
     clean = clean.replace(/\b1\s*giai\s*đoạn\b/g, "một giai đoạn")
                  .replace(/\b2\s*giai\s*đoạn\b/g, "hai giai đoạn")
@@ -1075,6 +1143,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const rawWords = clean.split(" ").filter(w => w.length > 0);
     
     const phrases = [];
+    // Add semantically expanded statutory phrases first
+    expandedPhrases.forEach(ep => {
+      if (!phrases.includes(ep)) phrases.push(ep);
+    });
+
     // Extract domain compound phrases first so multi-word terms are preserved
     const DOMAIN_COMPOUNDS = [
       "qcvn 02:2022", "qcvn 02", "số liệu điều kiện tự nhiên", "điều kiện tự nhiên",
@@ -1087,7 +1160,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "nghiệm thu lắp đặt", "chạy thử liên động"
     ];
     DOMAIN_COMPOUNDS.forEach(dc => {
-      if (clean.includes(dc)) phrases.push(dc);
+      if (clean.includes(dc) && !phrases.includes(dc)) phrases.push(dc);
     });
 
     for (let i = 0; i < rawWords.length - 1; i++) {
@@ -1099,8 +1172,14 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     }
 
-    const keywords = rawWords.filter(w => !SEARCH_STOP_WORDS.has(w) && w.length > 1);
-    return { clean, phrases, keywords, rawWords };
+    const keywordsSet = new Set(rawWords.filter(w => !SEARCH_STOP_WORDS.has(w) && w.length > 1));
+    expandedPhrases.forEach(ep => {
+      ep.split(/\s+/).forEach(w => {
+        if (w.length > 1 && !SEARCH_STOP_WORDS.has(w)) keywordsSet.add(w);
+      });
+    });
+    const keywords = Array.from(keywordsSet);
+    return { clean, phrases, keywords, rawWords, expandedPhrases };
   }
 
   async function runClientSearch(query) {
@@ -1337,7 +1416,279 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 5. Multi-Persona AI Chat Assistant (100% Client-Side with User API Key)
+  // ==========================================
+  // 5. MODULAR SKILLS & PLAYBOOKS ENGINE + CONTEXT PINNING (2026 ARCHITECTURE)
+  // ==========================================
+  let skillsConfigCache = null;
+  let skillsConfigPromise = null;
+  const skillMarkdownCache = new Map();
+  const compiledSkillPromptCache = new Map();
+
+  async function ensureSkillsConfigLoaded() {
+    if (skillsConfigCache) return skillsConfigCache;
+    if (skillsConfigPromise) return skillsConfigPromise;
+
+    skillsConfigPromise = (async () => {
+      try {
+        const res = await fetch("./data/ai-skills/config-skills.json");
+        if (res.ok) {
+          skillsConfigCache = await res.json();
+          return skillsConfigCache;
+        }
+      } catch (err) {
+        console.warn("Could not load config-skills.json, using built-in defaults:", err);
+      } finally {
+        skillsConfigPromise = null;
+      }
+      return null;
+    })();
+    return skillsConfigPromise;
+  }
+
+  async function fetchSkillMarkdown(fileName) {
+    if (!fileName) return "";
+    if (skillMarkdownCache.has(fileName)) return skillMarkdownCache.get(fileName);
+    try {
+      const res = await fetch(`./data/ai-skills/${encodeURIComponent(fileName)}`);
+      if (res.ok) {
+        const md = await res.text();
+        skillMarkdownCache.set(fileName, md);
+        return md;
+      }
+    } catch (err) {
+      console.warn(`Could not fetch skill file ${fileName}:`, err);
+    }
+    return "";
+  }
+
+  function renderQuickPromptsForPersona(personaKey) {
+    const cfg = personaConfig[personaKey] || personaConfig.legal;
+    const dynamicPrompts = skillsConfigCache?.quickPrompts?.[personaKey];
+    const questionsList = (Array.isArray(dynamicPrompts) && dynamicPrompts.length > 0)
+      ? dynamicPrompts
+      : cfg.questions;
+
+    if (quickQuestions && Array.isArray(questionsList)) {
+      quickQuestions.innerHTML = questionsList.map(q => `
+        <span class="quick-question-btn" data-query="${(q.query || '').replace(/"/g, '&quot;')}">${q.label}</span>
+      `).join("");
+    }
+  }
+
+  // Dynamic Skill Loader: Loads & combines 00-global-baseline-2026.md + Expert Skill Playbook
+  async function loadExpertSkill(personaKey) {
+    const key = personaKey || activePersona || "legal";
+    await ensureSkillsConfigLoaded();
+
+    // Update quick suggested questions UI if still on this persona
+    if (activePersona === key) {
+      renderQuickPromptsForPersona(key);
+    }
+
+    if (compiledSkillPromptCache.has(key)) {
+      return compiledSkillPromptCache.get(key);
+    }
+
+    const baselineFile = skillsConfigCache?.baselineFile || "00-global-baseline-2026.md";
+    const skillFileMap = skillsConfigCache?.skillFiles || {
+      legal: "01-tra-cuu-phap-ly.md",
+      verifier: "02-tham-tra-ho-so-du-an.md",
+      technical: "03-tham-tra-thiet-ke-tcvn.md",
+      cost: "04-tham-tra-chi-phi-tmdt.md",
+      bidding: "05-tham-tra-hsmt-hsdt.md"
+    };
+    const targetSkillFile = skillFileMap[key] || "01-tra-cuu-phap-ly.md";
+
+    const [baselineMd, skillMd] = await Promise.all([
+      fetchSkillMarkdown(baselineFile),
+      fetchSkillMarkdown(targetSkillFile)
+    ]);
+
+    if (baselineMd || skillMd) {
+      const combined = [baselineMd.trim(), skillMd.trim()].filter(Boolean).join("\n\n==================================================\n\n");
+      compiledSkillPromptCache.set(key, combined);
+      return combined;
+    }
+
+    return defaultSystemPrompts[key] || defaultSystemPrompts.legal;
+  }
+
+  // Active Document & Cross-Reference Modal Context Pinning
+  const ActiveDocumentPin = {
+    viewerDoc: null,      // { id, docCode, title, categoryName }
+    viewerArticle: null,  // { number, title, clause, point, excerpt }
+    modalRef: null,       // { docId, docCode, docTitle, articleNumber, articleTitle, clauseNumber, pointLetter, excerpt, clickedText }
+
+    setViewerDoc(doc, articleId = null, clause = null, point = null) {
+      if (!doc) return;
+      this.viewerDoc = {
+        id: doc.id,
+        docCode: doc.docCode || doc.id,
+        title: doc.title || doc.docCode,
+        categoryName: doc.categoryName || ""
+      };
+      if (articleId) {
+        this.setViewerArticle(doc, articleId, clause, point);
+      } else if (doc.articles && doc.articles.length > 0) {
+        const firstArt = doc.articles[0];
+        this.viewerArticle = {
+          number: firstArt.number || "1",
+          title: firstArt.title || "",
+          clause: null,
+          point: null,
+          excerpt: (firstArt.content || firstArt.snippet || "").slice(0, 2000)
+        };
+      } else {
+        this.viewerArticle = null;
+      }
+    },
+
+    setViewerArticle(doc, articleId, clause = null, point = null) {
+      if (!doc || !articleId) return;
+      const cleanNum = articleId.toString().replace(/^(dieu|sec|muc)[-_]/i, "").trim().toLowerCase();
+      const matchedArt = (doc.articles || []).find(a =>
+        a.id?.toLowerCase() === articleId.toString().toLowerCase() ||
+        a.number?.toString().toLowerCase() === cleanNum ||
+        a.id?.toLowerCase() === `dieu-${cleanNum}` ||
+        a.id?.toLowerCase() === `sec-${cleanNum}`
+      );
+      if (matchedArt) {
+        let excerpt = matchedArt.content || matchedArt.snippet || "";
+        if (clause && matchedArt.clauses) {
+          const cl = matchedArt.clauses.find(c => c.number?.toString() === clause.toString());
+          if (cl && cl.content) {
+            excerpt = `[Khoản ${clause}]: ${cl.content}\n${excerpt}`;
+          }
+        }
+        this.viewerArticle = {
+          number: matchedArt.number || cleanNum,
+          title: matchedArt.title || "",
+          clause,
+          point,
+          excerpt: excerpt.slice(0, 2500)
+        };
+      }
+    },
+
+    setModalReference(refData, clickedText = "") {
+      if (!refData) return;
+      this.modalRef = {
+        docId: refData.docId,
+        docCode: refData.docCode,
+        docTitle: refData.docTitle,
+        articleNumber: refData.articleNumber,
+        articleTitle: refData.articleTitle,
+        clauseNumber: refData.clauseNumber,
+        pointLetter: refData.pointLetter,
+        clickedText,
+        excerpt: (refData.clauseContent || refData.fullArticleContent || "").slice(0, 2500),
+        timestamp: Date.now()
+      };
+    },
+
+    getPinnedContextBlock(isCompact = false) {
+      const maxExcerptLen = isCompact ? 650 : 2000;
+      const parts = [];
+
+      if (this.viewerDoc) {
+        const artInfo = this.viewerArticle
+          ? ` | Đang xem: ${this.viewerArticle.number ? `Điều/Mục ${this.viewerArticle.number}` : ""}${this.viewerArticle.title ? ` (${this.viewerArticle.title})` : ""}${this.viewerArticle.clause ? `, Khoản ${this.viewerArticle.clause}` : ""}`
+          : "";
+        let block = `[Văn bản đang mở trên màn hình: ${this.viewerDoc.docCode} — ${this.viewerDoc.title}${artInfo}]`;
+        if (this.viewerArticle && this.viewerArticle.excerpt) {
+          block += `\nTrích đoạn điều khoản đang mở:\n${this.viewerArticle.excerpt.slice(0, maxExcerptLen)}`;
+        }
+        parts.push(block);
+      }
+
+      if (this.modalRef) {
+        const modalArt = this.modalRef.articleTitle || (this.modalRef.articleNumber ? `Điều ${this.modalRef.articleNumber}` : "Quy định tham chiếu");
+        const modalClause = this.modalRef.clauseNumber ? `, Khoản ${this.modalRef.clauseNumber}` : "";
+        const modalPoint = this.modalRef.pointLetter ? `, Điểm ${this.modalRef.pointLetter}` : "";
+        let mBlock = `[Văn bản vừa mở đối chiếu trong Popup "Đối Chiếu Quy Định Pháp Luật": ${this.modalRef.docCode} — ${this.modalRef.docTitle} | Vị trí: ${modalArt}${modalClause}${modalPoint}]`;
+        if (this.modalRef.excerpt) {
+          mBlock += `\nNội dung quy định đối chiếu:\n${this.modalRef.excerpt.slice(0, maxExcerptLen)}`;
+        }
+        parts.push(mBlock);
+      }
+
+      if (parts.length === 0) return "";
+      return `==================================================\nNGỮ CẢNH VĂN BẢN ĐANG MỞ TRÊN MÀN HÌNH (CONTEXT PINNING):\n${parts.join("\n\n")}\n==================================================`;
+    },
+
+    getContextualFollowUpHint() {
+      const hints = [];
+      if (this.modalRef && (Date.now() - (this.modalRef.timestamp || 0) < 15 * 60 * 1000)) {
+        hints.push(`${this.modalRef.docCode || ""} ${this.modalRef.articleNumber ? `Điều ${this.modalRef.articleNumber}` : ""} ${this.modalRef.articleTitle || ""}`);
+      }
+      if (this.viewerDoc) {
+        hints.push(`${this.viewerDoc.docCode || ""} ${this.viewerArticle?.number ? `Điều ${this.viewerArticle.number}` : ""} ${this.viewerArticle?.title || ""}`);
+      }
+      return hints.join(" ").trim();
+    }
+  };
+
+  // Red-Alert Guardrail Detector for Expired Legal Citations
+  function detectExpiredLegalCitations(text) {
+    if (!text || typeof text !== "string") return [];
+    const expiredRules = [
+      {
+        pattern: /\b(?:luật\s+xây\s+dựng\s+(?:năm\s+)?(?:2014|2020)|50\/2014\/qh13|62\/2020\/qh14)\b/i,
+        expiredName: "Luật Xây dựng năm 2014 (số 50/2014/QH13) / Luật sửa đổi năm 2020 (số 62/2020/QH14)",
+        replacement: "Luật Xây dựng số 135/2025/QH15"
+      },
+      {
+        pattern: /\b(?:nghị\s*định|nđ)\s*(?:số\s*)?(?:15\/2021|175\/2024)(?:\/nđ-cp)?\b/i,
+        expiredName: "Nghị định 15/2021/NĐ-CP / Nghị định 175/2024/NĐ-CP (hết hiệu lực từ 01/7/2026)",
+        replacement: "Nghị định số 217/2026/NĐ-CP về Quản lý dự án đầu tư xây dựng"
+      },
+      {
+        pattern: /\b(?:nghị\s*định|nđ)\s*(?:số\s*)?10\/2021(?:\/nđ-cp)?\b/i,
+        expiredName: "Nghị định 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng",
+        replacement: "Nghị định số 206/2026/NĐ-CP & Nghị định số 207/2026/NĐ-CP (cùng Thông tư 36/2026/TT-BXD)"
+      },
+      {
+        pattern: /\b(?:nghị\s*định|nđ)\s*(?:số\s*)?06\/2021(?:\/nđ-cp)?\b/i,
+        expiredName: "Nghị định 06/2021/NĐ-CP về quản lý chất lượng, thi công và bảo trì công trình",
+        replacement: "Nghị định số 207/2026/NĐ-CP & Nghị định số 206/2026/NĐ-CP (cùng Thông tư 32/2026/TT-BXD)"
+      },
+      {
+        pattern: /\b(?:nghị\s*định|nđ)\s*(?:số\s*)?(?:37\/2015|50\/2021)(?:\/nđ-cp)?\b/i,
+        expiredName: "Nghị định 37/2015/NĐ-CP / Nghị định 50/2021/NĐ-CP về hợp đồng xây dựng",
+        replacement: "Nghị định số 210/2026/NĐ-CP về Hợp đồng xây dựng"
+      },
+      {
+        pattern: /\b(?:nghị\s*định|nđ)\s*(?:số\s*)?99\/2021(?:\/nđ-cp)?\b/i,
+        expiredName: "Nghị định 99/2021/NĐ-CP về quản lý, thanh toán, quyết toán dự án vốn đầu tư công",
+        replacement: "Nghị định số 193/2026/NĐ-CP & Thông tư số 73/2026/TT-BTC"
+      },
+      {
+        pattern: /\bqcvn\s*02\s*:\s*2009\b/i,
+        expiredName: "QCVN 02:2009/BXD (Số liệu điều kiện tự nhiên cũ)",
+        replacement: "QCVN 02:2022/BXD (ban hành kèm theo Thông tư 02/2022/TT-BXD)"
+      },
+      {
+        pattern: /\btcvn\s*2737\s*:\s*1995\b/i,
+        expiredName: "TCVN 2737:1995 (Tải trọng và tác động cũ)",
+        replacement: "TCVN 2737:2023 (Tải trọng và tác động)"
+      }
+    ];
+
+    const warnings = [];
+    for (const rule of expiredRules) {
+      if (rule.pattern.test(text)) {
+        warnings.push(rule);
+      }
+    }
+    return warnings;
+  }
+
+  function formatExpiredWarningBanner(warnings) {
+    if (!warnings || warnings.length === 0) return "";
+    const items = warnings.map(w => `- **${w.expiredName}** $\\rightarrow$ Phải thay thế bằng: **${w.replacement}**`).join("\n");
+    return `> 🔴 **[CẢNH BÁO ĐỎ - VĂN BẢN HẾT HIỆU LỰC]:**\n> Phát hiện câu hỏi hoặc dự thảo hồ sơ đang viện dẫn văn bản đã hết hiệu lực thi hành:\n${items.split("\n").map(l => `> ${l}`).join("\n")}\n> *Đề nghị Ban QLDA cập nhật ngay sang hệ quy chiếu văn bản năm 2026 bên dưới để đảm bảo tính hợp pháp của hồ sơ.*\n\n---\n\n`;
+  }
+
   function setPersona(personaKey) {
     activePersona = personaKey;
     if (typeof chatSessionHistory !== "undefined") chatSessionHistory.length = 0;
@@ -1365,9 +1716,9 @@ document.addEventListener("DOMContentLoaded", () => {
       </div>
     `;
 
-    quickQuestions.innerHTML = cfg.questions.map(q => `
-      <span class="quick-question-btn" data-query="${q.query}">${q.label}</span>
-    `).join("");
+    // Render initial fallback or cached quickPrompts immediately, then load full expert skill & config
+    renderQuickPromptsForPersona(personaKey);
+    loadExpertSkill(personaKey);
   }
 
   document.querySelectorAll("input[name='aiPersona']").forEach(radio => {
@@ -1976,13 +2327,15 @@ Bạn là Cố vấn Pháp lý & Kỹ thuật Xây dựng cấp cao dành cho Ba
     }
   };
 
-  // Client-Side Context Search with Full Article Extraction & Jev Domain Steering
-  async function searchLegalContext(query, limit = 6, decision = null) {
+  // Client-Side Context Search with Full Article Extraction, Scoped RAG Routing & Jev Domain Steering
+  async function searchLegalContext(query, limit = 6, decision = null, persona = activePersona) {
     await ensureSearchIndexLoaded();
+    await ensureSkillsConfigLoaded();
     if (!searchIndex) return [];
 
     const { clean, phrases, keywords } = extractSearchFeatures(query);
     const targetDomain = decision ? (decision.domain || decision) : null;
+    const activeRole = persona || activePersona || "legal";
     const candidates = [];
 
     // 0. Extract explicit statutory citations (e.g. "điều 5 nghị định 349", "khoản 5 điều 78 nghị định 214")
@@ -2457,10 +2810,35 @@ Bạn là Cố vấn Pháp lý & Kỹ thuật Xây dựng cấp cao dành cho Ba
             if (artSnippetLower.includes(kw)) artScore += 10;
           });
 
-          // Only penalize pure TCVN if query is strictly legal/administrative AND not technical/safety
-          const isTechnicalQuery = /kỹ thuật|thi công|an toàn|giàn giáo|dàn giáo|giáo thi công|trên cao|ngã cao|rơi ngã|tải trọng|kết cấu|khoảng cách|chiều cao|pccc|nghiệm thu/i.test(clean);
-          if (isDocTCVN && !isDirectDocMatch && !isTechnicalQuery && !clean.includes("tiêu chuẩn") && !clean.includes("quy chuẩn") && !clean.includes("tcvn") && !clean.includes("qcvn")) {
-            artScore = Math.floor(artScore * 0.3);
+          // Scoped RAG Routing based on Active Expert Persona (Step 3.2)
+          const isTechnicalQuery = /kỹ thuật|thi công|an toàn|giàn giáo|dàn giáo|giáo thi công|trên cao|ngã cao|rơi ngã|tải trọng|kết cấu|khoảng cách|chiều cao|pccc|nghiệm thu|bim|lod|iso 19650/i.test(clean);
+          if (activeRole === "technical") {
+            // Nút 📐 Thẩm Tra Thiết Kế (QCVN/TCVN): Ưu tiên kho Tiêu chuẩn (QCVN - TCVN) + điều khoản thiết kế/BIM/QLCL trong NĐ 217/2026 & NĐ 206/2026, NĐ 207/2026
+            if (artScore > 0) {
+              if (isDocTCVN) {
+                artScore += 2200;
+              } else if (
+                (lowerDocCode.includes("217/2026") || lowerDocCode.includes("206/2026") || lowerDocCode.includes("207/2026") || lowerDocCode.includes("135/2025") || lowerDocCode.includes("39/2026") || lowerDocCode.includes("34/2026")) &&
+                /thiết kế|bim|mô hình thông tin|quy chuẩn|tiêu chuẩn|thẩm định|thẩm tra|khảo sát|nghiệm thu|chất lượng/i.test(artTitleLower + " " + artSnippetLower)
+              ) {
+                artScore += 1800;
+              }
+            }
+          } else {
+            // 4 nút còn lại (legal, verifier, cost, bidding): Ưu tiên kho Pháp lý (Luật - NĐ - TT)
+            if (artScore > 0 && !isDocTCVN) {
+              artScore += 900;
+              if (activeRole === "verifier" && /135\/2025|58\/2024|217\/2026|47\/2024|178\/2025|34\/2026|105\/2025|08\/2022|48\/2026/i.test(lowerDocCode)) {
+                artScore += 1400;
+              } else if (activeRole === "cost" && /206\/2026|207\/2026|210\/2026|193\/2026|36\/2026|37\/2026|73\/2026/i.test(lowerDocCode)) {
+                artScore += 1600;
+              } else if (activeRole === "bidding" && (/22\/2023|74.*vbhn|214\/2025|349\/2026|79\/2025|134\/2026/i.test(lowerDocCode) || item.categoryId === "mau-bieu")) {
+                artScore += 1600;
+              }
+            }
+            if (isDocTCVN && !isDirectDocMatch && !isTechnicalQuery && !clean.includes("tiêu chuẩn") && !clean.includes("quy chuẩn") && !clean.includes("tcvn") && !clean.includes("qcvn")) {
+              artScore = Math.floor(artScore * 0.3);
+            }
           }
 
           if (artScore > 0) {
@@ -2524,11 +2902,40 @@ Bạn là Cố vấn Pháp lý & Kỹ thuật Xây dựng cấp cao dành cho Ba
     return topMatches;
   }
 
-  // Build standard RAG prompt
-  function buildRAGPrompt(question, persona, searchResults) {
-    const workingContext = (typeof CaseWorkingMemory !== "undefined") ? CaseWorkingMemory.getWorkingContextForPrompt() : "";
+  // Adaptive System Prompt Builder (Cloud Full Playbook vs. Local Ollama Optimized)
+  async function buildAdaptiveSystemPrompt(personaKey, provider) {
+    const rawSkillPrompt = await loadExpertSkill(personaKey);
+    const isOllama = provider === "ollama";
 
-    const contextItems = searchResults.slice(0, 8).map((r, i) => {
+    let processedSkill = rawSkillPrompt;
+    if (isOllama) {
+      // Local Ollama: Strip verbose example/template blocks to optimize TTFT & context window
+      processedSkill = processedSkill.replace(/<!--\s*FULL_CLOUD_ONLY_START\s*-->[\s\S]*?<!--\s*FULL_CLOUD_ONLY_END\s*-->/g, "");
+    } else {
+      // Cloud LLM: Keep full Playbook & templates, only strip comment tags
+      processedSkill = processedSkill
+        .replace(/<!--\s*FULL_CLOUD_ONLY_START\s*-->/g, "")
+        .replace(/<!--\s*FULL_CLOUD_ONLY_END\s*-->/g, "");
+    }
+
+    const pinnedContext = (typeof ActiveDocumentPin !== "undefined")
+      ? ActiveDocumentPin.getPinnedContextBlock(isOllama)
+      : "";
+    const workingMemory = (typeof CaseWorkingMemory !== "undefined")
+      ? CaseWorkingMemory.getWorkingContextForPrompt()
+      : "";
+
+    return [processedSkill.trim(), pinnedContext, workingMemory].filter(Boolean).join("\n\n");
+  }
+
+  // Build RAG prompt with Adaptive Context Sizing (Cloud vs. Local Ollama) & Context Pinning
+  function buildRAGPrompt(question, persona, searchResults, provider = aiConfig.provider, expiredWarnings = []) {
+    const isOllama = provider === "ollama";
+    const workingContext = (typeof CaseWorkingMemory !== "undefined") ? CaseWorkingMemory.getWorkingContextForPrompt() : "";
+    const pinnedBlock = (typeof ActiveDocumentPin !== "undefined") ? ActiveDocumentPin.getPinnedContextBlock(isOllama) : "";
+
+    const maxArticles = isOllama ? 4 : 8;
+    const contextItems = searchResults.slice(0, maxArticles).map((r, i) => {
       const art = r.articleNumber ? `Điều ${r.articleNumber}. ${r.articleTitle}` : (r.articleTitle || r.docTitle);
       let cleanContent = r.content || r.snippet || "";
 
@@ -2540,13 +2947,22 @@ Bạn là Cố vấn Pháp lý & Kỹ thuật Xây dựng cấp cao dành cho Ba
         }
       }
 
-      // Allow generous context so long articles (e.g. Điều 78 NĐ 214) are NOT truncated prematurely
-      const maxLen = (r.score >= 50000 || r.isExactMatch) ? 12000 : 5000;
+      // Adaptive length: generous for Cloud API, concise for Local Ollama to speed up TTFT
+      const maxLen = isOllama
+        ? ((r.score >= 50000 || r.isExactMatch) ? 2200 : 1400)
+        : ((r.score >= 50000 || r.isExactMatch) ? 12000 : 5000);
       cleanContent = cleanContent.slice(0, maxLen);
       return `[Tài liệu ${i + 1}]: ${r.docCode} — ${r.docTitle}\n[Vị trí điều khoản]: ${art}\n[Nội dung trích xuất]:\n${cleanContent}`;
     }).join("\n\n" + "=".repeat(50) + "\n\n");
 
-    const memoryHeader = workingContext ? `${workingContext}\n\n` : "";
+    const headers = [pinnedBlock, workingContext].filter(Boolean).join("\n\n");
+    const memoryHeader = headers ? `${headers}\n\n` : "";
+
+    let expiredDirective = "";
+    if (expiredWarnings && expiredWarnings.length > 0) {
+      const wList = expiredWarnings.map(w => `- "${w.expiredName}" (đã hết hiệu lực) -> Thay thế bằng: "${w.replacement}"`).join("\n");
+      expiredDirective = `\n==================================================\nCẢNH BÁO BẮT BUỘC VỀ VĂN BẢN HẾT HIỆU LỰC:\nPhát hiện câu hỏi/hồ sơ của người dùng có viện dẫn văn bản cũ đã hết hiệu lực:\n${wList}\nBẮT BUỘC mở đầu câu trả lời bằng khối cảnh báo:\n🔴 **[CẢNH BÁO ĐỎ - VĂN BẢN HẾT HIỆU LỰC]** và chỉ rõ văn bản thay thế năm 2026!\n`;
+    }
 
     return `${memoryHeader}Dưới đây là các tài liệu pháp lý, quy chuẩn và tiêu chuẩn kỹ thuật được trích xuất trực tiếp từ Cơ sở dữ liệu Pháp lý Ban QLDA 2026:
 
@@ -2554,22 +2970,37 @@ Bạn là Cố vấn Pháp lý & Kỹ thuật Xây dựng cấp cao dành cho Ba
 NGỮ CẢNH PHÁP LÝ & TIÊU CHUẨN TRÍCH XUẤT TỪ THƯ VIỆN PMU:
 ==================================================
 ${contextItems}
-
+${expiredDirective}
 ==================================================
 CÂU HỎI / TRAO ĐỔI NGHIỆP VỤ LƯỢT NÀY:
 "${question}"
 
 ==================================================
-${BASE_AGENT_PROMPT}`;
+Hãy phân tích và trả lời theo đúng Quy trình Playbook của Trợ lý Chuyên gia đang chọn, trích dẫn chính xác [Điều X, Khoản Y - Tên Văn bản] và phân loại rủi ro (🔴/🟡/🟢) khi thẩm tra.`;
   }
 
-  // Utility to eliminate confusing LaTeX $...$ symbols, remove emojis/icons, and normalize engineering notations
+  // Utility to eliminate confusing LaTeX $...$ symbols while preserving 3-Level Traffic Light Risk Icons (🔴, 🟡, 🟢, ⚠️, ✅, ❌)
   function cleanMathSymbols(text) {
     if (!text || typeof text !== "string") return text;
     let s = text;
 
-    // 1. Strip emojis and decorative icons to ensure natural professional text
+    // 1. Preserve 3-level risk flags (🔴, 🟡, 🟢, ⚠️, ✅, ❌, 📌, 🔍) while stripping unrelated decorative emojis
+    const preservedMap = {
+      "\u{1F534}": "__PRESERVE_RED_CIRCLE__",
+      "\u{1F7E1}": "__PRESERVE_YELLOW_CIRCLE__",
+      "\u{1F7E2}": "__PRESERVE_GREEN_CIRCLE__",
+      "\u{26A0}": "__PRESERVE_WARNING_SIGN__",
+      "\u{2705}": "__PRESERVE_CHECK_MARK__",
+      "\u{274C}": "__PRESERVE_CROSS_MARK__"
+    };
+    for (const [icon, token] of Object.entries(preservedMap)) {
+      s = s.split(icon).join(token);
+    }
+
     s = s.replace(/[\u{1F300}-\u{1FAD6}\u{1F600}-\u{1F64F}\u{1F680}-\u{1F6FF}\u{2600}-\u{26FF}\u{2700}-\u{27BF}\u{FE00}-\u{FE0F}\u{1F900}-\u{1F9FF}\u{1F1E6}-\u{1F1FF}]/gu, "");
+    for (const [icon, token] of Object.entries(preservedMap)) {
+      s = s.split(token).join(icon);
+    }
     s = s.replace(/[ \t]{2,}/g, " ");
 
     // 2. Convert backslash LaTeX symbols to clean readable unicode
@@ -4153,26 +4584,33 @@ Số liệu từ QCVN 02:2022/BXD đóng vai trò là "dữ liệu gốc đầu 
     appendLoadingMessage(loadingId);
 
     try {
-      // 1. STATE IN: Typed State Extraction
+      // 1. STATE IN: Typed State Extraction & Expired Citation Check
       const state = LegalDecisionEngine.analyzeState(message, activePersona);
+      const expiredWarnings = detectExpiredLegalCitations(message);
 
       // 2. DECISION CHOICE: Determine next action & retrieval strategy
       const decision = LegalDecisionEngine.choice(state);
 
-      // Tái ngữ cảnh hóa truy vấn tìm kiếm nếu là câu hỏi nối tiếp / phản biện ngắn
+      // Tái ngữ cảnh hóa truy vấn tìm kiếm nếu là câu hỏi nối tiếp / phản biện ngắn hoặc đang xem văn bản ghim
       let enrichedQuery = message;
-      if (CaseWorkingMemory.state.active) {
-        const isFollowUp = message.split(/\s+/).length < 22 || /đã|sao|thế nào|được không|vậy|hạn mức|ngưỡng|mức|bao nhiêu|áp dụng|điều chỉnh|sửa đổi/i.test(message);
-        if (isFollowUp) {
+      const isShortFollowUp = message.split(/\s+/).length < 22 || /trường hợp này|điều này|khoản này|văn bản này|ai phê duyệt|mức phạt|đã|sao|thế nào|được không|vậy|hạn mức|ngưỡng|mức|bao nhiêu|áp dụng|điều chỉnh|sửa đổi/i.test(message);
+      if (isShortFollowUp) {
+        const extraHints = [];
+        if (CaseWorkingMemory.state.active) {
           const contextKeywords = CaseWorkingMemory.getRetrievalKeywords();
-          if (contextKeywords) {
-            enrichedQuery = `${message} ${contextKeywords}`;
-          }
+          if (contextKeywords) extraHints.push(contextKeywords);
+        }
+        if (typeof ActiveDocumentPin !== "undefined" && /trường hợp này|điều này|khoản này|mục này|văn bản này|ai phê duyệt|mức phạt|thời hạn|ở đây/i.test(message)) {
+          const pinHint = ActiveDocumentPin.getContextualFollowUpHint();
+          if (pinHint) extraHints.push(pinHint);
+        }
+        if (extraHints.length > 0) {
+          enrichedQuery = `${message} ${extraHints.join(" ")}`;
         }
       }
 
-      // 3. EXECUTION LAYER: Domain-steered context retrieval with contextualized query
-      const matches = await searchLegalContext(enrichedQuery, 8, decision);
+      // 3. EXECUTION LAYER: Scoped & Domain-steered context retrieval with contextualized query
+      const matches = await searchLegalContext(enrichedQuery, 8, decision, activePersona);
 
       // 4. EVALUATION: SCORE (Context Confidence Rating)
       const contextScore = LegalDecisionEngine.score(state, matches);
@@ -4186,8 +4624,9 @@ Số liệu từ QCVN 02:2022/BXD đóng vai trò là "dữ liệu gốc đầu 
         isTCVN: s.isTCVN
       }));
 
-      const ragPrompt = buildRAGPrompt(message, activePersona, matches);
-      const systemPrompt = defaultSystemPrompts[activePersona] || defaultSystemPrompts.legal;
+      const systemPrompt = await buildAdaptiveSystemPrompt(activePersona, aiConfig.provider);
+      const ragPrompt = buildRAGPrompt(message, activePersona, matches, aiConfig.provider, expiredWarnings);
+      const fullCopyableRagPrompt = `${systemPrompt}\n\n${ragPrompt}`;
 
       let finalAnswer = "";
       let isLlmUsed = false;
@@ -4225,6 +4664,11 @@ Số liệu từ QCVN 02:2022/BXD đóng vai trò là "dữ liệu gốc đầu 
         finalAnswer = synthesizeDynamicAnswer(message, activePersona, matches);
       }
 
+      // Enforce Red-Alert Banner if user cited expired laws/decrees and answer doesn't already have it
+      if (expiredWarnings.length > 0 && !finalAnswer.includes("CẢNH BÁO ĐỎ - VĂN BẢN HẾT HIỆU LỰC")) {
+        finalAnswer = formatExpiredWarningBanner(expiredWarnings) + finalAnswer;
+      }
+
       // Cập nhật Ngân hàng Ký ức Vụ việc & Lịch sử Hội thoại liên tục
       CaseWorkingMemory.extractFacts(message, finalAnswer);
       chatSessionHistory.push({ role: "user", content: message });
@@ -4238,7 +4682,7 @@ Số liệu từ QCVN 02:2022/BXD đóng vai trò là "dữ liệu gốc đầu 
         answer: finalAnswer,
         persona: activePersona,
         sources,
-        ragPrompt,
+        ragPrompt: fullCopyableRagPrompt,
         isLLM: isLlmUsed,
         model: usedModel
       });

@@ -1,0 +1,153 @@
+{
+  "version": "2026.1",
+  "baselineFile": "00-global-baseline-2026.md",
+  "skillFiles": {
+    "legal": "01-tra-cuu-phap-ly.md",
+    "verifier": "02-tham-tra-ho-so-du-an.md",
+    "technical": "03-tham-tra-thiet-ke-tcvn.md",
+    "cost": "04-tham-tra-chi-phi-tmdt.md",
+    "bidding": "05-tham-tra-hsmt-hsdt.md"
+  },
+  "quickPrompts": {
+    "legal": [
+      {
+        "label": "🏗️ 5 điều kiện khởi công (Luật XD 135/2025)",
+        "query": "Phân tích đầy đủ 05 điều kiện khởi công xây dựng công trình theo Điều 48 Luật Xây dựng 135/2025/QH15 và thủ tục gửi Thông báo khởi công theo Điều 12 Nghị định 207/2026/NĐ-CP."
+      },
+      {
+        "label": "⚖️ Thẩm quyền thẩm định BCNCKT (NĐ 217/2026)",
+        "query": "Phân định thẩm quyền thẩm định Báo cáo nghiên cứu khả thi giữa Cơ quan chuyên môn về xây dựng và Cơ quan chuyên môn trực thuộc Người quyết định đầu tư theo Nghị định 217/2026/NĐ-CP."
+      },
+      {
+        "label": "⛏️ Thủ tục tận thu đá Bazan khi hạ cốt nền",
+        "query": "Khi thi công san gạt mặt bằng dự án phát sinh khối lượng đá Bazan dôi dư cần vận chuyển ra khỏi công trường thì Ban QLDA phải thực hiện thủ tục đăng ký thu hồi khoáng sản và nộp nghĩa vụ tài chính như thế nào theo Luật Địa chất và Khoáng sản 54/2024/QH15?"
+      },
+      {
+        "label": "📋 Hồ sơ quản lý chất lượng & Hoàn thành công trình",
+        "query": "Danh mục hồ sơ quản lý chất lượng thi công và hồ sơ hoàn thành công trình xây dựng theo Điều 28 và Phụ lục VII Nghị định 207/2026/NĐ-CP gồm những tài liệu gì?"
+      },
+      {
+        "label": "⏳ Gia hạn hợp đồng & Xử lý chậm tiến độ",
+        "query": "Khi gói thầu thi công có nguy cơ hết hạn hợp đồng do vướng giải phóng mặt bằng, Ban QLDA cần thực hiện thủ tục gia hạn thời gian thực hiện hợp đồng và điều chỉnh tiến độ như thế nào theo Luật Đấu thầu và Nghị định 210/2026/NĐ-CP?"
+      }
+    ],
+    "verifier": [
+      {
+        "label": "🔍 Rà soát Tờ trình phê duyệt BCNCKT (NĐ 217/2026)",
+        "query": "Hãy lập bảng kiểm tra tuân thủ (Compliance Matrix) để thẩm tra Tờ trình và Quyết định phê duyệt Báo cáo nghiên cứu khả thi dự án đầu tư công nhóm B theo Luật Đầu tư công 58/2024/QH15, Luật Xây dựng 135/2025/QH15 và Nghị định 217/2026/NĐ-CP."
+      },
+      {
+        "label": "🔴 Kiểm tra bẫy viện dẫn văn bản hết hiệu lực",
+        "query": "Dự thảo Tờ trình thẩm định dự án của tư vấn đang căn cứ Luật Xây dựng 2014 (sửa đổi 2020), Nghị định 15/2021/NĐ-CP, Nghị định 175/2024/NĐ-CP và Nghị định 10/2021/NĐ-CP. Hãy kiểm tra hiệu lực, gắn cờ cảnh báo đỏ và đề xuất sửa lại toàn bộ phần Căn cứ pháp lý chuẩn năm 2026."
+      },
+      {
+        "label": "🗺️ Sự phù hợp quy hoạch 1/500 & Quy hoạch tổng mặt bằng",
+        "query": "Kiểm tra điều kiện dự án được lập Quy hoạch tổng mặt bằng (quy hoạch chi tiết theo quy trình rút gọn) thay cho đồ án quy hoạch chi tiết 1/500 theo Luật Quy hoạch đô thị và nông thôn 47/2024/QH15 và Nghị định 178/2025/NĐ-CP (sửa đổi bởi NĐ 34/2026/NĐ-CP)."
+      },
+      {
+        "label": "🏢 Điều kiện lập Báo cáo KT-KT (Thiết kế 1 bước)",
+        "query": "Những dự án đầu tư xây dựng nào được phép chỉ lập Báo cáo kinh tế - kỹ thuật (thiết kế 1 bước) theo Luật Xây dựng 135/2025/QH15 và Nghị định 217/2026/NĐ-CP? Các trường hợp nào bắt buộc phải lập Báo cáo nghiên cứu khả thi?"
+      },
+      {
+        "label": "📑 Mẫu báo cáo thẩm tra & Mẫu dấu thẩm tra",
+        "query": "Tư vấn thẩm tra phải sử dụng Mẫu báo cáo kết quả thẩm tra nào và Mẫu dấu thẩm tra nào theo Phụ lục I Nghị định 217/2026/NĐ-CP cho giai đoạn BCNCKT và giai đoạn Thiết kế bản vẽ thi công?"
+      }
+    ],
+    "technical": [
+      {
+        "label": "🌪️ Kiểm tra số liệu tự nhiên QCVN 02:2022 & TCVN 2737:2023",
+        "query": "Thẩm tra thuyết minh tính toán tải trọng gió, động đất và chống sét trong hồ sơ thiết kế: Quy tắc bắt buộc trích xuất số liệu từ QCVN 02:2022/BXD đưa vào TCVN 2737:2023 và phát hiện lỗi sao chép QCVN 02:2009/BXD cũ."
+      },
+      {
+        "label": "🔥 Rà soát QCVN 06:2022/BXD (An toàn cháy & Ngắt HVAC)",
+        "query": "Khi thẩm tra thiết kế kỹ thuật và nghiệm thu hệ thống điều hòa thông gió (HVAC/Chiller/VRV), cần kiểm tra những yêu cầu bắt buộc nào về an toàn cháy theo QCVN 06:2022/BXD, TCVN 5687:2024 và TCVN 5639:1991?"
+      },
+      {
+        "label": "🧊 Kiểm tra nghĩa vụ áp dụng BIM & LOD (NĐ 217/2026)",
+        "query": "Quy định về nghĩa vụ áp dụng Mô hình thông tin công trình (BIM), yêu cầu hồ sơ EIR/BEP theo TCVN ISO 19650 và mức độ phát triển thông tin (LOD) trong thẩm định thiết kế theo Nghị định 217/2026/NĐ-CP và Thông tư 39/2026/TT-BXD."
+      },
+      {
+        "label": "🧱 Thẩm tra tiêu chuẩn nghiệm thu Bê tông & Cốt thép",
+        "query": "Lập bảng rà soát danh mục tiêu chuẩn nghiệm thu bê tông và cốt thép hiện hành (TCVN 4453:1995, TCVN 3105:2022, TCVN 3118:2022, TCVN 10303:2025, TCVN 1651:2018) và chỉ rõ các mã TCVN cũ đã hết hiệu lực cần loại bỏ khỏi thuyết minh."
+      },
+      {
+        "label": "🦺 Kiểm tra an toàn giàn giáo & Làm việc trên cao (QCVN 18)",
+        "query": "Thẩm tra biện pháp thi công giàn giáo và phòng chống ngã cao theo QCVN 18:2021/BXD và TCXDVN 296:2004: Các chỉ tiêu kỹ thuật bắt buộc Tư vấn giám sát và Ban QLDA phải kiểm tra."
+      }
+    ],
+    "cost": [
+      {
+        "label": "💰 Rà soát 7 khoản mục Tổng mức đầu tư & Dự toán",
+        "query": "Phân tích chi tiết cơ cấu 07 khoản mục chi phí trong Tổng mức đầu tư và Dự toán xây dựng công trình, các lỗi tính trùng chi phí tư vấn/chi phí chung và cách tính chi phí dự phòng (GDP1, GDP2) theo quy định hiện hành năm 2026."
+      },
+      {
+        "label": "📈 Đội vốn / Điều chỉnh TMĐT vs. Điều chỉnh Dự toán",
+        "query": "Khi dự án phát sinh khối lượng hoặc thay đổi thiết kế dẫn đến thay đổi chi phí, hãy phân biệt rõ trường hợp nào Chủ đầu tư (Ban QLDA) được tự phê duyệt điều chỉnh dự toán từ chi phí dự phòng và trường hợp nào bắt buộc phải trình Người quyết định đầu tư phê duyệt điều chỉnh Tổng mức đầu tư."
+      },
+      {
+        "label": "🏢 Định mức Chi phí QLDA & Thuê tư vấn thẩm tra",
+        "query": "Hướng dẫn cách xác định định mức chi phí quản lý dự án của Ban QLDA và nguyên tắc điều chỉnh hệ số chi phí tư vấn thiết kế, thẩm tra khi công trình có thiết kế lặp lại theo Thông tư 36/2026/TT-BXD."
+      },
+      {
+        "label": "💳 Tạm ứng, Thu hồi tạm ứng & Thanh toán (NĐ 193/2026)",
+        "query": "Quy định về mức tạm ứng vốn tối thiểu/tối đa, bảo lãnh tạm ứng, nguyên tắc thu hồi tạm ứng qua từng lần thanh toán và hồ sơ thanh toán vốn đầu tư công tại Kho bạc Nhà nước theo Nghị định 193/2026/NĐ-CP."
+      },
+      {
+        "label": "📊 Hồ sơ & Biểu mẫu Quyết toán dự án hoàn thành (TT 73/2026)",
+        "query": "Rà soát danh mục hồ sơ, hệ thống biểu mẫu báo cáo quyết toán vốn đầu tư công dự án hoàn thành và thời hạn lập, thẩm tra, phê duyệt quyết toán theo Nghị định 193/2026/NĐ-CP và Thông tư 73/2026/TT-BTC."
+      }
+    ],
+    "bidding": [
+      {
+        "label": "🔴 Quét các tiêu chí 'Cài cắm thầu' trong E-HSMT",
+        "query": "Hãy lập Checklist thẩm tra E-HSMT để phát hiện các hành vi hạn chế cạnh tranh bị nghiêm cấm (gắn cờ Đỏ) theo Luật Đấu thầu 22/2023 và Nghị định 214/2025/NĐ-CP: yêu cầu nhân sự, thiết bị, hợp đồng tương tự, nhãn hiệu xuất xứ và giấy ủy quyền hãng (MAF)."
+      },
+      {
+        "label": "⚖️ Phân biệt Lỗi loại ngay vs. Được làm rõ E-HSDT",
+        "query": "Khi đánh giá E-HSDT trên Hệ thống mạng đấu thầu quốc gia, hãy lập bảng phân biệt rõ các lỗi vi phạm bị loại ngay E-HSDT (🔴 Đỏ) và các trường hợp thiếu tài liệu năng lực, nhân sự, thiết bị được phép yêu cầu nhà thầu làm rõ, bổ sung, thay thế (🟡 Vàng)."
+      },
+      {
+        "label": "✉️ Soạn Văn bản yêu cầu nhà thầu làm rõ E-HSDT",
+        "query": "Hãy xuất mẫu Văn bản yêu cầu nhà thầu làm rõ và bổ sung tài liệu E-HSDT (về hợp đồng tương tự, nhân sự chủ chốt và thiết bị thi công) chuẩn thể thức Nghị định 30/2020/NĐ-CP và Thông tư 79/2025/TT-BTC."
+      },
+      {
+        "label": "⚡ So sánh Chỉ định thầu thông thường & Rút gọn",
+        "query": "So sánh chi tiết hạn mức áp dụng, hồ sơ chuẩn bị và quy trình thực hiện giữa Chỉ định thầu thông thường và Chỉ định thầu rút gọn theo Luật Đấu thầu 22/2023, Nghị định 214/2025/NĐ-CP, Nghị định 349/2026/NĐ-CP và Thông tư 134/2026/TT-BTC."
+      },
+      {
+        "label": "🗂️ Đánh giá E-HSDT 1 giai đoạn 1 túi vs. 2 túi hồ sơ",
+        "query": "Phân tích quy trình 4 bước đánh giá E-HSDT và sự khác biệt cốt lõi giữa phương thức Một giai đoạn một túi hồ sơ (Điều 30) và Một giai đoạn hai túi hồ sơ (Điều 31) theo Luật Đấu thầu 22/2023/QH15."
+      }
+    ]
+  },
+  "queryExpansionMap": {
+    "đội vốn": ["điều chỉnh tổng mức đầu tư", "điều chỉnh dự toán xây dựng", "chi phí dự phòng", "vượt tổng mức đầu tư"],
+    "vượt dự toán": ["điều chỉnh dự toán xây dựng", "điều chỉnh tổng mức đầu tư", "sử dụng chi phí dự phòng"],
+    "vượt tổng mức": ["điều chỉnh dự án", "điều chỉnh chủ trương đầu tư", "điều chỉnh tổng mức đầu tư"],
+    "sửa thiết kế": ["điều chỉnh thiết kế xây dựng", "thẩm định thiết kế xây dựng điều chỉnh", "thay đổi thiết kế"],
+    "thay đổi thiết kế": ["điều chỉnh thiết kế xây dựng", "thẩm định thiết kế xây dựng điều chỉnh", "phê duyệt thiết kế điều chỉnh"],
+    "cài cắm thầu": ["hành vi bị cấm trong đấu thầu", "hạn chế sự tham gia của nhà thầu", "cạnh tranh không bình đẳng", "lập hồ sơ mời thầu"],
+    "cài cắm": ["hành vi bị cấm trong đấu thầu", "hạn chế cạnh tranh", "tiêu chuẩn đánh giá hồ sơ mời thầu"],
+    "thông thầu": ["hành vi bị cấm trong đấu thầu", "thông thầu", "gian lận trong đấu thầu"],
+    "chia nhỏ gói thầu": ["hành vi bị cấm trong đấu thầu", "chia dự án thành các gói thầu", "hạn mức chỉ định thầu"],
+    "hết hạn hợp đồng": ["gia hạn thời gian thực hiện hợp đồng", "điều chỉnh tiến độ thực hiện hợp đồng", "thời gian thực hiện hợp đồng"],
+    "gia hạn hợp đồng": ["điều chỉnh tiến độ thực hiện hợp đồng", "thời gian thực hiện hợp đồng", "sửa đổi hợp đồng"],
+    "chậm tiến độ": ["điều chỉnh tiến độ thực hiện hợp đồng", "phạt vi phạm hợp đồng", "bồi thường thiệt hại", "tạm dừng hợp đồng"],
+    "phạt hợp đồng": ["thưởng hợp đồng phạt vi phạm hợp đồng", "bồi thường thiệt hại", "vi phạm hợp đồng xây dựng"],
+    "cắt hợp đồng": ["chấm dứt hợp đồng xây dựng", "tạm dừng hợp đồng xây dựng", "thu hồi tạm ứng"],
+    "làm rõ hồ sơ": ["làm rõ hồ sơ dự thầu", "bổ sung tài liệu chứng minh năng lực kinh nghiệm", "đánh giá hồ sơ dự thầu"],
+    "thiếu tài liệu": ["làm rõ hồ sơ dự thầu", "bổ sung tài liệu", "nhân sự chủ chốt", "thiết bị thi công"],
+    "đổi nhân sự": ["thay thế nhân sự chủ chốt", "làm rõ hồ sơ dự thầu", "kê khai không trung thực"],
+    "ủy quyền hãng": ["giấy phép bán hàng", "giấy ủy quyền của nhà sản xuất", "hàng hóa thông dụng"],
+    "nhãn hiệu": ["nêu nhãn hiệu xuất xứ cụ thể", "hoặc tương đương", "hạn chế cạnh tranh"],
+    "tận thu": ["thu hồi khoáng sản", "tiền cấp quyền khai thác khoáng sản", "khoáng sản làm vật liệu xây dựng thông thường"],
+    "đất đá thừa": ["thu hồi khoáng sản", "san gạt mặt bằng", "điều phối đất đá", "bãi đổ thải"],
+    "khởi công": ["điều kiện khởi công xây dựng công trình", "thông báo khởi công", "bàn giao mặt bằng"],
+    "nghiệm thu khống": ["nghiệm thu công việc xây dựng", "xử phạt vi phạm hành chính", "trách nhiệm của tư vấn giám sát"],
+    "hồ sơ hoàn công": ["bản vẽ hoàn công", "hồ sơ hoàn thành công trình", "hồ sơ quản lý chất lượng thi công"],
+    "áp dụng bim": ["mô hình thông tin công trình", "hệ thống thông tin cơ sở dữ liệu quốc gia", "thiết kế xây dựng"],
+    "tạm ứng": ["tạm ứng vốn đầu tư công", "bảo lãnh tạm ứng", "thu hồi vốn tạm ứng"],
+    "quyết toán": ["quyết toán vốn đầu tư công dự án hoàn thành", "thời hạn quyết toán", "biểu mẫu quyết toán"],
+    "phát sinh khối lượng": ["điều chỉnh hợp đồng xây dựng", "khối lượng phát sinh ngoài hợp đồng", "chi phí dự phòng"]
+  }
+}
