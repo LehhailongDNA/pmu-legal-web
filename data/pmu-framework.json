@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-22 14:08 VN (Gemini V5 Fulltext Auto)",
-  "total": 1298,
+  "updated_vn": "2026-12-22 14:34 VN (Gemini V5 Fulltext Auto)",
+  "total": 1303,
   "by_linh_vuc": {
     "xay-dung": [
       "N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -1087,6 +1087,9 @@
       "TCVN 4201:1995 — Đất xây dựng - Phương pháp xác định giới hạn chảy và giới hạn dẻo trong phòng thí nghiệm",
       "TCVN 4088:1995 — Số liệu khí hậu dùng trong thiết kế xây dựng",
       "TCVN 6084:1995 — Sơn - Phương pháp xác định độ bền mài mòn",
+      "TCVN 4195:1995 — Đất xây dựng - Phương pháp xác định độ ẩm trong phòng thí nghiệm",
+      "TCVN 4197:1995 — Đất xây dựng - Phương pháp xác định giới hạn dẻo và giới hạn chảy trong phòng thí nghiệm",
+      "TCVN 4200:1995 — Đất xây dựng - Phương pháp xác định tính nún trong phòng",
       "TCVN 5828:1994 — Xi măng poóc lăng - Phương pháp xác định độ mịn",
       "TCVN 4340:1994 — Đất xây dựng - Phân loại",
       "TCVN 3119:1993 — Bê tông nặng - Phương pháp xác định cường độ chịu kéo khi uốn",
@@ -1111,6 +1114,7 @@
       "TCVN 3117:1993 — Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh",
       "TCVN 2094:1993 — Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
       "TCVN 2097:1993 — Sơn - Phương pháp cắt vạch màng",
+      "TCVN 3114:1993 — Đất xây dựng - Phương pháp thử cơ lý trong phòng - Xác định độ bền nén nở hông của đất dính",
       "TCVN 5670:1992 — Tiêu chuẩn Việt Nam về Công trình thủy lợi - Yêu cầu thiết kế",
       "TCVN 5687-1992 — Thông gió, điều hòa không khí - Tiêu chuẩn thiết kế",
       "TCVN 5669:1992 — Cao su và cao su tổng hợp - Xác định hàm lượng tro",
@@ -1215,6 +1219,7 @@
       "TCVN 1766:1975 — Đất xây dựng - Phân loại",
       "TCVN 1961:1975 — Đất xây dựng - Phương pháp xác định độ ẩm bằng phương pháp sấy khô",
       "TCVN 1595-2:1974 — Cao su - Phương pháp xác định độ cứng - Phần 2: Độ cứng IRHD (độ cứng cao su quốc tế)",
+      "TCXD 49:1972 — Quy phạm thi công và nghiệm thu các công trình dạng tháp (ống khói, tháp nước, tháp thông tin)",
       "TCVN 1075 : 1971 — Ký hiệu quy ước trên bản vẽ xây dựng - Các ký hiệu chung",
       "TCVN 1072:1971 — Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh tại hiện trường"
     ],
@@ -33590,6 +33595,88 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_4195_1995",
+      "so_hieu": "TCVN 4195:1995",
+      "ten": "Đất xây dựng - Phương pháp xác định độ ẩm trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1995-01-01",
+      "ngay_hieu_luc": "1995-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và bị thay thế hoàn toàn bởi TCVN 4195:2012. Tiêu chuẩn này quy định phương pháp xác định độ ẩm của đất xây dựng trong phòng thí nghiệm phục vụ công tác khảo sát địa chất công trình.",
+      "diem_moi": [
+        "Quy định nguyên tắc xác định độ ẩm của đất thông qua tỷ lệ giữa khối lượng nước mất đi khi sấy khô đến khối lượng khô kiệt.",
+        "Hướng dẫn chi tiết về dụng cụ, thiết bị thí nghiệm (tủ sấy, cân phân tích, hộp nhôm đựng mẫu).",
+        "Quy trình thao tác lấy mẫu, sấy mẫu ở nhiệt độ quy định (100-105 độ C) và tính toán kết quả."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý các đơn vị tư vấn khảo sát địa chất và phòng thí nghiệm hiện trường (LAS-XD) phải áp dụng phiên bản mới nhất TCVN 4195:2012 thay cho TCVN 4195:1995 khi lập và nghiệm thu hồ sơ khảo sát địa chất công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 4195:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4197_1995",
+      "so_hieu": "TCVN 4197:1995",
+      "ten": "Đất xây dựng - Phương pháp xác định giới hạn dẻo và giới hạn chảy trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1995-01-01",
+      "ngay_hieu_luc": "1995-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực, quy định phương pháp xác định giới hạn dẻo và giới hạn chảy của đất trong phòng thí nghiệm phục vụ khảo sát địa chất công trình xây dựng.",
+      "diem_moi": [
+        "Quy định phương pháp xác định giới hạn dẻo bằng phương pháp lăn tròn",
+        "Quy định phương pháp xác định giới hạn chảy bằng gáo Casagrande hoặc đĩa côn",
+        "Áp dụng cho các loại đất dính dùng trong xây dựng công trình"
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu đơn vị tư vấn khảo sát địa chất và phòng thí nghiệm LAS-XD tuân thủ nghiêm ngặt quy chuẩn này khi thí nghiệm chỉ tiêu cơ lý của nền đất.",
+      "van_ban_lien_quan": [
+        "TCVN 9199:2012",
+        "TCVN 8728:2012"
+      ],
+      "link_tham_khao": "https://sokhoahoccongnghe.namdinh.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4200_1995",
+      "so_hieu": "TCVN 4200:1995",
+      "ten": "Đất xây dựng - Phương pháp xác định tính nún trong phòng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1995-01-01",
+      "ngay_hieu_luc": "1995-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và bị thay thế toàn bộ bởi TCVN 4200:2012. Tiêu chuẩn này quy định phương pháp xác định tính nún của đất xây dựng trong phòng thí nghiệm.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thí nghiệm xác định tính nún",
+        "Trình tự tiến hành thử nghiệm nún không nở hông",
+        "Công thức tính toán hệ số nún, mô đun biến dạng và áp lực tiền cố kết"
+      ],
+      "anh_huong_pmu": "Ban QLDA lưu ý các nhà thầu tư vấn khảo sát và phòng thí nghiệm LAS-XD không sử dụng tiêu chuẩn này để lập hồ sơ thí nghiệm hiện nay, phải áp dụng TCVN 4200:2012.",
+      "van_ban_lien_quan": [
+        "TCVN 4200:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_5828",
       "so_hieu": "TCVN 5828:1994",
       "ten": "Xi măng poóc lăng - Phương pháp xác định độ mịn",
@@ -34233,6 +34320,33 @@
       "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ nghiệm thu công tác sơn kết cấu thép, yêu cầu nhà thầu áp dụng phiên bản tiêu chuẩn hiện hành là TCVN 2097:2015 thay cho phiên bản 1993 đã hết hiệu lực.",
       "van_ban_lien_quan": [
         "TCVN 2097:2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_3114_1993",
+      "so_hieu": "TCVN 3114:1993",
+      "ten": "Đất xây dựng - Phương pháp thử cơ lý trong phòng - Xác định độ bền nén nở hông của đất dính",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "UB Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này quy định phương pháp xác định độ bền nén nở hông của đất dính ở trạng thái bão hòa nước hoặc độ ẩm tự nhiên trong phòng thí nghiệm phục vụ khảo sát địa chất công trình xây dựng. Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 8868:2011.",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ và chuẩn bị mẫu thử nén nở hông.",
+        "Trình tự tiến hành thí nghiệm xác định giới hạn bền nén nở hông của đất dính.",
+        "Công thức tính toán và cách biểu thị kết quả thí nghiệm cơ lý đất."
+      ],
+      "anh_huong_pmu": "PMU và các đơn vị tư vấn khảo sát địa chất, phòng thí nghiệm LAS-XD không được sử dụng TCVN 3114:1993 để lập hồ sơ nghiệm thu kỹ thuật hiện nay. Phải áp dụng TCVN mới thay thế.",
+      "van_ban_lien_quan": [
+        "TCVN 8868:2011"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -37110,6 +37224,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_49_72",
+      "so_hieu": "TCXD 49:1972",
+      "ten": "Quy phạm thi công và nghiệm thu các công trình dạng tháp (ống khói, tháp nước, tháp thông tin)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1972-01-01",
+      "ngay_hieu_luc": "1972-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và bị thay thế bởi hệ thống tiêu chuẩn quốc gia hiện hành (như TCVN về thi công và nghiệm thu kết cấu bê tông, cốt thép, kết cấu thép và các tiêu chuẩn chuyên ngành công trình tháp). Văn bản quy định các yêu cầu kỹ thuật trong thi công và nghiệm thu các công trình dạng tháp.",
+      "diem_moi": [
+        "Quy định kỹ thuật thi công móng, thân và đỉnh tháp",
+        "Yêu cầu về kiểm tra chất lượng vật liệu và cấu kiện",
+        "Quy định nghiệm thu công trình dạng tháp giai đoạn và hoàn thành"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, các Ban QLDA (PMU) không áp dụng tiêu chuẩn này cho các dự án mới. Cần rà soát sử dụng các TCVN hiện hành về thi công, nghiệm thu kết cấu bê tông cốt thép và kết cấu thép tương ứng.",
+      "van_ban_lien_quan": [
+        "Hệ thống TCVN hiện hành về thi công và nghiệm thu công trình xây dựng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },

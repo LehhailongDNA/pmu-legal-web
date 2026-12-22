@@ -9293,6 +9293,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_4195_1995",
+              "docCode": "TCVN 4195:1995",
+              "title": "Đất xây dựng - Phương pháp xác định độ ẩm trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4197_1995",
+              "docCode": "TCVN 4197:1995",
+              "title": "Đất xây dựng - Phương pháp xác định giới hạn dẻo và giới hạn chảy trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3114_1993",
+              "docCode": "TCVN 3114:1993",
+              "title": "Đất xây dựng - Phương pháp thử cơ lý trong phòng - Xác định độ bền nén nở hông của đất dính",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11717,6 +11744,24 @@
               "id": "tcvn_13983_2023",
               "docCode": "TCVN 13983:2023",
               "title": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế, thi công và nghiệm thu công trình đập đất",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4200_1995",
+              "docCode": "TCVN 4200:1995",
+              "title": "Đất xây dựng - Phương pháp xác định tính nún trong phòng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_49_72",
+              "docCode": "TCXD 49:1972",
+              "title": "Quy phạm thi công và nghiệm thu các công trình dạng tháp (ống khói, tháp nước, tháp thông tin)",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
