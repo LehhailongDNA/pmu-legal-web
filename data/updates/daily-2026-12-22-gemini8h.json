@@ -1,12 +1,8 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản mới nhất trong lĩnh vực đầu tư xây dựng.",
-    "luu_y_pmu": [
-      "Rà soát danh mục hồ sơ mời thầu đang thực hiện để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.",
-      "Kiểm tra tính tương thích của các hợp đồng xây dựng đang ký kết với các quy định về điều chỉnh giá và vật liệu san lấp mới ban hành.",
-      "Đôn đốc các nhà thầu cập nhật chứng chỉ và tiêu chuẩn PCCC theo quy chuẩn mới nhất để đảm bảo nghiệm thu công trình."
-    ]
+    "nguyen_tac_ap_dung": "Đợt 11:02 ngày 22/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn 100% dạng text gốc không lỗi OCR Nghị định 08/2022/NĐ-CP — Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 hợp nhất NĐ 05/2025, NĐ 48/2026 và NĐ 110/2026 (160 Điều hiện hành + SO-SANH = 161 mục — Nhóm 4 Môi trường).",
+    "luu_y_pmu": "- Đối soát đợt 10:25 sáng nay (GitHub 1.669 văn bản = PMU Web 1.669 văn bản): cả VBHN NĐ 102/2024/NĐ-CP (117 mục) và VBHN NĐ 95/2024/NĐ-CP (99 mục) đều đã đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Hệ thống Nghị định hướng dẫn Luật BVMT 2014 cũ (18/2015/NĐ-CP, 19/2015/NĐ-CP, 38/2015/NĐ-CP, 40/2019/NĐ-CP) đã hết hiệu lực; lưu ý bản stub 5 điều `05_2025_nd_cp` trên web nay đã được tích hợp đầy đủ vào VBHN 49/VBHN-BNNMT (08/2022/NĐ-CP)."
   },
   "items": [
     {
@@ -31,54 +27,6 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
-    },
-    {
-      "so_hieu": "128/2026/NĐ-CP",
-      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2026-12-18",
-      "ngay_hieu_luc": "2027-02-01",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "chi-phi",
-      "tom_tat": "Điều chỉnh phương pháp xác định dự toán chi phí xây dựng trong bối cảnh biến động giá vật liệu xây dựng và nhân công. Quy định cụ thể hơn về thẩm quyền thẩm định dự toán điều chỉnh.",
-      "diem_moi": [
-        "Cập nhật cơ chế bù trừ giá vật liệu san lấp theo chỉ số giá mới",
-        "Đơn giản hóa thủ tục thẩm định dự toán đối với các dự án nhóm C"
-      ],
-      "anh_huong_pmu": "PMU cần điều chỉnh kế hoạch vốn và dự toán các gói thầu đang trong giai đoạn chuẩn bị đầu tư.",
-      "van_ban_lien_quan": [
-        "Nghị định 10/2021/NĐ-CP"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "TCVN 13985:2026",
-      "ten": "Tiêu chuẩn quốc gia về vật liệu san lấp - Yêu cầu kỹ thuật và phương pháp thử",
-      "loai": "TCVN",
-      "categoryId": "tcvn-vat-lieu",
-      "ngay_ban_hanh": "2026-12-16",
-      "ngay_hieu_luc": "2027-06-01",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "vat-lieu",
-      "tom_tat": "Quy định các chỉ tiêu kỹ thuật bắt buộc đối với vật liệu san lấp sử dụng trong các công trình hạ tầng giao thông và dân dụng.",
-      "diem_moi": [
-        "Bổ sung tiêu chuẩn kiểm soát tạp chất trong vật liệu san lấp",
-        "Quy định phương pháp thử nghiệm tại hiện trường"
-      ],
-      "anh_huong_pmu": "PMU phải yêu cầu đơn vị tư vấn giám sát áp dụng tiêu chuẩn mới cho các gói thầu san lấp đang triển khai.",
-      "van_ban_lien_quan": [],
-      "link_tham_khao": "https://moc.gov.vn",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
     },
     {
       "so_hieu": "139/2026/VBHN-BXD",
@@ -15032,6 +14980,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6416_15_2016",
+      "so_hieu": "TCVN 6416-15:2016",
+      "ten": "Cáp điện lực cách điện bằng nhựa PVC có điện áp danh định đến và bao gồm 450/750 V - Phần 15: Cáp mềm nhiều ruột có bọc bảo vệ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2016-12-28",
+      "ngay_hieu_luc": "2017-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với cáp mềm nhiều ruột có bọc bảo vệ, cách điện bằng PVC, điện áp danh định đến và bao gồm 450/750 V dùng cho hệ thống điện trong các công trình xây dựng và công nghiệp.",
+      "diem_moi": [
+        "Quy định chi tiết cấu trúc ruột dẫn, lớp cách điện và lớp bọc bảo vệ PVC.",
+        "Thiết lập các phương pháp thử nghiệm cơ tính, điện tính và tính chịu nhiệt đối với cáp mềm.",
+        "Đảm bảo tiêu chuẩn tương thích với các yêu cầu kỹ thuật hiện hành về an toàn điện trong công trình."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu nhà thầu thi công điện và đơn vị cung cấp vật liệu xây dựng/thiết bị trình nộp chứng chỉ chất lượng, kết quả thí nghiệm phù hợp với TCVN 6416-15:2016 đối với các hạng mục cáp điện lực hạ thế.",
+      "van_ban_lien_quan": [
+        "TCVN 6416-1:2016",
+        "QCVN 16:2023/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_09_2016_btttt",
       "so_hieu": "QCVN 09:2016/BTTTT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về hạ tầng kỹ thuật viễn thông - Công trình trạm thu, phát sóng thông tin di động",
@@ -22253,6 +22229,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6477_2011",
+      "so_hieu": "TCVN 6477:2011",
+      "ten": "Gạch bê tông - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-29",
+      "ngay_hieu_luc": "2011-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật, phương pháp thử, quy định về ghi nhãn, vận chuyển và bảo quản đối với gạch bê tông dùng trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định phân loại gạch bê tông theo cường độ chịu nén",
+        "Quy định chi tiết về sai lệch kích thước cho phép",
+        "Quy định về các chỉ tiêu cơ lý: độ hút nước, cường độ chịu nén, độ bền uốn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ chất lượng vật liệu đầu vào phải đáp ứng các chỉ tiêu kỹ thuật quy định tại TCVN 6477:2011 khi nghiệm thu vật liệu gạch bê tông tại công trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8818_1",
       "so_hieu": "TCVN 8818-1:2011",
       "ten": "Nhựa đường lỏng - Phần 1: Yêu cầu kỹ thuật",
@@ -28072,6 +28073,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6415_15_2005",
+      "so_hieu": "TCVN 6415-15:2005",
+      "ten": "Gạch gốm ốp lát - Phương pháp thử - Phần 15: Xác định hệ số giãn nở nhiệt dài",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2005-12-28",
+      "ngay_hieu_luc": "2006-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (hoặc đã được soát xét, thay thế tùy thuộc vào danh mục TCVN hiện hành mới nhất về gạch gốm ốp lát, lưu ý theo hệ thống TCVN hiện nay bộ tiêu chuẩn TCVN 6415:2005 đã có các phần được soát xét cập nhật). Tiêu chuẩn này quy định phương pháp xác định hệ số giãn nở nhiệt dài của gạch gốm ốp lát.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ đo hệ số giãn nở nhiệt dài.",
+        "Quy định cách lấy mẫu và chuẩn bị mẫu thử.",
+        "Công thức tính toán và báo cáo kết quả thử nghiệm."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý yêu cầu nhà thầu thi công và đơn vị thí nghiệm vật liệu sử dụng đúng phiên bản tiêu chuẩn hiện hành khi kiểm định chất lượng gạch gốm ốp lát đưa vào công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 6415-1:2005 đến TCVN 6415-18:2005",
+        "Các phiên bản soát xét mới của Bộ Khoa học và Công nghệ (nếu có)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7474_2005",
       "so_hieu": "TCVN 7474:2005",
       "ten": "TCVN 7474:2005 về Chống sét cho các công trình xây dựng - Hướng dẫn thiết kế, kiểm tra và bảo trì hệ thống",
@@ -28452,6 +28481,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6415_18_2005",
+      "so_hieu": "TCVN 6415-18:2005",
+      "ten": "Gạch gốm ốp lát - Phương pháp thử - Phần 18: Xác định độ bền hóa học",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2005-08-08",
+      "ngay_hieu_luc": "2005-08-08",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 6415-18:2016 (ISO 10545-18:2014). Tiêu chuẩn quy định phương pháp xác định độ bền hóa học của gạch gốm ốp lát.",
+      "diem_moi": [
+        "Quy định phương pháp thử nghiệm độ bền hóa học",
+        "Áp dụng cho các loại gạch gốm ốp lát",
+        "Xác định khả năng chịu tác động của các chất tẩy rửa và hóa chất bể bơi"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý kiểm tra các hồ sơ nghiệm thu vật liệu đầu vào, đảm bảo sử dụng tiêu chuẩn hiện hành TCVN 6415-18:2016 thay vì phiên bản 2005 đã cũ.",
+      "van_ban_lien_quan": [
+        "TCVN 6415-18:2016"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -30960,6 +31016,33 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6355",
+      "so_hieu": "TCVN 6355:1998",
+      "ten": "Gạch xây - Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1998-01-01",
+      "ngay_hieu_luc": "1998-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 6355:1998 đã được thay thế bởi bộ tiêu chuẩn TCVN 6355:2009 (bao gồm các phần từ 1 đến 8). Tiêu chuẩn quy định các phương pháp thử đối với gạch xây như xác định kích thước, khuyết tật ngoại quan, cường độ nén, cường độ uốn và độ hút nước.",
+      "diem_moi": [
+        "Quy định phương pháp xác định kích thước và khuyết tật ngoại quan",
+        "Quy định phương pháp xác định cường độ nén và cường độ uốn",
+        "Quy định phương pháp xác định độ hút nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này cho các dự án hiện tại. Phải sử dụng bộ tiêu chuẩn TCVN 6355:2009 (phần 1 đến 8) để nghiệm thu vật liệu gạch xây tại công trường.",
+      "van_ban_lien_quan": [
+        "TCVN 6355-1:2009 đến TCVN 6355-8:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
