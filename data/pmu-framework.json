@@ -1,5 +1,5 @@
 {
-  "updated_vn": "2026-12-22 10:19 VN",
+  "updated_vn": "2026-12-22 10:55 VN (Gemini V5 Fulltext Auto)",
   "total": 1283,
   "by_linh_vuc": {
     "xay-dung": [
@@ -118,7 +118,6 @@
       "05/2024/TT-BXD — Thông tư quy định chi tiết một số nội dung về lập, thẩm định, phê duyệt dự án đầu tư xây dựng, thiết kế xây dựng và dự toán xây dựng",
       "98/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Nhà ở về cải tạo, xây dựng lại nhà chung cư",
       "96/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Kinh doanh bất động sản",
-      "95/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Nhà ở",
       "94/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Kinh doanh bất động sản về xây dựng và quản lý hệ thống thông tin về nhà ở và thị trường bất động sản",
       "47/2024/TT-BTC — Thông tư quy định việc quản lý, sử dụng và quyết toán kinh phí sự nghiệp thực hiện các chương trình mục tiêu quốc gia giai đoạn 2021 - 2025",
       "Luật số 57/2024/QH15 — Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15",
@@ -1312,6 +1311,9 @@
     ],
     "nha-o-xa-hoi": [
       "100/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội"
+    ],
+    "nha-o-xay-dung": [
+      "95/2024/NĐ-CP — Nghị định quy định chi tiết một số điều của Luật Nhà ở (Văn bản hợp nhất 21/VBHN-BXD ngày 30/03/2026 hợp nhất NĐ 54/2026/NĐ-CP)"
     ],
     "bat-dong-san": [
       "29/2023/QH15 — Luật Kinh doanh bất động sản"
@@ -6262,32 +6264,40 @@
       "hasFullText": true
     },
     {
-      "id": "95_2024_nd-cp",
+      "id": "95_2024_nd_cp",
       "so_hieu": "95/2024/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết một số điều của Luật Nhà ở",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Nhà ở (Văn bản hợp nhất 21/VBHN-BXD ngày 30/03/2026 hợp nhất NĐ 54/2026/NĐ-CP)",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-07-24",
       "ngay_hieu_luc": "2024-08-01",
       "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định này quy định chi tiết một số điều của Luật Nhà ở số 27/2023/QH15, trong đó Điều 27 quy định về việc cải tạo, xây dựng lại nhà chung cư, cụ thể điểm a khoản 2 quy định về các trường hợp nhà chung cư phải phá dỡ để cải tạo, xây dựng lại.",
+      "linh_vuc": "nha-o-xay-dung",
+      "tom_tat": "Toàn văn nguyên văn 98 Điều (Điều 1–95 cùng các điều bổ sung) của Nghị định 95/2024/NĐ-CP — Văn bản hợp nhất 21/VBHN-BXD ngày 30/03/2026 hợp nhất Nghị định 54/2026/NĐ-CP (hiệu lực 09/02/2026); quy định chi tiết Luật Nhà ở 27/2023/QH15 về sở hữu nhà ở, phát triển dự án đầu tư xây dựng nhà ở, nhà ở tái định cư, nhà ở công vụ, quản lý vận hành nhà chung cư và bàn giao hạ tầng kỹ thuật.",
       "diem_moi": [
-        "Quy định rõ các trường hợp nhà chung cư phải phá dỡ để cải tạo, xây dựng lại theo điểm a khoản 2 Điều 27.",
-        "Đồng bộ hóa các quy định về đầu tư xây dựng lại nhà chung cư với Luật Nhà ở 2023 và Luật Đất đai 2024.",
-        "Làm rõ trách nhiệm của các cơ quan quản lý nhà nước, chủ đầu tư và các chủ sở hữu nhà chung cư trong quá trình cải tạo, xây dựng lại."
+        "Hợp nhất đầy đủ sửa đổi mới nhất từ Nghị định 54/2026/NĐ-CP (hiệu lực 09/02/2026) xác thực tại 21/VBHN-BXD ngày 30/03/2026.",
+        "Thay thế hoàn toàn NĐ 99/2015/NĐ-CP, NĐ 30/2019/NĐ-CP, NĐ 30/2021/NĐ-CP và Điều 5, khoản 3 Điều 16 NĐ 35/2023/NĐ-CP từ 01/08/2024 (Điều 94).",
+        "Quy định chi tiết các giai đoạn thực hiện dự án đầu tư xây dựng nhà ở, nhà ở phục vụ tái định cư, nhà ở công vụ và điều kiện huy động vốn.",
+        "Quy định rõ lộ trình 60–30–30 ngày bàn giao công trình hạ tầng kỹ thuật khu vực có nhà chung cư về địa phương quản lý (Điều 95 khoản 10)."
       ],
-      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) được giao làm chủ đầu tư hoặc tham gia quản lý các dự án cải tạo, xây dựng lại nhà chung cư, cần nắm vững điểm a khoản 2 Điều 27 để làm căn cứ pháp lý triển khai lập, thẩm định, phê duyệt dự án và phương án bồi thường, tái định cư.",
+      "anh_huong_pmu": "Ban QLDA và Chủ đầu tư áp dụng trực tiếp khi triển khai dự án đầu tư xây dựng nhà ở, nhà ở tái định cư phục vụ GPMB, nhà ở công vụ, nghiệm thu bàn giao công trình hạ tầng kỹ thuật khu đô thị/chung cư và quản lý kinh phí bảo trì.",
       "van_ban_lien_quan": [
-        "Luật Nhà ở số 27/2023/QH15",
-        "Luật Đất đai số 31/2024/QH15",
-        "Nghị định số 98/2024/NĐ-CP"
+        "27/2023/QH15",
+        "54/2026/NĐ-CP",
+        "21/VBHN-BXD",
+        "100/2024/NĐ-CP",
+        "98/2024/NĐ-CP",
+        "99/2015/NĐ-CP",
+        "30/2019/NĐ-CP",
+        "30/2021/NĐ-CP"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210726",
+      "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
-      "articleCount": 5,
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1iRpPxwFrxC",
+      "nguoi_ky": "Nguyễn Văn Sinh (Xác thực VBHN)",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/21-vbhn-bxd.pdf",
+      "articleCount": 99,
       "hasFullText": true
     },
     {

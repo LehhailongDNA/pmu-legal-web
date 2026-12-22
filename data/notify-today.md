@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-22 10:11 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-22 10:55 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1258** (mới so với khung trước: **4**)
-- Tổng văn bản khung cập nhật: **1283** | Tạo mới: **5** | Nâng cấp toàn văn: **1251** (8951 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1258** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1283** | Tạo mới: **0** | Nâng cấp toàn văn: **1256** (9045 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 09:25 ngày 22/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 102/2024/NĐ-CP — Văn bản hợp nhất 46/VBHN-BNNMT ngày 03/04/2026 (116 Điều + SO-SANH = 117 mục, tích hợp đủ 05 Nghị định sửa đổi 2024–2026, thay thế bản tóm tắt 3 điều `102_2024_nd_cp` trên web — Nhóm 3 Đất đai).
-> **Lưu ý PMU:** - Đối soát đợt trước (GitHub 1.663 văn bản = PMU Web 1.663 văn bản): toàn bộ 4 văn bản ngày 21/12 (105/2025, 100/2024, 178/2025, 101/2024) đều khớp 100% trên cả hai nơi.
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 43/2014/NĐ-CP, NĐ 01/2017/NĐ-CP, NĐ 148/2020/NĐ-CP, NĐ 10/2023/NĐ-CP và NĐ 119-CP/1994 hết hiệu lực từ 01/08/2024 (thay bằng NĐ 102/2024/NĐ-CP); lưu ý trên web còn bản trùng `nghi_dinh_102_2024_nd_cp` (3 điều) có thể ẩn/gộp về `102_2024_nd_cp`.
+> **Nguyên tắc áp dụng:** Đợt 10:25 ngày 22/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 95/2024/NĐ-CP — Văn bản hợp nhất 21/VBHN-BXD ngày 30/03/2026 hợp nhất NĐ 54/2026/NĐ-CP (98 Điều + SO-SANH = 99 mục, thay thế bản tóm tắt 5 điều `95_2024_nd_cp` trên web).
+> **Lưu ý PMU:** - Đối soát đợt 09:25 sáng nay (GitHub 1.669 văn bản = PMU Web 1.669 văn bản): VBHN Nghị định 102/2024/NĐ-CP (117 mục) vừa đẩy lúc 09:25 đã tự động đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 99/2015/NĐ-CP, NĐ 30/2019/NĐ-CP, NĐ 30/2021/NĐ-CP, Điều 5 & khoản 3 Điều 16 NĐ 35/2023/NĐ-CP và Điều 9 NĐ 104/2022/NĐ-CP đã hết hiệu lực từ 01/08/2024 (thay bằng NĐ 95/2024/NĐ-CP).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
