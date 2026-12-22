@@ -9716,6 +9716,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_8732",
+              "docCode": "TCVN 8732:2012",
+              "title": "Cọc ống bê tông ly tâm ứng suất trước",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8520_2010",
+              "docCode": "TCVN 8520:2010",
+              "title": "Tiêu chuẩn quốc gia về Cửa đi, cửa sổ - Phương pháp xác định độ bền va đập",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8502_2010",
+              "docCode": "TCVN 8502:2010",
+              "title": "TCVN 8502:2010 về Phụ gia cho bê tông - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12248,6 +12275,33 @@
               "id": "tcvn_8506_2010",
               "docCode": "TCVN 8506:2010",
               "title": "Cọc - Phương pháp thí nghiệm nén tĩnh ép trước bằng tải trọng trọng lực",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8510_2010",
+              "docCode": "TCVN 8510:2010",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thi công và nghiệm thu bê tông và bê tông cốt thép",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8517_2010",
+              "docCode": "TCVN 8517:2010",
+              "title": "Đất xây dựng - Phương pháp thử nghiệm hiện trường - Thí nghiệm nén tĩnh ép ngang cánh cắt",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8297",
+              "docCode": "TCVN 8297:2009",
+              "title": "Cọc - Phương pháp thử bằng tải trọng tĩnh ép dọc trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -15225,6 +15279,33 @@
               "id": "tcvn_8505_2010",
               "docCode": "TCVN 8505:2010",
               "title": "Tiêu chuẩn quốc gia TCVN 8505:2010 về Mạng viễn thông kỹ thuật số - Mạng truy nhập quang thụ động tốc độ cao (GPON) - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8519_2010",
+              "docCode": "TCVN 8519:2010",
+              "title": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8501_2010",
+              "docCode": "TCVN 8501:2010",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật đo đạc, lập bản đồ địa hình",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6405_1998",
+              "docCode": "TCVN 6405:1998",
+              "title": "TCVN 6405:1998 (ISO 10209-1:1992) về Tài liệu kỹ thuật cho sản phẩm - Từ vựng - Phần 1: Thuật ngữ liên quan đến bản vẽ kỹ thuật",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
