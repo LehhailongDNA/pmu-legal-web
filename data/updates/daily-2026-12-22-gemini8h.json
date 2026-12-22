@@ -20784,6 +20784,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_9340_2012",
+      "so_hieu": "TCVN 9340:2012",
+      "ten": "Gạch bê tông - Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-02-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các phương pháp thử để xác định các chỉ tiêu cơ lý của gạch bê tông như cường độ nén, độ hút nước, độ mài mòn, và sai lệch kích thước.",
+      "diem_moi": [
+        "Quy định rõ ràng phương pháp lấy mẫu và chuẩn bị mẫu thử cho gạch bê tông.",
+        "Chuẩn hóa quy trình thử nghiệm cường độ chịu nén của gạch bê tông theo tiêu chuẩn hiện hành.",
+        "Hướng dẫn phương pháp xác định độ hút nước và khối lượng thể tích."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt các phương pháp thử nghiệm quy định tại TCVN 9340:2012 khi nghiệm thu vật liệu gạch bê tông đưa vào công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 6477:2016"
+      ],
+      "link_tham_khao": "https://vbn.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_04_2012_bct",
       "so_hieu": "QCVN 04:2012/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn đập thủy điện",
@@ -22090,6 +22117,31 @@
         "Quy định phương pháp thử nghiệm và lấy mẫu kiểm tra"
       ],
       "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ chất lượng, kết quả thí nghiệm phù hợp với các chỉ tiêu kỹ thuật tại TCVN 8816-1:2011 khi nghiệm thu vật liệu đầu vào.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8817_8",
+      "so_hieu": "TCVN 8817-8:2011",
+      "ten": "Nhũ tương nhựa đường axit - Phần 8: Phương pháp xác định độ bám dính với cốt liệu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-29",
+      "ngay_hieu_luc": "2011-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ bám dính của nhũ tương nhựa đường axit với cốt liệu đá dăm, phục vụ công tác kiểm tra chất lượng vật liệu trong thi công đường bộ.",
+      "diem_moi": [
+        "Quy định quy trình thí nghiệm xác định độ bám dính",
+        "Yêu cầu về thiết bị và mẫu thử",
+        "Phương pháp đánh giá kết quả bám dính"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thực hiện thí nghiệm theo đúng quy trình này để đảm bảo chất lượng lớp dính bám hoặc lớp láng nhựa đường trong các dự án hạ tầng giao thông.",
       "van_ban_lien_quan": [],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -25454,6 +25506,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7114_1_2008",
+      "so_hieu": "TCVN 7114-1:2008",
+      "ten": "Chiếu sáng nơi làm việc trong nhà - Phần 1: Trong nhà",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2008-12-31",
+      "ngay_hieu_luc": "2008-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu về chiếu sáng cho các nơi làm việc trong nhà, đảm bảo các yêu cầu về thị giác, sự tiện nghi và an toàn cho người lao động.",
+      "diem_moi": [
+        "Quy định mức độ rọi (lux) tối thiểu cho các loại hình công việc khác nhau.",
+        "Quy định chỉ số hoàn màu (Ra) và độ chói lóa (UGR) cho không gian làm việc.",
+        "Hướng dẫn thiết kế hệ thống chiếu sáng tiết kiệm năng lượng và hiệu quả."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này khi thiết kế, thẩm định hệ thống chiếu sáng cho các tòa nhà văn phòng, nhà điều hành dự án để đảm bảo tiêu chuẩn an toàn lao động.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "so_hieu": "QCVN QTĐ-7: 2009/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về kỹ thuật điện - Tập 7: Thi công các công trình điện",
       "loai": "QCVN",
@@ -26074,6 +26151,34 @@
       ],
       "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này khi thực hiện các dự án hạ tầng nông nghiệp, thủy lợi có hạng mục lắp đặt hệ thống tưới nhỏ giọt để đảm bảo chất lượng vật tư đầu vào.",
       "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6305_3_2007",
+      "so_hieu": "TCVN 6305-3:2007",
+      "ten": "Phòng cháy chữa cháy - Hệ thống phun nước tự động - Phần 3: Yêu cầu và phương pháp thử đối với van báo động khô",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2007-12-28",
+      "ngay_hieu_luc": "2007-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu kỹ thuật và phương pháp thử nghiệm đối với van báo động khô sử dụng trong hệ thống phun nước tự động (Sprinkler) để đảm bảo an toàn phòng cháy chữa cháy.",
+      "diem_moi": [
+        "Quy định yêu cầu về vật liệu và cấu tạo van báo động khô",
+        "Quy định các phương pháp thử nghiệm áp suất, độ kín và độ bền",
+        "Yêu cầu về ghi nhãn và tài liệu kỹ thuật đi kèm thiết bị"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ xuất xứ (CO), chứng chỉ chất lượng (CQ) của thiết bị van báo động khô lắp đặt tại công trình phải đáp ứng các tiêu chuẩn thử nghiệm nêu trong TCVN này.",
+      "van_ban_lien_quan": [
+        "TCVN 6305-1:2007",
+        "TCVN 7336:2021"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
@@ -30563,6 +30668,35 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6305_4_1997",
+      "so_hieu": "TCVN 6305-4:1997",
+      "ten": "Phòng cháy, chữa cháy - Hệ thống sprinkler - Phần 4: Yêu cầu định kỳ kiểm tra và bảo dưỡng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "1997-12-31",
+      "ngay_hieu_luc": "1998-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường (nay là Bộ Khoa học và Công nghệ)",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này quy định các yêu cầu đối với việc kiểm tra định kỳ, bảo dưỡng và thử nghiệm hệ thống chữa cháy sprinkler tự động trong các công trình xây dựng nhằm đảm bảo hệ thống luôn ở trạng thái sẵn sàng hoạt động. Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 7336:2021 và TCVN 6305-4:2008 (hoặc các phiên bản TCVN mới hơn về PCCC).",
+      "diem_moi": [
+        "Quy định tần suất kiểm tra các van điều khiển nguồn nước",
+        "Quy định chế độ kiểm tra tình trạng đầu phun sprinkler",
+        "Yêu cầu thử nghiệm vận hành định kỳ của hệ thống bơm và báo động"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần lưu ý khi thực hiện nghiệm thu và bàn giao các công trình hạ tầng, nhà xưởng, tòa nhà. Hiện tại không áp dụng TCVN 6305-4:1997 này cho các dự án mới mà phải tuân thủ hệ thống TCVN hiện hành về PCCC (như TCVN 7336:2021 và bộ TCVN 6305 mới).",
+      "van_ban_lien_quan": [
+        "TCVN 7336:2021",
+        "Bộ TCVN 6305 (các phần cập nhật mới)",
+        "QCVN 06:2022/BXD và sửa đổi"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },

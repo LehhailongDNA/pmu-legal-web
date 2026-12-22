@@ -9248,6 +9248,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9340_2012",
+              "docCode": "TCVN 9340:2012",
+              "title": "Gạch bê tông - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8817_8",
+              "docCode": "TCVN 8817-8:2011",
+              "title": "Nhũ tương nhựa đường axit - Phần 8: Phương pháp xác định độ bám dính với cốt liệu",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -14428,6 +14446,15 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7114_1_2008",
+              "docCode": "TCVN 7114-1:2008",
+              "title": "Chiếu sáng nơi làm việc trong nhà - Phần 1: Trong nhà",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -15232,6 +15259,24 @@
               "id": "tcvn_7161_1",
               "docCode": "TCVN 7161-1:2009",
               "title": "Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Tổng quát",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6305_3_2007",
+              "docCode": "TCVN 6305-3:2007",
+              "title": "Phòng cháy chữa cháy - Hệ thống phun nước tự động - Phần 3: Yêu cầu và phương pháp thử đối với van báo động khô",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6305_4_1997",
+              "docCode": "TCVN 6305-4:1997",
+              "title": "Phòng cháy, chữa cháy - Hệ thống sprinkler - Phần 4: Yêu cầu định kỳ kiểm tra và bảo dưỡng",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
