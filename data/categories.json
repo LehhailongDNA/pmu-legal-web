@@ -9698,6 +9698,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_8512_2010",
+              "docCode": "TCVN 8512:2010",
+              "title": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế thành phần cấp phối bê tông",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8504",
+              "docCode": "TCVN 8504:2010",
+              "title": "Đường ống dẫn nước - Khối lượng đơn vị, kích thước ngoài và sai lệch cho phép",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12203,6 +12221,33 @@
               "id": "tcvn_8498_2010",
               "docCode": "TCVN 8498:2010",
               "title": "Cọc ống thép - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8514_2010",
+              "docCode": "TCVN 8514:2010",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế, thi công và nghiệm thu lớp phủ bê tông nhựa",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8509_2010",
+              "docCode": "TCVN 8509:2010",
+              "title": "Cốt thép bê tông cốt thép - Hàn mối nối",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8506_2010",
+              "docCode": "TCVN 8506:2010",
+              "title": "Cọc - Phương pháp thí nghiệm nén tĩnh ép trước bằng tải trọng trọng lực",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -15144,6 +15189,42 @@
               "id": "tcvn_5175",
               "docCode": "TCVN 5175:1990",
               "title": "Hệ thống tài liệu thiết kế xây dựng. Ký hiệu quy ước vật liệu xây dựng trên bản vẽ",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8511_2010",
+              "docCode": "TCVN 8511:2010",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8513_2010",
+              "docCode": "TCVN 8513:2010",
+              "title": "Tiêu chuẩn quốc gia TCVN 8513:2010 về Công nghệ thông tin - Định danh điện tử - Cấu trúc thông điệp",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8521_2010",
+              "docCode": "TCVN 8521:2010",
+              "title": "Cầu thép - Yêu cầu chung về thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8505_2010",
+              "docCode": "TCVN 8505:2010",
+              "title": "Tiêu chuẩn quốc gia TCVN 8505:2010 về Mạng viễn thông kỹ thuật số - Mạng truy nhập quang thụ động tốc độ cao (GPON) - Yêu cầu kỹ thuật",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

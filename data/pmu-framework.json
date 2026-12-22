@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-23 02:54 VN (Gemini V5 Fulltext Auto)",
-  "total": 1362,
+  "updated_vn": "2026-12-23 03:03 VN (Gemini V5 Fulltext Auto)",
+  "total": 1371,
   "by_linh_vuc": {
     "xay-dung": [
       "N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -790,6 +790,9 @@
       "TCVN 8590 — Cần cẩu - An toàn - Yêu cầu chung",
       "TCVN 8531:2010 — Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế, thi công và nghiệm thu đập đất",
       "TCVN 5699-1:2010 — Thiết bị điện gia dụng và thiết bị điện tương tự - An toàn - Phần 1: Yêu cầu chung",
+      "TCVN 8511:2010 — Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+      "TCVN 8512:2010 — Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế thành phần cấp phối bê tông",
+      "TCVN 8514:2010 — Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế, thi công và nghiệm thu lớp phủ bê tông nhựa",
       "TCVN 8590-1:2010 — Đồ chơi trẻ em - An toàn - Phần 1: Các khía cạnh an toàn liên quan đến tính chất cơ và lý",
       "TCVN 7447-5:2010 — Hệ thống lắp đặt điện hạ áp - Phần 5-54: Lựa chọn và lắp đặt thiết bị điện - Bố trí nối đất và dây bảo vệ",
       "TCVN 7447-4:2010 — Hệ thống lắp đặt điện hạ áp - Phần 4-41: Bảo vệ an toàn - Bảo vệ chống điện giật",
@@ -800,6 +803,12 @@
       "TCVN 5687:2010 — Thông gió - Điều hòa không khí - Tiêu chuẩn thiết kế",
       "TCVN 8498:2010 — Cọc ống thép - Thi công và nghiệm thu",
       "TCVN 8503:2010 — Tiêu chuẩn quốc gia TCVN 8503:2010 về Công nghệ thông tin - Kỹ thuật mật mã - Các chế độ hoạt động của khối mật mã",
+      "TCVN 8504:2010 — Đường ống dẫn nước - Khối lượng đơn vị, kích thước ngoài và sai lệch cho phép",
+      "TCVN 8513:2010 — Tiêu chuẩn quốc gia TCVN 8513:2010 về Công nghệ thông tin - Định danh điện tử - Cấu trúc thông điệp",
+      "TCVN 8521:2010 — Cầu thép - Yêu cầu chung về thiết kế",
+      "TCVN 8509:2010 — Cốt thép bê tông cốt thép - Hàn mối nối",
+      "TCVN 8506:2010 — Cọc - Phương pháp thí nghiệm nén tĩnh ép trước bằng tải trọng trọng lực",
+      "TCVN 8505:2010 — Tiêu chuẩn quốc gia TCVN 8505:2010 về Mạng viễn thông kỹ thuật số - Mạng truy nhập quang thụ động tốc độ cao (GPON) - Yêu cầu kỹ thuật",
       "QCVN 28:2010/BTNMT — Quy chuẩn kỹ thuật quốc gia về nước thải y tế",
       "TCVN 6364:2010 — Cần trục - Thử tải - Phương pháp và quy trình",
       "QCVN 29:2010/BTNMT — Quy chuẩn kỹ thuật quốc gia về nước thải của kho chứa và trạm cấp phát xăng dầu",
@@ -25578,6 +25587,81 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8511_2010",
+      "so_hieu": "TCVN 8511:2010",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2010-12-31",
+      "ngay_hieu_luc": "2010-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật cơ bản trong thiết kế đập đất cho các công trình thủy lợi, bao gồm khảo sát, tính toán ổn định, thấm và cấu tạo đập.",
+      "diem_moi": [
+        "Quy định tiêu chuẩn thiết kế đập đất đầm nén",
+        "Yêu cầu về khảo sát địa chất và vật liệu đắp",
+        "Phương pháp tính toán ổn định mái đập và thấm qua thân đập"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để kiểm soát chất lượng thiết kế và thẩm tra hồ sơ thiết kế kỹ thuật đối với các dự án thủy lợi có hạng mục đập đất.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8512_2010",
+      "so_hieu": "TCVN 8512:2010",
+      "ten": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế thành phần cấp phối bê tông",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2010-12-31",
+      "ngay_hieu_luc": "2011-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật về thành phần cấp phối bê tông dùng cho công trình thủy lợi, bao gồm các chỉ tiêu về cường độ, độ sụt, hàm lượng cốt liệu và các yêu cầu về vật liệu đầu vào.",
+      "diem_moi": [
+        "Quy định chi tiết về lựa chọn loại xi măng và phụ gia cho bê tông thủy lợi",
+        "Hướng dẫn tính toán cấp phối bê tông theo phương pháp thể tích tuyệt đối",
+        "Yêu cầu kiểm tra độ bền và tính chống thấm của bê tông trong môi trường nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn thiết kế và nhà thầu thi công tuân thủ nghiêm ngặt cấp phối đã được phê duyệt dựa trên tiêu chuẩn này để đảm bảo tuổi thọ công trình thủy lợi.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8514_2010",
+      "so_hieu": "TCVN 8514:2010",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế, thi công và nghiệm thu lớp phủ bê tông nhựa",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2010-12-29",
+      "ngay_hieu_luc": "2010-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu kỹ thuật về vật liệu, thiết kế thành phần, thi công và nghiệm thu lớp phủ bê tông nhựa cho các công trình thủy lợi.",
+      "diem_moi": [
+        "Quy định chi tiết về yêu cầu vật liệu (nhựa đường, cốt liệu, phụ gia).",
+        "Hướng dẫn thiết kế thành phần bê tông nhựa cho công trình thủy lợi.",
+        "Quy trình thi công, kiểm tra chất lượng và nghiệm thu lớp phủ."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để giám sát chất lượng lớp phủ bê tông nhựa tại các công trình thủy lợi, đảm bảo tính chống thấm và độ bền công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8590_1",
       "so_hieu": "TCVN 8590-1:2010",
       "ten": "Đồ chơi trẻ em - An toàn - Phần 1: Các khía cạnh an toàn liên quan đến tính chất cơ và lý",
@@ -25849,6 +25933,174 @@
         "Nghị định số 85/2016/NĐ-CP"
       ],
       "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8504",
+      "so_hieu": "TCVN 8504:2010",
+      "ten": "Đường ống dẫn nước - Khối lượng đơn vị, kích thước ngoài và sai lệch cho phép",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia TCVN 8504:2010 quy định về khối lượng đơn vị, kích thước ngoài và sai lệch cho phép đối với các loại đường ống dẫn nước phục vụ trong các công trình xây dựng hạ tầng kỹ thuật.",
+      "diem_moi": [
+        "Quy định rõ ràng về khối lượng đơn vị của các loại đường ống dẫn nước.",
+        "Xác định kích thước ngoài và các dung sai, sai lệch cho phép trong quá trình sản xuất và lắp đặt.",
+        "Làm căn cứ kỹ thuật để nghiệm thu vật liệu đầu vào cho các dự án cấp thoát nước."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công và đơn vị cung cấp vật liệu tuân thủ nghiêm ngặt các thông số về kích thước và sai lệch cho phép của đường ống dẫn nước quy định tại TCVN 8504:2010 khi lập hồ sơ quản lý chất lượng, nghiệm thu vật liệu đầu vào tại công trường.",
+      "van_ban_lien_quan": [
+        "TCVN đường ống cấp nước liên quan",
+        "QCVN 07:2016/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8513_2010",
+      "so_hieu": "TCVN 8513:2010",
+      "ten": "Tiêu chuẩn quốc gia TCVN 8513:2010 về Công nghệ thông tin - Định danh điện tử - Cấu trúc thông điệp",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quy định cấu trúc thông điệp phục vụ định danh điện tử, áp dụng trong việc trao đổi dữ liệu định danh giữa các hệ thống công nghệ thông tin.",
+      "diem_moi": [
+        "Quy định chuẩn cấu trúc thông điệp định danh điện tử",
+        "Đảm bảo khả năng tương thích và chia sẻ dữ liệu giữa các hệ thống",
+        "Xác định rõ các trường dữ liệu bắt buộc và tùy chọn trong thông điệp"
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý áp dụng khi xây dựng, tích hợp các hệ thống phần mềm quản lý dự án, hệ thống định danh người dùng hoặc kết nối cơ sở dữ liệu với các cơ quan quản lý nhà nước.",
+      "van_ban_lien_quan": [
+        "Luật Giao dịch điện tử 2023",
+        "Nghị định số 59/2022/NĐ-CP về định danh và xác thực điện tử"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8521_2010",
+      "so_hieu": "TCVN 8521:2010",
+      "ten": "Cầu thép - Yêu cầu chung về thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Tiêu chuẩn quốc gia TCVN 8521:2010 quy định các yêu cầu chung về thiết kế cầu thép trên đường bộ, bao gồm vật liệu, giới hạn trạng thái, tính toán nội lực, mỏi và các chi tiết cấu tạo kết cấu thép.",
+      "diem_moi": [
+        "Quy định chi tiết về các giới hạn trạng thái giới hạn (TTGH) về cường độ và sử dụng đối với cầu thép.",
+        "Đưa ra các hệ số an toàn, hệ số tải trọng áp dụng riêng cho kết cấu cầu thép đường bộ.",
+        "Quy định cụ thể về tính toán mỏi và kiểm tra ứng suất cho các liên kết hàn và bu lông cường độ cao."
+      ],
+      "anh_huong_pmu": "PMU và các đơn vị tư vấn thiết kế, thẩm tra phải tuân thủ nghiêm ngặt các yêu cầu về tính toán kết cấu thép, kiểm tra mỏi và cấu tạo chi tiết khi lập, thẩm định và phê duyệt thiết kế kỹ thuật/bản vẽ thi công các hạng mục cầu thép trong dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 11823:2017 (Thiết kế cầu đường bộ)",
+        "TCVN 8818:2011 (Sơn chống rỉ kết cấu thép trong xây dựng cầu)"
+      ],
+      "link_tham_khao": "https://vbn.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8509_2010",
+      "so_hieu": "TCVN 8509:2010",
+      "ten": "Cốt thép bê tông cốt thép - Hàn mối nối",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia TCVN 8509:2010 quy định các yêu cầu kỹ thuật đối với việc hàn mối nối cốt thép trong kết cấu bê tông cốt thép, bao gồm hàn hồ quang, hàn đối đầu điện trở và các phương pháp hàn khác, áp dụng cho cả giai đoạn thiết kế, thi công và nghiệm thu công trình xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết các yêu cầu kỹ thuật đối với công nghệ hàn cốt thép bê tông.",
+        "Xác định rõ tiêu chuẩn kiểm tra chất lượng mối hàn (kiểm tra ngoại quan, thử cơ tính, siêu âm/chụp X-quang).",
+        "Làm cơ sở kỹ thuật bắt buộc cho công tác nghiệm thu các kết cấu bê tông cốt thép có sử dụng mối nối hàn tại công trường."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần chỉ đạo nhà thầu thi công tuân thủ nghiêm ngặt quy trình hàn cốt thép, yêu cầu lập hồ sơ thiết kế biện pháp thi công hàn và thực hiện kiểm tra thí nghiệm cơ tính mối hàn đúng tần suất trước khi nghiệm thu ẩn giấu.",
+      "van_ban_lien_quan": [
+        "TCVN 4453:1995",
+        "TCVN 9343:2012",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8506_2010",
+      "so_hieu": "TCVN 8506:2010",
+      "ten": "Cọc - Phương pháp thí nghiệm nén tĩnh ép trước bằng tải trọng trọng lực",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 8506:2010 hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử nghiệm hiện trường để xác định sức chịu tải của cọc đơn theo kết quả nén tĩnh dọc trục bằng tải trọng trọng lực (ép trước) đối với cọc đóng, cọc ép.",
+      "diem_moi": [
+        "Quy định trình tự thí nghiệm nén tĩnh cọc bằng tải trọng trọng lực.",
+        "Xác định sức chịu tải của cọc theo kết quả nén tĩnh.",
+        "Yêu cầu về thiết bị đo đạc, chuẩn bị thí nghiệm và xử lý số liệu."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát cần áp dụng khi nghiệm thu chất lượng móng cọc của các công trình cầu, đường giao thông và công trình dân dụng công nghiệp có sử dụng cọc đóng/cọc ép, đảm bảo tuân thủ đúng quy trình thí nghiệm kiểm tra sức chịu tải.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012",
+        "TCVN 205:1998"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8505_2010",
+      "so_hieu": "TCVN 8505:2010",
+      "ten": "Tiêu chuẩn quốc gia TCVN 8505:2010 về Mạng viễn thông kỹ thuật số - Mạng truy nhập quang thụ động tốc độ cao (GPON) - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-01-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với mạng truy nhập quang thụ động tốc độ cao (GPON) trong mạng viễn thông kỹ thuật số, áp dụng cho việc thiết kế, lắp đặt hệ thống mạng thông tin liên lạc trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định các thông số kỹ thuật cơ bản của công nghệ GPON (Gigabit-capable Passive Optical Networks).",
+        "Xác định yêu cầu về cấu trúc mạng, giao diện và dịch vụ hỗ trợ trên hạ tầng quang.",
+        "Làm cơ sở kỹ thuật để thiết kế hệ thống hạ tầng viễn thông thụ động trong các dự án đầu tư xây dựng công trình."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi lập thiết kế bản vẽ thi công và dự toán đối với hạng mục hạ tầng mạng viễn thông, cáp quang trong các tòa nhà dân dụng, khu đô thị, đảm bảo tuân thủ các thông số kỹ thuật của công nghệ GPON theo tiêu chuẩn hiện hành.",
+      "van_ban_lien_quan": [
+        "QCVN 33:2020/BTTTT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
