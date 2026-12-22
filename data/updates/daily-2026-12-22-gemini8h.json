@@ -23138,6 +23138,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_5699_1",
+      "so_hieu": "TCVN 5699-1:2010",
+      "ten": "Thiết bị điện gia dụng và thiết bị điện tương tự - An toàn - Phần 1: Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2010-12-31",
+      "ngay_hieu_luc": "2010-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu chung về an toàn đối với thiết bị điện gia dụng và tương tự có điện áp định mức không quá 250V đối với thiết bị một pha và 480V đối với thiết bị khác.",
+      "diem_moi": [
+        "Quy định về bảo vệ chống điện giật",
+        "Yêu cầu về độ bền nhiệt và chống cháy",
+        "Yêu cầu về kết cấu và linh kiện an toàn"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra các thiết bị điện lắp đặt trong công trình phải tuân thủ tiêu chuẩn an toàn này để đảm bảo nghiệm thu PCCC và an toàn vận hành.",
+      "van_ban_lien_quan": [
+        "TCVN 5699-2-x (Các phần cụ thể cho từng loại thiết bị)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8590_1",
       "so_hieu": "TCVN 8590-1:2010",
       "ten": "Đồ chơi trẻ em - An toàn - Phần 1: Các khía cạnh an toàn liên quan đến tính chất cơ và lý",
@@ -25965,6 +25992,31 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6739_2008",
+      "so_hieu": "TCVN 6739:2008",
+      "ten": "Bê tông nặng - Phương pháp xác định cường độ kéo khi uốn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2008-07-24",
+      "ngay_hieu_luc": "2008-07-24",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định cường độ kéo khi uốn của bê tông nặng bằng cách thử nghiệm mẫu dầm trên thiết bị nén.",
+      "diem_moi": [
+        "Quy định kích thước mẫu thử tiêu chuẩn 150x150x600mm",
+        "Quy định phương pháp gia tải một điểm hoặc hai điểm",
+        "Công thức tính toán cường độ kéo khi uốn dựa trên tải trọng phá hoại"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị thí nghiệm tuân thủ đúng quy trình lấy mẫu và gia tải để đảm bảo kết quả kiểm tra chất lượng bê tông tại hiện trường/phòng thí nghiệm đạt chuẩn.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -30427,6 +30479,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6729",
+      "so_hieu": "TCVN 6729:2000",
+      "ten": "Đường ô tô - Yêu cầu thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2000-01-01",
+      "ngay_hieu_luc": "2000-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi TCVN 4054:2005 (Đường ô tô - Yêu cầu thiết kế).",
+      "diem_moi": [
+        "Quy định các yêu cầu kỹ thuật cơ bản cho thiết kế đường ô tô",
+        "Phân cấp kỹ thuật đường ô tô",
+        "Các thông số hình học và cấu tạo mặt đường"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng cho các dự án mới. Ban QLDA cần áp dụng TCVN 4054:2005 và các quy chuẩn, tiêu chuẩn hiện hành về thiết kế đường bộ.",
+      "van_ban_lien_quan": [
+        "TCVN 4054:2005"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6481",
       "so_hieu": "TCVN 6481:1999",
       "ten": "Đường ống chính dẫn khí đốt và dầu mỏ - Hệ thống đường ống vận chuyển",
@@ -32647,6 +32726,34 @@
       "anh_huong_pmu": "PMU và các đơn vị tư vấn khảo sát địa chất, phòng thí nghiệm LAS-XD không được sử dụng TCVN 3114:1993 để lập hồ sơ nghiệm thu kỹ thuật hiện nay. Phải áp dụng TCVN mới thay thế.",
       "van_ban_lien_quan": [
         "TCVN 8868:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_5746_1993",
+      "so_hieu": "TCVN 5746:1993",
+      "ten": "Tiêu chuẩn quốc gia TCVN 5746:1993 về Bảo vệ chống sét - Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "UB Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã HẾT HIỆU LỰC và bị thay thế hoàn toàn. Tiêu chuẩn này quy định các yêu cầu chung về bảo vệ chống sét cho các công trình xây dựng, nhà cửa và thiết bị. Hiện nay đã được thay thế bởi hệ thống tiêu chuẩn TCVN 9385:2012 (Chống sét cho công trình xây dựng - Hướng dẫn thiết kế, kiểm tra và bảo trì hệ thống).",
+      "diem_moi": [
+        "Quy định phân loại cấp chống sét cho các công trình xây dựng dân dụng và công nghiệp",
+        "Yêu cầu về thiết kế hệ thống thu sét, dây dẫn sét và hệ thống nối đất",
+        "Quy định về khoảng cách an toàn và biện pháp chống điện áp bước, điện áp tiếp xúc"
+      ],
+      "anh_huong_pmu": "PMU không được áp dụng TCVN 5746:1993 cho các dự án đầu tư xây dựng hiện tại. Phải áp dụng TCVN 9385:2012 và các quy chuẩn kỹ thuật quốc gia về cháy nổ, an toàn điện hiện hành trong công tác thiết kế, thẩm định và nghiệm thu hệ thống chống sét.",
+      "van_ban_lien_quan": [
+        "TCVN 9385:2012",
+        "QCVN 06:2022/BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -35106,6 +35213,33 @@
       "van_ban_lien_quan": [
         "TCVN 7582:2007 (ISO 128-20:1996)",
         "TCVN 7583-1:2007 (ISO 128-21:1997)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_3164_1979",
+      "so_hieu": "TCVN 3164:1979",
+      "ten": "Bê tông nặng - Phương pháp xác định độ mài mòn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1979-01-01",
+      "ngay_hieu_luc": "1979-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 3164:1979 quy định phương pháp xác định độ mài mòn của bê tông nặng. Hiện nay đã được thay thế bằng TCVN 3118:2022 (hoặc các tiêu chuẩn liên quan đến thử nghiệm bê tông hiện hành).",
+      "diem_moi": [
+        "Quy định phương pháp xác định độ mài mòn của bê tông nặng",
+        "Xác định lượng hao hụt khối lượng của mẫu thử sau khi mài",
+        "Áp dụng cho các loại bê tông nặng trong xây dựng"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, không áp dụng cho các dự án hiện tại. Cần cập nhật các tiêu chuẩn thử nghiệm bê tông mới nhất theo quy định của Bộ Xây dựng.",
+      "van_ban_lien_quan": [
+        "TCVN 3118:2022"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",

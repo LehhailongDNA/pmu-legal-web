@@ -5884,6 +5884,24 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_5699_1",
+              "docCode": "TCVN 5699-1:2010",
+              "title": "Thiết bị điện gia dụng và thiết bị điện tương tự - An toàn - Phần 1: Yêu cầu chung",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5746_1993",
+              "docCode": "TCVN 5746:1993",
+              "title": "Tiêu chuẩn quốc gia TCVN 5746:1993 về Bảo vệ chống sét - Yêu cầu chung",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9406,6 +9424,24 @@
               "id": "tcvn_8950_1_2010",
               "docCode": "TCVN 8950-1:2010",
               "title": "Hệ thống ống bằng chất dẻo dùng cho thoát nước và cống rãnh không chịu áp - Hệ thống ống thành kết cấu - Phần 1: Yêu cầu kỹ thuật đối với ống và phụ tùng có thành kết cấu bằng poly(vinyl clorua) không hóa dẻo (PVC-U), polypropylen (PP) và polyetylen (PE)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6739_2008",
+              "docCode": "TCVN 6739:2008",
+              "title": "Bê tông nặng - Phương pháp xác định cường độ kéo khi uốn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3164_1979",
+              "docCode": "TCVN 3164:1979",
+              "title": "Bê tông nặng - Phương pháp xác định độ mài mòn",
               "categoryId": "tcvn-vat-lieu",
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
@@ -14667,6 +14703,15 @@
               "id": "tcvn_6283_3",
               "docCode": "TCVN 6283-3:1997",
               "title": "Thang máy - Phần 3: Yêu cầu an toàn về cấu tạo và lắp đặt thang máy thủy lực",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6729",
+              "docCode": "TCVN 6729:2000",
+              "title": "Đường ô tô - Yêu cầu thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
