@@ -1,13 +1,9 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Áp dụng văn bản mới nhất theo nguyên tắc hiệu lực thời gian, ưu tiên văn bản chuyên ngành về đầu tư công và xây dựng.",
-    "luu_y_pmu": [
-      "- Rà soát các gói thầu đang chuẩn bị HSMT để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.",
-      "- Kiểm tra tính tương thích của các hợp đồng đang thực hiện với các quy định mới về quản lý chi phí và nghiệm thu.",
-      "- Cập nhật danh mục TCVN/QCVN vào hồ sơ thiết kế và quy trình quản lý chất lượng tại công trường."
-    ]
+    "nguyen_tac_ap_dung": "Trong khoảng thời gian từ ngày 2026-12-15 đến 2026-12-22 không ghi nhận văn bản QPPL hoặc tiêu chuẩn kỹ thuật xây dựng mới được ban hành.",
+    "luu_y_pmu": "- Tiếp tục thực hiện theo các quy định pháp luật về đầu tư công, xây dựng, đấu thầu và bảo vệ môi trường hiện hành.\n- Thường xuyên rà soát, cập nhật các văn bản QPPL và QCVN/TCVN mới khi có công bố chính thức.\n- Đảm bảo tuân thủ chặt chẽ trình tự, thủ tục quản lý chi phí, chất lượng công trình và an toàn thi công."
   },
   "items": [],
-  "note": "gemini:gemini-3.1-flash-lite-preview"
+  "note": "gemini:gemini-flash-latest"
 }
