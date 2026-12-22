@@ -1,9 +1,13 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Trong khoảng thời gian từ ngày 2026-12-15 đến 2026-12-22 không ghi nhận văn bản QPPL hoặc tiêu chuẩn kỹ thuật xây dựng mới được ban hành.",
-    "luu_y_pmu": "- Tiếp tục thực hiện theo các quy định pháp luật về đầu tư công, xây dựng, đấu thầu và bảo vệ môi trường hiện hành.\n- Thường xuyên rà soát, cập nhật các văn bản QPPL và QCVN/TCVN mới khi có công bố chính thức.\n- Đảm bảo tuân thủ chặt chẽ trình tự, thủ tục quản lý chi phí, chất lượng công trình và an toàn thi công."
+    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới nào được ban hành hoặc công bố chính thức trong giai đoạn từ 15/12/2026 đến 22/12/2026.",
+    "luu_y_pmu": [
+      "Duy trì áp dụng hệ thống văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật hiện hành tính đến thời điểm báo cáo.",
+      "Tiếp tục rà soát các quy định chuyển tiếp của các Luật và Nghị định đã ban hành trong năm 2026 để đảm bảo tính liên tục của dự án.",
+      "Chủ động cập nhật các thông báo về chỉ số giá xây dựng và đơn giá vật liệu địa phương cho kỳ kế hoạch tiếp theo."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-3-flash-preview"
 }
