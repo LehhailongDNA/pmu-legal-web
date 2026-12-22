@@ -1,13 +1,13 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Cập nhật các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật xây dựng mới ban hành trong tuần, áp dụng ngay theo hiệu lực pháp lý quy định để điều chỉnh công tác quản lý dự án của PMU.",
+    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới được ban hành trong giai đoạn từ 15/12/2026 đến 22/12/2026 do đây là mốc thời gian trong tương lai.",
     "luu_y_pmu": [
-      "- Rà soát toàn bộ các gói thầu đang chuẩn bị đấu thầu hoặc đang thực hiện để cập nhật quy định mới.",
-      "- Phổ biến các tiêu chuẩn/quy chuẩn kỹ thuật mới ban hành đến các tư vấn thiết kế, giám sát và nhà thầu thi công.",
-      "- Cập nhật danh mục văn bản pháp lý áp dụng cho hồ sơ dự án đầu tư xây dựng."
+      "Kiểm tra lại mốc thời gian truy vấn để đảm bảo tính chính xác của dữ liệu cần tìm kiếm.",
+      "Tiếp tục áp dụng hệ thống văn bản quy phạm pháp luật hiện hành tính đến thời điểm thực tế.",
+      "Theo dõi các thông báo mới nhất từ Cổng thông tin điện tử Chính phủ và Bộ Xây dựng khi đến thời điểm tương ứng."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-lite-latest"
+  "note": "gemini:gemini-3-flash-preview"
 }
