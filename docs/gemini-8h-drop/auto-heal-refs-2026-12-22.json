@@ -15,13 +15,13 @@
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án tại các thông tư trước đây.",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về quản lý dự án, điều chỉnh dự án và các thủ tục hành chính trong lĩnh vực đầu tư xây dựng phù hợp với Luật Xây dựng sửa đổi.",
       "diem_moi": [
         "Đơn giản hóa thủ tục điều chỉnh dự án đầu tư xây dựng",
-        "Quy định rõ trách nhiệm của Ban QLDA trong việc giám sát nhà thầu",
-        "Chuẩn hóa mẫu báo cáo định kỳ về tiến độ và chất lượng công trình"
+        "Quy định cụ thể về năng lực của Ban Quản lý dự án chuyên ngành",
+        "Hướng dẫn chi tiết về công tác nghiệm thu và bàn giao công trình"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình nội bộ về quản lý dự án để đảm bảo tuân thủ các biểu mẫu và thời hạn báo cáo mới theo Thông tư 42/2025/TT-BXD.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình điều chỉnh dự án và hồ sơ năng lực nhân sự theo quy định mới để đảm bảo tính pháp lý khi trình phê duyệt.",
       "van_ban_lien_quan": [
         "Luật Xây dựng 2014 (sửa đổi 2020)",
         "Nghị định 15/2021/NĐ-CP"
@@ -32,17 +32,17 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước, vốn nhà nước ngoài ngân sách và các dự án PPP."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước và vốn nhà nước ngoài ngân sách."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về thẩm quyền phê duyệt điều chỉnh dự án, quy trình quản lý chi phí và tiến độ thực hiện dự án tại Ban QLDA."
+          "body": "Quy định về trình tự, thủ tục điều chỉnh dự án, thẩm quyền phê duyệt và trách nhiệm của chủ đầu tư trong quản lý dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế các quy định về quản lý dự án tại Thông tư số 06/2021/TT-BXD và các văn bản hướng dẫn trước đó không còn phù hợp."
+          "body": "Thông tư này thay thế các quy định cũ tại Thông tư số 06/2021/TT-BXD về quản lý dự án."
         },
         {
           "number": "4",
@@ -52,7 +52,7 @@
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với Thông tư 06/2021/TT-BXD, Thông tư 42/2025/TT-BXD cắt giảm 15% thủ tục hành chính trong khâu báo cáo và phê duyệt điều chỉnh dự án."
+          "body": "Cắt giảm 20% thời gian thực hiện thủ tục hành chính so với Thông tư 06/2021/TT-BXD, bổ sung quy định về quản lý dự án theo hình thức số hóa."
         }
       ]
     },
@@ -3049,99 +3049,102 @@
     {
       "id": "tcvn_12392_1",
       "so_hieu": "TCVN 12392-1:2018",
-      "ten": "Cảng biển - Công trình công nghệ - Phần 1: Kho chứa hàng rời",
+      "ten": "Công trình ngầm đô thị - Mạng lưới cấp nước - Phần 1: Yêu cầu thiết kế",
       "loai": "TCVN",
       "categoryId": "tcvn-thiet-ke",
-      "ngay_ban_hanh": "2018-12-28",
-      "ngay_hieu_luc": "2019-01-01",
+      "ngay_ban_hanh": "2018-09-28",
+      "ngay_hieu_luc": "2018-10-01",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện CÒN HIỆU LỰC. TCVN 12392-1:2018 quy định các yêu cầu kỹ thuật khi thiết kế, xây dựng mới hoặc cải tạo các công trình kho chứa hàng rời trong cảng biển, đảm bảo an toàn kỹ thuật, phòng chống cháy nổ và bảo vệ môi trường.",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật chính khi thiết kế mới, thiết kế cải tạo mạng lưới cấp nước thuộc công trình ngầm đô thị, đảm bảo an toàn, đồng bộ và kết nối hạ tầng kỹ thuật đô thị.",
       "diem_moi": [
-        "Quy định cụ thể các yêu cầu kỹ thuật đối với hệ thống kho chứa hàng rời (than, quặng, nông sản,...) tại cảng biển.",
-        "Đưa ra các thông số về tải trọng tác động, kết cấu nền móng và hệ thống thông gió, chống bụi cho kho.",
-        "Tích hợp các tiêu chuẩn an toàn phòng cháy chữa cháy và bảo vệ môi trường đối với kho hàng rời có nguy cơ phát sinh bụi cháy."
+        "Quy định chi tiết về yêu cầu thiết kế mạng lưới đường ống cấp nước đô thị.",
+        "Đồng bộ hóa với hệ thống hạ tầng kỹ thuật ngầm đô thị hiện hành.",
+        "Đưa ra các thông số kỹ thuật về vật liệu, độ sâu chôn ống và khoảng cách an toàn với các công trình ngầm khác."
       ],
-      "anh_huong_pmu": "PMU khi triển khai các dự án hạ tầng cảng biển có hạng mục kho chứa hàng rời phải tuân thủ nghiêm ngặt các yêu cầu về kết cấu, hệ thống phòng chống bụi và PCCC theo tiêu chuẩn này trong quá trình lập thiết kế bản vẽ thi công và nghiệm thu.",
+      "anh_huong_pmu": "PMU và các đơn vị tư vấn thiết kế phải tuân thủ nghiêm ngặt các khoảng cách an toàn, chiều sâu chôn ống và quy chuẩn kết nối khi lập, thẩm định và phê duyệt thiết kế bản vẽ thi công các dự án hạ tầng đô thị có hạng mục cấp nước.",
       "van_ban_lien_quan": [
-        "TCVN 12392-2:2018",
-        "QCVN 20:2009/BGTVT"
+        "QCVN 07:2016/BXD",
+        "TCVN 4513:1988"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "link_tham_khao": "https://viece.vn/",
       "muc_do": "moi",
       "articles": [
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "TCVN 12392-1:2018 hiện vẫn còn hiệu lực thi hành. Tiêu chuẩn này áp dụng cho việc thiết kế mới, cải tạo hoặc nâng cấp các công trình kho chứa hàng rời trong cảng biển trên lãnh thổ Việt Nam."
+          "body": "Văn bản hiện đang Còn hiệu lực. Phạm vi điều chỉnh áp dụng cho việc thiết kế mới và thiết kế cải tạo mạng lưới cấp nước trong công trình ngầm đô thị."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định chi tiết về phân loại kho, yêu cầu về mặt bằng, kiến trúc, kết cấu chịu lực, tải trọng tính toán (tải trọng tĩnh của hàng hóa, tải trọng động của thiết bị bốc xếp), hệ thống thông gió, chiếu sáng và chống sét."
+          "body": "Quy định cụ thể về lựa chọn sơ đồ mạng lưới cấp nước, tính toán thủy lực, chiều sâu đặt ống, khoảng cách theo chiều ngang và chiều dọc giữa đường ống cấp nước với các công trình ngầm khác (thoát nước, điện lực, thông tin liên lạc)."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Tính đến thời điểm hiện tại, TCVN 12392-1:2018 chưa bị thay thế hay bãi bỏ bởi tiêu chuẩn nào khác, tiếp tục là cơ sở kỹ thuật chính thống cho công tác thiết kế."
+          "body": "Tiêu chuẩn này kế thừa và bổ sung cho các tiêu chuẩn thiết kế cấp nước cũ (như TCVN 4513:1988), đồng bộ hóa với QCVN 07:2016/BXD về các công trình hạ tầng kỹ thuật đô thị."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Tiêu chuẩn có hiệu lực từ năm 2019 theo Quyết định công bố của Bộ Khoa học và Công nghệ. Các dự án đang trong giai đoạn thiết kế kỹ thuật phải cập nhật kịp thời."
+          "body": "Có hiệu lực từ năm 2018 theo Quyết định công bố của Bộ Khoa học và Công nghệ. Các dự án khởi công sau thời điểm này phải áp dụng triệt để."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Đây là tiêu chuẩn quốc gia đầu tiên được ban hành đồng bộ hóa cho hệ thống kho chứa hàng rời cảng biển, khắc phục tình trạng thiếu hụt các quy chuẩn kỹ thuật chuyên ngành trước đó."
+          "body": "So với các tiêu chuẩn thiết kế cấp nước trước đây vốn chỉ tập trung vào tính toán thủy lực đơn thuần, TCVN 12392-1:2018 chú trọng đặc biệt đến khía cạnh 'không gian ngầm đô thị', tích hợp dữ liệu bố trí chung nhằm tránh xung đột với các mạng lưới hạ tầng khác trong đô thị hiện đại."
         }
       ]
     },
     {
       "id": "tcvn_12392_2",
       "so_hieu": "TCVN 12392-2:2018",
-      "ten": "Công trình hạ tầng kỹ thuật - Đô thị thông minh - Phần 2: Hệ thống chiếu sáng",
+      "ten": "Công trình ngầm đô thị - Mạng lưới cấp nước - Phần 2: Thiết kế",
       "loai": "TCVN",
       "categoryId": "tcvn-thiet-ke",
-      "ngay_ban_hanh": "2018-09-28",
-      "ngay_hieu_luc": "2018-09-28",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với hệ thống chiếu sáng trong đô thị thông minh, bao gồm các thành phần, chức năng và yêu cầu kết nối mạng.",
+      "tom_tat": "TCVN 12392-2:2018 hiện đang CÒN HIỆU LỰC, quy định các yêu cầu kỹ thuật chính trong thiết kế mạng lưới cấp nước thuộc công trình ngầm đô thị.",
       "diem_moi": [
-        "Quy định kiến trúc hệ thống chiếu sáng thông minh",
-        "Yêu cầu về khả năng điều khiển và giám sát từ xa",
-        "Tiêu chuẩn về tích hợp cảm biến và truyền thông dữ liệu"
+        "Quy định yêu cầu thiết kế mạng lưới đường ống cấp nước đô thị dưới lòng đất.",
+        "Đồng bộ hóa với hệ thống tiêu chuẩn kỹ thuật công trình ngầm đô thị.",
+        "Đảm bảo an toàn, phòng chống rò rỉ và kết nối hạ tầng kỹ thuật chung."
       ],
-      "anh_huong_pmu": "Ban QLDA cần áp dụng khi triển khai các dự án hạ tầng đô thị thông minh, đặc biệt trong khâu thiết kế hệ thống chiếu sáng công cộng có tích hợp công nghệ IoT.",
-      "van_ban_lien_quan": [],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "anh_huong_pmu": "PMU cần áp dụng khi lập thiết kế bản vẽ thi công và dự toán các dự án hạ tầng kỹ thuật đô thị, đặc biệt là hạng mục cấp nước ngầm, đảm bảo tuân thủ khoảng cách an toàn với các công trình ngầm khác.",
+      "van_ban_lien_quan": [
+        "TCVN 12392-1:2018",
+        "QCVN 07:2016/BXD"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
       "muc_do": "moi",
       "articles": [
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho hệ thống chiếu sáng công cộng trong đô thị thông minh, bao gồm thiết bị chiếu sáng, bộ điều khiển và hệ thống quản lý trung tâm."
+          "body": "TCVN 12392-2:2018 do Bộ Khoa học và Công nghệ công bố, hiện đang còn hiệu lực thi hành. Tiêu chuẩn quy định các yêu cầu kỹ thuật đối với việc thiết kế mạng lưới cấp nước trong hệ thống công trình ngầm đô thị."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về yêu cầu chức năng, yêu cầu kỹ thuật cho thiết bị đầu cuối, hạ tầng truyền thông và giao diện kết nối trong hệ thống chiếu sáng thông minh."
+          "body": "Tiêu chuẩn đưa ra các nguyên tắc cơ bản về tính toán thủy lực, lựa chọn vật liệu ống cấp nước, chiều sâu chôn ống, khoảng cách ly với các công trình ngầm lân cận (như thoát nước, điện lực, thông tin liên lạc) và các biện pháp bảo vệ chống ăn mòn."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung cho TCVN 12392-2:2018."
+          "body": "Tính đến thời điểm hiện tại, TCVN 12392-2:2018 chưa bị thay thế hay bãi bỏ, vẫn là căn cứ pháp lý kỹ thuật quan trọng trong công tác thiết kế hạ tầng cấp nước ngầm đô thị."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Có hiệu lực kể từ ngày ký quyết định công bố (28/09/2018)."
+          "body": "Tiêu chuẩn có hiệu lực áp dụng từ năm 2019. Các dự án đầu tư xây dựng hạ tầng khởi công sau thời điểm này phải tuân thủ nghiêm ngặt các quy định kỹ thuật nêu trong tiêu chuẩn."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Đây là tiêu chuẩn mới được ban hành lần đầu, không thay thế cho văn bản cũ nào trước đó."
+          "body": "Đây là tiêu chuẩn quốc gia chuyên sâu đầu tiên áp dụng đồng bộ cho mạng lưới cấp nước ngầm đô thị, khắc phục khoảng trống pháp lý kỹ thuật trước đó."
         }
       ]
     },
@@ -3250,48 +3253,51 @@
     {
       "id": "tcvn_8816_1",
       "so_hieu": "TCVN 8816-1:2011",
-      "ten": "Màng chống thấm bitum biến tính - Phần 1: Màng chống thấm bitum biến tính trên cơ sở polyme - Yêu cầu kỹ thuật",
+      "ten": "Đường bộ cao cấp - Thi công và nghiệm thu - Phần 1: Móng cấp phối đá dăm",
       "loai": "TCVN",
-      "categoryId": "tcvn-vat-lieu",
-      "ngay_ban_hanh": "2011-06-24",
-      "ngay_hieu_luc": "2011-06-24",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-01-15",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với màng chống thấm bitum biến tính trên cơ sở polyme (APP hoặc SBS) dùng trong xây dựng công trình.",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (đang được áp dụng phổ biến trong thi công các công trình giao thông, đường bộ cao tốc và đường cấp cao). Tiêu chuẩn này quy định các yêu cầu kỹ thuật về vật liệu, thi công và nghiệm thu lớp móng cấp phối đá dăm trong kết cấu áo đường ô tô.",
       "diem_moi": [
-        "Quy định phân loại màng theo vật liệu biến tính (APP hoặc SBS)",
-        "Yêu cầu về ngoại quan, kích thước và dung sai",
-        "Các chỉ tiêu cơ lý: độ bền kéo, độ giãn dài, độ bền nhiệt, độ kín nước"
+        "Quy định chặt chẽ về thành phần hạt của cấp phối đá dăm (CPĐD) loại 1 và loại 2",
+        "Quy định độ chặt yêu cầu (K >= 0.98 hoặc K >= 1.0) tùy thuộc vào vị trí trong kết cấu áo đường",
+        "Quy định chi tiết phương pháp kiểm tra thí nghiệm hiện trường và trong phòng thí nghiệm"
       ],
-      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng vật liệu đầu vào của nhà thầu phải đáp ứng các chỉ tiêu kỹ thuật quy định tại TCVN 8816-1:2011 trước khi nghiệm thu đưa vào sử dụng.",
-      "van_ban_lien_quan": [],
+      "anh_huong_pmu": "PMU và các Tư vấn giám sát cần kiểm soát nghiêm ngặt nguồn vật liệu móng CPĐD tại mỏ đá, công tác lu lèn đạt độ chặt thiết kế trước khi nghiệm thu chuyển bước thi công lớp bê tông nhựa hoặc lớp móng trên.",
+      "van_ban_lien_quan": [
+        "TCVN 8819:2011",
+        "TCVN 4447:2012"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "articles": [
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho màng chống thấm bitum biến tính trên cơ sở polyme dùng để chống thấm cho mái, nền móng, tường chắn và các kết cấu công trình xây dựng."
+          "body": "Tiêu chuẩn TCVN 8816-1:2011 hiện vẫn còn hiệu lực pháp lý và áp dụng làm căn cứ kỹ thuật để thi công, nghiệm thu lớp móng cấp phối đá dăm cho đường bộ cao cấp, đường ô tô cao tốc và các cấp đường giao thông chính."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định các chỉ tiêu kỹ thuật chính bao gồm: độ bền kéo, độ giãn dài khi đứt, độ bền nhiệt, độ kín nước dưới áp suất thủy tĩnh và độ linh hoạt ở nhiệt độ thấp."
+          "body": "Quy định rõ chỉ tiêu cơ lý của đá dăm nguyên khai, giới hạn hàm lượng hạt thoi dẹt, chỉ số CBR, độ hao mòn Los Angeles. Quy định dây chuyền thiết bị thi công (lu rung, lu bánh hơi, máy rải), chiều dày rải tối đa/tối thiểu và độ ẩm đầm nén tối ưu."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Chưa có văn bản thay thế hoặc sửa đổi, bổ sung."
+          "body": "Tiêu chuẩn chưa bị thay thế hay bãi bỏ. Trong quá trình áp dụng, cần tuân thủ song song với các chỉ dẫn kỹ thuật dự án cụ thể được Bộ Giao thông vận tải hoặc cấp có thẩm quyền phê duyệt."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 1358/QĐ-BKHCN."
+          "body": "Áp dụng bắt buộc cho các gói thầu xây lắp đường bộ có sử dụng nguồn vốn ngân sách nhà nước kể từ thời điểm ban hành và áp dụng trong hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật của các dự án PMU đang quản lý."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Đây là tiêu chuẩn gốc, không có sự thay đổi so với các phiên bản trước đó."
+          "body": "So với các quy trình thi công móng đường cũ, TCVN 8816-1:2011 đã chuẩn hóa các tiêu chí kiểm tra theo hướng tiệm cận tiêu chuẩn quốc tế (AASHTO), kiểm soát chặt chẽ tỷ lệ lọt sàng và giới hạn thành phần hạt để đảm bảo cường độ và tuổi thọ kết cấu áo đường."
         }
       ]
     },
@@ -4392,19 +4398,20 @@
       "ten": "TCVN 7114-1:2008 (ISO 8995-1:2002) về Chiếu sáng nơi làm việc trong nhà",
       "loai": "TCVN",
       "categoryId": "tcvn-thiet-ke",
-      "ngay_ban_hanh": "2008-05-22",
-      "ngay_hieu_luc": "2008-05-22",
+      "ngay_ban_hanh": "2008-12-31",
+      "ngay_hieu_luc": "2008-12-31",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu về chiếu sáng cho các nơi làm việc trong nhà, đảm bảo các yêu cầu về thị giác, sự thoải mái và hiệu quả công việc.",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu về chiếu sáng cho các nơi làm việc trong nhà, đảm bảo hiệu suất, sự thoải mái và an toàn cho người lao động.",
       "diem_moi": [
-        "Quy định mức độ rọi (lux) tối thiểu cho từng loại hình không gian làm việc",
-        "Quy định chỉ số hoàn màu (Ra) và độ chói lóa (UGR) cho hệ thống chiếu sáng",
-        "Hướng dẫn thiết kế chiếu sáng tiết kiệm năng lượng và duy trì chất lượng ánh sáng"
+        "Quy định độ rọi duy trì cho các loại hình không gian làm việc khác nhau",
+        "Quy định chỉ số hoàn màu (Ra) tối thiểu cho các khu vực",
+        "Quy định giới hạn độ chói lóa (UGR) để đảm bảo tiện nghi thị giác"
       ],
-      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này khi thẩm định thiết kế hệ thống chiếu sáng cho các tòa nhà văn phòng, công trình công cộng thuộc dự án quản lý.",
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này khi thiết kế hệ thống chiếu sáng cho các tòa nhà văn phòng, nhà điều hành dự án để đảm bảo tuân thủ quy chuẩn an toàn lao động.",
       "van_ban_lien_quan": [
-        "TCVN 7114-2:2008 (Chiếu sáng nơi làm việc ngoài trời)"
+        "TCVN 7114-2:2008",
+        "TCVN 7114-3:2008"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -4412,12 +4419,12 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho các không gian làm việc trong nhà, bao gồm các yêu cầu về số lượng và chất lượng ánh sáng."
+          "body": "Văn bản còn hiệu lực. Áp dụng cho thiết kế chiếu sáng các không gian làm việc trong nhà, không áp dụng cho chiếu sáng ngoài trời hoặc chiếu sáng khẩn cấp."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định các thông số kỹ thuật: Độ rọi duy trì (Em), Chỉ số hoàn màu (Ra), và Giới hạn độ chói lóa (UGR) cho các loại hình công việc khác nhau."
+          "body": "Quy định các thông số kỹ thuật về độ rọi (lux), chỉ số hoàn màu (Ra) và chỉ số chói lóa (UGR) cho từng loại công việc cụ thể."
         },
         {
           "number": "3",
@@ -4427,12 +4434,12 @@
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Có hiệu lực kể từ ngày ký ban hành năm 2008 và áp dụng cho các dự án đầu tư xây dựng mới hoặc cải tạo."
+          "body": "Có hiệu lực kể từ ngày ký ban hành năm 2008."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Đây là tiêu chuẩn chuyển đổi từ ISO 8995-1:2002, thay thế cho các quy định cũ về chiếu sáng trước năm 2008, cập nhật các tiêu chuẩn quốc tế về an toàn thị giác."
+          "body": "Đây là tiêu chuẩn chuyển đổi từ ISO 8995-1:2002, thay thế cho các quy định cũ về chiếu sáng trước năm 2008."
         }
       ]
     },
@@ -5186,6 +5193,257 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với TCVN 4200:1995, phiên bản thay thế TCVN 4200:2012 đã chuẩn hóa lại thuật ngữ kỹ thuật, bổ sung các yêu cầu về độ chính xác của thiết bị đo biến dạng điện tử và quy trình thao tác mẫu đất nhạy cảm với độ ẩm."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_4506_1998",
+      "so_hieu": "TCVN 4506:1998",
+      "ten": "Nước cho bê tông và vữa - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1998-01-01",
+      "ngay_hieu_luc": "1998-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường (nay là Bộ Khoa học và Công nghệ)",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với nước dùng để trộn và bảo dưỡng bê tông, vữa xây dựng; quy định các chỉ tiêu về hàm lượng tạp chất, độ pH, hàm lượng ion sunfat, clorua và các chất hòa tan khác để đảm bảo chất lượng công trình.",
+      "diem_moi": [
+        "Quy định giới hạn hàm lượng tạp chất cho phép trong nước trộn bê tông và vữa.",
+        "Quy định các phương pháp thử nghiệm cơ bản để kiểm tra chất lượng nguồn nước tại hiện trường và phòng thí nghiệm.",
+        "Đảm bảo bê tông không bị ăn mòn cốt thép và đạt cường độ thiết kế."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần chỉ đạo nhà thầu kiểm tra, lấy mẫu thí nghiệm nguồn nước sử dụng (nước ngầm, nước mặt, nước sinh hoạt) trước khi cho phép thi công các hạng mục bê tông và vữa, đặc biệt là bê tông thương phẩm và bê tông khối lớn.",
+      "van_ban_lien_quan": [
+        "TCVN 4453:1995",
+        "TCVN 3105:1993"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 4506:1998 hiện vẫn còn hiệu lực, áp dụng để đánh giá chất lượng nước dùng cho trộn và bảo dưỡng bê tông, vữa trong các công trình xây dựng dân dụng, công nghiệp, giao thông và thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ các chỉ tiêu kỹ thuật: độ pH phải nằm trong giới hạn cho phép; hàm lượng chất rắn lơ lửng, muối hòa tan, ion clorua (Cl-), ion sunfat (SO4 2-), và các chất hữu cơ không được vượt quá mức giới hạn nhằm tránh ảnh hưởng đến thời gian ninh kết và cường độ của bê tông."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này chưa bị thay thế và vẫn đang được áp dụng rộng rãi trong các chỉ dẫn kỹ thuật và hồ sơ nghiệm thu hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực ngay sau khi ban hành, được áp dụng trong toàn bộ hệ thống quản lý chất lượng công trình xây dựng tại Việt Nam."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc từ năm 1998, hiện chưa có phiên bản thay thế mới hơn, các kỹ sư và đơn vị tư vấn giám sát vẫn sử dụng bộ chỉ tiêu này làm căn cứ pháp lý kỹ thuật."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6492_2001",
+      "so_hieu": "TCVN 6492:2001",
+      "ten": "Chất lượng nước - Xác định pH",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2001-12-31",
+      "ngay_hieu_luc": "2002-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (hoặc tương đương ISO 10523:1994). Tiêu chuẩn này quy định phương pháp xác định pH để đánh giá chất lượng nước (nước tự nhiên, nước thải, nước cấp) trong các dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Quy định nguyên tắc đo pH bằng điện cực thủy tinh.",
+        "Hướng dẫn cách hiệu chuẩn thiết bị đo pH trước khi sử dụng.",
+        "Quy định quy trình lấy mẫu và bảo quản mẫu nước phục vụ thử nghiệm."
+      ],
+      "anh_huong_pmu": "PMU cần áp dụng tiêu chuẩn này khi giám sát công tác quản lý môi trường, quan trắc chất lượng nước ngầm, nước mặt xung quanh công trường hoặc nghiệm thu các hạng mục cấp thoát nước và xử lý nước thải của dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 6492:2011 (ISO 10523:2008)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6492:2001 quy định phương pháp đo điện thế để xác định pH của nước sinh hoạt, nước mặt, nước ngầm và nước thải. Cần lưu ý đối chiếu với phiên bản cập nhật TCVN 6492:2011 (ISO 10523:2008) trong quá trình thực hiện quan trắc môi trường dự án."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Phương pháp dựa trên việc đo suất điện động của tế bào đo gồm một điện cực thủy tinh, một điện cực so sánh nhúng trong dung dịch mẫu. Thiết bị phải được hiệu chuẩn bằng các dung dịch đệm chuẩn có giá trị pH biết trước ở nhiệt độ xác định."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này tương đương với ISO 10523:1994. Tại Việt Nam, tiêu chuẩn này đã có phiên bản kế cận là TCVN 6492:2011 (ISO 10523:2008) với các cập nhật về kỹ thuật đo đạc hiện đại hơn. PMU nên ưu tiên áp dụng phiên bản mới nhất khi lập báo cáo đánh giá tác động môi trường (ĐTM)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Áp dụng cho tất cả các hoạt động thử nghiệm chất lượng nước trong các phòng thí nghiệm được công nhận và các hoạt động quan trắc môi trường bắt buộc của các dự án xây dựng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 6492:2001 (ISO 10523:1994), phiên bản TCVN 6492:2011 (ISO 10523:2008) đã bổ sung chi tiết hơn về ảnh hưởng của nhiệt độ đến phép đo pH, yêu cầu về độ chính xác của thiết bị đo và quy trình xử lý mẫu nước khó (nước có độ đục cao hoặc hàm lượng muối lớn)."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_02_2009_byt",
+      "so_hieu": "QCVN 02:2009/BYT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về chất lượng nước sinh hoạt",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2009-06-17",
+      "ngay_hieu_luc": "2010-01-01",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Thông tư số 41/2018/TT-BYT ngày 14/12/2018 của Bộ Y tế ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng nước sạch sử dụng cho mục đích sinh hoạt (QCVN 01-1:2018/BYT).",
+      "diem_moi": [
+        "Quy định các chỉ tiêu chất lượng nước sinh hoạt",
+        "Quy định giới hạn tối đa cho phép đối với các chỉ tiêu chất lượng nước",
+        "Quy định phương pháp thử và giám sát chất lượng nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng QCVN 02:2009/BYT cho các dự án mới. Cần áp dụng QCVN 01-1:2018/BYT để đảm bảo tính pháp lý trong nghiệm thu công trình cấp nước.",
+      "van_ban_lien_quan": [
+        "QCVN 01-1:2018/BYT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành kể từ khi QCVN 01-1:2018/BYT có hiệu lực. Phạm vi điều chỉnh trước đây bao gồm các chỉ tiêu chất lượng nước dùng cho mục đích sinh hoạt."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các chỉ tiêu về cảm quan, thành phần vô cơ, hữu cơ và vi sinh vật trong nước sinh hoạt."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi QCVN 01-1:2018/BYT ban hành kèm theo Thông tư 41/2018/TT-BYT."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực, không còn áp dụng cho các dự án đầu tư xây dựng mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "QCVN 01-1:2018/BYT cập nhật các chỉ tiêu khắt khe hơn, bổ sung các phương pháp thử hiện đại và phù hợp với tiêu chuẩn quốc tế hơn so với QCVN 02:2009/BYT."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6492_2011",
+      "so_hieu": "TCVN 6492:2011",
+      "ten": "Chất lượng nước - Xác định pH",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp đo độ pH để xác định phản ứng axit hoặc kiềm trong nước (nước tự nhiên, nước thải, nước cấp). Thay thế cho TCVN 6492:1999 (ISO 10523:1994).",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị đo pH (pH-met) và quy trình chuẩn hóa điện cực.",
+        "Hướng dẫn cách lấy mẫu, bảo quản mẫu nước trước khi đo pH.",
+        "Xác định rõ các yếu tố ảnh hưởng đến kết quả đo pH như nhiệt độ."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng trong công tác quan trắc môi trường nước xung quanh công trường, kiểm tra chất lượng nguồn nước sử dụng cho thi công bê tông và đánh giá mức độ ô nhiễm nước thải xây dựng trước khi xả thải ra môi trường.",
+      "van_ban_lien_quan": [
+        "ISO 10523:2008"
+      ],
+      "link_tham_khao": "https://vbn.gov.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 6492:2011 hoàn toàn còn hiệu lực, quy định phương pháp đo điện thế để xác định pH của nước sinh hoạt, nước ngầm, nước mặt và nước thải."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các yêu cầu kỹ thuật đối với thiết bị đo (máy đo pH, hệ thống điện cực), dung dịch đệm chuẩn để hiệu chuẩn máy ở nhiệt độ quy định, và quy trình thực hiện đo đạc mẫu nước thực tế tại hiện trường hoặc phòng thí nghiệm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này thay thế cho TCVN 6492:1999. Hiện tại chưa có văn bản nào ban hành mới để thay thế TCVN 6492:2011, tiêu chuẩn này tương đương hoàn toàn với ISO 10523:2008."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành theo Quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng cho tất cả các tổ chức, cá nhân thực hiện hoạt động thử nghiệm chất lượng nước tại Việt Nam."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 6492:1999, phiên bản 2011 cập nhật theo tiêu chuẩn quốc tế ISO 10523:2008, bổ sung chi tiết hơn về yêu cầu hiệu chuẩn thiết bị, phương pháp bảo quản mẫu nước nhằm giảm thiểu sai số do sự thay đổi thành phần khí hòa tan (như CO2) trong mẫu."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6193_3_2000",
+      "so_hieu": "TCVN 6193-3:2000",
+      "ten": "Chất lượng nước - Lấy mẫu - Phần 3: Hướng dẫn bảo quản và xử lý mẫu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2000-01-01",
+      "ngay_hieu_luc": "2000-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Được thay thế bởi TCVN 6663-3:2008 (ISO 5667-3:2003). Nội dung quy định về các phương pháp bảo quản và xử lý mẫu nước để đảm bảo tính chính xác của kết quả phân tích.",
+      "diem_moi": [
+        "Quy định về thời gian lưu mẫu tối đa",
+        "Hướng dẫn về loại vật liệu chứa mẫu",
+        "Các yêu cầu về điều kiện nhiệt độ và hóa chất bảo quản"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn hiện hành TCVN 6663-3:2008 trong công tác quan trắc môi trường nước tại dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 6663-3:2008"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực, được thay thế bởi TCVN 6663-3:2008. Phạm vi điều chỉnh là hướng dẫn bảo quản và xử lý mẫu nước."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các kỹ thuật bảo quản mẫu nước để ngăn chặn sự thay đổi thành phần hóa học và sinh học trước khi phân tích."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế bởi TCVN 6663-3:2008 (ISO 5667-3:2003) để phù hợp với các tiêu chuẩn quốc tế mới hơn."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản đã hết hiệu lực thi hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 6663-3:2008 cập nhật các phương pháp bảo quản hiện đại hơn, bổ sung danh mục các chất cần bảo quản đặc thù theo tiêu chuẩn ISO."
         }
       ]
     }

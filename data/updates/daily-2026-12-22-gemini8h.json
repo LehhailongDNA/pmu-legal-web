@@ -22655,6 +22655,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6492_2011",
+      "so_hieu": "TCVN 6492:2011",
+      "ten": "Chất lượng nước - Xác định pH",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp đo độ pH để xác định phản ứng axit hoặc kiềm trong nước (nước tự nhiên, nước thải, nước cấp). Thay thế cho TCVN 6492:1999 (ISO 10523:1994).",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị đo pH (pH-met) và quy trình chuẩn hóa điện cực.",
+        "Hướng dẫn cách lấy mẫu, bảo quản mẫu nước trước khi đo pH.",
+        "Xác định rõ các yếu tố ảnh hưởng đến kết quả đo pH như nhiệt độ."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng trong công tác quan trắc môi trường nước xung quanh công trường, kiểm tra chất lượng nguồn nước sử dụng cho thi công bê tông và đánh giá mức độ ô nhiễm nước thải xây dựng trước khi xả thải ra môi trường.",
+      "van_ban_lien_quan": [
+        "ISO 10523:2008"
+      ],
+      "link_tham_khao": "https://vbn.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8866",
       "so_hieu": "TCVN 8866:2011",
       "ten": "Công trình giao thông - Áo đường mềm - Phương pháp đo độ bằng phẳng bằng thước 3 mét",
@@ -25169,6 +25196,33 @@
       "anh_huong_pmu": "Ban QLDA (PMU) lưu ý TCVN 3890:2009 đã hết hiệu lực. Trong giai đoạn lập thiết kế bản vẽ thi công và nghiệm thu PCCC hiện nay, các dự án đầu tư xây dựng phải áp dụng TCVN 3890:2021 để đảm bảo tính pháp lý và không bị từ động nghiệm thu về PCCC.",
       "van_ban_lien_quan": [
         "TCVN 3890:2021"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "qcvn_02_2009_byt",
+      "so_hieu": "QCVN 02:2009/BYT",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về chất lượng nước sinh hoạt",
+      "loai": "QCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2009-06-17",
+      "ngay_hieu_luc": "2010-01-01",
+      "co_quan": "Bộ Y tế",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi Thông tư số 41/2018/TT-BYT ngày 14/12/2018 của Bộ Y tế ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng nước sạch sử dụng cho mục đích sinh hoạt (QCVN 01-1:2018/BYT).",
+      "diem_moi": [
+        "Quy định các chỉ tiêu chất lượng nước sinh hoạt",
+        "Quy định giới hạn tối đa cho phép đối với các chỉ tiêu chất lượng nước",
+        "Quy định phương pháp thử và giám sát chất lượng nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng QCVN 02:2009/BYT cho các dự án mới. Cần áp dụng QCVN 01-1:2018/BYT để đảm bảo tính pháp lý trong nghiệm thu công trình cấp nước.",
+      "van_ban_lien_quan": [
+        "QCVN 01-1:2018/BYT"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -29669,6 +29723,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6492_2001",
+      "so_hieu": "TCVN 6492:2001",
+      "ten": "Chất lượng nước - Xác định pH",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2001-12-31",
+      "ngay_hieu_luc": "2002-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực (hoặc tương đương ISO 10523:1994). Tiêu chuẩn này quy định phương pháp xác định pH để đánh giá chất lượng nước (nước tự nhiên, nước thải, nước cấp) trong các dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Quy định nguyên tắc đo pH bằng điện cực thủy tinh.",
+        "Hướng dẫn cách hiệu chuẩn thiết bị đo pH trước khi sử dụng.",
+        "Quy định quy trình lấy mẫu và bảo quản mẫu nước phục vụ thử nghiệm."
+      ],
+      "anh_huong_pmu": "PMU cần áp dụng tiêu chuẩn này khi giám sát công tác quản lý môi trường, quan trắc chất lượng nước ngầm, nước mặt xung quanh công trường hoặc nghiệm thu các hạng mục cấp thoát nước và xử lý nước thải của dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 6492:2011 (ISO 10523:2008)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6834_2_2001",
       "so_hieu": "TCVN 6834-2:2001",
       "ten": "ISO 10012-2:1997 (TCVN 6834-2:2001) Quản lý chất lượng trang thiết bị đo - Phần 2: Hướng dẫn kiểm soát đo lường các quá trình",
@@ -30213,6 +30294,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6193_3_2000",
+      "so_hieu": "TCVN 6193-3:2000",
+      "ten": "Chất lượng nước - Lấy mẫu - Phần 3: Hướng dẫn bảo quản và xử lý mẫu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2000-01-01",
+      "ngay_hieu_luc": "2000-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Được thay thế bởi TCVN 6663-3:2008 (ISO 5667-3:2003). Nội dung quy định về các phương pháp bảo quản và xử lý mẫu nước để đảm bảo tính chính xác của kết quả phân tích.",
+      "diem_moi": [
+        "Quy định về thời gian lưu mẫu tối đa",
+        "Hướng dẫn về loại vật liệu chứa mẫu",
+        "Các yêu cầu về điều kiện nhiệt độ và hóa chất bảo quản"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn hiện hành TCVN 6663-3:2008 trong công tác quan trắc môi trường nước tại dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 6663-3:2008"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6481",
       "so_hieu": "TCVN 6481:1999",
       "ten": "Đường ống chính dẫn khí đốt và dầu mỏ - Hệ thống đường ống vận chuyển",
@@ -30589,6 +30697,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_4506_1998",
+      "so_hieu": "TCVN 4506:1998",
+      "ten": "Nước cho bê tông và vữa - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1998-01-01",
+      "ngay_hieu_luc": "1998-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường (nay là Bộ Khoa học và Công nghệ)",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với nước dùng để trộn và bảo dưỡng bê tông, vữa xây dựng; quy định các chỉ tiêu về hàm lượng tạp chất, độ pH, hàm lượng ion sunfat, clorua và các chất hòa tan khác để đảm bảo chất lượng công trình.",
+      "diem_moi": [
+        "Quy định giới hạn hàm lượng tạp chất cho phép trong nước trộn bê tông và vữa.",
+        "Quy định các phương pháp thử nghiệm cơ bản để kiểm tra chất lượng nguồn nước tại hiện trường và phòng thí nghiệm.",
+        "Đảm bảo bê tông không bị ăn mòn cốt thép và đạt cường độ thiết kế."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần chỉ đạo nhà thầu kiểm tra, lấy mẫu thí nghiệm nguồn nước sử dụng (nước ngầm, nước mặt, nước sinh hoạt) trước khi cho phép thi công các hạng mục bê tông và vữa, đặc biệt là bê tông thương phẩm và bê tông khối lớn.",
+      "van_ban_lien_quan": [
+        "TCVN 4453:1995",
+        "TCVN 3105:1993"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },

@@ -5839,6 +5839,24 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_02_2009_byt",
+              "docCode": "QCVN 02:2009/BYT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về chất lượng nước sinh hoạt",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6193_3_2000",
+              "docCode": "TCVN 6193-3:2000",
+              "title": "Chất lượng nước - Lấy mẫu - Phần 3: Hướng dẫn bảo quản và xử lý mẫu",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9316,6 +9334,33 @@
               "id": "tcvn_3114_1993",
               "docCode": "TCVN 3114:1993",
               "title": "Đất xây dựng - Phương pháp thử cơ lý trong phòng - Xác định độ bền nén nở hông của đất dính",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6492_2011",
+              "docCode": "TCVN 6492:2011",
+              "title": "Chất lượng nước - Xác định pH",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6492_2001",
+              "docCode": "TCVN 6492:2001",
+              "title": "Chất lượng nước - Xác định pH",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4506_1998",
+              "docCode": "TCVN 4506:1998",
+              "title": "Nước cho bê tông và vữa - Yêu cầu kỹ thuật",
               "categoryId": "tcvn-vat-lieu",
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
