@@ -5875,6 +5875,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "qcvn_06_2009_byt",
+              "docCode": "QCVN 06:2009/BYT",
+              "title": "Quy chuẩn kỹ thuật quốc gia về vệ sinh đối với lò đốt chất thải rắn y tế",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9388,6 +9397,15 @@
               "id": "tcvn_6288_2997",
               "docCode": "TCVN 6288:1997",
               "title": "Dây thép và sản phẩm dây thép - Dây thép cacbon thấp mạ kẽm dùng cho lưới thép",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8950_1_2010",
+              "docCode": "TCVN 8950-1:2010",
+              "title": "Hệ thống ống bằng chất dẻo dùng cho thoát nước và cống rãnh không chịu áp - Hệ thống ống thành kết cấu - Phần 1: Yêu cầu kỹ thuật đối với ống và phụ tùng có thành kết cấu bằng poly(vinyl clorua) không hóa dẻo (PVC-U), polypropylen (PP) và polyetylen (PE)",
               "categoryId": "tcvn-vat-lieu",
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
@@ -14631,6 +14649,24 @@
               "id": "tcvn_4245",
               "docCode": "TCVN 4245:1985",
               "title": "Tiêu chuẩn thiết kế hầm giao thông",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9986_3",
+              "docCode": "TCVN 9986-3:2014",
+              "title": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế - Phần 3: Công trình lấy nước",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6283_3",
+              "docCode": "TCVN 6283-3:1997",
+              "title": "Thang máy - Phần 3: Yêu cầu an toàn về cấu tạo và lắp đặt thang máy thủy lực",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
