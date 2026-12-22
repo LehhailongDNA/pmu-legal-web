@@ -5983,6 +5983,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_5744",
+              "docCode": "TCVN 5744:1993",
+              "title": "Thang máy chở hàng - Yêu cầu an toàn trong lắp đặt và sử dụng",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12423,6 +12432,51 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcxd_228",
+              "docCode": "TCXD 228:1998",
+              "title": "Cọc khoan nhồi - Kiểm tra tính toàn vẹn của bêtông - Phương pháp siêu âm",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_194",
+              "docCode": "TCXD 194 : 1997",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng và độ ẩm hiện trường tại chỗ",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_160",
+              "docCode": "TCXD 160:1987",
+              "title": "Quy phạm thi công và nghiệm thu công tác lắp đặt thiết bị kỹ thuật vệ sinh trong công trình xây dựng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_246",
+              "docCode": "TCVN 246:1986",
+              "title": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3101",
+              "docCode": "TCVN 3101:1979",
+              "title": "Cọc - Phương pháp thử động bằng búa đóng trên hiện trường",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -15450,6 +15504,33 @@
               "id": "tcxd_88",
               "docCode": "TCXD 88:1982",
               "title": "Tiêu chuẩn xây dựng TCXD 88:1982 - Nhà cao tầng - Kỹ thuật tính toán",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6395_1998",
+              "docCode": "TCVN 6395:1998",
+              "title": "Thang máy điện - Yêu cầu an toàn về cấu tạo và lắp đặt",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_248",
+              "docCode": "TCVN 248:1986",
+              "title": "Tiêu chuẩn quốc gia TCVN 248:1986 về Bản vẽ kỹ thuật - Khổ giấy",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_104",
+              "docCode": "TCXD 104 : 1983",
+              "title": "Đường ô tô - Tiêu chuẩn thiết kế đường đô thị",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

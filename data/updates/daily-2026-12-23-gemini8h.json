@@ -32366,6 +32366,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6395_1998",
+      "so_hieu": "TCVN 6395:1998",
+      "ten": "Thang máy điện - Yêu cầu an toàn về cấu tạo và lắp đặt",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1998-12-25",
+      "ngay_hieu_luc": "1999-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Văn bản này quy định các yêu cầu an toàn về cấu tạo và lắp đặt thang máy điện. Hiện đã bị thay thế hoàn toàn bởi TCVN 6395:2008.",
+      "diem_moi": [
+        "Quy định chung về an toàn cấu tạo thang máy điện",
+        "Yêu cầu kỹ thuật đối với giếng thang, phòng máy và buồng puly",
+        "Yêu cầu về cabin, đối trọng và hệ thống treo"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng TCVN 6395:1998 cho các dự án mới. Phải rà soát hồ sơ thiết kế để áp dụng TCVN hiện hành tương ứng (TCVN 6395:2008 và TCVN 6396...).",
+      "van_ban_lien_quan": [
+        "TCVN 6395:2008"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_1451",
       "so_hieu": "TCVN 1451:1998",
       "ten": "Gạch xây",
@@ -32602,6 +32629,33 @@
       "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này trong công tác quản lý thiết kế và nghiệm thu hồ sơ bản vẽ hiện nay. Phải sử dụng các tiêu chuẩn mới nhất về tài liệu kỹ thuật theo quy định của Bộ Xây dựng.",
       "van_ban_lien_quan": [
         "TCVN 7284-1:2003"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_228",
+      "so_hieu": "TCXD 228:1998",
+      "ten": "Cọc khoan nhồi - Kiểm tra tính toàn vẹn của bêtông - Phương pháp siêu âm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1998-01-01",
+      "ngay_hieu_luc": "1998-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCXD 228:1998 đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 9395:2012. Tiêu chuẩn quy định phương pháp siêu âm để kiểm tra tính toàn vẹn của bêtông cọc khoan nhồi trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định phương pháp đo truyền sóng siêu âm dọc theo thân cọc",
+        "Xác định các khuyết tật của bêtông cọc khoan nhồi như ổ rỗng, rỗ, nứt hoặc lẫn đất",
+        "Yêu cầu kỹ thuật đối với thiết bị đo siêu âm và ống siêu âm chôn sẵn trong cọc"
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công tuyệt đối không sử dụng TCXD 228:1998 để làm căn cứ nghiệm thu kỹ thuật hiện hành. Phải áp dụng TCVN 9395:2012 (hoặc các tiêu chuẩn cập nhật mới nhất) cho công tác thí nghiệm kiểm tra chất lượng cọc khoan nhồi của dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 9395:2012"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -33129,6 +33183,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_194",
+      "so_hieu": "TCXD 194 : 1997",
+      "ten": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng và độ ẩm hiện trường tại chỗ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1997-01-01",
+      "ngay_hieu_luc": "1997-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCXD 194 : 1997 Đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 8864:2011 (hoặc các TCVN hiện hành về phương pháp thử nghiệm hiện trường). Quy định phương pháp xác định dung trọng và độ ẩm của đất tại hiện trường phục vụ công tác kiểm tra chất lượng thi công nền đường, nền móng công trình xây dựng.",
+      "diem_moi": [
+        "Quy định phương pháp thí nghiệm xác định dung trọng hiện trường.",
+        "Xác định độ ẩm hiện trường của đất xây dựng.",
+        "Làm cơ sở tính toán hệ số đầm nén K cho các hạng mục nền móng."
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực. Ban QLDA (PMU) và tư vấn giám sát tuyệt đối không sử dụng mã hiệu TCXD 194 : 1997 để nghiệm thu chất lượng công trình hiện nay. Phải yêu cầu nhà thầu áp dụng các TCVN hiện hành tương đương (như TCVN 8864:2011 hoặc các tiêu chuẩn thí nghiệm hiện trường mới nhất).",
+      "van_ban_lien_quan": [
+        "TCVN 8864:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -34622,6 +34703,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_5744",
+      "so_hieu": "TCVN 5744:1993",
+      "ten": "Thang máy chở hàng - Yêu cầu an toàn trong lắp đặt và sử dụng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực và được thay thế bởi các tiêu chuẩn quốc gia mới hơn về thang máy (như TCVN 6396 / QCVN 02:2019/BLĐTBXH). Quy định các yêu cầu kỹ thuật an toàn cơ bản trong quá trình lắp đặt và vận hành thang máy chở hàng.",
+      "diem_moi": [
+        "Quy định yêu cầu an toàn đối với hố thang, buồng máy",
+        "Quy định về thiết bị an toàn và cơ cấu kẹp phanh",
+        "Yêu cầu về kiểm định định kỳ và bảo dưỡng"
+      ],
+      "anh_huong_pmu": "Văn bản này đã hết hiệu lực. Các Ban QLDA khi thực hiện gói thầu thiết bị, lắp đặt thang máy chở hàng trong công trình dân dụng và công nghiệp phải áp dụng các quy chuẩn, tiêu chuẩn hiện hành (như QCVN 02:2019/BLĐTBXH và bộ TCVN 6396).",
+      "van_ban_lien_quan": [
+        "QCVN 02:2019/BLĐTBXH",
+        "TCVN 6396"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_5670",
       "so_hieu": "TCVN 5670:1992",
       "ten": "Tiêu chuẩn Việt Nam về Công trình thủy lợi - Yêu cầu thiết kế",
@@ -36058,6 +36167,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_160",
+      "so_hieu": "TCXD 160:1987",
+      "ten": "Quy phạm thi công và nghiệm thu công tác lắp đặt thiết bị kỹ thuật vệ sinh trong công trình xây dựng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1987-01-01",
+      "ngay_hieu_luc": "1987-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. Nội dung quy định về thi công và nghiệm thu lắp đặt thiết bị vệ sinh đã được thay thế bởi các tiêu chuẩn quốc gia (TCVN) hiện hành về lắp đặt thiết bị vệ sinh và hệ thống cấp thoát nước trong công trình.",
+      "diem_moi": [
+        "Quy định kỹ thuật lắp đặt thiết bị vệ sinh thời kỳ 1987",
+        "Yêu cầu nghiệm thu hệ thống cấp thoát nước nội bộ",
+        "Tiêu chuẩn kỹ thuật về vật liệu và phụ kiện lắp đặt cũ"
+      ],
+      "anh_huong_pmu": "Không còn giá trị pháp lý để áp dụng trong công tác quản lý dự án. PMU cần áp dụng các TCVN hiện hành về hệ thống cấp thoát nước và thiết bị vệ sinh (ví dụ: TCVN 4513:1988, TCVN 33:2006 hoặc các QCVN liên quan).",
+      "van_ban_lien_quan": [
+        "TCVN 4513:1988",
+        "TCVN 33:2006"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_344",
       "so_hieu": "TCVN 344:1986",
       "ten": "Cát xây dựng - Phương pháp xác định hàm lượng tạp chất hữu cơ",
@@ -36412,6 +36549,60 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_248",
+      "so_hieu": "TCVN 248:1986",
+      "ten": "Tiêu chuẩn quốc gia TCVN 248:1986 về Bản vẽ kỹ thuật - Khổ giấy",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1986-01-01",
+      "ngay_hieu_luc": "1986-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 248:1986 quy định về các khổ giấy trong bản vẽ kỹ thuật, hiện đã được thay thế bởi TCVN 7285:2003 (ISO 5457:1999) về Tài liệu kỹ thuật sản phẩm - Khổ và cách trình bày tờ giấy.",
+      "diem_moi": [
+        "Quy định kích thước các khổ giấy chính (A0, A1, A2, A3, A4)",
+        "Quy định về lề và khung tên trong bản vẽ kỹ thuật",
+        "Thiết lập tiêu chuẩn thống nhất cho hồ sơ thiết kế"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này trong công tác quản lý hồ sơ thiết kế hiện tại. Phải sử dụng TCVN 7285:2003 để đảm bảo tính pháp lý và kỹ thuật của hồ sơ bản vẽ.",
+      "van_ban_lien_quan": [
+        "TCVN 7285:2003"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_246",
+      "so_hieu": "TCVN 246:1986",
+      "ten": "Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1986-01-01",
+      "ngay_hieu_luc": "1986-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã HẾT HIỆU LỰC và bị thay thế hoàn toàn. TCVN 246:1986 quy định phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh đối với cọc đóng và cọc ép trong công trình xây dựng. Hiện nay đã được thay thế bởi các tiêu chuẩn hiện đại hơn như TCVN 9393:2012.",
+      "diem_moi": [
+        "Quy định phương pháp nén tĩnh cọc để xác định sức chịu tải của cọc theo điều kiện đất nền.",
+        "Xác định độ lún của cọc dưới tác dụng của tải trọng tĩnh.",
+        "Trình tự thí nghiệm và thiết bị đo đạc áp dụng cho cọc trong xây dựng cơ bản thời kỳ trước."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) tuyệt đối không áp dụng tiêu chuẩn này cho các dự án hiện hành vì đã hết hiệu lực. Cần yêu cầu nhà thầu và đơn vị tư vấn áp dụng các tiêu chuẩn mới thay thế (TCVN 9393:2012) trong việc thiết kế, thi công và nghiệm thu thí nghiệm nén tĩnh cọc.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -37051,6 +37242,35 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_104",
+      "so_hieu": "TCXD 104 : 1983",
+      "ten": "Đường ô tô - Tiêu chuẩn thiết kế đường đô thị",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1983-01-01",
+      "ngay_hieu_luc": "1983-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi các tiêu chuẩn hiện hành như TCVN 13592:2022 (Đường ô tô - Yêu cầu thiết kế) và các quy chuẩn kỹ thuật quốc gia về quy hoạch xây dựng, hạ tầng kỹ thuật đô thị. TCXD 104:1983 quy định các chỉ tiêu kỹ thuật chủ yếu để thiết kế đường đô thị bao gồm mặt cắt ngang, bình đồ, trắc dọc, giao ức và các công trình trên đường.",
+      "diem_moi": [
+        "Quy định các chỉ tiêu hình học cơ bản của đường đô thị giai đoạn trước",
+        "Phân loại đường đô thị theo cấp kỹ thuật và lưu lượng xe thời kỳ đó",
+        "Quy định bán kính cong tối thiểu, độ dốc dọc và siêu cao cho đường đô thị"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực từ lâu, Ban QLDA (PMU) tuyệt đối không áp dụng để lập thiết kế, thẩm định hoặc nghiệm thu các dự án giao thông đô thị hiện nay. Phải sử dụng TCVN 13592:2022 và các quy chuẩn, tiêu chuẩn hiện hành có hiệu lực pháp lý.",
+      "van_ban_lien_quan": [
+        "TCVN 13592:2022",
+        "QCVN 07:2016/BXD",
+        "QCVN 07:2023/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcxd_88",
       "so_hieu": "TCXD 88:1982",
       "ten": "Tiêu chuẩn xây dựng TCXD 88:1982 - Nhà cao tầng - Kỹ thuật tính toán",
@@ -37191,29 +37411,29 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_3101_1979",
+      "id": "tcvn_3101",
       "so_hieu": "TCVN 3101:1979",
-      "ten": "Đất xây dựng - Phương pháp xác định độ ẩm trong phòng thí nghiệm",
+      "ten": "Cọc - Phương pháp thử động bằng búa đóng trên hiện trường",
       "loai": "TCVN",
-      "categoryId": "tcvn-vat-lieu",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
       "ngay_ban_hanh": "1979-01-01",
       "ngay_hieu_luc": "1979-01-01",
       "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản đã HẾT HIỆU LỰC và bị thay thế. Tiêu chuẩn này quy định phương pháp xác định độ ẩm của đất xây dựng trong phòng thí nghiệm, phục vụ cho công tác khảo sát địa chất công trình và thiết kế nền móng công trình xây dựng.",
+      "tom_tat": "Văn bản đã HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi các tiêu chuẩn hiện hành về thí nghiệm cọc (như TCVN 9393:2012). TCVN 3101:1979 quy định phương pháp thử động cọc bằng búa đóng trên hiện trường nhằm xác định khả năng chịu tải của cọc.",
       "diem_moi": [
-        "Quy định phương pháp sấy khô để xác định độ ẩm của đất trong phòng thí nghiệm.",
-        "Xác định tỷ lệ phần trăm giữa khối lượng nước có trong đất và khối lượng hạt đất khô.",
-        "Làm cơ sở kỹ thuật bắt buộc cho công tác thí nghiệm cơ lý đất thời kỳ trước."
+        "Quy định phương pháp thử động bằng búa đóng trên hiện trường",
+        "Xác định sức chịu tải của cọc đơn dựa trên độ chối và thể tích búa đóng",
+        "Áp dụng cho công tác kiểm tra chất lượng thi công cọc móng công trình"
       ],
-      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực, Ban QLDA (PMU) và đơn vị tư vấn khảo sát, phòng thí nghiệm LAS-XD không được áp dụng tiêu chuẩn này vào các dự án hiện hành. Cần rà soát hồ sơ khảo sát địa chất cũ hoặc yêu cầu áp dụng tiêu chuẩn kỹ thuật hiện hành.",
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, tuyệt đối không sử dụng làm căn cứ kỹ thuật và nghiệm thu trong các dự án hiện nay. Ban QLDA phải yêu cầu đơn vị tư vấn và nhà thầu áp dụng TCVN 9393:2012 hoặc các tiêu chuẩn mới nhất tương đương.",
       "van_ban_lien_quan": [
-        "TCVN 4196:2012"
+        "TCVN 9393:2012"
       ],
-      "link_tham_khao": "https://sokhcn.namdinh.gov.vn/",
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
