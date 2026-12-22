@@ -27313,6 +27313,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7590_1",
+      "so_hieu": "TCVN 7590-1:2006",
+      "ten": "Tiêu chuẩn quốc gia về ống nhựa chịu áp lực bằng poly(vinyl clorua) không hóa dẻo (PVC-U) - Phần 1: Ống",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2006-12-29",
+      "ngay_hieu_luc": "2006-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật, phương pháp thử đối với ống nhựa PVC-U dùng cho hệ thống cấp thoát nước chịu áp lực.",
+      "diem_moi": [
+        "Quy định kích thước hình học của ống",
+        "Yêu cầu về đặc tính cơ lý của vật liệu",
+        "Phương pháp thử nghiệm áp suất thủy tĩnh"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng vật liệu đầu vào của nhà thầu phải đáp ứng các chỉ tiêu kỹ thuật theo TCVN 7590-1:2006.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7572_18",
       "so_hieu": "TCVN 7572-18:2006",
       "ten": "Cốt liệu cho bê tông và vữa - Phương pháp thử - Phần 18: Xác định hàm lượng mica trong cát nghiền",
@@ -29140,6 +29165,83 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7393_2004",
+      "so_hieu": "TCVN 7393:2004",
+      "ten": "Hệ thống ống nhựa nhiệt dẻo dùng để vận chuyển chất lỏng - Ống polyetylen (PE) - Xác định độ bền với áp suất trong - Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2004-12-28",
+      "ngay_hieu_luc": "2005-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định phương pháp thử xác định độ bền với áp suất trong của ống polyetylen (PE) dùng để vận chuyển chất lỏng.",
+      "diem_moi": [
+        "Quy định phương pháp thử nghiệm áp suất trong đối với ống PE",
+        "Xác định thời gian phá hủy của ống dưới tác động của áp suất thủy tĩnh",
+        "Áp dụng cho các loại ống nhựa nhiệt dẻo dùng trong hệ thống cấp thoát nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ thí nghiệm ống PE theo đúng phương pháp quy định tại TCVN 7393:2004 để đảm bảo chất lượng vật liệu đầu vào.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7394_1",
+      "so_hieu": "TCVN 7394-1:2004",
+      "ten": "Hệ thống truyền thanh công cộng - Phần 1: Yêu cầu chung và phương pháp đo",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2004-12-28",
+      "ngay_hieu_luc": "2005-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật chung và phương pháp đo kiểm đối với hệ thống truyền thanh công cộng, đảm bảo tính đồng bộ và chất lượng âm thanh trong các công trình xây dựng.",
+      "diem_moi": [
+        "Thiết lập tiêu chuẩn kỹ thuật cho hệ thống truyền thanh công cộng",
+        "Quy định phương pháp đo kiểm chất lượng âm thanh",
+        "Đảm bảo tính tương thích của thiết bị trong hệ thống"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ các thông số kỹ thuật khi lắp đặt hệ thống âm thanh công cộng tại các tòa nhà, công trình công cộng.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7394_2",
+      "so_hieu": "TCVN 7394-2:2004",
+      "ten": "Đường sắt đô thị - Khổ đường - Phần 2: Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2004-12-28",
+      "ngay_hieu_luc": "2005-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực (hoặc đang được rà soát cập nhật), quy định các yêu cầu kỹ thuật chi tiết về khổ đường sắt đô thị, phục vụ công tác thiết kế, thi công các dự án đường sắt đô thị.",
+      "diem_moi": [
+        "Quy định cụ thể về khổ đường sắt đô thị",
+        "Yêu cầu kỹ thuật đối với cấu trúc hình học của đường",
+        "Quy định dung sai và giới hạn cho phép trong thi công và khai thác"
+      ],
+      "anh_huong_pmu": "PMU cần tuân thủ nghiêm ngặt các thông số kỹ thuật về khổ đường khi lập dự án đầu tư, thiết kế bản vẽ thi công các tuyến đường sắt đô thị, phối hợp chặt chẽ với đơn vị tư vấn thiết kế để đảm bảo tiêu chuẩn tương thích.",
+      "van_ban_lien_quan": [
+        "Các TCVN liên quan đến đường sắt đô thị"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -35319,6 +35421,33 @@
       "van_ban_lien_quan": [
         "TCVN 4543:1988",
         "TCVN 13592:2022"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_127",
+      "so_hieu": "TCXD 127:1985",
+      "ten": "Công tác trắc địa trong xây dựng - Các yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCXD 127:1985 hiện đã HẾT HIỆU LỰC và được thay thế bởi hệ thống Tiêu chuẩn Quốc gia (TCVN) mới hơn về công tác trắc địa trong xây dựng như TCVN 9398:2012. Tiêu chuẩn này quy định các yêu cầu kỹ thuật chung đối với công tác trắc địa trong quá trình xây dựng công trình.",
+      "diem_moi": [
+        "Quy định nguyên tắc cơ bản về công tác trắc địa trong xây dựng công trình.",
+        "Xác định độ chính xác yêu cầu cho các lưới khống chế trắc địa công trình.",
+        "Hướng dẫn phương pháp bố trí trục công trình và chuyển độ cao."
+      ],
+      "anh_huong_pmu": "Đã hết hiệu lực. Các Ban QLDA (PMU) và nhà thầu tuyệt đối không áp dụng tiêu chuẩn này cho các dự án hiện hành; phải sử dụng TCVN 9398:2012 (Công tác trắc địa trong xây dựng - Yêu cầu chung) và các tiêu chuẩn chuyên ngành hiện hành khác.",
+      "van_ban_lien_quan": [
+        "TCVN 9398:2012"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",

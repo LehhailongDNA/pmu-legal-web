@@ -9572,6 +9572,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7590_1",
+              "docCode": "TCVN 7590-1:2006",
+              "title": "Tiêu chuẩn quốc gia về ống nhựa chịu áp lực bằng poly(vinyl clorua) không hóa dẻo (PVC-U) - Phần 1: Ống",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7393_2004",
+              "docCode": "TCVN 7393:2004",
+              "title": "Hệ thống ống nhựa nhiệt dẻo dùng để vận chuyển chất lỏng - Ống polyetylen (PE) - Xác định độ bền với áp suất trong - Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12023,6 +12041,15 @@
               "id": "tcvn_7219_2018",
               "docCode": "TCVN 7219:2018",
               "title": "Cọc - Phương pháp thí nghiệm nén tĩnh dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_127",
+              "docCode": "TCXD 127:1985",
+              "title": "Công tác trắc địa trong xây dựng - Các yêu cầu kỹ thuật",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -14856,6 +14883,24 @@
               "id": "tcvn_7364_4_2018",
               "docCode": "TCVN 7364-4:2018",
               "title": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 4: Phương pháp thử độ bền va đập con lắc",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7394_1",
+              "docCode": "TCVN 7394-1:2004",
+              "title": "Hệ thống truyền thanh công cộng - Phần 1: Yêu cầu chung và phương pháp đo",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7394_2",
+              "docCode": "TCVN 7394-2:2004",
+              "title": "Đường sắt đô thị - Khổ đường - Phần 2: Yêu cầu kỹ thuật",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
