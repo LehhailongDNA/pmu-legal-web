@@ -1,12 +1,8 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản mới nhất trong trường hợp có sự khác biệt về quy định chuyên ngành.",
-    "luu_y_pmu": [
-      "Rà soát các gói thầu đang thực hiện để cập nhật các quy định về định mức và tiêu chuẩn kỹ thuật mới.",
-      "Kiểm tra tính tương thích của hồ sơ mời thầu với các quy định mới về đấu thầu và môi trường.",
-      "Lưu trữ văn bản vào hệ thống quản lý nội bộ để phục vụ công tác thanh tra, kiểm toán."
-    ]
+    "nguyen_tac_ap_dung": "Đợt 09:25 ngày 22/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 102/2024/NĐ-CP — Văn bản hợp nhất 46/VBHN-BNNMT ngày 03/04/2026 (116 Điều + SO-SANH = 117 mục, tích hợp đủ 05 Nghị định sửa đổi 2024–2026, thay thế bản tóm tắt 3 điều `102_2024_nd_cp` trên web — Nhóm 3 Đất đai).",
+    "luu_y_pmu": "- Đối soát đợt trước (GitHub 1.663 văn bản = PMU Web 1.663 văn bản): toàn bộ 4 văn bản ngày 21/12 (105/2025, 100/2024, 178/2025, 101/2024) đều khớp 100% trên cả hai nơi.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 43/2014/NĐ-CP, NĐ 01/2017/NĐ-CP, NĐ 148/2020/NĐ-CP, NĐ 10/2023/NĐ-CP và NĐ 119-CP/1994 hết hiệu lực từ 01/08/2024 (thay bằng NĐ 102/2024/NĐ-CP); lưu ý trên web còn bản trùng `nghi_dinh_102_2024_nd_cp` (3 điều) có thể ẩn/gộp về `102_2024_nd_cp`."
   },
   "items": [
     {
@@ -31,52 +27,6 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
-    },
-    {
-      "so_hieu": "118/2026/TT-BXD",
-      "ten": "Thông tư quy định chi tiết về quản lý chi phí đầu tư xây dựng công trình hạ tầng kỹ thuật",
-      "loai": "Thông tư",
-      "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2026-12-18",
-      "ngay_hieu_luc": "2027-02-01",
-      "co_quan": "Bộ Xây dựng",
-      "linh_vuc": "chi-phi",
-      "tom_tat": "Quy định phương pháp xác định dự toán và quản lý chi phí cho các dự án hạ tầng kỹ thuật đô thị. Thay thế các quy định cũ về định mức chi phí quản lý dự án.",
-      "diem_moi": [
-        "Cập nhật phương pháp tính chi phí nhân công theo mặt bằng giá mới năm 2027",
-        "Bổ sung quy định về chi phí dự phòng cho các dự án có yếu tố rủi ro địa chất"
-      ],
-      "anh_huong_pmu": "PMU cần điều chỉnh dự toán các dự án đang trong giai đoạn chuẩn bị đầu tư để phù hợp với định mức mới.",
-      "van_ban_lien_quan": [],
-      "link_tham_khao": "https://moc.gov.vn/van-ban-quy-pham-phap-luat",
-      "muc_do": "thay_the",
-      "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "TCVN 13980:2026",
-      "ten": "Tiêu chuẩn quốc gia về yêu cầu an toàn PCCC cho nhà cao tầng trong giai đoạn thi công",
-      "loai": "TCVN",
-      "categoryId": "tcvn-pccc",
-      "ngay_ban_hanh": "2026-12-16",
-      "ngay_hieu_luc": "2027-06-01",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "pccc",
-      "tom_tat": "Quy định các biện pháp an toàn PCCC bắt buộc tại công trường xây dựng nhà cao tầng, bao gồm hệ thống báo cháy tạm thời và lối thoát nạn.",
-      "diem_moi": [
-        "Yêu cầu lắp đặt hệ thống cảnh báo cháy không dây tại các tầng đang thi công",
-        "Quy định nghiêm ngặt về khu vực lưu trữ vật liệu dễ cháy"
-      ],
-      "anh_huong_pmu": "PMU phải yêu cầu nhà thầu thi công cập nhật phương án PCCC tại công trường theo tiêu chuẩn mới trước tháng 06/2027.",
-      "van_ban_lien_quan": [],
-      "link_tham_khao": "https://vanban.chinhphu.vn",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
     },
     {
       "so_hieu": "139/2026/VBHN-BXD",
@@ -17831,6 +17781,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8048_4",
+      "so_hieu": "TCVN 8048-4:2014",
+      "ten": "Gỗ kỹ thuật - Phương pháp thử - Phần 4: Xác định độ bền uốn tĩnh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2014-11-20",
+      "ngay_hieu_luc": "2014-12-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 8048-4:2014 hiện vẫn CÒN HIỆU LỰC. Tiêu chuẩn này quy định phương pháp thử để xác định độ bền uốn tĩnh của gỗ kỹ thuật, áp dụng trong công tác kiểm định chất lượng vật liệu gỗ sử dụng cho các công trình xây dựng và dự án do PMU quản lý.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị, dụng cụ thử nghiệm độ bền uốn tĩnh của gỗ kỹ thuật.",
+        "Hướng dẫn cụ thể cách chuẩn bị mẫu thử, kích thước và điều kiện môi trường tiêu chuẩn.",
+        "Công thức tính toán giới hạn bền uốn và mô đun đàn hồi khi uốn."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ chất lượng và kết quả thí nghiệm vật liệu gỗ kỹ thuật tuân thủ nghiêm ngặt tiêu chuẩn này đối với các hạng mục hoàn thiện nội thất hoặc kết cấu gỗ (nếu có).",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vbn.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_14_2014_tt-bxd",
       "so_hieu": "14/2014/TT-BXD",
       "ten": "Thông tư quy định việc lập, phê duyệt và quản lý hồ sơ khảo sát xây dựng",
@@ -17936,6 +17911,31 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8044_2014",
+      "so_hieu": "TCVN 8044:2014",
+      "ten": "TCVN 8044:2014 (ISO 10006:2003) về Quản lý chất lượng - Hướng dẫn quản lý chất lượng trong dự án",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2014-06-25",
+      "ngay_hieu_luc": "2014-06-25",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Tiêu chuẩn này cung cấp hướng dẫn về quản lý chất lượng trong dự án, áp dụng cho các dự án có độ phức tạp khác nhau, từ nhỏ đến lớn, từ ngắn hạn đến dài hạn, trong các môi trường khác nhau.",
+      "diem_moi": [
+        "Hướng dẫn áp dụng hệ thống quản lý chất lượng vào quy trình quản lý dự án",
+        "Xác định các quá trình quản lý dự án liên quan đến chất lượng",
+        "Tập trung vào việc đạt được các mục tiêu chất lượng thông qua quản lý dự án hiệu quả"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng các nguyên tắc trong tiêu chuẩn này để xây dựng kế hoạch quản lý chất lượng cho dự án, đảm bảo sự phối hợp giữa các bên liên quan và kiểm soát rủi ro chất lượng.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -18804,28 +18804,27 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_5935_2_2013",
+      "id": "tcvn_5935_2",
       "so_hieu": "TCVN 5935-2:2013",
-      "ten": "Cáp điện cách điện bằng chất dẻo và phụ kiện cáp điện dụng dụng cho điện áp danh định từ 1 kV (Um = 1,2 kV) đến 30 kV (Um = 36 kV) - Phần 2: Cáp cho điện áp danh định 30 kV (Um = 36 kV)",
+      "ten": "Cáp điện cách điện bằng chất dẻo và phụ kiện cáp điện dùng cho điện áp danh định từ 1 kV (Um = 1,2 kV) đến 30 kV (Um = 36 kV) - Phần 2: Cáp cho điện áp danh định từ 6 kV (Um = 7,2 kV) đến 30 kV (Um = 36 kV)",
       "loai": "TCVN",
       "categoryId": "tcvn-vat-lieu",
       "ngay_ban_hanh": "2013-12-31",
-      "ngay_hieu_luc": "2014-06-01",
+      "ngay_hieu_luc": "2014-07-01",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định cấu trúc, kích thước và yêu cầu kỹ thuật đối với cáp điện lực có lớp cách điện bằng chất dẻo ép đùn (XLPE) cho hệ thống phân phối điện và các thiết bị công nghiệp có điện áp danh định 30 kV (Um = 36 kV).",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia này quy định yêu cầu kỹ thuật, phương pháp thử đối với cáp điện lực cách điện bằng chất dẻo (XLPE) có điện áp danh định từ 6 kV đến 30 kV, sử dụng trong các công trình xây dựng hạ tầng kỹ thuật và truyền tải điện.",
       "diem_moi": [
-        "Quy định mức điện áp danh định 30 kV (Um = 36 kV) phù hợp với lưới điện trung thế hiện đại.",
-        "Thiết lập tiêu chuẩn kỹ thuật nghiêm ngặt về độ dày cách điện, lớp bọc kim loại và vỏ bọc ngoài.",
-        "Chuẩn hóa phương pháp thử nghiệm đối với cáp điện chôn ngầm hoặc lắp đặt trên khay cáp."
+        "Quy định rõ cấu trúc và vật liệu chế tạo ruột dẫn, lớp cách điện XLPE, lớp màn chắn kim loại và vỏ bọc.",
+        "Quy định chi tiết các chỉ tiêu cơ lý, điện, nhiệt và phương pháp thử nghiệm xuất xưởng.",
+        "Đồng bộ với tiêu chuẩn quốc tế IEC 60502-2 trong công tác kiểm định chất lượng vật liệu xây lắp điện."
       ],
-      "anh_huong_pmu": "PMU và các nhà thầu thi công hạ tầng kỹ thuật, trạm biến áp, hệ thống cấp điện trung thế phải tuân thủ nghiêm ngặt các yêu cầu kỹ thuật của cáp 30kV khi lập thiết kế bản vẽ thi công, bóc tách khối lượng và nghiệm thu vật liệu đầu vào tại công trường.",
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu nhà thầu thi công hạ tầng lưới điện, trạm biến áp trình nộp chứng chỉ chất lượng (CO/CQ) và kết quả thí nghiệm đạt TCVN 5935-2:2013 cho các chủng loại cáp trung thế từ 6kV đến 30kV trước khi lắp đặt.",
       "van_ban_lien_quan": [
         "TCVN 5935-1:2013",
-        "TCVN 5935-3:2013",
-        "QCVN 04:2021/BXD"
+        "IEC 60502-2"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "link_tham_khao": "https://vbn.gov.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
@@ -25881,6 +25880,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7802_3",
+      "so_hieu": "TCVN 7802-3:2007",
+      "ten": "Tiêu chuẩn quốc gia về Hệ thống tưới - Thiết bị tưới - Phần 3: Thiết bị tưới nhỏ giọt",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-12-28",
+      "ngay_hieu_luc": "2007-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật, phương pháp thử đối với thiết bị tưới nhỏ giọt dùng trong hệ thống tưới nông nghiệp.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật cho thiết bị tưới nhỏ giọt",
+        "Quy định phương pháp thử nghiệm độ bền và lưu lượng",
+        "Đảm bảo tính đồng bộ cho hệ thống tưới tiết kiệm nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này khi thực hiện các dự án hạ tầng nông nghiệp, thủy lợi có hạng mục lắp đặt hệ thống tưới nhỏ giọt để đảm bảo chất lượng vật tư đầu vào.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7737_2007",
       "so_hieu": "TCVN 7737:2007",
       "ten": "Tiêu chuẩn quốc gia về Cọc khoan nhồi - Thi công và nghiệm thu",
@@ -26013,6 +26037,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7755_2007",
+      "so_hieu": "TCVN 7755:2007",
+      "ten": "Cọc - Phương pháp thí nghiệm hiện trường: Thí nghiệm nén tĩnh cọc khoan nhồi dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2007-10-18",
+      "ngay_hieu_luc": "2007-11-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định trình tự và phương pháp tiến hành thí nghiệm nén tĩnh dọc trục bằng tải trọng tĩnh ép dọc trục đối với cọc khoan nhồi tại hiện trường nhằm xác định sức chịu tải của cọc theo kết quả thí nghiệm.",
+      "diem_moi": [
+        "Quy định chi tiết về thiết bị chất tải, hệ thống đo đạc độ lún và tải trọng.",
+        "Xác định rõ quy trình gia tải, dỡ tải và các tiêu chuẩn dừng thí nghiệm.",
+        "Hướng dẫn phương pháp xử lý số liệu thực nghiệm để lập biểu đồ tải trọng - độ lún."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát bắt buộc phải yêu cầu nhà thầu thi công tuân thủ quy trình thí nghiệm nén tĩnh cọc khoan nhồi theo TCVN 7755:2007 để làm cơ sở nghiệm thu móng công trình, kiểm tra sức chịu tải thiết kế của cọc trước đại trà.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012",
+        "TCVN 205:1998"
+      ],
+      "link_tham_khao": "https://vbn.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },

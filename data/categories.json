@@ -9212,6 +9212,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_8048_4",
+              "docCode": "TCVN 8048-4:2014",
+              "title": "Gỗ kỹ thuật - Phương pháp thử - Phần 4: Xác định độ bền uốn tĩnh",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5935_2",
+              "docCode": "TCVN 5935-2:2013",
+              "title": "Cáp điện cách điện bằng chất dẻo và phụ kiện cáp điện dùng cho điện áp danh định từ 1 kV (Um = 1,2 kV) đến 30 kV (Um = 36 kV) - Phần 2: Cáp cho điện áp danh định từ 6 kV (Um = 7,2 kV) đến 30 kV (Um = 36 kV)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7802_3",
+              "docCode": "TCVN 7802-3:2007",
+              "title": "Tiêu chuẩn quốc gia về Hệ thống tưới - Thiết bị tưới - Phần 3: Thiết bị tưới nhỏ giọt",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11600,6 +11627,15 @@
               "id": "tcvn_7502",
               "docCode": "TCVN 7502:2005",
               "title": "Cọc bê tông cốt thép - Phương pháp thử tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7755_2007",
+              "docCode": "TCVN 7755:2007",
+              "title": "Cọc - Phương pháp thí nghiệm hiện trường: Thí nghiệm nén tĩnh cọc khoan nhồi dọc trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -14325,6 +14361,15 @@
               "id": "tcvn_3288_1979",
               "docCode": "TCVN 3288:1979",
               "title": "Hệ thống tài liệu thiết kế xây dựng. Bản vẽ xây dựng. Ký hiệu đường ống",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8044_2014",
+              "docCode": "TCVN 8044:2014",
+              "title": "TCVN 8044:2014 (ISO 10006:2003) về Quản lý chất lượng - Hướng dẫn quản lý chất lượng trong dự án",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
