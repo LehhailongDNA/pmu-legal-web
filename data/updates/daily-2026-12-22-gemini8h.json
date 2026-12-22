@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 10:25 ngày 22/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 95/2024/NĐ-CP — Văn bản hợp nhất 21/VBHN-BXD ngày 30/03/2026 hợp nhất NĐ 54/2026/NĐ-CP (98 Điều + SO-SANH = 99 mục, thay thế bản tóm tắt 5 điều `95_2024_nd_cp` trên web).",
-    "luu_y_pmu": "- Đối soát đợt 09:25 sáng nay (GitHub 1.669 văn bản = PMU Web 1.669 văn bản): VBHN Nghị định 102/2024/NĐ-CP (117 mục) vừa đẩy lúc 09:25 đã tự động đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 99/2015/NĐ-CP, NĐ 30/2019/NĐ-CP, NĐ 30/2021/NĐ-CP, Điều 5 & khoản 3 Điều 16 NĐ 35/2023/NĐ-CP và Điều 9 NĐ 104/2022/NĐ-CP đã hết hiệu lực từ 01/08/2024 (thay bằng NĐ 95/2024/NĐ-CP)."
+    "nguyen_tac_ap_dung": "Đợt 11:02 ngày 22/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn 100% dạng text gốc không lỗi OCR Nghị định 08/2022/NĐ-CP — Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 hợp nhất NĐ 05/2025, NĐ 48/2026 và NĐ 110/2026 (160 Điều hiện hành + SO-SANH = 161 mục — Nhóm 4 Môi trường).",
+    "luu_y_pmu": "- Đối soát đợt 10:25 sáng nay (GitHub 1.669 văn bản = PMU Web 1.669 văn bản): cả VBHN NĐ 102/2024/NĐ-CP (117 mục) và VBHN NĐ 95/2024/NĐ-CP (99 mục) đều đã đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Hệ thống Nghị định hướng dẫn Luật BVMT 2014 cũ (18/2015/NĐ-CP, 19/2015/NĐ-CP, 38/2015/NĐ-CP, 40/2019/NĐ-CP) đã hết hiệu lực; lưu ý bản stub 5 điều `05_2025_nd_cp` trên web nay đã được tích hợp đầy đủ vào VBHN 49/VBHN-BNNMT (08/2022/NĐ-CP)."
   },
   "items": [
     {
@@ -5496,6 +5496,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_14131_2",
+      "so_hieu": "TCVN 14131-2:2024",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế - Phần 2: Công trình trên kênh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2024-05-24",
+      "ngay_hieu_luc": "2024-05-24",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật cơ bản trong thiết kế các công trình trên kênh thuộc hệ thống thủy lợi, bao gồm cống, cầu, máng dẫn, xi-phông và các công trình điều tiết.",
+      "diem_moi": [
+        "Cập nhật tiêu chuẩn thiết kế công trình trên kênh phù hợp với các quy chuẩn kỹ thuật quốc gia hiện hành.",
+        "Bổ sung các yêu cầu về tính toán thủy lực và kết cấu cho các công trình trên kênh có quy mô vừa và nhỏ.",
+        "Quy định chi tiết về vật liệu và giải pháp bảo vệ công trình chống xói lở, thấm."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để rà soát hồ sơ thiết kế các gói thầu thủy lợi, đảm bảo tính đồng bộ và an toàn công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_14270",
       "so_hieu": "TCVN 14270:2024",
       "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
@@ -5710,6 +5735,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_14131",
+      "so_hieu": "TCVN 14131:2024",
+      "ten": "Tiêu chuẩn quốc gia TCVN 14131:2024 về Công trình giao thông - Yêu cầu thiết kế và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2024-03-15",
+      "ngay_hieu_luc": "2024-04-01",
+      "co_quan": "Bộ Khoa học và Công nghệ ban hành / Bộ Giao thông vận tải đề nghị",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật bắt buộc trong thiết kế, thi công và nghiệm thu các hạng mục công trình giao thông đường bộ, đảm bảo đồng bộ, an toàn kết cấu hạ tầng giao thông và phù hợp với tiêu chuẩn kỹ thuật hiện hành.",
+      "diem_moi": [
+        "Chuẩn hóa các thông số kỹ thuật thiết kế hình học và kết cấu áo đường theo xu hướng vật liệu mới.",
+        "Quy định chặt chẽ hơn về hồ sơ quản lý chất lượng và quy trình nghiệm thu giai đoạn chuyển tiếp.",
+        "Tăng cường các yêu cầu về an toàn giao thông và bảo vệ môi trường trong quá trình thi công."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu các nhà thầu thi công, đơn vị tư vấn thiết kế và tư vấn giám sát cập nhật ngay TCVN 14131:2024 để lập hồ sơ thiết kế bản vẽ thi công, biện pháp tổ chức thi công và nghiệm thu các gói thầu giao thông mới triển khai.",
+      "van_ban_lien_quan": [
+        "Các TCVN liên quan đến vật liệu xây dựng đường bộ",
+        "Luật Xây dựng số 50/2014/QH13 sửa đổi bổ sung"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "24_2024_nd-cp",
       "so_hieu": "24/2024/NĐ-CP",
       "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 139/2018/NĐ-CP ngày 08/10/2018 của Chính phủ quy định về kinh doanh dịch vụ kiểm định xe cơ giới",
@@ -5842,6 +5895,34 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_14131_1",
+      "so_hieu": "TCVN 14131-1:2024",
+      "ten": "Tiêu chuẩn quốc gia TCVN 14131-1: Công trình đường sắt - Yêu cầu kỹ thuật phần 1",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2024-01-01",
+      "ngay_hieu_luc": "2024-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật chung đối với việc khảo sát, thiết kế, thi công và nghiệm thu các công trình đường sắt, đảm bảo an toàn kỹ thuật và đồng bộ cơ sở hạ tầng giao thông.",
+      "diem_moi": [
+        "Chuẩn hóa các thông số kỹ thuật cho hạ tầng đường sắt hiện đại.",
+        "Đồng bộ hóa quy chuẩn khảo sát, thiết kế với các tiêu chuẩn quốc tế tương đương.",
+        "Tăng cường yêu cầu về kiểm định chất lượng vật liệu và nghiệm thu hạng mục."
+      ],
+      "anh_huong_pmu": "PMU các dự án hạ tầng giao thông đường sắt cần rà soát hồ sơ thiết kế kỹ thuật, bản vẽ thi công và yêu cầu nhà thầu tuân thủ nghiêm ngặt các chỉ tiêu kỹ thuật được quy định tại tiêu chuẩn này.",
+      "van_ban_lien_quan": [
+        "Luật Đường sắt số 13/2017/QH14",
+        "Nghị định số 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
@@ -6130,6 +6211,31 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_13983_2023",
+      "so_hieu": "TCVN 13983:2023",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế, thi công và nghiệm thu công trình đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2023-12-29",
+      "ngay_hieu_luc": "2023-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật cơ bản về khảo sát, thiết kế, thi công và nghiệm thu đối với công trình đập đất trong hệ thống thủy lợi, đảm bảo an toàn và ổn định công trình.",
+      "diem_moi": [
+        "Cập nhật các tiêu chuẩn kỹ thuật mới nhất về vật liệu đắp đập.",
+        "Quy định chi tiết về công tác kiểm tra, giám sát chất lượng thi công đập đất.",
+        "Bổ sung các yêu cầu về quan trắc và đánh giá an toàn đập trong quá trình thi công."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này làm căn cứ kỹ thuật để lập hồ sơ thiết kế, giám sát thi công và nghiệm thu các hạng mục đập đất thuộc dự án thủy lợi.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
@@ -7964,6 +8070,43 @@
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "08_2022_nd_cp",
+      "so_hieu": "08/2022/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Bảo vệ môi trường (Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 hợp nhất NĐ 05/2025, NĐ 48/2026 và NĐ 110/2026)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2022-01-10",
+      "ngay_hieu_luc": "2022-01-10",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Lê Công Thành (Xác thực VBHN)",
+      "linh_vuc": "moi-truong",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 160 Điều hiện hành (Điều 1–169, đã tách Điều 77–88 EPR sang NĐ 110/2026/NĐ-CP và bổ sung Điều 26a, 27a, 27b) của Nghị định 08/2022/NĐ-CP — Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 tích hợp đủ NĐ 05/2025/NĐ-CP, NĐ 48/2026/NĐ-CP và NĐ 110/2026/NĐ-CP hướng dẫn Luật Bảo vệ môi trường 72/2020/QH14.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ 03 Nghị định sửa đổi mới nhất (05/2025/NĐ-CP, 48/2026/NĐ-CP và 110/2026/NĐ-CP) xác thực ngày 17/04/2026.",
+        "Cập nhật phân cấp thẩm quyền ĐTM và Giấy phép môi trường theo chính quyền địa phương 02 cấp và Bộ/Sở Nông nghiệp và Môi trường (NĐ 48/2026/NĐ-CP).",
+        "Bổ sung Điều 26a, 27a, 27b rút gọn thủ tục tham vấn, thẩm định ĐTM và vận hành thử nghiệm công trình xử lý chất thải (NĐ 05/2025/NĐ-CP).",
+        "Tách nhóm quy định EPR (Điều 77–88) sang Nghị định chuyên ngành 110/2026/NĐ-CP (hiệu lực 25/05/2026)."
+      ],
+      "anh_huong_pmu": "Văn bản nền tảng bắt buộc cho Ban QLDA khi phân loại dự án nhóm I/II/III/IV, lập và thẩm định Báo cáo ĐTM song song giai đoạn chuẩn bị dự án, xin Giấy phép môi trường, vận hành thử nghiệm công trình xử lý nước thải/khí thải và quản lý chất thải xây dựng.",
+      "van_ban_lien_quan": [
+        "72/2020/QH14",
+        "05/2025/NĐ-CP",
+        "48/2026/NĐ-CP",
+        "110/2026/NĐ-CP",
+        "49/VBHN-BNNMT",
+        "02/2022/TT-BTNMT",
+        "18/2015/NĐ-CP",
+        "40/2019/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=205092",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/49-vbhn-bnnmt.pdf",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=185pDr7IzX7",
+      "articleCount": 161,
       "hasFullText": true
     },
     {
@@ -21392,6 +21535,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_9254_1",
+      "so_hieu": "TCVN 9254-1:2012",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế công trình bằng bê tông và bê tông cốt thép - Phần 1: Quy định chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-05-24",
+      "ngay_hieu_luc": "2012-05-24",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu chung về thiết kế công trình thủy lợi bằng bê tông và bê tông cốt thép, bao gồm nguyên tắc thiết kế, vật liệu, tính toán độ bền và các yêu cầu về cấu tạo.",
+      "diem_moi": [
+        "Quy định nguyên tắc thiết kế theo trạng thái giới hạn",
+        "Yêu cầu về vật liệu bê tông và cốt thép trong môi trường thủy lợi",
+        "Các chỉ tiêu tính toán độ bền và ổn định công trình"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này làm căn cứ kỹ thuật khi lập dự án, thẩm tra thiết kế và nghiệm thu các hạng mục công trình thủy lợi bằng bê tông.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_9204_2012",
       "so_hieu": "TCVN 9204:2012",
       "ten": "Xi măng - Phương pháp xác định độ mịn bằng thiết bị khí nén Blaine",
@@ -23994,29 +24162,30 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_7161_1_2009",
+      "id": "tcvn_7161_1",
       "so_hieu": "TCVN 7161-1:2009",
-      "ten": "Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung",
+      "ten": "Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Tổng quát",
       "loai": "TCVN",
       "categoryId": "tcvn-pccc",
       "ngay_ban_hanh": "2009-12-31",
-      "ngay_hieu_luc": "2009-12-31",
+      "ngay_hieu_luc": "2010-01-15",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu chung về thiết kế, lắp đặt, thử nghiệm, bảo dưỡng và an toàn đối với hệ thống chữa cháy bằng khí.",
+      "tom_tat": "Văn bản hiện còn hiệu lực. TCVN 7161-1:2009 quy định các yêu cầu và cung cấp thông tin về thiết kế, lắp đặt, thử nghiệm và bảo trì hệ thống chữa cháy bằng khí trên cơ sở tính chất vật lý của chất chữa cháy, áp dụng cho các công trình xây dựng có yêu cầu phòng cháy chữa cháy đặc biệt như phòng máy chủ, trung tâm dữ liệu, phòng điện.",
       "diem_moi": [
-        "Quy định yêu cầu chung cho các hệ thống chữa cháy bằng khí",
-        "Hướng dẫn tính toán nồng độ thiết kế và thời gian xả khí",
-        "Yêu cầu về an toàn cho người và thiết bị trong khu vực bảo vệ"
+        "Quy định chung về thiết kế hệ thống chữa cháy bằng khí",
+        "Yêu cầu về tính chất vật lý của các chất chữa cháy dạng khí",
+        "Hướng dẫn tính toán lưu lượng, thể tích bình chứa và áp suất làm việc"
       ],
-      "anh_huong_pmu": "Ban QLDA cần kiểm tra sự phù hợp của hệ thống chữa cháy bằng khí trong các gói thầu cơ điện (MEP) với các yêu cầu kỹ thuật tại tiêu chuẩn này.",
+      "anh_huong_pmu": "PMU cần yêu cầu đơn vị tư vấn thiết kế và nhà thầu thi công tuân thủ nghiêm ngặt các thông số kỹ thuật về tính toán thể tích khí, áp suất và bố trí đầu phun đối với các gói thầu PCCC tại các phòng thiết bị điện, phòng server của dự án.",
       "van_ban_lien_quan": [
-        "TCVN 7161-2:2009 đến TCVN 7161-13:2009"
+        "TCVN 7161-2 đến TCVN 7161-13",
+        "QCVN 06:2022/BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },

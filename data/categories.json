@@ -3105,6 +3105,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "08_2022_nd_cp",
+              "docCode": "08/2022/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Bảo vệ môi trường (Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 hợp nhất NĐ 05/2025, NĐ 48/2026 và NĐ 110/2026)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 161
             }
           ]
         },
@@ -11640,6 +11649,33 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_14131",
+              "docCode": "TCVN 14131:2024",
+              "title": "Tiêu chuẩn quốc gia TCVN 14131:2024 về Công trình giao thông - Yêu cầu thiết kế và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_14131_1",
+              "docCode": "TCVN 14131-1:2024",
+              "title": "Tiêu chuẩn quốc gia TCVN 14131-1: Công trình đường sắt - Yêu cầu kỹ thuật phần 1",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13983_2023",
+              "docCode": "TCVN 13983:2023",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế, thi công và nghiệm thu công trình đập đất",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -14374,6 +14410,24 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_14131_2",
+              "docCode": "TCVN 14131-2:2024",
+              "title": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế - Phần 2: Công trình trên kênh",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9254_1",
+              "docCode": "TCVN 9254-1:2012",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế công trình bằng bê tông và bê tông cốt thép - Phần 1: Quy định chung",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -15173,6 +15227,15 @@
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "tcvn_7161_1",
+              "docCode": "TCVN 7161-1:2009",
+              "title": "Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Tổng quát",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         }

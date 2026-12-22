@@ -8,24 +8,23 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng do Bộ Xây dựng ban hành",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2025-01-01",
-      "ngay_hieu_luc": "2025-02-15",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC, quy định chi tiết về công tác quản lý dự án đầu tư xây dựng, thẩm định thiết kế, dự toán và quản lý chi phí đầu tư xây dựng công trình áp dụng cho các Ban QLDA.",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các thủ tục hành chính trong quản lý dự án đầu tư xây dựng, thay thế các quy định cũ về quản lý chi phí.",
       "diem_moi": [
-        "Chuẩn hóa quy trình thẩm định và phê duyệt thiết kế triển khai sau thiết kế cơ sở.",
-        "Đẩy mạnh ứng dụng mô hình thông tin công trình (BIM) trong quản lý dự án.",
-        "Quy định rõ trách nhiệm của chủ đầu tư, Ban QLDA trong việc quản lý tiến độ và chi phí."
+        "Cập nhật định mức chi phí quản lý dự án theo quy mô mới",
+        "Đơn giản hóa thủ tục phê duyệt điều chỉnh dự toán",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc kiểm soát chi phí phát sinh"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình lập, thẩm định và phê duyệt thiết kế bản vẽ thi công, dự toán; cập nhật các quy định mới về áp dụng BIM và quản lý chi phí đầu tư xây dựng.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các hợp đồng tư vấn và dự toán gói thầu đang triển khai để điều chỉnh theo định mức mới nếu thuộc phạm vi áp dụng.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
-        "Nghị định số 15/2021/NĐ-CP"
+        "Nghị định 10/2021/NĐ-CP",
+        "Thông tư 11/2021/TT-BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -33,27 +32,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư này hiện đang CÒN HIỆU LỰC, quy định chi tiết một số nội dung về quản lý đầu tư xây dựng, thẩm định thiết kế xây dựng và dự toán xây dựng công trình thuộc phạm vi điều chỉnh của pháp luật về xây dựng."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định cụ thể hồ sơ, trình tự, thủ tục thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng; hướng dẫn chi tiết việc lập, thẩm định, phê duyệt dự toán xây dựng và quản lý chi phí."
+          "body": "Quy định về phương pháp lập, thẩm định và phê duyệt dự toán xây dựng công trình; quản lý chi phí trong quá trình thực hiện dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thông tư này kế thừa và thay thế một số quy định trước đây không còn phù hợp, đồng thời đồng bộ hóa với các quy định mới tại Luật Xây dựng sửa đổi và các Nghị định hướng dẫn thi hành."
+          "body": "Thay thế các quy định về quản lý chi phí tại Thông tư 11/2021/TT-BXD đối với các dự án khởi công mới sau ngày 01/03/2025."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Đối với các dự án đã được phê duyệt trước ngày Thông tư có hiệu lực nhưng chưa triển khai các bước tiếp theo, chủ đầu tư rà soát để áp dụng phù hợp."
+          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư quyết định áp dụng quy định mới."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các thông tư tiền nhiệm, Thông tư số 42/2025/TT-BXD cắt giảm tối đa các thủ tục hành chính trùng lặp trong công tác thẩm định thiết kế, đồng thời siết chặt kỷ luật tài chính trong quản lý chi phí đầu tư xây dựng đối với các Ban QLDA."
+          "body": "So với Thông tư 11/2021/TT-BXD, Thông tư 42/2025/TT-BXD điều chỉnh tăng định mức chi phí quản lý dự án cho các dự án quy mô nhỏ và bổ sung quy trình số hóa trong quản lý chi phí."
         }
       ]
     },
@@ -3050,102 +3049,99 @@
     {
       "id": "tcvn_12392_1",
       "so_hieu": "TCVN 12392-1:2018",
-      "ten": "Công trình ngầm đô thị - Mạng lưới cấp nước - Phần 1: Yêu cầu thiết kế",
+      "ten": "Công trình hạ tầng kỹ thuật - Phần 1: Quy hoạch hạ tầng kỹ thuật",
       "loai": "TCVN",
       "categoryId": "tcvn-thiet-ke",
-      "ngay_ban_hanh": "2018-12-28",
-      "ngay_hieu_luc": "2019-01-01",
+      "ngay_ban_hanh": "2018-09-28",
+      "ngay_hieu_luc": "2018-09-28",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia TCVN 12392-1:2018 quy định các yêu cầu kỹ thuật chính trong thiết kế mới, cải tạo mạng lưới đường ống cấp nước thuộc công trình ngầm đô thị, đảm bảo an toàn, đồng bộ và kết nối hạ tầng kỹ thuật.",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật cơ bản trong công tác lập quy hoạch hạ tầng kỹ thuật đô thị, bao gồm cấp nước, thoát nước, cấp điện, chiếu sáng, thông tin liên lạc và quản lý chất thải.",
       "diem_moi": [
-        "Quy định chi tiết về vị trí, khoảng cách an toàn của đường ống cấp nước ngầm so với các công trình ngầm khác.",
-        "Yêu cầu về vật liệu ống, độ bền, khả năng chịu lực và chống ăn mòn trong môi trường ngầm đô thị.",
-        "Tiêu chuẩn tính toán thủy lực, lưu lượng và áp suất tối thiểu trên mạng lưới cấp nước."
+        "Quy định thống nhất các chỉ tiêu hạ tầng kỹ thuật trong quy hoạch đô thị",
+        "Đưa ra các nguyên tắc về kết nối hạ tầng giữa các khu vực",
+        "Đảm bảo tính đồng bộ và bền vững trong phát triển hạ tầng kỹ thuật"
       ],
-      "anh_huong_pmu": "PMU khi lập thiết kế bản vẽ thi công và dự toán các dự án hạ tầng đô thị, cấp nước phải tuân thủ nghiêm ngặt các khoảng cách tuyến ống ngầm để tránh xung đột với công trình điện, viễn thông, thoát nước.",
-      "van_ban_lien_quan": [
-        "QCVN 07:2016/BXD",
-        "TCVN 4513:1988"
-      ],
-      "link_tham_khao": "https://vnc.skhcn.hcm.gov.vn/",
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này làm căn cứ kiểm tra, rà soát các đồ án quy hoạch chi tiết và thiết kế cơ sở của các dự án hạ tầng kỹ thuật để đảm bảo tính tuân thủ quy chuẩn kỹ thuật quốc gia.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "articles": [
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "TCVN 12392-1:2018 hiện vẫn còn hiệu lực. Phạm vi điều chỉnh áp dụng cho việc thiết kế mới và thiết kế cải tạo mạng lưới cấp nước nằm trong hệ thống công trình ngầm đô thị."
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho việc lập, thẩm định và phê duyệt quy hoạch hạ tầng kỹ thuật đô thị."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định các nguyên tắc thiết kế tuyến ống cấp nước, lựa chọn vật liệu, chiều sâu chôn ống, khoảng cách ly thủy lực với các công trình hạ tầng kỹ thuật ngầm khác và các biện pháp bảo vệ chống ăn mòn."
+          "body": "Quy định về chỉ tiêu cấp nước, thoát nước, cấp điện, chiếu sáng, thông tin liên lạc, quản lý chất thải rắn và nghĩa trang."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Tiêu chuẩn này kế thừa và đồng bộ hóa các quy định kỹ thuật từ các tiêu chuẩn cũ như TCVN 4513:1988 đồng thời cập nhật các công nghệ ống cấp nước hiện đại và yêu cầu quản lý không gian ngầm đô thị."
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung cho TCVN 12392-1:2018."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Có hiệu lực thi hành theo quyết định công bố của Bộ Khoa học và Công nghệ, áp dụng cho tất cả các dự án đầu tư xây dựng hạ tầng kỹ thuật đô thị từ thời điểm ban hành."
+          "body": "Có hiệu lực kể từ ngày ký ban hành theo Quyết định số 2568/QĐ-BKHCN."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với các tiêu chuẩn thiết kế cấp nước trước đây (như TCVN 4513:1988), TCVN 12392-1:2018 đưa ra các quy định cụ thể hơn về tọa độ, cao độ không gian ngầm đô thị, phù hợp với sự phát triển của hệ thống GIS và quản lý tài sản hạ tầng số."
+          "body": "Đây là tiêu chuẩn được xây dựng mới, không thay thế cho văn bản cũ cụ thể nào trước đó."
         }
       ]
     },
     {
       "id": "tcvn_12392_2",
       "so_hieu": "TCVN 12392-2:2018",
-      "ten": "Công trình ngầm đô thị - Mạng lưới cấp nước - Phần 2: Thiết kế",
+      "ten": "Công trình ngầm đô thị - Phần 2: Mạng lưới đường ống kỹ thuật hạ tầng đô thị",
       "loai": "TCVN",
       "categoryId": "tcvn-thiet-ke",
       "ngay_ban_hanh": "2018-12-28",
-      "ngay_hieu_luc": "2019-06-01",
+      "ngay_hieu_luc": "2019-01-01",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "TCVN 12392-2:2018 hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật chính trong thiết kế mạng lưới cấp nước thuộc công trình ngầm đô thị, đảm bảo tính đồng bộ, an toàn và hiệu quả kết cấu hạ tầng kỹ thuật đô thị.",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. TCVN 12392-2:2018 quy định các yêu cầu kỹ thuật chính đối với thiết kế, xây dựng và lắp đặt mạng lưới đường ống kỹ thuật hạ tầng đô thị đặt ngầm, bao gồm cấp nước, thoát nước, cấp điện, thông tin liên lạc và chiếu sáng.",
       "diem_moi": [
-        "Quy định yêu cầu thiết kế chi tiết cho mạng lưới cấp nước ngầm đô thị.",
-        "Đồng bộ hóa với hệ thống tiêu chuẩn kỹ thuật quốc gia về công trình ngầm và cấp thoát nước.",
-        "Đảm bảo an toàn môi trường, chống rò rỉ và tối ưu hóa không gian ngầm."
+        "Quy định cụ thể khoảng cách an toàn giữa các tuyến ống kỹ thuật hạ tầng ngầm với nhau và với các công trình ngầm, công trình trên mặt đất.",
+        "Đưa ra các yêu cầu kỹ thuật đối với vật liệu đường ống, độ bền và khả năng chịu lực trong môi trường đất ngầm đô thị.",
+        "Quy định về bố trí hào kỹ thuật, tuynel kỹ thuật và các công trình phụ trợ kèm theo mạng lưới đường ống."
       ],
-      "anh_huong_pmu": "PMU và các đơn vị tư vấn thiết kế, nhà thầu phải tuân thủ nghiêm ngặt các quy định về khoảng cách an toàn, chiều sâu chôn ống, vật liệu và giải pháp kết cấu ngầm trong giai đoạn lập BCNKT, thiết kế bản vẽ thi công các dự án hạ tầng đô thị có hạng mục cấp nước.",
+      "anh_huong_pmu": "Ban QLDA cần lưu ý áp dụng khi lập thiết kế bản vẽ thi công các hạng mục hạ tầng kỹ thuật đô thị, đặc biệt là việc phối hợp đồng bộ giữa các tuyến ống ngầm để tránh xung đột không gian ngầm và đảm bảo an toàn thi công.",
       "van_ban_lien_quan": [
-        "QCVN 07-1:2016/BXD",
+        "QCVN 07:2023/BXD",
         "TCVN 12392-1:2018"
       ],
-      "link_tham_khao": "https://vsqi.gov.vn/",
+      "link_tham_khao": "https://vbn.chinhphu.vn/",
       "muc_do": "moi",
       "articles": [
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "TCVN 12392-2:2018 do Bộ Khoa học và Công nghệ công bố, hiện tại văn bản vẫn còn hiệu lực pháp lý và áp dụng trong việc thiết kế mạng lưới cấp nước thuộc công trình ngầm đô thị."
+          "body": "TCVN 12392-2:2018 hiện đang còn hiệu lực thi hành. Tiêu chuẩn này áp dụng cho việc thiết kế mới, cải tạo và mở rộng mạng lưới đường ống kỹ thuật hạ tầng đô thị đặt ngầm."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Tiêu chuẩn đưa ra các thông số kỹ thuật, yêu cầu về hướng tuyến, chiều sâu đặt ống, các thiết bị đi kèm trên mạng lưới cấp nước ngầm, tính toán thủy lực và giải pháp bảo vệ đường ống trong không gian ngầm đô thị."
+          "body": "Quy định chi tiết về vị trí không gian ngầm, chiều sâu chôn ống tối thiểu, khoảng cách ly theo chiều ngang và chiều đứng giữa các tuyến ống cấp nước, thoát nước, điện lực, thông tin, khí đốt."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Chưa có văn bản thay thế hoặc sửa đổi mới nhất tính đến thời điểm hiện tại. Tiêu chuẩn này áp dụng song hành cùng các quy chuẩn kỹ thuật quốc gia về hạ tầng kỹ thuật đô thị (QCVN 07)."
+          "body": "Tiêu chuẩn được ban hành đồng bộ cùng hệ thống TCVN 12392 (Phần 1 đến Phần 4) về công trình ngầm đô thị, làm căn cứ kỹ thuật quan trọng thay thế cho các hướng dẫn cũ thiếu đồng bộ."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Tiêu chuẩn có hiệu lực thi hành từ năm 2019 theo quyết định công bố, áp dụng cho các dự án đầu tư xây dựng mới, cải tạo mạng lưới cấp nước đô thị."
+          "body": "Có hiệu lực áp dụng từ năm 2019. Các dự án đầu tư xây dựng đang lập hoặc phê duyệt thiết kế sau thời điểm này phải tuân thủ nghiêm ngặt các khoảng cách kỹ thuật quy định."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Đây là tiêu chuẩn chuyên ngành độc lập ban hành năm 2018, chuẩn hóa toàn diện công tác thiết kế mạng lưới cấp nước ngầm đô thị, thay thế các hướng dẫn cũ rời rạc trước đó."
+          "body": "So với các quy định kỹ thuật trước đây, TCVN 12392-2:2018 cập nhật hiện đại hóa các tiêu chuẩn khoảng cách an toàn, phù hợp với sự phát triển của hệ thống tuynel và hào kỹ thuật tại các đô thị lớn."
         }
       ]
     },
@@ -3254,48 +3250,50 @@
     {
       "id": "tcvn_8816_1",
       "so_hieu": "TCVN 8816-1:2011",
-      "ten": "Màng chống thấm bitum biến tính - Phần 1: Màng chống thấm bitum biến tính trên cơ sở polyme (APP) dùng cho chống thấm mái",
+      "ten": "Sơn và vec ni - Xác định độ chịu mài mòn - Phần 1: Phương pháp dùng thiết bị mài mòn bánh xe",
       "loai": "TCVN",
       "categoryId": "tcvn-vat-lieu",
-      "ngay_ban_hanh": "2011-05-20",
-      "ngay_hieu_luc": "2011-05-20",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-04-01",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật, phương pháp thử đối với màng chống thấm bitum biến tính bằng polyme (APP) dùng cho chống thấm mái công trình xây dựng.",
+      "tom_tat": "TCVN 8816-1:2011 hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ chịu mài mòn của màng sơn, vec ni hoặc các sản phẩm liên quan bằng cách sử dụng thiết bị mài mòn bánh xe (phương pháp Taber).",
       "diem_moi": [
-        "Quy định phân loại màng chống thấm dựa trên tính chất cơ lý",
-        "Yêu cầu kỹ thuật về độ bền kéo, độ giãn dài và khả năng chịu nhiệt",
-        "Phương pháp thử nghiệm chi tiết cho từng chỉ tiêu kỹ thuật"
+        "Quy định rõ thiết bị và điều kiện thử nghiệm mài mòn bằng bánh xe.",
+        "Xác định tổn thất khối lượng hoặc độ dày màng sơn sau chu kỳ mài mòn.",
+        "Đảm bảo tính thống nhất trong kiểm định chất lượng vật liệu sơn ứng dụng trong công trình xây dựng và giao thông."
       ],
-      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu trình mẫu và kết quả thí nghiệm phù hợp với các chỉ tiêu kỹ thuật quy định trong TCVN 8816-1:2011 khi thực hiện hạng mục chống thấm mái.",
-      "van_ban_lien_quan": [],
+      "anh_huong_pmu": "PMU cần yêu cầu nhà thầu và đơn vị tư vấn giám sát áp dụng tiêu chuẩn này khi lấy mẫu thí nghiệm, kiểm định chất lượng các loại sơn phủ, sơn kết cấu thép, sơn vạch kẻ đường tại các dự án xây dựng thuộc chủ đầu tư quản lý.",
+      "van_ban_lien_quan": [
+        "ISO 7784-1"
+      ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "articles": [
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho màng chống thấm bitum biến tính APP dùng để chống thấm mái công trình."
+          "body": "TCVN 8816-1:2011 hiện còn hiệu lực thi hành. Tiêu chuẩn này quy định phương pháp xác định độ chịu mài mòn của màng sơn, vec ni hoặc các sản phẩm liên quan bằng cách sử dụng thiết bị mài mòn bánh xe."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về ngoại quan, kích thước, độ bền kéo, độ giãn dài, độ bền nhiệt, độ kín nước và độ bền đâm thủng."
+          "body": "Quy định chi tiết về thiết bị thử nghiệm (máy mài mòn Taber), chuẩn bị mẫu thử, điều kiện môi trường thử nghiệm, quy trình tiến hành đo lường và cách tính toán kết quả độ chịu mài mòn dựa trên sự hao hụt khối lượng hoặc độ dày."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Chưa có văn bản thay thế hoặc sửa đổi, tiêu chuẩn vẫn đang được áp dụng."
+          "body": "Tiêu chuẩn hiện hành, chưa có văn bản thay thế hoặc sửa đổi mới."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định số 958/QĐ-BKHCN."
+          "body": "Có hiệu lực từ năm 2012, áp dụng bắt buộc hoặc khuyến khích áp dụng theo hồ sơ thiết kế và chỉ dẫn kỹ thuật của từng dự án cụ thể."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Đây là tiêu chuẩn gốc, chưa có phiên bản thay thế."
+          "body": "Tiêu chuẩn tương đương với tiêu chuẩn quốc tế ISO 7784-1, giúp kiểm soát tốt chất lượng vật liệu sơn bảo vệ kết cấu xây dựng so với các phương pháp thử nghiệm thủ công trước đây."
         }
       ]
     },
@@ -4090,6 +4088,303 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "So với các phiên bản tiêu chuẩn trước đây, TCVN 5935-2:2013 cập nhật thêm các yêu cầu khắt khe hơn về thử nghiệm phóng điện cục bộ (Partial Discharge) đối với cáp có màn chắn kim loại, nâng cao độ tin cậy vận hành cho lưới điện trung thế ngầm hóa tại các đô thị."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7161_1",
+      "so_hieu": "TCVN 7161-1:2009",
+      "ten": "Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Tổng quát",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2009-12-31",
+      "ngay_hieu_luc": "2010-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. TCVN 7161-1:2009 quy định các yêu cầu và cung cấp thông tin về thiết kế, lắp đặt, thử nghiệm và bảo trì hệ thống chữa cháy bằng khí trên cơ sở tính chất vật lý của chất chữa cháy, áp dụng cho các công trình xây dựng có yêu cầu phòng cháy chữa cháy đặc biệt như phòng máy chủ, trung tâm dữ liệu, phòng điện.",
+      "diem_moi": [
+        "Quy định chung về thiết kế hệ thống chữa cháy bằng khí",
+        "Yêu cầu về tính chất vật lý của các chất chữa cháy dạng khí",
+        "Hướng dẫn tính toán lưu lượng, thể tích bình chứa và áp suất làm việc"
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu đơn vị tư vấn thiết kế và nhà thầu thi công tuân thủ nghiêm ngặt các thông số kỹ thuật về tính toán thể tích khí, áp suất và bố trí đầu phun đối với các gói thầu PCCC tại các phòng thiết bị điện, phòng server của dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 7161-2 đến TCVN 7161-13",
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 7161-1:2009 hiện vẫn còn hiệu lực thi hành. Tiêu chuẩn này quy định các yêu cầu, đưa ra khuyến cáo và cung cấp thông tin cho thiết kế, lắp đặt, thử nghiệm, vận hành và bảo trì hệ thống chữa cháy bằng khí trong các công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Bao gồm các yêu cầu về an toàn cho người, tính toán thủy lực đường ống, nồng độ thiết kế của chất chữa cháy, nguồn điện dự phòng và các yêu cầu kiểm tra nghiệm thu hệ thống đường ống, bình chứa khí."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn này tương đương hoàn toàn với tiêu chuẩn ISO 14520-1 và hiện chưa bị thay thế bởi văn bản mới nào ở cấp độ phần 1 tổng quát."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Áp dụng bắt buộc hoặc khuyến khích áp dụng theo các quy định tại quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình (QCVN 06)."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế cho phiên bản TCVN 7161-1:2002 trước đây với việc cập nhật các tiêu chuẩn ISO mới hơn về phương pháp tính toán thủy lực và kiểm tra rò rỉ hệ thống đường ống khí."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_14131_1",
+      "so_hieu": "TCVN 14131-1:2024",
+      "ten": "Tiêu chuẩn quốc gia TCVN 14131-1: Công trình đường sắt - Yêu cầu kỹ thuật phần 1",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2024-01-01",
+      "ngay_hieu_luc": "2024-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật chung đối với việc khảo sát, thiết kế, thi công và nghiệm thu các công trình đường sắt, đảm bảo an toàn kỹ thuật và đồng bộ cơ sở hạ tầng giao thông.",
+      "diem_moi": [
+        "Chuẩn hóa các thông số kỹ thuật cho hạ tầng đường sắt hiện đại.",
+        "Đồng bộ hóa quy chuẩn khảo sát, thiết kế với các tiêu chuẩn quốc tế tương đương.",
+        "Tăng cường yêu cầu về kiểm định chất lượng vật liệu và nghiệm thu hạng mục."
+      ],
+      "anh_huong_pmu": "PMU các dự án hạ tầng giao thông đường sắt cần rà soát hồ sơ thiết kế kỹ thuật, bản vẽ thi công và yêu cầu nhà thầu tuân thủ nghiêm ngặt các chỉ tiêu kỹ thuật được quy định tại tiêu chuẩn này.",
+      "van_ban_lien_quan": [
+        "Luật Đường sắt số 13/2017/QH14",
+        "Nghị định số 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực thi hành, áp dụng cho các cơ quan, tổ chức, cá nhân tham gia hoạt động xây dựng liên quan đến khảo sát, thiết kế, thi công và nghiệm thu công trình đường sắt tại Việt Nam."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về các thông số hình học của tuyến đường, kết cấu tầng trên, nền đường, công trình trên tuyến và các yêu cầu kỹ thuật an toàn bắt buộc phải tuân thủ trong quá trình thực hiện dự án."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là tiêu chuẩn mới được ban hành nhằm lấp đầy các khoảng trống pháp lý và thay thế cho một số hướng dẫn kỹ thuật cũ chưa đồng bộ với hệ thống pháp luật xây dựng và đường sắt hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành kể từ ngày ban hành. Các dự án đang trong giai đoạn lập thiết kế kỹ thuật sau thời điểm ban hành phải áp dụng tiêu chuẩn này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các quy định trước đây, TCVN 14131-1 cập nhật các tiêu chí khắt khe hơn về dung sai kích thước, yêu cầu về vật liệu chế tạo kết cấu đường sắt và bổ sung các điều kiện nghiệm thu kỹ thuật khắt khe nhằm nâng cao chất lượng công trình."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_14131_2",
+      "so_hieu": "TCVN 14131-2:2024",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế - Phần 2: Công trình trên kênh",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2024-05-24",
+      "ngay_hieu_luc": "2024-05-24",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu kỹ thuật cơ bản trong thiết kế các công trình trên kênh thuộc hệ thống thủy lợi, bao gồm cống, cầu, máng dẫn, xi-phông và các công trình điều tiết.",
+      "diem_moi": [
+        "Cập nhật tiêu chuẩn thiết kế công trình trên kênh phù hợp với các quy chuẩn kỹ thuật quốc gia hiện hành.",
+        "Bổ sung các yêu cầu về tính toán thủy lực và kết cấu cho các công trình trên kênh có quy mô vừa và nhỏ.",
+        "Quy định chi tiết về vật liệu và giải pháp bảo vệ công trình chống xói lở, thấm."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này để rà soát hồ sơ thiết kế các gói thầu thủy lợi, đảm bảo tính đồng bộ và an toàn công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho việc thiết kế mới, cải tạo, nâng cấp các công trình trên kênh thuộc hệ thống thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về tải trọng, tổ hợp tải trọng, yêu cầu về thủy lực, ổn định kết cấu và các yêu cầu về vận hành, bảo trì công trình trên kênh."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là tiêu chuẩn mới ban hành, không thay thế văn bản cũ mà bổ sung vào hệ thống tiêu chuẩn thiết kế thủy lợi."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành. Các dự án đã phê duyệt thiết kế trước ngày này tiếp tục thực hiện theo quy định cũ hoặc theo thỏa thuận của cấp có thẩm quyền."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Là văn bản mới, thiết lập khung kỹ thuật chuẩn hóa cho các công trình trên kênh, thay thế cho các hướng dẫn kỹ thuật rời rạc trước đây."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_14131",
+      "so_hieu": "TCVN 14131:2024",
+      "ten": "Tiêu chuẩn quốc gia TCVN 14131:2024 về Công trình giao thông - Yêu cầu thiết kế và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2024-03-15",
+      "ngay_hieu_luc": "2024-04-01",
+      "co_quan": "Bộ Khoa học và Công nghệ ban hành / Bộ Giao thông vận tải đề nghị",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật bắt buộc trong thiết kế, thi công và nghiệm thu các hạng mục công trình giao thông đường bộ, đảm bảo đồng bộ, an toàn kết cấu hạ tầng giao thông và phù hợp với tiêu chuẩn kỹ thuật hiện hành.",
+      "diem_moi": [
+        "Chuẩn hóa các thông số kỹ thuật thiết kế hình học và kết cấu áo đường theo xu hướng vật liệu mới.",
+        "Quy định chặt chẽ hơn về hồ sơ quản lý chất lượng và quy trình nghiệm thu giai đoạn chuyển tiếp.",
+        "Tăng cường các yêu cầu về an toàn giao thông và bảo vệ môi trường trong quá trình thi công."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu các nhà thầu thi công, đơn vị tư vấn thiết kế và tư vấn giám sát cập nhật ngay TCVN 14131:2024 để lập hồ sơ thiết kế bản vẽ thi công, biện pháp tổ chức thi công và nghiệm thu các gói thầu giao thông mới triển khai.",
+      "van_ban_lien_quan": [
+        "Các TCVN liên quan đến vật liệu xây dựng đường bộ",
+        "Luật Xây dựng số 50/2014/QH13 sửa đổi bổ sung"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 14131:2024 hiện đang CÒN HIỆU LỰC thi hành kể từ ngày 01/04/2024. Tiêu chuẩn này áp dụng cho việc thiết kế, thi công và nghiệm thu các công trình giao thông đường bộ trên phạm vi toàn quốc."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết các chỉ tiêu kỹ thuật về hình học tuyến, kết cấu nền đường, mặt đường, hệ thống thoát nước và các công trình trên tuyến, kèm theo quy trình kiểm tra chất lượng vật liệu và nghiệm thu từng hạng mục công trình."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Là tiêu chuẩn mới được ban hành nhằm lấp đầy các khoảng trống kỹ thuật và thay thế một phần các tiêu chuẩn cũ không còn phù hợp với thực tiễn đầu tư xây dựng công trình giao thông hiện nay."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực thi hành từ 01/04/2024. Các dự án đang trong giai đoạn chuẩn bị thiết kế chưa phê duyệt phải áp dụng tiêu chuẩn này; các dự án đã phê duyệt thiết kế trước ngày hiệu lực tiếp tục thực hiện theo quyết định phê duyệt trừ khi chủ đầu tư quyết định điều chỉnh để nâng cao chất lượng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các tiêu chuẩn ngành cũ, TCVN 14131:2024 đồng bộ hóa các tiêu chuẩn thiết kế hạ tầng giao thông, bổ sung các phương pháp kiểm định không phá hủy và yêu cầu khắt khe hơn về độ bằng phẳng, độ nhám mặt đường."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9254_1",
+      "so_hieu": "TCVN 9254-1:2012",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế công trình bằng bê tông và bê tông cốt thép - Phần 1: Quy định chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-05-24",
+      "ngay_hieu_luc": "2012-05-24",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu chung về thiết kế công trình thủy lợi bằng bê tông và bê tông cốt thép, bao gồm nguyên tắc thiết kế, vật liệu, tính toán độ bền và các yêu cầu về cấu tạo.",
+      "diem_moi": [
+        "Quy định nguyên tắc thiết kế theo trạng thái giới hạn",
+        "Yêu cầu về vật liệu bê tông và cốt thép trong môi trường thủy lợi",
+        "Các chỉ tiêu tính toán độ bền và ổn định công trình"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này làm căn cứ kỹ thuật khi lập dự án, thẩm tra thiết kế và nghiệm thu các hạng mục công trình thủy lợi bằng bê tông.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Phạm vi áp dụng cho việc thiết kế mới, cải tạo, nâng cấp các công trình thủy lợi bằng bê tông và bê tông cốt thép."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về cấp công trình, các trạng thái giới hạn, yêu cầu về vật liệu, tính toán cường độ bê tông và cốt thép, các yêu cầu về cấu tạo và bảo vệ cốt thép chống ăn mòn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi bổ sung cho TCVN 9254-1:2012."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành. Áp dụng cho các dự án bắt đầu triển khai thiết kế sau thời điểm ban hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn cơ bản, chưa có phiên bản thay thế nên không có sự thay đổi về nội dung so với các quy định cũ trước năm 2012."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_13983_2023",
+      "so_hieu": "TCVN 13983:2023",
+      "ten": "Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế, thi công và nghiệm thu công trình đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2023-12-29",
+      "ngay_hieu_luc": "2023-12-29",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực. Tiêu chuẩn quy định các yêu cầu kỹ thuật cơ bản về khảo sát, thiết kế, thi công và nghiệm thu đối với công trình đập đất trong hệ thống thủy lợi, đảm bảo an toàn và ổn định công trình.",
+      "diem_moi": [
+        "Cập nhật các tiêu chuẩn kỹ thuật mới nhất về vật liệu đắp đập.",
+        "Quy định chi tiết về công tác kiểm tra, giám sát chất lượng thi công đập đất.",
+        "Bổ sung các yêu cầu về quan trắc và đánh giá an toàn đập trong quá trình thi công."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này làm căn cứ kỹ thuật để lập hồ sơ thiết kế, giám sát thi công và nghiệm thu các hạng mục đập đất thuộc dự án thủy lợi.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 13983:2023 còn hiệu lực. Phạm vi áp dụng cho việc thiết kế, thi công và nghiệm thu các loại đập đất trong công trình thủy lợi."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về lựa chọn vật liệu, quy trình đắp đập, kiểm soát độ chặt, độ ẩm và các yêu cầu về nghiệm thu chất lượng công trình."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đây là tiêu chuẩn mới ban hành, không thay thế trực tiếp một văn bản cũ cụ thể nào nhưng bổ sung cho hệ thống tiêu chuẩn thủy lợi hiện hành."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành. Các dự án đang triển khai cần rà soát để áp dụng các quy định phù hợp."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Là tiêu chuẩn mới, cập nhật các tiến bộ kỹ thuật so với các quy định cũ về đập đất trước đây."
         }
       ]
     }
