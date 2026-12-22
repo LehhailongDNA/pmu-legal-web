@@ -5974,6 +5974,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_5949",
+              "docCode": "TCVN 5949:1995",
+              "title": "Âm học - Tiếng ồn khu vực công cộng và dân cư - Mức ồn tối đa cho phép",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9752,6 +9761,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7542_6_2004",
+              "docCode": "TCVN 7542-6:2004",
+              "title": "Hệ thống quản lý chất lượng - Hướng dẫn áp dụng ISO 9001:2000 trong giáo dục",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7452_2",
+              "docCode": "TCVN 7452-2:2004",
+              "title": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 2: Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1772",
+              "docCode": "TCVN 1772:1987",
+              "title": "Đất xây dựng - Phương pháp xác định độ ẩm bằng phương pháp sấy khô",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12356,6 +12392,33 @@
               "id": "tcxd_192_1996",
               "docCode": "TCXD 192:1996",
               "title": "Tiêu chuẩn xây dựng Việt Nam về thiết kế, thi công và nghiệm thu công trình bê tông cốt thép",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_237_1999",
+              "docCode": "TCXD 237:1999",
+              "title": "Cọc khoan nhồi - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5524",
+              "docCode": "TCVN 5524:1995",
+              "title": "Quy phạm thi công và nghiệm thu bê tông cốt thép",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5525",
+              "docCode": "TCVN 5525:1995",
+              "title": "Cọc. Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh ép dọc trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -15369,6 +15432,24 @@
               "id": "tcvn_9206",
               "docCode": "TCVN 9206:2012",
               "title": "Đặt thiết bị trong công trình xây dựng - Nguyên tắc thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_46_2007",
+              "docCode": "TCXDVN 46:2007",
+              "title": "Chống sét cho các công trình xây dựng - Hướng dẫn thiết kế, kiểm tra và bảo trì hệ thống",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_88",
+              "docCode": "TCXD 88:1982",
+              "title": "Tiêu chuẩn xây dựng TCXD 88:1982 - Nhà cao tầng - Kỹ thuật tính toán",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
