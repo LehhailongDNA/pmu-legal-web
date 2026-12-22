@@ -5911,6 +5911,24 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9900_11",
+              "docCode": "TCVN 9900-11:2013",
+              "title": "Thử nghiệm nguy cơ cháy - Phần 11: Ngọn lửa thử nghiệm - Thiết bị và phương pháp thử nghiệm ngọn lửa 500 W",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7699_2_75",
+              "docCode": "TCVN 7699-2-75:2007",
+              "title": "Thử nghiệm môi trường - Phần 2-75: Các thử nghiệm - Thử nghiệm Eh: Thử nghiệm va đập bằng búa",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 6
             }
           ]
         },
@@ -9590,6 +9608,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7591",
+              "docCode": "TCVN 7591:2006",
+              "title": "TCVN 7591:2006 về Cọc bê tông cốt thép ly tâm dự ứng lực",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12050,6 +12077,24 @@
               "id": "tcxd_127",
               "docCode": "TCXD 127:1985",
               "title": "Công tác trắc địa trong xây dựng - Các yêu cầu kỹ thuật",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_51",
+              "docCode": "TCVN 51",
+              "title": "Tiêu chuẩn kỹ thuật liên quan (Mã định danh tạm tính tại PMU)",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8816_1",
+              "docCode": "TCVN 8816-1:2011",
+              "title": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh dọc trục - Phần 1: Tải trọng nén",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -14901,6 +14946,42 @@
               "id": "tcvn_7394_2",
               "docCode": "TCVN 7394-2:2004",
               "title": "Đường sắt đô thị - Khổ đường - Phần 2: Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12392_1",
+              "docCode": "TCVN 12392-1:2018",
+              "title": "Cảng thủy nội địa - Yêu cầu thiết kế - Phần 1: Cảng hàng hóa",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_12392_2",
+              "docCode": "TCVN 12392-2:2018",
+              "title": "Công trình ngầm đô thị - Mạng lưới cấp nước - Phần 2: Thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9900_2",
+              "docCode": "TCVN 9900-2:2013",
+              "title": "Công nghệ thông tin - Các kỹ thuật an toàn - Hệ thống quản lý an toàn thông tin - Phần 2: Các yêu cầu",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7114_1",
+              "docCode": "TCVN 7114-1:2008",
+              "title": "TCVN 7114-1:2008 (ISO 8995-1:2002) về Chiếu sáng nơi làm việc trong nhà",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

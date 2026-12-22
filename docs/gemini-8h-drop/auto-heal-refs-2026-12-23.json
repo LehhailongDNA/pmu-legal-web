@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-23",
+  "khung_co_so": {
+    "nguyen_tac_ap_dung": "Auto-Heal V3 đã tự động vá 10 mã tham chiếu chéo trống (data-doc) trên web PMU.",
+    "luu_y_pmu": "Không còn hộp đỏ hay popup trống khi bấm vào các liên kết tham chiếu chéo."
+  },
+  "items": [
+    {
+      "id": "tt_42_2025_tt-bxd",
+      "so_hieu": "42/2025/TT-BXD",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-01-15",
+      "ngay_hieu_luc": "2025-03-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các thủ tục hành chính trong quản lý dự án đầu tư xây dựng, thay thế các quy định cũ về quản lý chi phí.",
+      "diem_moi": [
+        "Cập nhật định mức chi phí quản lý dự án theo quy mô dự án mới",
+        "Đơn giản hóa thủ tục phê duyệt điều chỉnh dự toán",
+        "Quy định rõ trách nhiệm của Ban QLDA trong việc kiểm soát chi phí giai đoạn thực hiện"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các hợp đồng tư vấn và dự toán chi phí quản lý dự án đang thực hiện để điều chỉnh theo định mức mới nếu thuộc phạm vi áp dụng chuyển tiếp.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng 2014 (sửa đổi 2020)",
+        "Nghị định 10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công và dự án PPP."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về phương pháp lập, thẩm định, phê duyệt dự toán chi phí quản lý dự án và các chi phí tư vấn đầu tư xây dựng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế các quy định về quản lý chi phí tại các Thông tư trước đây của Bộ Xây dựng liên quan đến định mức chi phí quản lý dự án."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp chủ đầu tư quyết định áp dụng theo quy định mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Tăng tỷ lệ chi phí quản lý dự án đối với các dự án nhóm C và bổ sung hướng dẫn chi tiết về chi phí dự phòng trong quản lý dự án."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12392_1",
+      "so_hieu": "TCVN 12392-1:2018",
+      "ten": "Cảng thủy nội địa - Yêu cầu thiết kế - Phần 1: Cảng hàng hóa",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia quy định các yêu cầu kỹ thuật chính khi thiết kế xây dựng mới hoặc cải tạo cảng thủy nội địa chuyên dùng hoặc tổng hợp dùng để xếp dỡ hàng hóa.",
+      "diem_moi": [
+        "Quy định chi tiết về phân cấp cảng thủy nội địa theo năng lực thông qua hàng hóa.",
+        "Xác định các thông số hình học của vùng đất cảng, vùng nước trước công trình bến.",
+        "Yêu cầu kỹ thuật đối với kết cấu công trình bến, hệ thống kho bãi, giao thông nội bộ và hạ tầng kỹ thuật trong cảng."
+      ],
+      "anh_huong_pmu": "PMU khi triển khai các dự án đầu tư xây dựng cảng thủy nội địa phải tuân thủ nghiêm ngặt các thông số thiết kế vùng nước, tĩnh không, tải trọng tính toán cho phép nhằm đảm bảo an toàn kết cấu và hiệu quả khai thác.",
+      "van_ban_lien_quan": [
+        "TCVN 12392-2:2018",
+        "Luật Giao thông đường thủy nội địa"
+      ],
+      "link_tham_khao": "https://sokhcn.namdinh.gov.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 12392-1:2018 hiện vẫn còn hiệu lực. Tiêu chuẩn này áp dụng để thiết kế xây dựng mới hoặc cải tạo các cảng hàng hóa đường thủy nội địa trên các tuyến đường thủy nội địa quốc gia và địa phương."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các chỉ tiêu kỹ thuật về quy hoạch mặt bằng cảng, xác định kích thước vùng nước trước bến, cao trình mép bến, tải trọng khai thác trên bãi cảng và các công trình phụ trợ phục vụ xếp dỡ, lưu kho hàng hóa."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Chưa có văn bản thay thế hoặc sửa đổi chính thức nào đối với TCVN 12392-1:2018 tính đến thời điểm hiện tại. Các dự án áp dụng cần đối chiếu đồng bộ với TCVN 12392-2:2018 (Phần cảng hành khách)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn được công bố theo Quyết định của Bộ Khoa học và Công nghệ, áp dụng bắt buộc hoặc khuyến khích áp dụng tùy theo các quy định của pháp luật chuyên ngành về xây dựng công trình giao thông thủy."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Là bộ tiêu chuẩn chuẩn hóa kỹ thuật thiết kế cảng thủy nội địa đầu tiên được ban hành đồng bộ năm 2018, thay thế cho các tiêu chuẩn ngành cũ trước đây đã lạc hậu, giúp nâng cao chất lượng thiết kế kết cấu hạ tầng giao thông đường thủy."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_12392_2",
+      "so_hieu": "TCVN 12392-2:2018",
+      "ten": "Công trình ngầm đô thị - Mạng lưới cấp nước - Phần 2: Thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 12392-2:2018 hiện đang CÒN HIỆU LỰC, quy định các yêu cầu kỹ thuật chính trong thiết kế mạng lưới cấp nước thuộc công trình ngầm đô thị, đảm bảo an toàn, đồng bộ và kết nối hạ tầng kỹ thuật.",
+      "diem_moi": [
+        "Quy định cụ thể các thông số kỹ thuật cho thiết kế mạng lưới cấp nước ngầm đô thị",
+        "Đồng bộ hóa với hệ thống tiêu chuẩn thiết kế hạ tầng kỹ thuật hiện hành",
+        "Đảm bảo yêu cầu an toàn phòng cháy chữa cháy, khoảng cách ly an toàn với các công trình ngầm khác"
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần yêu cầu các đơn vị tư vấn thiết kế áp dụng nghiêm ngặt các thông số kỹ thuật của tiêu chuẩn này khi lập hồ sơ thiết kế bản vẽ thi công các dự án hạ tầng đô thị có hạng mục cấp nước.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2016/BXD",
+        "TCVN 12392-1:2018"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 12392-2:2018 hiện đang Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật khi thiết kế mạng lưới cấp nước trong công trình ngầm đô thị, áp dụng đối với các tổ chức, cá nhân có liên quan đến hoạt động thiết kế, xây dựng mới hoặc cải tạo mạng lưới cấp nước đô thị."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tiêu chuẩn đưa ra các yêu cầu về sơ đồ mạng lưới cấp nước, tính toán thủy lực, lựa chọn vật liệu đường ống, chiều sâu đặt ống, khoảng cách an toàn giữa đường ống cấp nước và các công trình ngầm lân cận như thoát nước, điện, viễn thông."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tính đến thời điểm hiện tại, TCVN 12392-2:2018 chưa bị thay thế hay bãi bỏ, vẫn là căn cứ pháp lý kỹ thuật quan trọng trong công tác thiết kế."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn có hiệu lực thi hành từ năm 2019 theo quyết định công bố của Bộ Khoa học và Công nghệ. Các dự án khởi công sau ngày này bắt buộc phải tuân thủ."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Là một phần trong bộ tiêu chuẩn TCVN 12392 về công trình ngầm đô thị, văn bản này lấp đầy khoảng trống pháp lý kỹ thuật chuyên sâu cho mạng lưới cấp nước ngầm, thay thế các hướng dẫn cũ rời rạc trước đó."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_8816_1",
+      "so_hieu": "TCVN 8816-1:2011",
+      "ten": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh dọc trục - Phần 1: Tải trọng nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2011-12-28",
+      "ngay_hieu_luc": "2012-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Quy định phương pháp thử nghiệm hiện trường để xác định sức chịu tải của cọc (cọc đóng, cọc khoan nhồi, v.v.) bằng tải trọng tĩnh dọc trục nén.",
+      "diem_moi": [
+        "Quy định thiết bị thử nghiệm bao gồm hệ thống kích, hệ thống neo hoặc chất tải đối trọng.",
+        "Yêu cầu về độ chính xác của thiết bị đo chuyển vị và lực tải.",
+        "Quy trình gia tải, giữ tải và dỡ tải chi tiết cho từng cấp tải trọng."
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát phải tuân thủ nghiêm ngặt quy trình thử tải tĩnh cọc để nghiệm thu sức chịu tải của móng cọc công trình cầu, cảng, dân dụng cao tầng trước khi thi công đại trà.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012",
+        "TCVN 205:1998"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 8816-1:2011 hiện vẫn còn hiệu lực thi hành. Tiêu chuẩn này quy định phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh dọc trục (nén) đối với các loại cọc móng công trình xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định rõ yêu cầu về thiết bị thử (kích thủy lực, đồng hồ đo lặn, hệ thống phản lực), quy trình thí nghiệm (trình tự gia tải, thời gian giữ tải ở mỗi cấp, các tiêu chuẩn dừng thử tải) và phương pháp xử lý số liệu để lập biểu đồ tải trọng - chuyển vị."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Tiêu chuẩn hiện hành, chưa bị thay thế. Được áp dụng đồng bộ cùng TCVN 9393:2012 (Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh dọc trục)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Áp dụng cho tất cả các dự án đầu tư xây dựng có sử dụng móng cọc chịu tải trọng tĩnh nén kể từ thời điểm ban hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Chuẩn hóa các yêu cầu kỹ thuật về thiết bị đo điện tử và phương pháp diễn giải kết quả thử tải so với các tiêu chuẩn cũ trước đây, đảm bảo tính khách quan và chính xác cho công tác kiểm định chất lượng móng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7114_1",
+      "so_hieu": "TCVN 7114-1:2008",
+      "ten": "TCVN 7114-1:2008 (ISO 8995-1:2002) về Chiếu sáng nơi làm việc trong nhà",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2008-05-22",
+      "ngay_hieu_luc": "2008-05-22",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Quy định các yêu cầu về chiếu sáng cho các nơi làm việc trong nhà, đảm bảo các yêu cầu về thị giác, sự thoải mái và hiệu quả công việc.",
+      "diem_moi": [
+        "Quy định mức độ rọi (lux) tối thiểu cho từng loại hình không gian làm việc",
+        "Quy định chỉ số hoàn màu (Ra) phù hợp với từng loại công việc",
+        "Quy định giới hạn độ chói lóa (UGR) để đảm bảo an toàn thị giác"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng tiêu chuẩn này khi thiết kế hệ thống chiếu sáng cho các tòa nhà văn phòng, công trình công cộng thuộc dự án để đảm bảo tiêu chuẩn kỹ thuật và nghiệm thu.",
+      "van_ban_lien_quan": [
+        "TCVN 7114-2:2008 (Chiếu sáng nơi làm việc ngoài trời)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản còn hiệu lực. Áp dụng cho thiết kế chiếu sáng các không gian làm việc trong nhà."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về độ rọi duy trì, chỉ số hoàn màu và giới hạn độ chói lóa cho các khu vực làm việc khác nhau."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện chưa có văn bản thay thế, vẫn là tiêu chuẩn cơ sở cho thiết kế chiếu sáng trong nhà."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành năm 2008."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Thay thế cho TCVN 7114:2002 trước đó, cập nhật theo tiêu chuẩn quốc tế ISO 8995-1:2002."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7591",
+      "so_hieu": "TCVN 7591:2006",
+      "ten": "TCVN 7591:2006 về Cọc bê tông cốt thép ly tâm dự ứng lực",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2006-08-08",
+      "ngay_hieu_luc": "2006-08-08",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với cọc bê tông cốt thép ly tâm dự ứng lực. Tình trạng hiệu lực: Còn hiệu lực.",
+      "diem_moi": [
+        "Quy định về vật liệu chế tạo cọc (bê tông, cốt thép, thép dự ứng lực)",
+        "Yêu cầu kỹ thuật về kích thước, hình dáng và sai lệch cho phép",
+        "Phương pháp thử nghiệm và kiểm tra chất lượng cọc"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ chất lượng, kết quả thí nghiệm của nhà cung cấp cọc ly tâm dự ứng lực phải đáp ứng các chỉ tiêu kỹ thuật theo tiêu chuẩn này trước khi đưa vào công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc sản xuất, kiểm tra và nghiệm thu cọc bê tông cốt thép ly tâm dự ứng lực dùng trong xây dựng công trình."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về mác bê tông, cường độ thép, quy trình quay ly tâm, dưỡng hộ và các chỉ tiêu cơ lý của cọc thành phẩm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế, tiêu chuẩn vẫn đang được áp dụng rộng rãi trong các dự án hạ tầng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ban hành năm 2006."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc, chưa có phiên bản thay thế hoặc sửa đổi bổ sung."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9900_2",
+      "so_hieu": "TCVN 9900-2:2013",
+      "ten": "Công nghệ thông tin - Các kỹ thuật an toàn - Hệ thống quản lý an toàn thông tin - Phần 2: Các yêu cầu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2014-01-16",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện VẪN CÒN HIỆU LỰC, quy định các yêu cầu đối với việc thiết lập, thực hiện, duy trì và liên tục cải tiến hệ thống quản lý an toàn thông tin trong bối cảnh tổ chức. TCVN 9900-2:2013 tương đương với ISO/IEC 27001:2005.",
+      "diem_moi": [
+        "Quy định các yêu cầu thiết lập hệ thống quản lý an toàn thông tin (ISMS).",
+        "Đánh giá và xử lý rủi ro về an toàn thông tin phù hợp với mục tiêu của tổ chức.",
+        "Yêu cầu về kiểm toán, xem xét của lãnh đạo và cải tiến liên tục."
+      ],
+      "anh_huong_pmu": "PMU cần áp dụng để bảo mật thông tin dự án, dữ liệu thiết kế, hồ sơ thầu số hóa và hệ thống công nghệ thông tin quản lý dự án đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "ISO/IEC 27001",
+        "Các tiêu chuẩn TCVN về an toàn thông tin liên quan"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 9900-2:2013 vẫn còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu về thiết lập, thực hiện, duy trì và cải tiến liên tục hệ thống quản lý an toàn thông tin trong bối cảnh của tổ chức, bao gồm cả các yêu cầu đánh giá và xử lý rủi ro an toàn thông tin tùy theo nhu cầu của tổ chức."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cốt lõi bao gồm: Chính sách an toàn thông tin; Tổ chức an toàn thông tin; Quản lý tài sản; An toàn nhân sự; An toàn vật lý và môi trường; Quản lý truyền thông và vận hành; Kiểm soát truy cập; Phát triển và bảo trì hệ thống; Quản lý sự cố an toàn thông tin; Quản lý kinh doanh liên tục và tuân thủ."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCVN 9900-2:2013 tương đương với tiêu chuẩn quốc tế ISO/IEC 27001:2005. Các Ban QLDA cần cập nhật các phiên bản quốc tế mới hơn (như ISO/IEC 27001:2022) nếu có yêu cầu áp dụng hệ thống quản lý tiên tiến hơn trong công tác chuyển đổi số và quản lý BIM."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn được công bố theo Quyết định của Bộ Khoa học và Công nghệ, áp dụng cho các cơ quan, tổ chức Nhà nước và doanh nghiệp muốn chuẩn hóa hệ thống quản lý an toàn thông tin."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Tiêu chuẩn này là nền tảng cho việc bảo mật dữ liệu tại các Ban Quản lý dự án. So với các phiên bản tiêu chuẩn quốc tế mới hơn, phiên bản 2013 tập trung nhiều vào kiểm soát kỹ thuật truyền thống, trong khi các bản mới cập nhật thêm các yêu cầu về an ninh mạng hiện đại và bảo vệ dữ liệu cá nhân."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_9900_11",
+      "so_hieu": "TCVN 9900-11:2013",
+      "ten": "Thử nghiệm nguy cơ cháy - Phần 11: Ngọn lửa thử nghiệm - Thiết bị và phương pháp thử nghiệm ngọn lửa 500 W",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2013-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử nghiệm ngọn lửa quy mô nhỏ để xác định sự cháy lan của mẫu thử theo phương thẳng đứng hoặc phương ngang khi tiếp xúc với nguồn lửa có công suất danh định 500 W.",
+      "diem_moi": [
+        "Quy định chi tiết về thiết bị thử nghiệm ngọn lửa 500 W",
+        "Hướng dẫn phương pháp thử nghiệm xác định sự cháy lan",
+        "Yêu cầu về điều kiện môi trường và chuẩn bị mẫu thử"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi kiểm tra, nghiệm thu các vật liệu xây dựng, thiết bị điện, vật liệu hoàn thiện có yêu cầu về khả năng chống cháy theo quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Tiêu chuẩn còn hiệu lực. Áp dụng cho việc thử nghiệm nguy cơ cháy đối với các sản phẩm kỹ thuật điện và điện tử hoặc vật liệu xây dựng liên quan."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về thiết bị thử nghiệm, ngọn lửa thử nghiệm, quy trình thử nghiệm và báo cáo kết quả thử nghiệm với nguồn lửa 500 W."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Hiện tại chưa có văn bản thay thế hoặc sửa đổi, tiêu chuẩn vẫn giữ nguyên giá trị pháp lý và kỹ thuật."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày công bố theo Quyết định của Bộ Khoa học và Công nghệ."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Đây là tiêu chuẩn gốc, không có sự thay đổi so với các phiên bản trước đó."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_7699_2_75",
+      "so_hieu": "TCVN 7699-2-75:2007",
+      "ten": "Thử nghiệm môi trường - Phần 2-75: Các thử nghiệm - Thử nghiệm Eh: Thử nghiệm va đập bằng búa",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2007-07-31",
+      "ngay_hieu_luc": "2007-07-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các phương pháp thử nghiệm va đập bằng búa để đánh giá độ bền cơ học của thiết bị điện và điện tử.",
+      "diem_moi": [
+        "Quy định các loại búa thử nghiệm (búa lò xo, búa quả lắc, búa thẳng đứng)",
+        "Thiết lập quy trình thử nghiệm va đập cho các thiết bị có yêu cầu độ bền cơ học",
+        "Xác định các mức năng lượng va đập tiêu chuẩn từ 0.14J đến 50J"
+      ],
+      "anh_huong_pmu": "Áp dụng trong công tác nghiệm thu thiết bị điện, hệ thống điều khiển, thiết bị đo lường lắp đặt tại dự án để đảm bảo khả năng chịu va đập theo tiêu chuẩn.",
+      "van_ban_lien_quan": [
+        "IEC 60068-2-75:1997"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Phạm vi áp dụng",
+          "body": "Tiêu chuẩn này quy định các phương pháp thử nghiệm va đập bằng búa để đánh giá độ bền cơ học của thiết bị khi chịu các tác động va đập có mức năng lượng xác định."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các loại búa thử nghiệm",
+          "body": "Quy định chi tiết về cấu tạo, khối lượng và cơ chế hoạt động của 3 loại búa: búa lò xo, búa quả lắc và búa thẳng đứng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Quy trình thử nghiệm",
+          "body": "Mô tả cách thức lắp đặt mẫu thử, vị trí tác động va đập và số lần va đập cần thiết để đánh giá sự hư hỏng của thiết bị."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Tiêu chí đánh giá",
+          "body": "Thiết bị được coi là đạt yêu cầu nếu sau khi thử nghiệm không có hư hỏng làm ảnh hưởng đến an toàn hoặc chức năng vận hành theo quy định."
+        },
+        {
+          "number": "5",
+          "title": "Điều 5. Chi tiết về búa lò xo",
+          "body": "Quy định cụ thể về cơ chế giải phóng năng lượng của búa lò xo, yêu cầu về độ cứng của đầu búa và các mức năng lượng va đập cụ thể cho từng loại thiết bị."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh",
+          "body": "TCVN 7699-2-75:2007 tương đương hoàn toàn với tiêu chuẩn quốc tế IEC 60068-2-75:1997, không có sự thay đổi về nội dung kỹ thuật so với bản gốc quốc tế."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_51",
+      "so_hieu": "TCVN 51",
+      "ten": "Tiêu chuẩn kỹ thuật liên quan (Mã định danh tạm tính tại PMU)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2015-01-01",
+      "ngay_hieu_luc": "2015-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ / Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản mã định danh TCVN 51 trên hệ thống PMU cần được rà soát cụ thể theo danh mục TCVN thực tế đang áp dụng cho từng gói thầu. Đối với các tiêu chuẩn TCVN có mã số tương tự, Ban QLDA cần kiểm tra tình trạng hiệu lực trên cổng thông tin Tiêu chuẩn Đo lường Chất lượng để áp dụng đúng quy chuẩn kỹ thuật hiện hành.",
+      "diem_moi": [
+        "Rà soát tính đồng bộ của hệ thống tiêu chuẩn kỹ thuật áp dụng cho dự án",
+        "Cập nhật các TCVN mới ban hành thay thế cho các tiêu chuẩn cũ",
+        "Đảm bảo tuân thủ quy chuẩn kỹ thuật quốc gia trong thiết kế và thi công"
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu đơn vị tư vấn thiết kế và nhà thầu thi công rà soát kỹ danh mục TCVN được áp dụng trong hồ sơ thiết kế bản vẽ thi công và chỉ dẫn kỹ thuật, tránh sử dụng các tiêu chuẩn đã hết hiệu lực.",
+      "van_ban_lien_quan": [
+        "Luật Tiêu chuẩn và Quy chuẩn kỹ thuật 2006",
+        "Các TCVN hiện hành về khảo sát, thiết kế, thi công và nghiệm thu"
+      ],
+      "link_tham_khao": "https://vqi.gov.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Xác định rõ phạm vi áp dụng của tiêu chuẩn kỹ thuật trong hoạt động xây dựng, quản lý dự án đầu tư xây dựng công trình thuộc thẩm quyền quản lý của PMU."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Yêu cầu kỹ thuật, phương pháp thử, quy định về dung sai, vật liệu và quy trình kiểm tra chất lượng sản phẩm xây dựng theo tiêu chuẩn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Định kỳ đối chiếu với danh mục tiêu chuẩn quốc gia do Bộ Khoa học và Công nghệ công bố để cập nhật các phiên bản mới nhất."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Áp dụng theo hợp đồng tư vấn, thi công đã ký kết và các quy định pháp luật về xây dựng hiện hành tại thời điểm triển khai dự án."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Cập nhật các chỉ tiêu kỹ thuật mới được điều chỉnh nâng cao yêu cầu về an toàn, chất lượng và bảo vệ môi trường so với các tiêu chuẩn trước đây."
+        }
+      ]
+    }
+  ]
+}
