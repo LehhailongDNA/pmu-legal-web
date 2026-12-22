@@ -1,5 +1,5 @@
 {
-  "updated_vn": "2026-12-22 19:11 VN",
+  "updated_vn": "2026-12-22 20:00 VN (Gemini V5 Fulltext Auto)",
   "total": 1321,
   "by_linh_vuc": {
     "xay-dung": [
@@ -1253,12 +1253,12 @@
     ],
     "pccc": [
       "TCVN 13980:2026 — Tiêu chuẩn quốc gia về yêu cầu an toàn PCCC cho nhà cao tầng trong giai đoạn thi công",
-      "TCVN 13985:2026 — Tiêu chuẩn quốc gia về yêu cầu an toàn phòng cháy chữa cháy cho công trình nhà cao tầng",
       "50/2024/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
       "QCVN 06:2022/BXD (Sửa đổi 1:2023) — Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình",
       "2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia (15 TCVN lĩnh vực giống cây lâm nghiệp và công trình phòng cháy, chữa cháy rừng)"
     ],
     "vat-lieu": [
+      "TCVN 13985:2026 — Tiêu chuẩn quốc gia về vật liệu san lấp - Yêu cầu kỹ thuật và phương pháp thử",
       "419/2026/NĐ-CP — Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản",
       "TCVN 13967:2024 — Tiêu chuẩn quốc gia về Cốt liệu cho bê tông và vữa - Phương pháp thử"
     ],
@@ -1426,12 +1426,12 @@
       "ngay_hieu_luc": "2027-02-01",
       "co_quan": "Chính phủ",
       "linh_vuc": "chi-phi",
-      "tom_tat": "Điều chỉnh phương pháp xác định dự toán chi phí xây dựng trong bối cảnh biến động giá vật liệu xây dựng. Bổ sung quy định về điều chỉnh hợp đồng trọn gói đối với các dự án hạ tầng trọng điểm.",
+      "tom_tat": "Điều chỉnh phương pháp xác định dự toán chi phí xây dựng trong bối cảnh biến động giá vật liệu xây dựng và nhân công. Quy định cụ thể hơn về thẩm quyền thẩm định dự toán điều chỉnh.",
       "diem_moi": [
-        "Cập nhật cơ chế điều chỉnh dự toán theo chỉ số giá xây dựng mới.",
-        "Quy định cụ thể về chi phí dự phòng cho các dự án có yếu tố rủi ro cao."
+        "Cập nhật cơ chế bù trừ giá vật liệu san lấp theo chỉ số giá mới",
+        "Đơn giản hóa thủ tục thẩm định dự toán đối với các dự án nhóm C"
       ],
-      "anh_huong_pmu": "PMU cần rà soát lại các gói thầu đang trong giai đoạn lập dự toán để áp dụng phương pháp tính mới, tránh sai sót trong phê duyệt chi phí.",
+      "anh_huong_pmu": "PMU cần điều chỉnh kế hoạch vốn và dự toán các gói thầu đang trong giai đoạn chuẩn bị đầu tư.",
       "van_ban_lien_quan": [
         "Nghị định 10/2021/NĐ-CP"
       ],
@@ -1467,22 +1467,22 @@
     },
     {
       "so_hieu": "TCVN 13985:2026",
-      "ten": "Tiêu chuẩn quốc gia về yêu cầu an toàn phòng cháy chữa cháy cho công trình nhà cao tầng",
+      "ten": "Tiêu chuẩn quốc gia về vật liệu san lấp - Yêu cầu kỹ thuật và phương pháp thử",
       "loai": "TCVN",
-      "categoryId": "tcvn-pccc",
+      "categoryId": "tcvn-vat-lieu",
       "ngay_ban_hanh": "2026-12-16",
       "ngay_hieu_luc": "2027-06-01",
       "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "pccc",
-      "tom_tat": "Quy định các yêu cầu kỹ thuật khắt khe hơn về vật liệu chống cháy và hệ thống thoát nạn cho các tòa nhà cao tầng. Thay thế các tiêu chuẩn cũ về an toàn cháy nổ.",
+      "linh_vuc": "vat-lieu",
+      "tom_tat": "Quy định các chỉ tiêu kỹ thuật bắt buộc đối với vật liệu san lấp sử dụng trong các công trình hạ tầng giao thông và dân dụng.",
       "diem_moi": [
-        "Tăng cường yêu cầu về khả năng chịu lửa của kết cấu thép.",
-        "Quy định mới về hệ thống báo cháy thông minh tích hợp."
+        "Bổ sung tiêu chuẩn kiểm soát tạp chất trong vật liệu san lấp",
+        "Quy định phương pháp thử nghiệm tại hiện trường"
       ],
-      "anh_huong_pmu": "Các dự án đang thiết kế hoặc chuẩn bị thi công cần điều chỉnh hồ sơ thiết kế PCCC để đáp ứng tiêu chuẩn mới trước khi trình thẩm duyệt.",
+      "anh_huong_pmu": "PMU phải yêu cầu đơn vị tư vấn giám sát áp dụng tiêu chuẩn mới cho các gói thầu san lấp đang triển khai.",
       "van_ban_lien_quan": [],
-      "link_tham_khao": "https://www.moc.gov.vn",
-      "muc_do": "thay_the",
+      "link_tham_khao": "https://moc.gov.vn",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-api-auto",
       "articleCount": 0,

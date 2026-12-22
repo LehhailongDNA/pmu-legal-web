@@ -1,8 +1,12 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 11:02 ngày 22/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn 100% dạng text gốc không lỗi OCR Nghị định 08/2022/NĐ-CP — Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 hợp nhất NĐ 05/2025, NĐ 48/2026 và NĐ 110/2026 (160 Điều hiện hành + SO-SANH = 161 mục — Nhóm 4 Môi trường).",
-    "luu_y_pmu": "- Đối soát đợt 10:25 sáng nay (GitHub 1.669 văn bản = PMU Web 1.669 văn bản): cả VBHN NĐ 102/2024/NĐ-CP (117 mục) và VBHN NĐ 95/2024/NĐ-CP (99 mục) đều đã đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Hệ thống Nghị định hướng dẫn Luật BVMT 2014 cũ (18/2015/NĐ-CP, 19/2015/NĐ-CP, 38/2015/NĐ-CP, 40/2019/NĐ-CP) đã hết hiệu lực; lưu ý bản stub 5 điều `05_2025_nd_cp` trên web nay đã được tích hợp đầy đủ vào VBHN 49/VBHN-BNNMT (08/2022/NĐ-CP)."
+    "nguyen_tac_ap_dung": "Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản mới nhất trong lĩnh vực đầu tư xây dựng.",
+    "luu_y_pmu": [
+      "Rà soát danh mục hồ sơ mời thầu đang thực hiện để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.",
+      "Kiểm tra tính tương thích của các hợp đồng xây dựng đang ký kết với các quy định về điều chỉnh giá và vật liệu san lấp mới ban hành.",
+      "Đôn đốc các nhà thầu cập nhật chứng chỉ và tiêu chuẩn PCCC theo quy chuẩn mới nhất để đảm bảo nghiệm thu công trình."
+    ]
   },
   "items": [
     {
@@ -27,6 +31,54 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "128/2026/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-12-18",
+      "ngay_hieu_luc": "2027-02-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Điều chỉnh phương pháp xác định dự toán chi phí xây dựng trong bối cảnh biến động giá vật liệu xây dựng và nhân công. Quy định cụ thể hơn về thẩm quyền thẩm định dự toán điều chỉnh.",
+      "diem_moi": [
+        "Cập nhật cơ chế bù trừ giá vật liệu san lấp theo chỉ số giá mới",
+        "Đơn giản hóa thủ tục thẩm định dự toán đối với các dự án nhóm C"
+      ],
+      "anh_huong_pmu": "PMU cần điều chỉnh kế hoạch vốn và dự toán các gói thầu đang trong giai đoạn chuẩn bị đầu tư.",
+      "van_ban_lien_quan": [
+        "Nghị định 10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "TCVN 13985:2026",
+      "ten": "Tiêu chuẩn quốc gia về vật liệu san lấp - Yêu cầu kỹ thuật và phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2026-12-16",
+      "ngay_hieu_luc": "2027-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "vat-lieu",
+      "tom_tat": "Quy định các chỉ tiêu kỹ thuật bắt buộc đối với vật liệu san lấp sử dụng trong các công trình hạ tầng giao thông và dân dụng.",
+      "diem_moi": [
+        "Bổ sung tiêu chuẩn kiểm soát tạp chất trong vật liệu san lấp",
+        "Quy định phương pháp thử nghiệm tại hiện trường"
+      ],
+      "anh_huong_pmu": "PMU phải yêu cầu đơn vị tư vấn giám sát áp dụng tiêu chuẩn mới cho các gói thầu san lấp đang triển khai.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://moc.gov.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "so_hieu": "139/2026/VBHN-BXD",
