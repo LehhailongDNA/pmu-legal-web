@@ -5956,6 +5956,24 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7937_1_2009",
+              "docCode": "TCVN 7937-1:2009",
+              "title": "Tiêu chuẩn quốc gia TCVN 7937-1:2009 về Công nghiệp đốt gài mìn - An toàn - Phần 1: Yêu cầu chung",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7326_1",
+              "docCode": "TCVN 7326-1:2003",
+              "title": "Thiết bị điện gia dụng và các thiết bị điện tương tự - An toàn - Phần 1: Yêu cầu chung",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9671,6 +9689,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7674",
+              "docCode": "TCVN 7674:2007",
+              "title": "Đồ hộp - Xác định hàm lượng clorua (phương pháp chuẩn độ)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12158,6 +12185,24 @@
               "id": "tcvn_7863",
               "docCode": "TCVN 7863:2008",
               "title": "Cọc - Phương pháp thí nghiệm nén tĩnh dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8499",
+              "docCode": "TCVN 8499:2011",
+              "title": "Cọc ống thép - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8498_2010",
+              "docCode": "TCVN 8498:2010",
+              "title": "Cọc ống thép - Thi công và nghiệm thu",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -15063,6 +15108,42 @@
               "id": "tcvn_66",
               "docCode": "TCVN 66:1992",
               "title": "Tiêu chuẩn Việt Nam về Hệ thống tài liệu thiết kế xây dựng - Quy định chung",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8503_2010",
+              "docCode": "TCVN 8503:2010",
+              "title": "Tiêu chuẩn quốc gia TCVN 8503:2010 về Công nghệ thông tin - Kỹ thuật mật mã - Các chế độ hoạt động của khối mật mã",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6615_1_2009",
+              "docCode": "TCVN 6615-1:2009",
+              "title": "Tiêu chuẩn quốc gia TCVN 6615-1:2009 về Sự tương thích điện từ (EMC) - Phần 1: Miễn nhiễm đối với thiết bị gia dụng, dụng cụ điện và các thiết bị tương tự - Yêu cầu cơ bản",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7684_2007",
+              "docCode": "TCVN 7684:2007",
+              "title": "Đường ô tô - Yêu cầu thiết kế hình học",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5175",
+              "docCode": "TCVN 5175:1990",
+              "title": "Hệ thống tài liệu thiết kế xây dựng. Ký hiệu quy ước vật liệu xây dựng trên bản vẽ",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

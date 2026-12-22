@@ -23337,6 +23337,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8499",
+      "so_hieu": "TCVN 8499:2011",
+      "ten": "Cọc ống thép - Thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2011-03-25",
+      "ngay_hieu_luc": "2011-04-25",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Quy định các yêu cầu kỹ thuật đối với việc thi công và nghiệm thu cọc ống thép trong các công trình xây dựng (công trình dân dụng, công nghiệp, giao thông, thủy lợi).",
+      "diem_moi": [
+        "Quy định chi tiết công tác chuẩn bị thi công cọc ống thép",
+        "Quy định quy trình đóng, ép, hạ cọc ống thép xuống đất",
+        "Quy định công tác kiểm tra, giám sát chất lượng và nghiệm thu mối nối, cao độ cọc"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu tuân thủ nghiêm ngặt quy trình thi công cọc ống thép, đặc biệt là công tác kiểm tra chất lượng mối hàn và độ vuông góc, độ sâu hạ cọc trong các dự án hạ tầng, cảng biển hoặc móng công trình lớn.",
+      "van_ban_lien_quan": [
+        "TCVN 4453:1995",
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8594_2011",
       "so_hieu": "TCVN 8594:2011",
       "ten": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế cửa van phẳng",
@@ -23714,6 +23742,62 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8498_2010",
+      "so_hieu": "TCVN 8498:2010",
+      "ten": "Cọc ống thép - Thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-01-20",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn quốc gia quy định các yêu cầu kỹ thuật đối với công tác thi công và nghiệm thu cọc ống thép trong các công trình xây dựng dân dụng, công nghiệp và giao thông.",
+      "diem_moi": [
+        "Quy định chi tiết công tác chuẩn bị thi công cọc ống thép.",
+        "Quy định phương pháp và dung sai cho phép trong quá trình đóng, ép và hạ cọc.",
+        "Hướng dẫn công tác nghiệm thu chất lượng cọc ống thép sau khi thi công."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng để kiểm tra hồ sơ thiết kế, giám sát thi công và nghiệm thu các hạng mục móng cọc ống thép trong các công trình giao thông, thủy lợi hoặc dân dụng có sử dụng loại cọc này.",
+      "van_ban_lien_quan": [
+        "TCVN 5308:1991",
+        "TCVN 9394:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_8503_2010",
+      "so_hieu": "TCVN 8503:2010",
+      "ten": "Tiêu chuẩn quốc gia TCVN 8503:2010 về Công nghệ thông tin - Kỹ thuật mật mã - Các chế độ hoạt động của khối mật mã",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2010-12-28",
+      "ngay_hieu_luc": "2011-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 8503:2010 hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các chế độ hoạt động của khối mật mã được sử dụng để bảo vệ tính bảo mật và toàn vẹn của dữ liệu trong các hệ thống công nghệ thông tin, áp dụng cho các cơ quan, tổ chức có liên quan đến việc ứng dụng và phát triển công nghệ thông tin.",
+      "diem_moi": [
+        "Quy định các chế độ hoạt động của khối mật mã (mã hóa khối).",
+        "Hướng dẫn kỹ thuật áp dụng cho việc bảo mật dữ liệu số.",
+        "Đảm bảo tính tương thích và an toàn thông tin trong các dự án CNTT."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA khi triển khai gói thầu CNTT, hệ thống camera giám sát, cơ sở dữ liệu hoặc phần mềm quản lý dự án có cấu phần an toàn thông tin/mật mã phải tuân thủ các tiêu chuẩn kỹ thuật về mã hóa dữ liệu theo quy định hiện hành.",
+      "van_ban_lien_quan": [
+        "Luật An toàn thông tin mạng 2015",
+        "Nghị định số 85/2016/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -25367,6 +25451,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6615_1_2009",
+      "so_hieu": "TCVN 6615-1:2009",
+      "ten": "Tiêu chuẩn quốc gia TCVN 6615-1:2009 về Sự tương thích điện từ (EMC) - Phần 1: Miễn nhiễm đối với thiết bị gia dụng, dụng cụ điện và các thiết bị tương tự - Yêu cầu cơ bản",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2009-12-25",
+      "ngay_hieu_luc": "2010-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TCVN 6615-1:2009 hiện vẫn còn hiệu lực, quy định các yêu cầu cơ bản về miễn nhiễm điện từ đối với thiết bị gia dụng, dụng cụ điện và các thiết bị tương tự hoạt động bằng điện lưới hoặc pin.",
+      "diem_moi": [
+        "Quy định mức giới hạn miễn nhiễm đối với các nhiễu điện từ tần số radio và tần số công nghiệp.",
+        "Áp dụng phương pháp thử nghiệm tiêu chuẩn cho các thiết bị điện và điện tử dân dụng, thiết bị chiếu sáng.",
+        "Đảm bảo thiết bị hoạt động bình thường trong môi trường điện từ mà không gây ra hoặc chịu ảnh hưởng bởi nhiễu không mong muốn."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý khi mua sắm, lắp đặt và nghiệm thu các thiết bị điện, thiết bị chiếu sáng, thiết bị cơ điện (ME) trong các công trình dân dụng và hạ tầng do Ban quản lý dự án làm chủ đầu tư, đảm bảo thiết bị đáp ứng quy chuẩn kỹ thuật tương thích điện từ.",
+      "van_ban_lien_quan": [
+        "TCVN 6615-2:2009"
+      ],
+      "link_tham_khao": "https://sokhoahoccongthuong.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8217",
       "so_hieu": "TCVN 8217:2009",
       "ten": "Cọc ống bê tông ly tâm ứng suất trước",
@@ -25665,6 +25776,34 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7937_1_2009",
+      "so_hieu": "TCVN 7937-1:2009",
+      "ten": "Tiêu chuẩn quốc gia TCVN 7937-1:2009 về Công nghiệp đốt gài mìn - An toàn - Phần 1: Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2009-06-18",
+      "ngay_hieu_luc": "2009-07-06",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG HIỆU LỰC: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu chung về an toàn trong công nghiệp nổ mìn, bao gồm công tác vận chuyển, bảo quản, chuẩn bị và tiến hành nổ mìn trong xây dựng công trình, khai thác mỏ.",
+      "diem_moi": [
+        "Quy định chung về an toàn lao động đối với công tác vật liệu nổ công nghiệp",
+        "Yêu cầu kỹ thuật đối với kho chứa, phương tiện vận chuyển vật liệu nổ",
+        "Trách nhiệm của các tổ chức, cá nhân liên quan đến hoạt động nổ mìn"
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu các nhà thầu thi công sử dụng vật liệu nổ mìn (trong các dự án giao thông, hầm, san ủi địa hình đá) tuân thủ nghiêm ngặt các quy định về khoảng cách an toàn, bãi nổ, người chỉ huy nổ mìn và phương án nổ mìn được phê duyệt.",
+      "van_ban_lien_quan": [
+        "Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ",
+        "QCVN 01:2019/BCT"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -27086,6 +27225,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7674",
+      "so_hieu": "TCVN 7674:2007",
+      "ten": "Đồ hộp - Xác định hàm lượng clorua (phương pháp chuẩn độ)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2007-08-06",
+      "ngay_hieu_luc": "2007-08-20",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp chuẩn độ để xác định hàm lượng clorua trong các sản phẩm đồ hộp.",
+      "diem_moi": [
+        "Quy định rõ thiết bị, dụng cụ và thuốc thử cần thiết.",
+        "Hướng dẫn chi tiết quy trình chuẩn bị mẫu và tiến hành thử nghiệm.",
+        "Công thức tính toán kết quả hàm lượng clorua trong đồ hộp."
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn chuyên ngành vật liệu/thực phẩm, ít áp dụng trực tiếp cho các dự án quản lý đầu tư xây dựng hạ tầng cơ bản của PMU, trừ trường hợp có các hạng mục liên quan đến đánh giá chất lượng sản phẩm phục vụ đời sống hoặc y tế công cộng trực thuộc dự án.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "127_2007_nd_cp",
       "so_hieu": "127/2007/NĐ-CP",
       "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Tiêu chuẩn và Quy chuẩn kỹ thuật (ĐÃ HẾT HIỆU LỰC)",
@@ -27264,6 +27428,33 @@
       "van_ban_lien_quan": [],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7684_2007",
+      "so_hieu": "TCVN 7684:2007",
+      "ten": "Đường ô tô - Yêu cầu thiết kế hình học",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2007-07-27",
+      "ngay_hieu_luc": "2007-07-27",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 7684:2007 đã bị thay thế bởi TCVN 13592:2022 Đường ô tô - Yêu cầu thiết kế.",
+      "diem_moi": [
+        "Quy định các thông số hình học cơ bản cho đường ô tô",
+        "Áp dụng cho thiết kế mới và cải tạo nâng cấp đường ô tô",
+        "Đã được thay thế hoàn toàn bởi tiêu chuẩn mới năm 2022"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Cần cập nhật áp dụng TCVN 13592:2022 trong hồ sơ thiết kế.",
+      "van_ban_lien_quan": [
+        "TCVN 13592:2022"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
@@ -29863,6 +30054,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7326_1",
+      "so_hieu": "TCVN 7326-1:2003",
+      "ten": "Thiết bị điện gia dụng và các thiết bị điện tương tự - An toàn - Phần 1: Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "2003-12-31",
+      "ngay_hieu_luc": "2004-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi TCVN 5699-1:2010 (IEC 60335-1:2006). Nội dung quy định các yêu cầu an toàn chung đối với thiết bị điện gia dụng.",
+      "diem_moi": [
+        "Quy định yêu cầu an toàn chung cho thiết bị điện",
+        "Phân loại thiết bị theo mức độ bảo vệ chống điện giật",
+        "Yêu cầu về kết cấu, tính năng cơ lý và nhiệt"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi nghiệm thu thiết bị điện lắp đặt trong công trình, phải áp dụng tiêu chuẩn hiện hành thay thế là TCVN 5699-1:2010 để đảm bảo tính pháp lý và an toàn.",
+      "van_ban_lien_quan": [
+        "TCVN 5699-1:2010"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -34224,6 +34442,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_5175",
+      "so_hieu": "TCVN 5175:1990",
+      "ten": "Hệ thống tài liệu thiết kế xây dựng. Ký hiệu quy ước vật liệu xây dựng trên bản vẽ",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1990-01-01",
+      "ngay_hieu_luc": "1990-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Theo hệ thống tra cứu tiêu chuẩn, TCVN 5175:1990 hiện đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 7586:2006 (hoặc các tiêu chuẩn cập nhật về hệ thống tài liệu thiết kế xây dựng hiện hành). Văn bản quy định các ký hiệu quy ước dùng cho vật liệu xây dựng trên các bản vẽ thiết kế thuộc mọi chuyên ngành xây dựng.",
+      "diem_moi": [
+        "Quy định hệ thống ký hiệu quy ước đồ họa cho các loại vật liệu xây dựng.",
+        "Áp dụng cho việc lập bản vẽ thiết kế kiến trúc, kết cấu và các bộ môn kỹ thuật khác trong xây dựng.",
+        "Thống nhất cách thể hiện vật liệu trên bản vẽ kỹ thuật."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát các đơn vị tư vấn thiết kế áp dụng đúng tiêu chuẩn hiện hành (TCVN 7586:2006 hoặc các quy chuẩn mới nhất) thay vì sử dụng TCVN 5175:1990 đã hết hiệu lực, đảm bảo tính pháp lý và chuẩn hóa của hồ sơ thiết kế bản vẽ thi công.",
+      "van_ban_lien_quan": [
+        "TCVN 7586:2006"
+      ],
+      "link_tham_khao": "https://vbn.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
