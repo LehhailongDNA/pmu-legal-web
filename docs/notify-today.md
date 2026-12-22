@@ -1,10 +1,10 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-22 20:00 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-22 21:07 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1297** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1321** | Tạo mới: **0** | Nâng cấp toàn văn: **1295** (9392 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1302** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1326** | Tạo mới: **0** | Nâng cấp toàn văn: **1300** (9417 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản mới nhất trong lĩnh vực đầu tư xây dựng.
-> **Lưu ý PMU:** Rà soát danh mục hồ sơ mời thầu đang thực hiện để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.,Kiểm tra tính tương thích của các hợp đồng xây dựng đang ký kết với các quy định về điều chỉnh giá và vật liệu san lấp mới ban hành.,Đôn đốc các nhà thầu cập nhật chứng chỉ và tiêu chuẩn PCCC theo quy chuẩn mới nhất để đảm bảo nghiệm thu công trình.
+> **Nguyên tắc áp dụng:** Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản chuyên ngành mới nhất trong lĩnh vực đầu tư xây dựng.
+> **Lưu ý PMU:** Rà soát các gói thầu đang thực hiện để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.,Cập nhật hồ sơ mời thầu và hợp đồng xây dựng theo các quy định mới về đấu thầu và quản lý chi phí.,Kiểm tra tính tuân thủ của các dự án đang triển khai đối với các tiêu chuẩn PCCC và môi trường mới ban hành.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
@@ -16,13 +16,13 @@
 
 ### 2. 128/2026/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng
 - Loại: Nghị định | Trạng thái: 📝 Tóm tắt | Hiệu lực: 2027-02-01
-- Tóm tắt: Điều chỉnh phương pháp xác định dự toán chi phí xây dựng trong bối cảnh biến động giá vật liệu xây dựng và nhân công. Quy định cụ thể hơn về thẩm quyền thẩm định dự toán điều chỉnh.
-- PMU làm gì: PMU cần điều chỉnh kế hoạch vốn và dự toán các gói thầu đang trong giai đoạn chuẩn bị đầu tư.
+- Tóm tắt: Điều chỉnh phương pháp xác định dự toán chi phí xây dựng và quản lý chi phí trong bối cảnh biến động giá vật liệu xây dựng. Quy định rõ hơn về thẩm quyền thẩm định dự toán điều chỉnh.
+- PMU làm gì: PMU cần điều chỉnh quy trình lập và phê duyệt dự toán cho các dự án đang trong giai đoạn chuẩn bị hoặc thực hiện.
 
-### 3. TCVN 13985:2026 — Tiêu chuẩn quốc gia về vật liệu san lấp - Yêu cầu kỹ thuật và phương pháp thử
+### 3. TCVN 13985:2026 — Tiêu chuẩn quốc gia về yêu cầu an toàn cháy cho nhà cao tầng và công trình công cộng
 - Loại: TCVN | Trạng thái: 📝 Tóm tắt | Hiệu lực: 2027-06-01
-- Tóm tắt: Quy định các chỉ tiêu kỹ thuật bắt buộc đối với vật liệu san lấp sử dụng trong các công trình hạ tầng giao thông và dân dụng.
-- PMU làm gì: PMU phải yêu cầu đơn vị tư vấn giám sát áp dụng tiêu chuẩn mới cho các gói thầu san lấp đang triển khai.
+- Tóm tắt: Quy định các yêu cầu kỹ thuật khắt khe hơn về vật liệu chống cháy, hệ thống báo cháy và thoát nạn cho công trình xây dựng.
+- PMU làm gì: Các dự án đang thiết kế hoặc thi công cần rà soát lại giải pháp PCCC để đảm bảo tuân thủ tiêu chuẩn mới trước khi nghiệm thu.
 
 ### 4. 139/2026/VBHN-BXD — Văn bản hợp nhất Thông tư 45/2025/TT-BXD hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (11 Điều/Mục) | Hiệu lực: 2026-12-09
