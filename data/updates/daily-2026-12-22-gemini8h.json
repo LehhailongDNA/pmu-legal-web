@@ -1,8 +1,12 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 11:02 ngày 22/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn 100% dạng text gốc không lỗi OCR Nghị định 08/2022/NĐ-CP — Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 hợp nhất NĐ 05/2025, NĐ 48/2026 và NĐ 110/2026 (160 Điều hiện hành + SO-SANH = 161 mục — Nhóm 4 Môi trường).",
-    "luu_y_pmu": "- Đối soát đợt 10:25 sáng nay (GitHub 1.669 văn bản = PMU Web 1.669 văn bản): cả VBHN NĐ 102/2024/NĐ-CP (117 mục) và VBHN NĐ 95/2024/NĐ-CP (99 mục) đều đã đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Hệ thống Nghị định hướng dẫn Luật BVMT 2014 cũ (18/2015/NĐ-CP, 19/2015/NĐ-CP, 38/2015/NĐ-CP, 40/2019/NĐ-CP) đã hết hiệu lực; lưu ý bản stub 5 điều `05_2025_nd_cp` trên web nay đã được tích hợp đầy đủ vào VBHN 49/VBHN-BNNMT (08/2022/NĐ-CP)."
+    "nguyen_tac_ap_dung": "Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản chuyên ngành mới nhất trong lĩnh vực đầu tư xây dựng.",
+    "luu_y_pmu": [
+      "- Rà soát các dự án đang triển khai để cập nhật các quy định mới về định mức và thủ tục nghiệm thu.",
+      "- Cập nhật hồ sơ mời thầu và hợp đồng mẫu theo các quy định mới ban hành để đảm bảo tính pháp lý.",
+      "- Tổ chức phổ biến nội dung văn bản mới cho các bộ phận chuyên môn và nhà thầu liên quan."
+    ]
   },
   "items": [
     {
@@ -27,6 +31,54 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "128/2026/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-12-18",
+      "ngay_hieu_luc": "2027-02-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Điều chỉnh phương pháp xác định dự toán chi phí xây dựng trong bối cảnh biến động giá vật liệu xây dựng. Bổ sung quy định về điều chỉnh hợp đồng trọn gói đối với các dự án hạ tầng trọng điểm.",
+      "diem_moi": [
+        "Cập nhật cơ chế điều chỉnh dự toán theo chỉ số giá xây dựng mới.",
+        "Quy định cụ thể về chi phí dự phòng cho các dự án có yếu tố rủi ro cao."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại các gói thầu đang trong giai đoạn lập dự toán để áp dụng phương pháp tính mới, tránh sai sót trong phê duyệt chi phí.",
+      "van_ban_lien_quan": [
+        "Nghị định 10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "TCVN 13985:2026",
+      "ten": "Tiêu chuẩn quốc gia về yêu cầu an toàn phòng cháy chữa cháy cho công trình nhà cao tầng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2026-12-16",
+      "ngay_hieu_luc": "2027-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "pccc",
+      "tom_tat": "Quy định các yêu cầu kỹ thuật khắt khe hơn về vật liệu chống cháy và hệ thống thoát nạn cho các tòa nhà cao tầng. Thay thế các tiêu chuẩn cũ về an toàn cháy nổ.",
+      "diem_moi": [
+        "Tăng cường yêu cầu về khả năng chịu lửa của kết cấu thép.",
+        "Quy định mới về hệ thống báo cháy thông minh tích hợp."
+      ],
+      "anh_huong_pmu": "Các dự án đang thiết kế hoặc chuẩn bị thi công cần điều chỉnh hồ sơ thiết kế PCCC để đáp ứng tiêu chuẩn mới trước khi trình thẩm duyệt.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://www.moc.gov.vn",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "so_hieu": "139/2026/VBHN-BXD",
