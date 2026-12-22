@@ -24875,6 +24875,35 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_8244_1",
+      "so_hieu": "TCVN 8244-1:2009",
+      "ten": "ISO 4064-1:2005 Đo lưu lượng nước trong ống dẫn kín đầy. Phần 1: Các yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2009-12-25",
+      "ngay_hieu_luc": "2010-01-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật và metrological đối với đồng hồ đo nước lạnh sạch và nước nóng trong ống dẫn kín đầy, dòng chảy qua đồng hồ có cảm biến cơ học dựa trên sự tương tác trực tiếp của vận tốc dòng chảy.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật đối với đồng hồ đo nước lạnh và nước nóng.",
+        "Xác định các cấp chính xác (class) của đồng hồ đo nước.",
+        "Quy định về điều kiện hoạt động và giới hạn sai số cho phép."
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý khi lập hồ sơ thiết kế, lựa chọn thiết bị đo lưu lượng nước cho các gói thầu cấp thoát nước, đảm bảo đồng hồ đo nước đáp ứng đúng cấp chính xác theo TCVN 8244-1 và các quy định đo lường hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 8244-2:2009",
+        "TCVN 8244-3:2009",
+        "ĐLVN 17:2017"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_8217",
       "so_hieu": "TCVN 8217:2009",
       "ten": "Cọc ống bê tông ly tâm ứng suất trước",
@@ -30975,6 +31004,61 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6286",
+      "so_hieu": "TCVN 6286:1997",
+      "ten": "Phương tiện giao thông đường bộ - Xe mô tô và xe gắn máy - Phương pháp đo độ ồn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "1997-01-01",
+      "ngay_hieu_luc": "1997-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 6286:1997 quy định phương pháp đo độ ồn của xe mô tô và xe gắn máy. Hiện nay đã được thay thế bởi TCVN 6434:2019 (ISO 9645:2017) về phương pháp đo độ ồn đối với xe mô tô hai bánh.",
+      "diem_moi": [
+        "Quy định phương pháp đo độ ồn tại chỗ",
+        "Quy định phương pháp đo độ ồn khi xe chạy",
+        "Thiết lập điều kiện môi trường và thiết bị đo"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật các tiêu chuẩn mới nhất khi thực hiện các gói thầu liên quan đến phương tiện vận tải hoặc thiết bị cơ giới trong dự án.",
+      "van_ban_lien_quan": [
+        "TCVN 6434:2019"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6285",
+      "so_hieu": "TCVN 6285:1997",
+      "ten": "Cọc bê tông cốt thép - Phương pháp thử uốn",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1997-01-01",
+      "ngay_hieu_luc": "1997-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 6285:1997 quy định phương pháp thử uốn cọc bê tông cốt thép. Hiện nay đã được thay thế bởi các tiêu chuẩn mới hơn về phương pháp thử cọc.",
+      "diem_moi": [
+        "Quy định thiết bị thử uốn",
+        "Quy định cách thức đặt mẫu và gia tải",
+        "Phương pháp xác định khả năng chịu uốn của cọc"
+      ],
+      "anh_huong_pmu": "Ban QLDA không áp dụng tiêu chuẩn này cho các dự án hiện tại. Cần rà soát hồ sơ thiết kế và chỉ dẫn kỹ thuật để cập nhật theo các tiêu chuẩn hiện hành về cọc bê tông.",
+      "van_ban_lien_quan": [
+        "TCVN 5574:2018",
+        "TCVN 10304:2014"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6102",
       "so_hieu": "TCVN 6102:1996",
       "ten": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng",
@@ -32162,6 +32246,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_2097_1993",
+      "so_hieu": "TCVN 2097:1993",
+      "ten": "Sơn - Phương pháp cắt vạch màng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1993-01-01",
+      "ngay_hieu_luc": "1993-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn TCVN 2097:1993 hiện đã ĐÃ HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi TCVN 2097:2015. Tiêu chuẩn này quy định phương pháp xác định độ bám dính của màng sơn bằng cách cắt vạch trên bề mặt màng sơn.",
+      "diem_moi": [
+        "Quy định phương pháp cắt vạch để kiểm tra độ bám dính màng sơn",
+        "Áp dụng cho các công tác sơn kết cấu thép, bảo vệ bề mặt công trình xây dựng",
+        "Đã được soát xét và thay thế bởi TCVN 2097:2015 tương đương với tiêu chuẩn quốc tế"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ nghiệm thu công tác sơn kết cấu thép, yêu cầu nhà thầu áp dụng phiên bản tiêu chuẩn hiện hành là TCVN 2097:2015 thay cho phiên bản 1993 đã hết hiệu lực.",
+      "van_ban_lien_quan": [
+        "TCVN 2097:2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },

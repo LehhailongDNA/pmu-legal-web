@@ -5830,6 +5830,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6286",
+              "docCode": "TCVN 6286:1997",
+              "title": "Phương tiện giao thông đường bộ - Xe mô tô và xe gắn máy - Phương pháp đo độ ồn",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9262,6 +9271,24 @@
               "id": "tcvn_8817_8",
               "docCode": "TCVN 8817-8:2011",
               "title": "Nhũ tương nhựa đường axit - Phần 8: Phương pháp xác định độ bám dính với cốt liệu",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6285",
+              "docCode": "TCVN 6285:1997",
+              "title": "Cọc bê tông cốt thép - Phương pháp thử uốn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2097_1993",
+              "docCode": "TCVN 2097:1993",
+              "title": "Sơn - Phương pháp cắt vạch màng",
               "categoryId": "tcvn-vat-lieu",
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
@@ -14451,6 +14478,15 @@
               "id": "tcvn_7114_1_2008",
               "docCode": "TCVN 7114-1:2008",
               "title": "Chiếu sáng nơi làm việc trong nhà - Phần 1: Trong nhà",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8244_1",
+              "docCode": "TCVN 8244-1:2009",
+              "title": "ISO 4064-1:2005 Đo lưu lượng nước trong ống dẫn kín đầy. Phần 1: Các yêu cầu kỹ thuật",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
