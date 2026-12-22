@@ -9194,6 +9194,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_5935_2_2013",
+              "docCode": "TCVN 5935-2:2013",
+              "title": "Cáp điện cách điện bằng chất dẻo và phụ kiện cáp điện dụng dụng cho điện áp danh định từ 1 kV (Um = 1,2 kV) đến 30 kV (Um = 36 kV) - Phần 2: Cáp cho điện áp danh định 30 kV (Um = 36 kV)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11564,6 +11573,24 @@
               "id": "tcvn_502",
               "docCode": "TCVN 502",
               "title": "Quy phạm kỹ thuật thi công và nghiệm thu các công trình thủy lợi (hoặc mã định danh tương ứng theo hệ thống tiêu chuẩn kỹ thuật Việt Nam)",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_8060_2009",
+              "docCode": "TCVN 8060:2009",
+              "title": "Cần cẩu - Thử an toàn - Thiết bị và quy trình",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7502",
+              "docCode": "TCVN 7502:2005",
+              "title": "Cọc bê tông cốt thép - Phương pháp thử tải trọng tĩnh ép dọc trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -14262,6 +14289,33 @@
               "id": "tcvn_12392_2_2018",
               "docCode": "TCVN 12392-2:2018",
               "title": "Công nghệ thông tin - Hệ thống thanh toán giao thông - Phần 2: Yêu cầu kỹ thuật cho thiết bị thu phí trên xe (OBU)",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_11244_2015",
+              "docCode": "TCVN 11244:2015",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế thành phần bê tông đầm lăn (RCC)",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "qcvn_09_2013_bxd",
+              "docCode": "QCVN 09:2013/BXD",
+              "title": "Quy chuẩn kỹ thuật quốc gia về các công trình xây dựng sử dụng năng lượng hiệu quả",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3288_1979",
+              "docCode": "TCVN 3288:1979",
+              "title": "Hệ thống tài liệu thiết kế xây dựng. Bản vẽ xây dựng. Ký hiệu đường ống",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
