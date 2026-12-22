@@ -5902,6 +5902,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7737",
+              "docCode": "TCVN 7737:2007",
+              "title": "Tiêu chuẩn quốc gia về Cần trục - Cần trục tự hành - Yêu cầu an toàn",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9500,6 +9509,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7364_2_2018",
+              "docCode": "TCVN 7364-2:2018",
+              "title": "Kính xây dựng - Kính dán nhiều lớp và kính dán an toàn nhiều lớp - Phần 2: Phương pháp thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7364_5_2004",
+              "docCode": "TCVN 7364-5:2004",
+              "title": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 5: Các phương pháp thử độ bền va đập",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7219",
+              "docCode": "TCVN 7219:2002",
+              "title": "TCVN 7219:2002 về Thép cốt bê tông - Phương pháp thử uốn và uốn lại",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -11942,6 +11978,15 @@
               "id": "tcxd_49_72",
               "docCode": "TCXD 49:1972",
               "title": "Quy phạm thi công và nghiệm thu các công trình dạng tháp (ống khói, tháp nước, tháp thông tin)",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7219_2018",
+              "docCode": "TCVN 7219:2018",
+              "title": "Cọc - Phương pháp thí nghiệm nén tĩnh dọc trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,

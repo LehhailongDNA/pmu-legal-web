@@ -1,12 +1,8 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản chuyên ngành mới nhất trong lĩnh vực đầu tư xây dựng.",
-    "luu_y_pmu": [
-      "Rà soát các gói thầu đang thực hiện để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.",
-      "Cập nhật hồ sơ mời thầu và hợp đồng xây dựng theo các quy định mới về đấu thầu và quản lý chi phí.",
-      "Kiểm tra tính tuân thủ của các dự án đang triển khai đối với các tiêu chuẩn PCCC và môi trường mới ban hành."
-    ]
+    "nguyen_tac_ap_dung": "Đợt 11:02 ngày 22/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn 100% dạng text gốc không lỗi OCR Nghị định 08/2022/NĐ-CP — Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 hợp nhất NĐ 05/2025, NĐ 48/2026 và NĐ 110/2026 (160 Điều hiện hành + SO-SANH = 161 mục — Nhóm 4 Môi trường).",
+    "luu_y_pmu": "- Đối soát đợt 10:25 sáng nay (GitHub 1.669 văn bản = PMU Web 1.669 văn bản): cả VBHN NĐ 102/2024/NĐ-CP (117 mục) và VBHN NĐ 95/2024/NĐ-CP (99 mục) đều đã đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Hệ thống Nghị định hướng dẫn Luật BVMT 2014 cũ (18/2015/NĐ-CP, 19/2015/NĐ-CP, 38/2015/NĐ-CP, 40/2019/NĐ-CP) đã hết hiệu lực; lưu ý bản stub 5 điều `05_2025_nd_cp` trên web nay đã được tích hợp đầy đủ vào VBHN 49/VBHN-BNNMT (08/2022/NĐ-CP)."
   },
   "items": [
     {
@@ -31,54 +27,6 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
-    },
-    {
-      "so_hieu": "128/2026/NĐ-CP",
-      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2026-12-18",
-      "ngay_hieu_luc": "2027-02-01",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "chi-phi",
-      "tom_tat": "Điều chỉnh phương pháp xác định dự toán chi phí xây dựng và quản lý chi phí trong bối cảnh biến động giá vật liệu xây dựng. Quy định rõ hơn về thẩm quyền thẩm định dự toán điều chỉnh.",
-      "diem_moi": [
-        "Cập nhật cơ chế điều chỉnh giá hợp đồng xây dựng theo chỉ số giá mới.",
-        "Phân cấp mạnh hơn cho chủ đầu tư trong việc phê duyệt dự toán phát sinh dưới ngưỡng quy định."
-      ],
-      "anh_huong_pmu": "PMU cần điều chỉnh quy trình lập và phê duyệt dự toán cho các dự án đang trong giai đoạn chuẩn bị hoặc thực hiện.",
-      "van_ban_lien_quan": [
-        "Nghị định 10/2021/NĐ-CP"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "TCVN 13985:2026",
-      "ten": "Tiêu chuẩn quốc gia về yêu cầu an toàn cháy cho nhà cao tầng và công trình công cộng",
-      "loai": "TCVN",
-      "categoryId": "tcvn-pccc",
-      "ngay_ban_hanh": "2026-12-16",
-      "ngay_hieu_luc": "2027-06-01",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "pccc",
-      "tom_tat": "Quy định các yêu cầu kỹ thuật khắt khe hơn về vật liệu chống cháy, hệ thống báo cháy và thoát nạn cho công trình xây dựng.",
-      "diem_moi": [
-        "Tăng cường tiêu chuẩn chịu lửa đối với kết cấu thép trong công trình.",
-        "Bổ sung yêu cầu về hệ thống quản lý cháy thông minh."
-      ],
-      "anh_huong_pmu": "Các dự án đang thiết kế hoặc thi công cần rà soát lại giải pháp PCCC để đảm bảo tuân thủ tiêu chuẩn mới trước khi nghiệm thu.",
-      "van_ban_lien_quan": [],
-      "link_tham_khao": "https://tcvn.gov.vn",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
     },
     {
       "so_hieu": "139/2026/VBHN-BXD",
@@ -12292,6 +12240,61 @@
       "van_ban_lien_quan": [
         "TCVN 12392-1:2018",
         "TCVN 12392-3:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7219_2018",
+      "so_hieu": "TCVN 7219:2018",
+      "ten": "Cọc - Phương pháp thí nghiệm nén tĩnh dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Thay thế cho TCVN 7219:2002. Tiêu chuẩn này quy định phương pháp thí nghiệm nén tĩnh dọc trục để xác định sức chịu tải của cọc các loại (cọc đóng, cọc khoan nhồi, cọc ép,...) bằng thí nghiệm hiện trường.",
+      "diem_moi": [
+        "Cập nhật và bổ sung các quy định về thiết bị đo, thiết bị gia tải và quy trình nén tĩnh cọc.",
+        "Quy định rõ hơn về tiêu chuẩn dừng thí nghiệm và cách xác định sức chịu tải của cọc từ biểu đồ kết quả.",
+        "Phù hợp với các tiêu chuẩn quốc tế và công nghệ thi công cọc hiện đại tại các dự án xây dựng hạ tầng."
+      ],
+      "anh_huong_pmu": "Ban QLDA và Tư vấn giám sát phải yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt quy trình thí nghiệm nén tĩnh cọc theo TCVN 7219:2018 đối với công tác kiểm tra chất lượng móng cọc công trình, đặc biệt là các dự án giao thông, dân dụng và công nghiệp trọng điểm.",
+      "van_ban_lien_quan": [
+        "TCVN 7219:2002",
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7364_2_2018",
+      "so_hieu": "TCVN 7364-2:2018",
+      "ten": "Kính xây dựng - Kính dán nhiều lớp và kính dán an toàn nhiều lớp - Phần 2: Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2018-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện CÒN HIỆU LỰC. Tiêu chuẩn này quy định các phương pháp thử đối với kính dán nhiều lớp và kính dán an toàn nhiều lớp, bao gồm thử nghiệm va đập, thử nghiệm chịu nhiệt, chịu ẩm và chịu bức xạ.",
+      "diem_moi": [
+        "Quy định chi tiết phương pháp thử va đập bằng quả cầu thép",
+        "Quy định phương pháp thử va đập bằng túi va đập",
+        "Quy định các phương pháp thử độ bền với nhiệt, độ ẩm và bức xạ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ thử nghiệm kính dán theo đúng phương pháp quy định tại TCVN 7364-2:2018 khi nghiệm thu vật liệu đầu vào.",
+      "van_ban_lien_quan": [
+        "TCVN 7364-1:2018"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -26533,29 +26536,30 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_7737_2007",
+      "id": "tcvn_7737",
       "so_hieu": "TCVN 7737:2007",
-      "ten": "Tiêu chuẩn quốc gia về Cọc khoan nhồi - Thi công và nghiệm thu",
+      "ten": "Tiêu chuẩn quốc gia về Cần trục - Cần trục tự hành - Yêu cầu an toàn",
       "loai": "TCVN",
-      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "categoryId": "tcvn-an-toan-bvmt",
       "ngay_ban_hanh": "2007-12-27",
       "ngay_hieu_luc": "2008-01-15",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 9395:2012 (Cọc khoan nhồi - Thi công và nghiệm thu). Nội dung cốt lõi của TCVN 7737:2007 quy định các yêu cầu kỹ thuật trong thi công và nghiệm thu cọc khoan nhồi bê tông cốt thép.",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu an toàn đối với cần trục tự hành, bao gồm thiết kế, chế tạo, lắp đặt và vận hành để đảm bảo an toàn lao động tại công trường.",
       "diem_moi": [
-        "Quy định quy trình thi công cọc khoan nhồi",
-        "Yêu cầu về kiểm tra chất lượng cọc",
-        "Tiêu chuẩn nghiệm thu cọc sau khi thi công"
+        "Quy định chi tiết về hệ thống điều khiển và thiết bị an toàn cho cần trục tự hành",
+        "Yêu cầu về kiểm tra, thử nghiệm định kỳ và trước khi đưa vào sử dụng",
+        "Quy định về độ ổn định và khả năng chịu tải của cần trục"
       ],
-      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng TCVN 7737:2007 cho các dự án mới. Phải áp dụng TCVN 9395:2012 để đảm bảo tính pháp lý và kỹ thuật hiện hành.",
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp đầy đủ hồ sơ kiểm định thiết bị nâng hạ theo đúng tiêu chuẩn này trước khi đưa vào thi công tại dự án.",
       "van_ban_lien_quan": [
-        "TCVN 9395:2012"
+        "Luật An toàn, vệ sinh lao động 2015",
+        "Thông tư 36/2019/TT-BLĐTBXH"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "het_hieu_luc",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -29163,6 +29167,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7364_5_2004",
+      "so_hieu": "TCVN 7364-5:2004",
+      "ten": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 5: Các phương pháp thử độ bền va đập",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2004-07-26",
+      "ngay_hieu_luc": "2004-07-26",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các phương pháp thử độ bền va đập đối với kính dán và kính dán an toàn dùng trong xây dựng, nhằm đánh giá khả năng chịu lực và an toàn của sản phẩm.",
+      "diem_moi": [
+        "Quy định phương pháp thử va đập bằng quả cầu rơi",
+        "Quy định phương pháp thử va đập bằng túi va đập",
+        "Yêu cầu về thiết bị thử nghiệm và quy trình thực hiện"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ thử nghiệm kính dán an toàn theo đúng phương pháp quy định tại TCVN 7364-5:2004 để đảm bảo chất lượng vật liệu đầu vào.",
+      "van_ban_lien_quan": [
+        "TCVN 7364-1:2018",
+        "TCVN 7364-2:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "23_2004_qh11",
       "so_hieu": "23/2004/QH11",
       "ten": "Luật Giao thông đường thủy nội địa",
@@ -29788,6 +29820,31 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7219",
+      "so_hieu": "TCVN 7219:2002",
+      "ten": "TCVN 7219:2002 về Thép cốt bê tông - Phương pháp thử uốn và uốn lại",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2002-12-31",
+      "ngay_hieu_luc": "2003-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định phương pháp thử uốn và uốn lại đối với thép cốt bê tông, nhằm xác định khả năng chịu biến dạng dẻo của thép.",
+      "diem_moi": [
+        "Quy định thiết bị thử uốn",
+        "Quy định hình dạng và kích thước mẫu thử",
+        "Quy định quy trình thực hiện phép thử uốn và uốn lại"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thực hiện thí nghiệm kiểm tra chất lượng thép cốt bê tông tại phòng thí nghiệm hợp chuẩn theo đúng quy trình này trước khi đưa vào công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,

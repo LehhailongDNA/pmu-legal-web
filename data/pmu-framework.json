@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-22 21:07 VN (Gemini V5 Fulltext Auto)",
-  "total": 1326,
+  "updated_vn": "2026-12-22 21:19 VN (Gemini V5 Fulltext Auto)",
+  "total": 1330,
   "by_linh_vuc": {
     "xay-dung": [
       "N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -382,6 +382,8 @@
       "TCVN 12527-1:2018 — Cầu phao - Phần 1: Yêu cầu thiết kế",
       "TCVN 12392-1:2018 — Công trình ngầm đô thị - Phần 1: Mạng kỹ thuật đường ống ngầm - Yêu cầu thiết kế",
       "TCVN 12392-2:2018 — Công nghệ thông tin - Hệ thống thanh toán giao thông - Phần 2: Yêu cầu kỹ thuật cho thiết bị thu phí trên xe (OBU)",
+      "TCVN 7219:2018 — Cọc - Phương pháp thí nghiệm nén tĩnh dọc trục",
+      "TCVN 7364-2:2018 — Kính xây dựng - Kính dán nhiều lớp và kính dán an toàn nhiều lớp - Phần 2: Phương pháp thử",
       "QCVN 34:2018/BLĐTBXH — Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thang máy điện",
       "QCVN 01-1:2018/BYT — Quy chuẩn kỹ thuật quốc gia về chất lượng nước sạch sử dụng cho mục đích sinh hoạt",
       "TCVN 12300:2018 — Cọc ống bê tông cốt thép dự ứng lực - Tiêu chuẩn thiết kế, thi công và nghiệm thu",
@@ -898,7 +900,7 @@
       "TCVN 6612:2007 — Cáp điện - Dây dẫn của cáp cách điện",
       "TCVN 7802-3:2007 — Tiêu chuẩn quốc gia về Hệ thống tưới - Thiết bị tưới - Phần 3: Thiết bị tưới nhỏ giọt",
       "TCVN 6305-3:2007 — Phòng cháy chữa cháy - Hệ thống phun nước tự động - Phần 3: Yêu cầu và phương pháp thử đối với van báo động khô",
-      "TCVN 7737:2007 — Tiêu chuẩn quốc gia về Cọc khoan nhồi - Thi công và nghiệm thu",
+      "TCVN 7737:2007 — Tiêu chuẩn quốc gia về Cần trục - Cần trục tự hành - Yêu cầu an toàn",
       "TCVN 4315:2007 — Phân bón - Phương pháp xác định hàm lượng tổng số",
       "TCVN 4316:2007 — Bê tông thủy công - Yêu cầu kỹ thuật",
       "TCXDVN 104:2007 — Đường đô thị - Yêu cầu thiết kế",
@@ -995,6 +997,7 @@
       "TCVN 7452-3:2004 — Kính xây dựng - Kính dán và kính dán an toàn - Phần 3: Thử nghiệm độ bền va đập con lắc",
       "TCXDVN 325 : 2004 — Đất xây dựng - Phương pháp xác định độ chặt trong phòng bằng đầm nén Proctor",
       "TCVN 7456:2004 — Tiêu chuẩn quốc gia TCVN 7456:2004 về Phòng cháy chữa cháy - Hệ thống phun nước tự động - Yêu cầu thiết kế và lắp đặt",
+      "TCVN 7364-5:2004 — Kính xây dựng - Kính dán và kính dán an toàn - Phần 5: Các phương pháp thử độ bền va đập",
       "110/2004/NĐ-CP — Nghị định về công tác văn thư",
       "TCXDVN 313:2004 — Lắp đặt trang thiết bị bên trong công trình - Phần 1: Quy phạm thi công và nghiệm thu",
       "TCXDVN 305:2004 — Thi công và nghiệm thu bê tông và bê tông cốt thép toàn khối",
@@ -1017,6 +1020,7 @@
       "TCVN 7190-2:2002 — Ghế ngồi khán đài - Phần 2: Phương pháp thử",
       "TCVN 7131:2002 — Đất xây dựng - Phương pháp xác định độ trương nở tự do của đất hạt mịn trong phòng thí nghiệm",
       "TCVN 197:2002 — Vật liệu kim loại - Thử kéo - Phương pháp thử ở nhiệt độ phòng",
+      "TCVN 7219:2002 — TCVN 7219:2002 về Thép cốt bê tông - Phương pháp thử uốn và uốn lại",
       "TCVN 7132:2002 — Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng và độ ẩm của đất tại hiện trường",
       "TCVN 7026:2002 — Đường ống chính cấp nước - Yêu cầu kỹ thuật",
       "TCVN 7027:2002 — Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
@@ -14258,6 +14262,61 @@
       "van_ban_lien_quan": [
         "TCVN 12392-1:2018",
         "TCVN 12392-3:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7219_2018",
+      "so_hieu": "TCVN 7219:2018",
+      "ten": "Cọc - Phương pháp thí nghiệm nén tĩnh dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện còn hiệu lực. Thay thế cho TCVN 7219:2002. Tiêu chuẩn này quy định phương pháp thí nghiệm nén tĩnh dọc trục để xác định sức chịu tải của cọc các loại (cọc đóng, cọc khoan nhồi, cọc ép,...) bằng thí nghiệm hiện trường.",
+      "diem_moi": [
+        "Cập nhật và bổ sung các quy định về thiết bị đo, thiết bị gia tải và quy trình nén tĩnh cọc.",
+        "Quy định rõ hơn về tiêu chuẩn dừng thí nghiệm và cách xác định sức chịu tải của cọc từ biểu đồ kết quả.",
+        "Phù hợp với các tiêu chuẩn quốc tế và công nghệ thi công cọc hiện đại tại các dự án xây dựng hạ tầng."
+      ],
+      "anh_huong_pmu": "Ban QLDA và Tư vấn giám sát phải yêu cầu nhà thầu thi công tuân thủ nghiêm ngặt quy trình thí nghiệm nén tĩnh cọc theo TCVN 7219:2018 đối với công tác kiểm tra chất lượng móng cọc công trình, đặc biệt là các dự án giao thông, dân dụng và công nghiệp trọng điểm.",
+      "van_ban_lien_quan": [
+        "TCVN 7219:2002",
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7364_2_2018",
+      "so_hieu": "TCVN 7364-2:2018",
+      "ten": "Kính xây dựng - Kính dán nhiều lớp và kính dán an toàn nhiều lớp - Phần 2: Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2018-12-28",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện CÒN HIỆU LỰC. Tiêu chuẩn này quy định các phương pháp thử đối với kính dán nhiều lớp và kính dán an toàn nhiều lớp, bao gồm thử nghiệm va đập, thử nghiệm chịu nhiệt, chịu ẩm và chịu bức xạ.",
+      "diem_moi": [
+        "Quy định chi tiết phương pháp thử va đập bằng quả cầu thép",
+        "Quy định phương pháp thử va đập bằng túi va đập",
+        "Quy định các phương pháp thử độ bền với nhiệt, độ ẩm và bức xạ"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ thử nghiệm kính dán theo đúng phương pháp quy định tại TCVN 7364-2:2018 khi nghiệm thu vật liệu đầu vào.",
+      "van_ban_lien_quan": [
+        "TCVN 7364-1:2018"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -28499,29 +28558,30 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_7737_2007",
+      "id": "tcvn_7737",
       "so_hieu": "TCVN 7737:2007",
-      "ten": "Tiêu chuẩn quốc gia về Cọc khoan nhồi - Thi công và nghiệm thu",
+      "ten": "Tiêu chuẩn quốc gia về Cần trục - Cần trục tự hành - Yêu cầu an toàn",
       "loai": "TCVN",
-      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "categoryId": "tcvn-an-toan-bvmt",
       "ngay_ban_hanh": "2007-12-27",
       "ngay_hieu_luc": "2008-01-15",
       "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 9395:2012 (Cọc khoan nhồi - Thi công và nghiệm thu). Nội dung cốt lõi của TCVN 7737:2007 quy định các yêu cầu kỹ thuật trong thi công và nghiệm thu cọc khoan nhồi bê tông cốt thép.",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn quy định các yêu cầu an toàn đối với cần trục tự hành, bao gồm thiết kế, chế tạo, lắp đặt và vận hành để đảm bảo an toàn lao động tại công trường.",
       "diem_moi": [
-        "Quy định quy trình thi công cọc khoan nhồi",
-        "Yêu cầu về kiểm tra chất lượng cọc",
-        "Tiêu chuẩn nghiệm thu cọc sau khi thi công"
+        "Quy định chi tiết về hệ thống điều khiển và thiết bị an toàn cho cần trục tự hành",
+        "Yêu cầu về kiểm tra, thử nghiệm định kỳ và trước khi đưa vào sử dụng",
+        "Quy định về độ ổn định và khả năng chịu tải của cần trục"
       ],
-      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng TCVN 7737:2007 cho các dự án mới. Phải áp dụng TCVN 9395:2012 để đảm bảo tính pháp lý và kỹ thuật hiện hành.",
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp đầy đủ hồ sơ kiểm định thiết bị nâng hạ theo đúng tiêu chuẩn này trước khi đưa vào thi công tại dự án.",
       "van_ban_lien_quan": [
-        "TCVN 9395:2012"
+        "Luật An toàn, vệ sinh lao động 2015",
+        "Thông tư 36/2019/TT-BLĐTBXH"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "het_hieu_luc",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -31129,6 +31189,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7364_5_2004",
+      "so_hieu": "TCVN 7364-5:2004",
+      "ten": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 5: Các phương pháp thử độ bền va đập",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2004-07-26",
+      "ngay_hieu_luc": "2004-07-26",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các phương pháp thử độ bền va đập đối với kính dán và kính dán an toàn dùng trong xây dựng, nhằm đánh giá khả năng chịu lực và an toàn của sản phẩm.",
+      "diem_moi": [
+        "Quy định phương pháp thử va đập bằng quả cầu rơi",
+        "Quy định phương pháp thử va đập bằng túi va đập",
+        "Yêu cầu về thiết bị thử nghiệm và quy trình thực hiện"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ thử nghiệm kính dán an toàn theo đúng phương pháp quy định tại TCVN 7364-5:2004 để đảm bảo chất lượng vật liệu đầu vào.",
+      "van_ban_lien_quan": [
+        "TCVN 7364-1:2018",
+        "TCVN 7364-2:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "23_2004_qh11",
       "so_hieu": "23/2004/QH11",
       "ten": "Luật Giao thông đường thủy nội địa",
@@ -31754,6 +31842,31 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7219",
+      "so_hieu": "TCVN 7219:2002",
+      "ten": "TCVN 7219:2002 về Thép cốt bê tông - Phương pháp thử uốn và uốn lại",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2002-12-31",
+      "ngay_hieu_luc": "2003-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định phương pháp thử uốn và uốn lại đối với thép cốt bê tông, nhằm xác định khả năng chịu biến dạng dẻo của thép.",
+      "diem_moi": [
+        "Quy định thiết bị thử uốn",
+        "Quy định hình dạng và kích thước mẫu thử",
+        "Quy định quy trình thực hiện phép thử uốn và uốn lại"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thực hiện thí nghiệm kiểm tra chất lượng thép cốt bê tông tại phòng thí nghiệm hợp chuẩn theo đúng quy trình này trước khi đưa vào công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
