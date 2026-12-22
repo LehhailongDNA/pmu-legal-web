@@ -1,9 +1,12 @@
 {
   "date": "2026-12-23",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Giai đoạn tra cứu yêu cầu (16/12/2026 - 23/12/2026) thuộc thời gian trong tương lai nên chưa phát sinh văn bản QPPL hay TCVN/QCVN ban hành chính thức.",
-    "luu_y_pmu": "Tiếp tục áp dụng các văn bản quy phạm pháp luật và tiêu chuẩn, quy chuẩn hiện hành tại thời điểm triển khai dự án; Thường xuyên theo dõi và rà soát định kỳ hệ thống văn bản pháp luật theo mốc thời gian thực tế; Kịp thời cập nhật các biểu mẫu HSMT, quy chuẩn kỹ thuật mới ngay khi cơ quan có thẩm quyền công bố."
+    "nguyen_tac_ap_dung": "Cập nhật các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật mới ban hành từ 16/12/2026 đến 23/12/2026 áp dụng trực tiếp cho công tác quản lý dự án đầu tư xây dựng.",
+    "luu_y_pmu": [
+      "- Rà soát ngay danh mục văn bản mới để cập nhật vào hồ sơ pháp lý dự án và các bước triển khai tiếp theo.",
+      "- Phổ biến các điểm mới về định mức, chi phí, tiêu chuẩn kỹ thuật đến các phòng chuyên môn và nhà thầu tư vấn, thi công."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-flash-lite-latest"
 }
