@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-23 00:49 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-23 01:00 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1317** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1344** | Tạo mới: **0** | Nâng cấp toàn văn: **1315** (9341 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1327** (mới so với khung trước: **9**)
+- Tổng văn bản khung cập nhật: **1353** | Tạo mới: **9** | Nâng cấp toàn văn: **1316** (9547 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 10:25 ngày 22/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 95/2024/NĐ-CP — Văn bản hợp nhất 21/VBHN-BXD ngày 30/03/2026 hợp nhất NĐ 54/2026/NĐ-CP (98 Điều + SO-SANH = 99 mục, thay thế bản tóm tắt 5 điều `95_2024_nd_cp` trên web).
-> **Lưu ý PMU:** - Đối soát đợt 09:25 sáng nay (GitHub 1.669 văn bản = PMU Web 1.669 văn bản): VBHN Nghị định 102/2024/NĐ-CP (117 mục) vừa đẩy lúc 09:25 đã tự động đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 99/2015/NĐ-CP, NĐ 30/2019/NĐ-CP, NĐ 30/2021/NĐ-CP, Điều 5 & khoản 3 Điều 16 NĐ 35/2023/NĐ-CP và Điều 9 NĐ 104/2022/NĐ-CP đã hết hiệu lực từ 01/08/2024 (thay bằng NĐ 95/2024/NĐ-CP).
+> **Nguyên tắc áp dụng:** Đợt 11:02 ngày 22/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn 100% dạng text gốc không lỗi OCR Nghị định 08/2022/NĐ-CP — Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 hợp nhất NĐ 05/2025, NĐ 48/2026 và NĐ 110/2026 (160 Điều hiện hành + SO-SANH = 161 mục — Nhóm 4 Môi trường).
+> **Lưu ý PMU:** - Đối soát đợt 10:25 sáng nay (GitHub 1.669 văn bản = PMU Web 1.669 văn bản): cả VBHN NĐ 102/2024/NĐ-CP (117 mục) và VBHN NĐ 95/2024/NĐ-CP (99 mục) đều đã đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): Hệ thống Nghị định hướng dẫn Luật BVMT 2014 cũ (18/2015/NĐ-CP, 19/2015/NĐ-CP, 38/2015/NĐ-CP, 40/2019/NĐ-CP) đã hết hiệu lực; lưu ý bản stub 5 điều `05_2025_nd_cp` trên web nay đã được tích hợp đầy đủ vào VBHN 49/VBHN-BNNMT (08/2022/NĐ-CP).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

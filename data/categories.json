@@ -5929,6 +5929,33 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 6
+            },
+            {
+              "id": "tcvn_10884_1",
+              "docCode": "TCVN 10884-1:2015",
+              "title": "Tiêu chuẩn quốc gia về Thiết bị công nghệ thông tin - An toàn - Phần 1: Yêu cầu chung",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9615_11",
+              "docCode": "TCVN 9615-11:2013",
+              "title": "Tiếng ồn trong công nghiệp - Phần 11: Phương pháp đo và đánh giá tiếng ồn trong môi trường làm việc và sinh hoạt",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5926",
+              "docCode": "TCVN 5926:1995",
+              "title": "Chất lượng nước - Lấy mẫu - Hướng dẫn thiết kế chương trình lấy mẫu",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9617,6 +9644,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7670",
+              "docCode": "TCVN 7670:2007",
+              "title": "Hệ thống ống bằng chất dẻo - Ống và phụ tùng bằng polyetylen (PE) dùng cho cấp nước - Xác định độ bền với áp suất trong",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6614_3",
+              "docCode": "TCVN 6614-3:2000",
+              "title": "Phương pháp thử nghiệm chung cho dây và cáp điện - Phần 3: Phương pháp thử nghiệm đối với các hợp chất PVC - Mục 1: Thử nghiệm áp suất ở nhiệt độ cao - Thử nghiệm chống nứt",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6479",
+              "docCode": "TCVN 6479:1999",
+              "title": "Cọc bê tông cốt thép - Yêu cầu kỹ thuật",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12095,6 +12149,15 @@
               "id": "tcvn_8816_1",
               "docCode": "TCVN 8816-1:2011",
               "title": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh dọc trục - Phần 1: Tải trọng nén",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7863",
+              "docCode": "TCVN 7863:2008",
+              "title": "Cọc - Phương pháp thí nghiệm nén tĩnh dọc trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -14982,6 +15045,24 @@
               "id": "tcvn_7114_1",
               "docCode": "TCVN 7114-1:2008",
               "title": "TCVN 7114-1:2008 (ISO 8995-1:2002) về Chiếu sáng nơi làm việc trong nhà",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7447_7",
+              "docCode": "TCVN 7447-7-710:2006",
+              "title": "Hệ thống lắp đặt điện của các tòa nhà - Phần 7-710: Yêu cầu đối với các cơ sở y tế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_66",
+              "docCode": "TCVN 66:1992",
+              "title": "Tiêu chuẩn Việt Nam về Hệ thống tài liệu thiết kế xây dựng - Quy định chung",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
