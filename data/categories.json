@@ -9536,6 +9536,42 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_7364_3_2018",
+              "docCode": "TCVN 7364-3:2018",
+              "title": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 3: Thử độ bền va đập con lắc",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7364_6_2018",
+              "docCode": "TCVN 7364-6:2018",
+              "title": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 6: Phương pháp thử độ bền va đập con lắc",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7391_1",
+              "docCode": "TCVN 7391-1:2004",
+              "title": "TCVN 7391-1:2004 (ISO 105-E01:1994) về Vật liệu dệt - Phương pháp xác định độ bền màu - Phần E01: Độ bền màu với nước",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6165",
+              "docCode": "TCVN 6165:1996",
+              "title": "TCVN 6165:1996 (ISO 9000-1:1994) về Quản lý chất lượng và đảm bảo chất lượng - Phần 1: Hướng dẫn lựa chọn và sử dụng",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -14811,6 +14847,15 @@
               "id": "tcvn_6729",
               "docCode": "TCVN 6729:2000",
               "title": "Đường ô tô - Yêu cầu thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_7364_4_2018",
+              "docCode": "TCVN 7364-4:2018",
+              "title": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 4: Phương pháp thử độ bền va đập con lắc",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

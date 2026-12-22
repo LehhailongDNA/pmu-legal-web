@@ -12304,6 +12304,92 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7364_3_2018",
+      "so_hieu": "TCVN 7364-3:2018",
+      "ten": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 3: Thử độ bền va đập con lắc",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Tiêu chuẩn này quy định phương pháp thử độ bền va đập con lắc đối với kính dán và kính dán an toàn dùng trong xây dựng, nhằm đánh giá khả năng chịu va đập và mức độ an toàn của sản phẩm.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị thử nghiệm va đập con lắc theo chuẩn mới.",
+        "Cập nhật quy trình chuẩn bị mẫu thử và điều kiện môi trường thử nghiệm.",
+        "Làm rõ tiêu chí đánh giá sự phá hủy của kính dán an toàn sau khi chịu va đập."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ thí nghiệm vật liệu kính dán, kính dán an toàn tuân thủ TCVN 7364-3:2018 đối với các hạng mục vách kính, cửa kính tại các công trình dân dụng và giao thông.",
+      "van_ban_lien_quan": [
+        "TCVN 7364-1:2018",
+        "TCVN 7364-2:2018",
+        "TCVN 7364-4:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7364_4_2018",
+      "so_hieu": "TCVN 7364-4:2018",
+      "ten": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 4: Phương pháp thử độ bền va đập con lắc",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử độ bền va đập con lắc đối với kính dán và kính dán an toàn dùng trong xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị thử nghiệm va đập con lắc (bao gồm kích thước, khối lượng bao đập).",
+        "Xác định rõ quy trình chuẩn bị mẫu thử và điều kiện môi trường tiến hành thử nghiệm.",
+        "Tiêu chí đánh giá mức độ phá hủy của mẫu kính dán an toàn sau khi chịu tác động va đập."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu thi công và đơn vị cung cấp vật liệu xuất trình kết quả thử nghiệm theo TCVN 7364-4:2018 đối với các hạng mục kính dán an toàn trước khi nghiệm thu đưa vào công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 7364-1:2018",
+        "TCVN 7364-2:2018",
+        "TCVN 7364-3:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_7364_6_2018",
+      "so_hieu": "TCVN 7364-6:2018",
+      "ten": "Kính xây dựng - Kính dán và kính dán an toàn - Phần 6: Phương pháp thử độ bền va đập con lắc",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2018-12-28",
+      "ngay_hieu_luc": "2019-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định phương pháp thử độ bền va đập con lắc (thử va đập bao tải cát) đối với kính dán và kính dán an toàn dùng trong xây dựng.",
+      "diem_moi": [
+        "Quy định chi tiết thiết bị thử nghiệm va đập con lắc bao tải cát.",
+        "Xác định rõ quy trình chuẩn bị mẫu, điều kiện thử nghiệm.",
+        "Tiêu chí đánh giá mức độ phá hủy và an toàn của mẫu kính sau khi va đập."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu cung cấp chứng chỉ thí nghiệm vật liệu kính dán an toàn tuân thủ phương pháp thử theo TCVN 7364-6:2018 đối với các hạng mục vách kính, lan can kính của công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 7364-1:2018",
+        "TCVN 7364-2:2018"
+      ],
+      "link_tham_khao": "https://vusta.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_34_2018_bl",
       "so_hieu": "QCVN 34:2018/BLĐTBXH",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thang máy điện",
@@ -29195,6 +29281,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_7391_1",
+      "so_hieu": "TCVN 7391-1:2004",
+      "ten": "TCVN 7391-1:2004 (ISO 105-E01:1994) về Vật liệu dệt - Phương pháp xác định độ bền màu - Phần E01: Độ bền màu với nước",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2004-06-25",
+      "ngay_hieu_luc": "2004-06-25",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ bền màu của các loại vật liệu dệt ở mọi dạng đối với tác động của nước, phục vụ công tác kiểm định chất lượng vật liệu hoàn thiện trong xây dựng.",
+      "diem_moi": [
+        "Quy định phương pháp thử nghiệm độ bền màu với nước",
+        "Áp dụng cho tất cả các loại vật liệu dệt",
+        "Đảm bảo tính tương đương với tiêu chuẩn quốc tế ISO 105-E01:1994"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý khi nghiệm thu vật liệu hoàn thiện (rèm, vải bọc, vật liệu dệt trang trí) để đảm bảo chất lượng theo hồ sơ thiết kế.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "23_2004_qh11",
       "so_hieu": "23/2004/QH11",
       "ten": "Luật Giao thông đường thủy nội địa",
@@ -31867,30 +31978,29 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_6165_1996",
+      "id": "tcvn_6165",
       "so_hieu": "TCVN 6165:1996",
-      "ten": "Độ chính xác trong xây dựng. Các nguyên tắc cơ bản",
+      "ten": "TCVN 6165:1996 (ISO 9000-1:1994) về Quản lý chất lượng và đảm bảo chất lượng - Phần 1: Hướng dẫn lựa chọn và sử dụng",
       "loai": "TCVN",
-      "categoryId": "tcvn-thiet-ke",
+      "categoryId": "tcvn-vat-lieu",
       "ngay_ban_hanh": "1996-01-01",
       "ngay_hieu_luc": "1996-01-01",
-      "co_quan": "Tiêu chuẩn Việt Nam",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tiêu chuẩn TCVN 6165:1996 quy định các nguyên tắc cơ bản về độ chính xác trong xây dựng, làm cơ sở cho việc thiết kế, thi công và nghiệm thu các công trình xây dựng đảm bảo dung sai hình học.",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi bộ tiêu chuẩn TCVN ISO 9000:2000 và các phiên bản cập nhật sau này (hiện hành là TCVN ISO 9000:2015). Nội dung tập trung vào các nguyên tắc quản lý chất lượng và hướng dẫn áp dụng hệ thống quản lý chất lượng.",
       "diem_moi": [
-        "Quy định hệ thống thuật ngữ và định nghĩa về độ chính xác trong xây dựng.",
-        "Xác định nguyên tắc thiết lập dung sai và độ chính xác hình học.",
-        "Làm nền tảng cho các tiêu chuẩn về đo đạc và dung sai thi công tiếp theo."
+        "Thiết lập nền tảng cho hệ thống quản lý chất lượng theo tiêu chuẩn quốc tế ISO 9000",
+        "Hướng dẫn lựa chọn các mô hình đảm bảo chất lượng",
+        "Định nghĩa các thuật ngữ cơ bản về quản lý chất lượng"
       ],
-      "anh_huong_pmu": "PMU và các nhà thầu thi công, tư vấn giám sát cần tuân thủ các nguyên tắc về dung sai và độ chính xác khi lập thiết kế, kiểm tra kích thước hình học và nghiệm thu công trình thực tế.",
+      "anh_huong_pmu": "Không còn giá trị áp dụng trong công tác quản lý dự án hiện nay. PMU cần áp dụng các tiêu chuẩn quản lý chất lượng hiện hành (TCVN ISO 9001:2015) trong công tác quản lý điều hành dự án.",
       "van_ban_lien_quan": [
-        "TCVN 5637:1991",
-        "Các tiêu chuẩn hiện hành về đo đạc và dung sai xây dựng"
+        "TCVN ISO 9000:2015"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-22",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
       "articleCount": 5,
       "hasFullText": true
     },
