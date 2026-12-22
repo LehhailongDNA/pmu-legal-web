@@ -9743,6 +9743,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_5935",
+              "docCode": "TCVN 5935-1:2013",
+              "title": "Cáp điện lực cách điện bằng chất dẻo nhiệt rắn cho điện áp danh định từ 1 kV (Um = 1,2 kV) đến 30 kV (Um = 36 kV) - Phần 1: Cáp cho điện áp danh định từ 1 kV (Um = 1,2 kV) đến 3 kV (Um = 3,6 kV)",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12302,6 +12311,51 @@
               "id": "tcvn_8297",
               "docCode": "TCVN 8297:2009",
               "title": "Cọc - Phương pháp thử bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_9208",
+              "docCode": "TCVN 9208:2012",
+              "title": "Lắp đặt hệ thống nối đất thiết bị cho các công trình công nghiệp - Yêu cầu chung",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_319",
+              "docCode": "TCXDVN 319 : 2004",
+              "title": "Bê tông cường độ cao - Chỉ dẫn kỹ thuật thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_174_2003",
+              "docCode": "TCXD 174:2003",
+              "title": "Đất xây dựng - Phương pháp lấy mẫu, thí nghiệm xác định độ ẩm và dung trọng của đất trên hiện trường",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6045_1998",
+              "docCode": "TCVN 6045:1998",
+              "title": "Cần trục. Thử tĩnh và thử động",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_192_1996",
+              "docCode": "TCXD 192:1996",
+              "title": "Tiêu chuẩn xây dựng Việt Nam về thiết kế, thi công và nghiệm thu công trình bê tông cốt thép",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -15310,6 +15364,15 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_9206",
+              "docCode": "TCVN 9206:2012",
+              "title": "Đặt thiết bị trong công trình xây dựng - Nguyên tắc thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -16132,6 +16195,15 @@
               "id": "tcvn_6305_4_1997",
               "docCode": "TCVN 6305-4:1997",
               "title": "Phòng cháy, chữa cháy - Hệ thống sprinkler - Phần 4: Yêu cầu định kỳ kiểm tra và bảo dưỡng",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5373",
+              "docCode": "TCVN 5373:1991",
+              "title": "Phương tiện phòng cháy và chữa cháy - Vòi hút cao su cốt vải - Yêu cầu kỹ thuật",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,

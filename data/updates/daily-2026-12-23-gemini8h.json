@@ -19286,6 +19286,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_5935",
+      "so_hieu": "TCVN 5935-1:2013",
+      "ten": "Cáp điện lực cách điện bằng chất dẻo nhiệt rắn cho điện áp danh định từ 1 kV (Um = 1,2 kV) đến 30 kV (Um = 36 kV) - Phần 1: Cáp cho điện áp danh định từ 1 kV (Um = 1,2 kV) đến 3 kV (Um = 3,6 kV)",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2013-12-31",
+      "ngay_hieu_luc": "2013-12-31",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các yêu cầu về cấu tạo, kích thước và thử nghiệm đối với cáp điện lực cách điện bằng chất dẻo nhiệt rắn (XLPE, EPR) dùng cho hệ thống phân phối điện.",
+      "diem_moi": [
+        "Quy định chi tiết về vật liệu cách điện XLPE và EPR",
+        "Tiêu chuẩn hóa các cấp điện áp từ 1kV đến 3kV",
+        "Quy trình thử nghiệm điện áp và độ bền cơ học"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra chứng chỉ xuất xứ (CO) và chứng chỉ chất lượng (CQ) của cáp điện tại công trường phải tuân thủ đúng tiêu chuẩn TCVN 5935-1:2013 để đảm bảo an toàn hệ thống điện.",
+      "van_ban_lien_quan": [
+        "TCVN 5935-2:2013"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_03_2013_bct",
       "so_hieu": "QCVN 03:2013/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, sử dụng, bảo quản và vận chuyển hóa chất nguy hiểm",
@@ -21145,6 +21172,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_9208",
+      "so_hieu": "TCVN 9208:2012",
+      "ten": "Lắp đặt hệ thống nối đất thiết bị cho các công trình công nghiệp - Yêu cầu chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2012-12-28",
+      "ngay_hieu_luc": "2013-03-01",
+      "co_quan": "Bộ Khoa học và Công nghệ công bố",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu chung đối với việc thiết kế, lắp đặt và kiểm tra hệ thống nối đất cho các thiết bị điện trong các công trình công nghiệp, nhằm đảm bảo an toàn điện, chống sét và vận hành ổn định cho hệ thống điện nhà xưởng, trạm biến áp và các dây chuyền công nghệ.",
+      "diem_moi": [
+        "Quy định rõ các yêu cầu kỹ thuật đối với điện cực nối đất tự nhiên và nhân tạo.",
+        "Xác định giá trị điện trở suất của đất và cách tính toán điện trở nối đất cho các hệ thống công nghiệp.",
+        "Quy định về vật liệu, kích thước tối thiểu của dây nối đất, cọc nối đất để đảm bảo độ bền cơ học và chống ăn mòn."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công cơ điện (M&E) phải tuân thủ nghiêm ngặt các yêu cầu về điện trở nối đất, chủng loại vật liệu (thép mạ kẽm, đồng...) và phương pháp hàn hóa nhiệt khi nghiệm thu hệ thống nối đất, chống sét của dự án công nghiệp.",
+      "van_ban_lien_quan": [
+        "QCVN 04:2021/BXD",
+        "TCVN 9358:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "qcvn_04_2012_bct",
       "so_hieu": "QCVN 04:2012/BCT",
       "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn đập thủy điện",
@@ -21969,6 +22024,31 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_9206",
+      "so_hieu": "TCVN 9206:2012",
+      "ten": "Đặt thiết bị trong công trình xây dựng - Nguyên tắc thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2012-04-25",
+      "ngay_hieu_luc": "2012-04-25",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện vẫn còn hiệu lực. Tiêu chuẩn này quy định các nguyên tắc thiết kế đặt thiết bị trong công trình xây dựng, đảm bảo an toàn, thuận tiện cho vận hành, bảo dưỡng và sửa chữa.",
+      "diem_moi": [
+        "Quy định khoảng cách tối thiểu giữa các thiết bị và tường, trần, sàn.",
+        "Yêu cầu về không gian thao tác cho người vận hành và bảo trì.",
+        "Các nguyên tắc về an toàn cháy nổ và thông gió cho khu vực đặt thiết bị."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần kiểm tra hồ sơ thiết kế để đảm bảo các phòng kỹ thuật, vị trí đặt máy móc (điều hòa, máy bơm, tủ điện...) tuân thủ khoảng cách an toàn và không gian bảo trì theo tiêu chuẩn này.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -30247,6 +30327,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcxdvn_319",
+      "so_hieu": "TCXDVN 319 : 2004",
+      "ten": "Bê tông cường độ cao - Chỉ dẫn kỹ thuật thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2004-12-15",
+      "ngay_hieu_luc": "2005-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 9340:2012 (hoặc các tiêu chuẩn kỹ thuật hiện hành về bê tông cường độ cao). Quy định các yêu cầu kỹ thuật đối với vật liệu, thiết kế thành phần, thi công và nghiệm thu kết cấu bê tông cường độ cao trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định yêu cầu khắt khe về vật liệu đầu vào (xi măng, phụ gia siêu dẻo, phụ gia hoạt tính po-dơ-lăng, cốt liệu lớn và nhỏ).",
+        "Hướng dẫn phương pháp thiết kế thành phần bê tông cường độ cao từ cấp B60 trở lên.",
+        "Quy định nghiêm ngặt về quy trình trộn, vận chuyển, đổ, đầm và bảo dưỡng ẩm bê tông cường độ cao nhằm hạn chế nứt nhiệt thủy hóa."
+      ],
+      "anh_huong_pmu": "TCXDVN 319 : 2004 đã hết hiệu lực. Các Ban QLDA, nhà thầu tư vấn thiết kế và thi công khi lập chỉ dẫn kỹ thuật, hồ sơ nghiệm thu cho các kết cấu bê tông cường độ cao hiện nay phải áp dụng TCVN 9340:2012 và các tiêu chuẩn hiện hành liên quan khác.",
+      "van_ban_lien_quan": [
+        "TCVN 9340:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_7456_2004",
       "so_hieu": "TCVN 7456:2004",
       "ten": "Tiêu chuẩn quốc gia TCVN 7456:2004 về Phòng cháy chữa cháy - Hệ thống phun nước tự động - Yêu cầu thiết kế và lắp đặt",
@@ -30734,6 +30841,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_174_2003",
+      "so_hieu": "TCXD 174:2003",
+      "ten": "Đất xây dựng - Phương pháp lấy mẫu, thí nghiệm xác định độ ẩm và dung trọng của đất trên hiện trường",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2003-01-01",
+      "ngay_hieu_luc": "2003-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCXD 174:2003 đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 8861:2011 (Đất xây dựng - Phương pháp xác định dung trọng trên hiện trường) và các tiêu chuẩn thí nghiệm hiện hành khác có liên quan. Tiêu chuẩn này quy định các phương pháp lấy mẫu và thí nghiệm xác định độ ẩm, dung trọng đất tại hiện trường phục vụ thi công và nghiệm thu nền móng công trình.",
+      "diem_moi": [
+        "Quy định phương pháp lấy mẫu đất trực tiếp tại hiện trường",
+        "Xác định độ ẩm và dung trọng của đất nền móng",
+        "Làm cơ sở kiểm tra độ chặt K của đất đắp công trình"
+      ],
+      "anh_huong_pmu": "PMU và Tư vấn giám sát lưu ý KHÔNG áp dụng tiêu chuẩn TCXD 174:2003 cho các dự án mới hiện nay. Phải yêu cầu nhà thầu và phòng thí nghiệm LAS-XD áp dụng TCVN hiện hành thay thế (ví dụ TCVN 8861:2011 và các tiêu chuẩn thử nghiệm độ chặt hiện hành) trong công tác kiểm tra chất lượng đất đắp nền đường, móng công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 8861:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -32396,6 +32530,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6045_1998",
+      "so_hieu": "TCVN 6045:1998",
+      "ten": "Cần trục. Thử tĩnh và thử động",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1998-00-00",
+      "ngay_hieu_luc": "1998-00-00",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC. TCVN 6045:1998 quy định các phương pháp và trình tự thử tĩnh và thử động đối với cần trục để đánh giá khả năng chịu lực, độ bền và độ ổn định của kết cấu cũng như các cơ cấu nâng hạ, di chuyển. Tiêu chuẩn này đã bị thay thế bởi các quy chuẩn kỹ thuật quốc gia và tiêu chuẩn mới hơn về an toàn thiết bị nâng (như TCVN 4244:2005 và các quy định hiện hành về kiểm định kỹ thuật an toàn thiết bị nâng).",
+      "diem_moi": [
+        "Quy định phương pháp thử tĩnh để kiểm tra độ bền của kết cấu kim loại và độ cứng của cần trục.",
+        "Quy định phương pháp thử động để kiểm tra hoạt động của các cơ cấu và phanh của cần trục dưới tải trọng động.",
+        "Xác định hệ số tải trọng thử cho cả thử tĩnh và thử động."
+      ],
+      "anh_huong_pmu": "Ban QLDA lưu ý các nhà thầu thi công không được áp dụng TCVN 6045:1998 để làm căn cứ nghiệm thu kỹ thuật an toàn thiết bị nâng hiện nay. Phải tuân thủ các quy chuẩn kỹ thuật quốc gia về an toàn thiết bị nâng và quy định kiểm định mới nhất.",
+      "van_ban_lien_quan": [
+        "TCVN 4244:2005",
+        "QCVN 7:2012/BLĐTBXH"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6284_1_1997",
       "so_hieu": "TCVN 6284-1:1997",
       "ten": "Tài liệu kỹ thuật sản phẩm - Bản vẽ kỹ thuật - Từ vựng - Phần 1: Tên gọi các loại bản vẽ",
@@ -33128,6 +33290,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_192_1996",
+      "so_hieu": "TCXD 192:1996",
+      "ten": "Tiêu chuẩn xây dựng Việt Nam về thiết kế, thi công và nghiệm thu công trình bê tông cốt thép",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1996-01-01",
+      "ngay_hieu_luc": "1996-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 5574:2012 (và các phiên bản cập nhật sau đó như TCVN 5574:2018) về kết cấu bê tông và bê tông cốt thép.",
+      "diem_moi": [
+        "Quy định các nguyên tắc cơ bản về thiết kế kết cấu bê tông cốt thép",
+        "Hướng dẫn các yêu cầu về vật liệu và thi công công trình bê tông",
+        "Quy định các tiêu chuẩn nghiệm thu công trình"
+      ],
+      "anh_huong_pmu": "Không được áp dụng trong các dự án hiện tại. Ban QLDA cần yêu cầu tư vấn thiết kế và nhà thầu áp dụng TCVN 5574:2018.",
+      "van_ban_lien_quan": [
+        "TCVN 5574:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -34709,6 +34898,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_5373",
+      "so_hieu": "TCVN 5373:1991",
+      "ten": "Phương tiện phòng cháy và chữa cháy - Vòi hút cao su cốt vải - Yêu cầu kỹ thuật",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "1991-01-01",
+      "ngay_hieu_luc": "1991-01-01",
+      "co_quan": "Ủy ban Khoa học Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này quy định các yêu cầu kỹ thuật đối với vòi hút cao su cốt vải sử dụng cho phương tiện phòng cháy và chữa cháy. Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế bằng các tiêu chuẩn quốc gia mới hơn về phương tiện phòng cháy chữa cháy.",
+      "diem_moi": [
+        "Quy định yêu cầu kỹ thuật đối với vòi hút cao su cốt vải dùng cho máy bơm chữa cháy.",
+        "Quy định phương pháp thử và các chỉ tiêu cơ lý của vật liệu.",
+        "Quy định quy cách và kích thước cơ bản."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát lại danh mục tiêu chuẩn áp dụng cho gói thầu PCCC, không áp dụng tiêu chuẩn đã hết hiệu lực này mà phải sử dụng các TCVN hiện hành (như TCVN 5740 hoặc các quy chuẩn, tiêu chuẩn mới nhất về phương tiện PCCC).",
+      "van_ban_lien_quan": [
+        "TCVN hiện hành về phòng cháy chữa cháy"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
