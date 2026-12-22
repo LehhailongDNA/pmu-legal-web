@@ -1,13 +1,13 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới được ban hành trong giai đoạn từ 15/12/2026 đến 22/12/2026 do đây là mốc thời gian trong tương lai.",
+    "nguyen_tac_ap_dung": "Cập nhật các văn bản QPPL và Tiêu chuẩn xây dựng mới ban hành trong tuần từ 15/12/2026 đến 22/12/2026 để áp dụng cho các dự án đầu tư công và xây dựng.",
     "luu_y_pmu": [
-      "Kiểm tra lại mốc thời gian truy vấn để đảm bảo tính chính xác của dữ liệu cần tìm kiếm.",
-      "Tiếp tục áp dụng hệ thống văn bản quy phạm pháp luật hiện hành tính đến thời điểm thực tế.",
-      "Theo dõi các thông báo mới nhất từ Cổng thông tin điện tử Chính phủ và Bộ Xây dựng khi đến thời điểm tương ứng."
+      "- Rà soát ngay danh mục văn bản mới ban hành để cập nhật vào hồ sơ pháp lý dự án đang triển khai.",
+      "- Phổ biến các quy định, tiêu chuẩn mới cho các phòng ban chuyên môn, tư vấn thiết kế và nhà thầu thi công.",
+      "- Điều chỉnh kịp thời các điều khoản liên quan trong Hồ sơ mời thầu, hợp đồng xây dựng và quy trình nghiệm thu."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-flash-lite-latest"
 }
