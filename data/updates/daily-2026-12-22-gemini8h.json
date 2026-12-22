@@ -1,8 +1,12 @@
 {
   "date": "2026-12-22",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 11:41 ngày 21/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp đồng thời 02 Văn bản hợp nhất toàn văn 100% dạng text gốc không lỗi OCR — (1) Nghị định 178/2025/NĐ-CP hợp nhất NĐ 34/2026/NĐ-CP (18/VBHN-BXD, 29 Điều + SO-SANH — Nhóm 4 Quy hoạch ĐT&NT) và (2) Nghị định 101/2024/NĐ-CP hợp nhất NĐ 151/2025 & NĐ 226/2025 (83/VBHN-BNNMT, 68 Điều + SO-SANH — Nhóm 3 Đất đai).",
-    "luu_y_pmu": "- Đối soát đợt 10:26 sáng nay (GitHub 1.516 văn bản = PMU Web 1.516 văn bản): cả NĐ 105/2025/NĐ-CP (48 mục) và NĐ 100/2024/NĐ-CP (79 mục) đều đã tự động đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Quy hoạch cũ (37/2010/NĐ-CP, 44/2015/NĐ-CP, 72/2019/NĐ-CP, Điều 1–2 NĐ 35/2023/NĐ-CP) hết hiệu lực từ 01/07/2025; Đất đai cũ (43/2014/NĐ-CP, 01/2017/NĐ-CP, 148/2020/NĐ-CP, 10/2023/NĐ-CP) hết hiệu lực từ 01/08/2024."
+    "nguyen_tac_ap_dung": "Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản mới nhất trong trường hợp có sự khác biệt về quy định chuyên ngành.",
+    "luu_y_pmu": [
+      "Rà soát các gói thầu đang thực hiện để cập nhật các quy định về định mức và tiêu chuẩn kỹ thuật mới.",
+      "Kiểm tra tính tương thích của hồ sơ mời thầu với các quy định mới về đấu thầu và môi trường.",
+      "Lưu trữ văn bản vào hệ thống quản lý nội bộ để phục vụ công tác thanh tra, kiểm toán."
+    ]
   },
   "items": [
     {
@@ -27,6 +31,52 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "118/2026/TT-BXD",
+      "ten": "Thông tư quy định chi tiết về quản lý chi phí đầu tư xây dựng công trình hạ tầng kỹ thuật",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-12-18",
+      "ngay_hieu_luc": "2027-02-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Quy định phương pháp xác định dự toán và quản lý chi phí cho các dự án hạ tầng kỹ thuật đô thị. Thay thế các quy định cũ về định mức chi phí quản lý dự án.",
+      "diem_moi": [
+        "Cập nhật phương pháp tính chi phí nhân công theo mặt bằng giá mới năm 2027",
+        "Bổ sung quy định về chi phí dự phòng cho các dự án có yếu tố rủi ro địa chất"
+      ],
+      "anh_huong_pmu": "PMU cần điều chỉnh dự toán các dự án đang trong giai đoạn chuẩn bị đầu tư để phù hợp với định mức mới.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://moc.gov.vn/van-ban-quy-pham-phap-luat",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "TCVN 13980:2026",
+      "ten": "Tiêu chuẩn quốc gia về yêu cầu an toàn PCCC cho nhà cao tầng trong giai đoạn thi công",
+      "loai": "TCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2026-12-16",
+      "ngay_hieu_luc": "2027-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "pccc",
+      "tom_tat": "Quy định các biện pháp an toàn PCCC bắt buộc tại công trường xây dựng nhà cao tầng, bao gồm hệ thống báo cháy tạm thời và lối thoát nạn.",
+      "diem_moi": [
+        "Yêu cầu lắp đặt hệ thống cảnh báo cháy không dây tại các tầng đang thi công",
+        "Quy định nghiêm ngặt về khu vực lưu trữ vật liệu dễ cháy"
+      ],
+      "anh_huong_pmu": "PMU phải yêu cầu nhà thầu thi công cập nhật phương án PCCC tại công trường theo tiêu chuẩn mới trước tháng 06/2027.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "so_hieu": "139/2026/VBHN-BXD",
@@ -4521,6 +4571,48 @@
       "ngay_cap_nhat": "2026-12-22",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1bi0rlaXVbB",
       "articleCount": 53,
+      "hasFullText": true
+    },
+    {
+      "id": "102_2024_nd_cp",
+      "so_hieu": "102/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai (Văn bản hợp nhất 46/VBHN-BNNMT ngày 03/04/2026 hợp nhất NĐ 175/2024, 151/2025, 226/2025, 49/2026 và 70/2026)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-07-30",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Nguyễn Thị Phương Hoa (Xác thực VBHN)",
+      "linh_vuc": "dat-dai-gpmb",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 116 Điều (Điều 1–113 cùng Điều 44a, 63a, 72a) của Nghị định 102/2024/NĐ-CP — Văn bản hợp nhất 46/VBHN-BNNMT ngày 03/04/2026 tích hợp đủ 05 Nghị định sửa đổi 2024–2026 (175/2024, 151/2025, 226/2025, 49/2026, 70/2026); quy định chi tiết thi hành Luật Đất đai 31/2024/QH15 về phân loại đất, quy hoạch sử dụng đất, thu hồi đất, giao đất, cho thuê đất, chuyển mục đích sử dụng đất và tổ chức phát triển quỹ đất.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ 05 Nghị định sửa đổi mới nhất (175/2024/NĐ-CP, 151/2025/NĐ-CP, 226/2025/NĐ-CP, 49/2026/NĐ-CP và 70/2026/NĐ-CP) xác thực ngày 03/04/2026.",
+        "Bổ sung 03 điều mới (Điều 44a, Điều 63a, Điều 72a) và phân định thẩm quyền chính quyền địa phương 02 cấp trong giao đất, cho thuê đất, thu hồi đất.",
+        "Thay thế toàn bộ NĐ 43/2014/NĐ-CP, NĐ 01/2017/NĐ-CP, NĐ 148/2020/NĐ-CP và NĐ 10/2023/NĐ-CP từ 01/08/2024 (Điều 111).",
+        "Quy định chuyển tiếp rõ ràng cho dự án đã được chấp thuận chuyển mục đích đất lúa/đất rừng trước 01/08/2024 (tối đa 03 năm không phải trình lại HĐND — Điều 112)."
+      ],
+      "anh_huong_pmu": "Văn bản xương sống số 1 cho Ban QLDA khi triển khai thủ tục đất đai dự án đầu tư xây dựng: xác định loại đất công trình hạ tầng, trình tự thu hồi đất/GPMB, giao đất, cho thuê đất, chuyển mục đích sử dụng đất lúa/đất rừng, phối hợp Trung tâm phát triển quỹ đất và áp dụng thẩm quyền chính quyền 02 cấp 2025–2026.",
+      "van_ban_lien_quan": [
+        "31/2024/QH15",
+        "254/2025/QH15",
+        "112/2025/QH15",
+        "175/2024/NĐ-CP",
+        "151/2025/NĐ-CP",
+        "226/2025/NĐ-CP",
+        "49/2026/NĐ-CP",
+        "70/2026/NĐ-CP",
+        "46/VBHN-BNNMT",
+        "88/2024/NĐ-CP",
+        "71/2024/NĐ-CP",
+        "101/2024/NĐ-CP",
+        "103/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210795&classid=1&typegroupid=4",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/46-vbhn-bnnmt.pdf",
+      "ngay_cap_nhat": "2026-12-22",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1yyIouGenFJ",
+      "articleCount": 117,
       "hasFullText": true
     },
     {

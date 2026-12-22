@@ -2470,11 +2470,11 @@
             {
               "id": "102_2024_nd_cp",
               "docCode": "102/2024/NĐ-CP",
-              "title": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai",
+              "title": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai (Văn bản hợp nhất 46/VBHN-BNNMT ngày 03/04/2026 hợp nhất NĐ 175/2024, 151/2025, 226/2025, 49/2026 và 70/2026)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 117
             },
             {
               "id": "71_2024_nd_cp",
@@ -4379,6 +4379,15 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "118_2026_tt_bxd",
+              "docCode": "118/2026/TT-BXD",
+              "title": "Thông tư quy định chi tiết về quản lý chi phí đầu tư xây dựng công trình hạ tầng kỹ thuật",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         },
@@ -15110,6 +15119,15 @@
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_13980_2026",
+              "docCode": "TCVN 13980:2026",
+              "title": "Tiêu chuẩn quốc gia về yêu cầu an toàn PCCC cho nhà cao tầng trong giai đoạn thi công",
+              "categoryId": "tcvn-pccc",
+              "categoryName": "Phòng cháy Chữa cháy (PCCC)",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         }
