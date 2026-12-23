@@ -1649,6 +1649,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_13985_2026",
+      "so_hieu": "TCVN 13985:2026",
+      "ten": "Tiêu chuẩn quốc gia TCVN 13985:2026 về Công trình giao thông - Quy định kỹ thuật và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2026-01-15",
+      "ngay_hieu_luc": "2026-02-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đang CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật chi tiết đối với việc khảo sát, thiết kế, thi công và nghiệm thu các hạng mục công trình giao thông trọng điểm, đảm bảo chất lượng và độ bền vững cho các dự án đầu tư công.",
+      "diem_moi": [
+        "Cập nhật các tiêu chuẩn kỹ thuật vật liệu mới thân thiện với môi trường.",
+        "Siết chặt quy trình kiểm định chất lượng thi công tại hiện trường cho các Ban QLDA.",
+        "Tích hợp các chỉ dẫn kỹ thuật áp dụng công nghệ BIM trong quản lý thi công và nghiệm thu."
+      ],
+      "anh_huong_pmu": "Các Ban Quản lý dự án (PMU) cần yêu cầu nhà thầu thi công, tư vấn giám sát cập nhật ngay các quy định kỹ thuật mới này vào hồ sơ thiết kế bản vẽ thi công và chỉ dẫn kỹ thuật của gói thầu.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Nghị định số 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-24.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "73_2026_tt_bxd",
       "so_hieu": "Thông tư 73/2026/TT-BXD",
       "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán trong các dự án đầu tư công",
@@ -1940,6 +1968,31 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-24",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_13980_2026",
+      "so_hieu": "TCVN 13980:2026",
+      "ten": "Tiêu chuẩn quốc gia về công trình xây dựng - Yêu cầu kỹ thuật và quản lý chất lượng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2026-01-01",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang có hiệu lực. Quy định các yêu cầu kỹ thuật mới trong quản lý chất lượng công trình xây dựng, tập trung vào chuyển đổi số và vật liệu bền vững.",
+      "diem_moi": [
+        "Áp dụng tiêu chuẩn số hóa trong quản lý chất lượng",
+        "Quy định khắt khe hơn về vật liệu xanh",
+        "Cập nhật quy trình nghiệm thu theo mô hình BIM"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật hồ sơ mời thầu và yêu cầu nhà thầu tuân thủ các tiêu chuẩn kỹ thuật mới ngay từ giai đoạn thiết kế.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-24.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -5695,6 +5748,31 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_14261_2024",
+      "so_hieu": "TCVN 14261:2024",
+      "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2024-05-24",
+      "ngay_hieu_luc": "2024-05-24",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. TCVN 14261:2024 quy định các yêu cầu kỹ thuật cơ bản trong thiết kế đập đất cho công trình thủy lợi, bao gồm phân cấp công trình, yêu cầu về vật liệu, tính toán ổn định, thấm và các giải pháp xử lý nền móng.",
+      "diem_moi": [
+        "Cập nhật tiêu chuẩn kỹ thuật phù hợp với công nghệ đập đất hiện đại",
+        "Quy định chi tiết về kiểm soát thấm và ổn định mái đập",
+        "Bổ sung các yêu cầu về quan trắc và an toàn đập trong quá trình thiết kế"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu đơn vị tư vấn thiết kế cập nhật áp dụng TCVN 14261:2024 cho các dự án thủy lợi mới, đặc biệt là các hạng mục đập đất để đảm bảo tính pháp lý và an toàn công trình.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-24.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_14270",
       "so_hieu": "TCVN 14270:2024",
       "ten": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
@@ -5940,22 +6018,22 @@
       "hasFullText": true
     },
     {
-      "id": "06_2024_tt_bkhdt",
+      "id": "thong_tu_06_2024_tt_bkhdt",
       "so_hieu": "06/2024/TT-BKHĐT",
-      "ten": "Thông tư quy định chi tiết việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu văn bản đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
+      "ten": "Thông tư số 06/2024/TT-BKHĐT quy định chi tiết việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2024-04-26",
       "ngay_hieu_luc": "2024-04-26",
       "co_quan": "Bộ Kế hoạch và Đầu tư",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Thông tư 06/2024/TT-BKHĐT hiện đang CÒN HIỆU LỰC, quy định chi tiết về việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu, kế hoạch lựa chọn nhà thầu, hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu đối với các gói thầu thuộc phạm vi điều chỉnh của Luật Đấu thầu số 22/2023/QH15 và Nghị định số 24/2024/NĐ-CP.",
+      "tom_tat": "Thông tư 06/2024/TT-BKHĐT ĐANG CÒN HIỆU LỰC, hướng dẫn chi tiết Luật Đấu thầu số 22/2023/QH15 và Nghị định số 24/2024/NĐ-CP về quy trình cung cấp, đăng tải thông tin đấu thầu và ban hành các mẫu hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu đối với gói thầu cung cấp dịch vụ tư vấn, dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp trên Hệ thống mạng đấu thầu quốc gia.",
       "diem_moi": [
-        "Quy định chi tiết các mẫu văn bản đấu thầu (E-HSMT, E-HSDT,...) áp dụng đấu thầu qua mạng.",
-        "Cập nhật các biểu mẫu mới phù hợp với Luật Đấu thầu 2023 và Nghị định 24/2024/NĐ-CP.",
-        "Quy định rõ quy trình đăng tải thông tin và xử lý tình huống trong đấu thầu qua mạng trên Hệ thống mạng đấu thầu quốc gia."
+        "Ban hành kèm theo các mẫu hồ sơ đấu thầu mới cập nhật theo Luật Đấu thầu 2023 và Nghị định 24/2024/NĐ-CP.",
+        "Quy định chi tiết việc lập, thẩm định, phê duyệt và đăng tải kế hoạch lựa chọn nhà thầu, hồ sơ mời thầu trên Hệ thống mạng đấu thầu quốc gia.",
+        "Quy định rõ lộ trình áp dụng đấu thầu qua mạng đối với các gói thầu quy mô nhỏ, gói thầu phức tạp."
       ],
-      "anh_huong_pmu": "Ban QLDA (PMU) bắt buộc phải sử dụng chính xác các mẫu hồ sơ mời thầu, hồ sơ yêu cầu ban hành kèm theo Thông tư này khi lập, thẩm định và phê duyệt kế hoạch lựa chọn nhà thầu và hồ sơ đấu thầu cho các dự án đầu tư công.",
+      "anh_huong_pmu": "Ban QLDA (PMU) bắt buộc phải sử dụng các biểu mẫu hồ sơ mời thầu (HSMT), hồ sơ yêu cầu (HSYC) mới nhất được ban hành kèm theo Thông tư này khi tổ chức lựa chọn nhà thầu cho các dự án đầu tư công, đảm bảo tuân thủ nghiêm ngặt quy định đăng tải thông tin trên Hệ thống mạng đấu thầu quốc gia.",
       "van_ban_lien_quan": [
         "Luật Đấu thầu số 22/2023/QH15",
         "Nghị định số 24/2024/NĐ-CP"
@@ -5963,7 +6041,7 @@
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-24",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-24.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -6126,6 +6204,35 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-24",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_13967_2024",
+      "so_hieu": "TCVN 13967:2024",
+      "ten": "Tiêu chuẩn quốc gia TCVN 13967:2024 về Công trình ngầm đô thị - Mạng lưới đường ống kỹ thuật hạ tầng đô thị - Quy chuẩn, tiêu chuẩn áp dụng trong khảo sát, thiết kế và thi công",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2024-03-25",
+      "ngay_hieu_luc": "2024-04-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 13967:2024 hiện đang Còn hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật chung trong công tác khảo sát, thiết kế và thi công mạng lưới đường ống kỹ thuật hạ tầng đô thị đặt ngầm, đảm bảo tính đồng bộ, an toàn kết cấu và kết nối hạ tầng trong các dự án đầu tư xây dựng phát triển đô thị.",
+      "diem_moi": [
+        "Chuẩn hóa các thông số kỹ thuật cho hệ thống đường ống kỹ thuật ngầm đô thị.",
+        "Đưa ra quy định chặt chẽ về khoảng cách an toàn giữa các tuyến ống kỹ thuật ngầm khác nhau.",
+        "Tăng cường yêu cầu về giải pháp chống sụt lún, bảo vệ môi trường và công trình ngầm lân cận trong giai đoạn thi công."
+      ],
+      "anh_huong_pmu": "PMU và các tư vấn thiết kế, nhà thầu thi công phải áp dụng triệt để TCVN 13967:2024 trong các bước lập hồ sơ thiết kế bản vẽ thi công, dự toán và triển khai thi công các gói thầu hạ tầng kỹ thuật đô thị, đặc biệt là các dự án giao thông đô thị có bố trí hào/tuynel kỹ thuật hoặc đường ống ngầm.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2023/BXD",
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-24.json",
       "articleCount": 5,
       "hasFullText": true
     },

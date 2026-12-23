@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-24 00:51 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-24 01:00 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1457** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1470** | Tạo mới: **0** | Nâng cấp toàn văn: **1455** (10347 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1461** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1470** | Tạo mới: **0** | Nâng cấp toàn văn: **1459** (10367 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 11:08 ngày 23/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 96/2024/NĐ-CP — Văn bản hợp nhất 124/2026/VBHN-TT-BXD ngày 30/09/2026 hợp nhất NĐ 54/2026/NĐ-CP (42 Điều + SO-SANH = 43 mục, thay thế bản tóm tắt 5 điều `96_2024_nd_cp` trên web).
 > **Lưu ý PMU:** - Đối soát các đợt sáng nay (GitHub 1.820 văn bản = PMU Web 1.820 văn bản): cả 3 văn bản đẩy lúc 09:08 và 10:30 (NĐ 06/2021 — 56 mục, NĐ 98/2024 — 49 mục, TT 10/2021/TT-BXD — 22 mục) đều đã lên đủ 100% trên cả GitHub lẫn PMU Web!

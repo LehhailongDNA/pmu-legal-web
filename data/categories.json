@@ -3581,12 +3581,12 @@
             },
             {
               "id": "thong_tu_06_2024_tt_bkhdt",
-              "docCode": "Thông tư 06/2024/TT-BKHĐT",
-              "title": "Hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
+              "docCode": "06/2024/TT-BKHĐT",
+              "title": "Thông tư số 06/2024/TT-BKHĐT quy định chi tiết việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "tt_09_2025_tt_bxd",
@@ -11221,11 +11221,11 @@
             {
               "id": "tcvn_13980_2026",
               "docCode": "TCVN 13980:2026",
-              "title": "Công trình xây dựng - Yêu cầu an toàn trong thi công và nghiệm thu",
+              "title": "Tiêu chuẩn quốc gia về công trình xây dựng - Yêu cầu kỹ thuật và quản lý chất lượng",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "tcvn_12366_3_2018",
@@ -11248,11 +11248,11 @@
             {
               "id": "tcvn_13985_2026",
               "docCode": "TCVN 13985:2026",
-              "title": "Tiêu chuẩn quốc gia về yêu cầu an toàn trong thi công công trình ngầm",
+              "title": "Tiêu chuẩn quốc gia TCVN 13985:2026 về Công trình giao thông - Quy định kỹ thuật và nghiệm thu",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "tcvn_9311_8",
@@ -16268,16 +16268,25 @@
             {
               "id": "tcvn_14261_2024",
               "docCode": "TCVN 14261:2024",
-              "title": "Kết cấu thép - Tiêu chuẩn thiết kế",
+              "title": "Công trình thủy lợi - Yêu cầu thiết kế đập đất",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "tcvn_6834",
               "docCode": "TCVN 6834:2001",
               "title": "Tiêu chuẩn quốc gia về thiết bị nâng - Phân loại",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_13967_2024",
+              "docCode": "TCVN 13967:2024",
+              "title": "Tiêu chuẩn quốc gia TCVN 13967:2024 về Công trình ngầm đô thị - Mạng lưới đường ống kỹ thuật hạ tầng đô thị - Quy chuẩn, tiêu chuẩn áp dụng trong khảo sát, thiết kế và thi công",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
