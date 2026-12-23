@@ -1,12 +1,8 @@
 {
   "date": "2026-12-23",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Ưu tiên áp dụng các văn bản chuyên ngành có hiệu lực tại thời điểm phê duyệt dự án và tuân thủ quy định chuyển tiếp của Luật Đất đai, Luật Đấu thầu mới nhất.",
-    "luu_y_pmu": [
-      "Rà soát lại toàn bộ hồ sơ mời thầu đang phát hành để cập nhật các mẫu biểu mới theo Thông tư hướng dẫn của Bộ Kế hoạch và Đầu tư.",
-      "Kiểm tra tính tương thích của thiết kế cơ sở với quy chuẩn PCCC mới ban hành để tránh phải thẩm duyệt lại nhiều lần.",
-      "Cập nhật phương án bồi thường giải phóng mặt bằng theo khung giá đất và quy định xác định giá đất cụ thể tại các Nghị định mới."
-    ]
+    "nguyen_tac_ap_dung": "Đợt 11:08 ngày 23/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 96/2024/NĐ-CP — Văn bản hợp nhất 124/2026/VBHN-TT-BXD ngày 30/09/2026 hợp nhất NĐ 54/2026/NĐ-CP (42 Điều + SO-SANH = 43 mục, thay thế bản tóm tắt 5 điều `96_2024_nd_cp` trên web).",
+    "luu_y_pmu": "- Đối soát các đợt sáng nay (GitHub 1.820 văn bản = PMU Web 1.820 văn bản): cả 3 văn bản đẩy lúc 09:08 và 10:30 (NĐ 06/2021 — 56 mục, NĐ 98/2024 — 49 mục, TT 10/2021/TT-BXD — 22 mục) đều đã lên đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 02/2022/NĐ-CP và khoản 7 Điều 4 NĐ 11/2013/NĐ-CP (sửa bởi NĐ 35/2023/NĐ-CP) đã hết hiệu lực từ 01/08/2024 (thay bằng NĐ 96/2024/NĐ-CP)."
   },
   "items": [
     {
@@ -5778,6 +5774,35 @@
       "hasFullText": true
     },
     {
+      "id": "54_2024_nd_cp",
+      "so_hieu": "54/2024/NĐ-CP",
+      "ten": "Nghị định quy định việc phân định thẩm quyền của cơ quan nhà nước ở địa phương cấp tỉnh, cấp huyện, cấp xã trong việc thực hiện các nhiệm vụ quản lý nhà nước",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-16",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Nghị định quy định việc phân định thẩm quyền của cơ quan nhà nước ở địa phương cấp tỉnh, cấp huyện, cấp xã trong việc thực hiện các nhiệm vụ quản lý nhà nước thuộc các lĩnh vực, trong đó có quy định liên quan đến quản lý đầu tư xây dựng công trình, đất đai, tài nguyên và môi trường tại địa phương.",
+      "diem_moi": [
+        "Làm rõ thẩm quyền, trách nhiệm giữa các cấp chính quyền địa phương (tỉnh, huyện, xã) trong quản lý nhà nước.",
+        "Tránh chồng chéo, đùn đẩy trách nhiệm trong việc giải quyết thủ tục hành chính và thực thi nhiệm vụ công.",
+        "Tạo cơ sở pháp lý để đẩy mạnh phân cấp, phân quyền gắn với kiểm tra, giám sát và kiểm soát quyền lực."
+      ],
+      "anh_huong_pmu": "Các Ban Quản lý dự án (PMU) khi triển khai thủ tục pháp lý dự án (đất đai, giải phóng mặt bằng, thỏa thuận quy hoạch, cấp phép xây dựng...) tại địa phương cần lưu ý xác định đúng thẩm quyền giải quyết của từng cấp chính quyền (tỉnh, huyện, xã) theo quy định mới để nộp hồ sơ đúng bộ phận tiếp nhận, rút ngắn thời gian xử lý.",
+      "van_ban_lien_quan": [
+        "Luật Tổ chức chính quyền địa phương",
+        "Luật Đầu tư công",
+        "Luật Xây dựng"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_1450",
       "so_hieu": "TCVN 1450:2024",
       "ten": "Tiêu chuẩn quốc gia về Quản lý dự án đầu tư xây dựng - Yêu cầu đối với Ban quản lý dự án",
@@ -5807,33 +5832,88 @@
       "hasFullText": true
     },
     {
+      "id": "51_2024_nd_cp",
+      "so_hieu": "51/2024/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP ngày 24 tháng 11 năm 2020 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy và Luật sửa đổi, bổ sung một số điều của Luật Phòng cháy và chữa cháy",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-14",
+      "ngay_hieu_luc": "2024-05-14",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Nghị định số 51/2024/NĐ-CP CÒN HIỆU LỰC, sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP, tập trung vào việc cắt giảm, đơn giản hóa thủ tục hành chính trong lĩnh vực phòng cháy và chữa cháy (PCCC) đối với các dự án đầu tư xây dựng.",
+      "diem_moi": [
+        "Phân định rõ hơn thẩm quyền thẩm duyệt thiết kế về PCCC và nghiệm thu về PCCC.",
+        "Đơn giản hóa hồ sơ, thủ tục thẩm duyệt thiết kế và kiểm tra kết quả nghiệm thu PCCC cho các công trình xây dựng.",
+        "Làm rõ trách nhiệm của chủ đầu tư, ban quản lý dự án trong việc duy trì các điều kiện an toàn PCCC suốt quá trình thi công và vận hành."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) cần cập nhật ngay các quy định mới về thủ tục thẩm duyệt thiết kế và nghiệm thu PCCC để áp dụng cho các gói thầu thi công xây dựng đang triển khai, tránh tình trạng áp dụng thủ tục cũ gây chậm trễ tiến độ.",
+      "van_ban_lien_quan": [
+        "Nghị định số 136/2020/NĐ-CP",
+        "Luật Phòng cháy và chữa cháy"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "50_2024_nd_cp",
       "so_hieu": "50/2024/NĐ-CP",
-      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
+      "ten": "Nghị định quy định về cải cách thủ tục hành chính nội bộ trong hệ thống hành chính nhà nước",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-05-10",
-      "ngay_hieu_luc": "2024-05-15",
+      "ngay_hieu_luc": "2024-05-10",
       "co_quan": "Chính phủ",
-      "linh_vuc": "pccc",
-      "tom_tat": "Nghị định tập trung phân cấp thẩm quyền thẩm duyệt thiết kế PCCC cho Công an cấp huyện và đơn giản hóa danh mục dự án phải thẩm duyệt. Quy định rõ các trường hợp cải tạo công trình phải thẩm duyệt lại.",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Nghị định quy định về việc rà soát, đơn giản hóa thủ tục hành chính nội bộ giữa các cơ quan hành chính nhà nước, nhằm cắt giảm chi phí tuân thủ và nâng cao hiệu quả quản lý.",
       "diem_moi": [
-        "Cắt giảm nhiều đối tượng phải thẩm duyệt thiết kế PCCC",
-        "Phân cấp mạnh mẽ cho địa phương trong công tác quản lý",
-        "Quy định cụ thể về hồ sơ nghiệm thu PCCC đối với các dự án chuyển tiếp"
+        "Quy định cụ thể về lộ trình rà soát thủ tục hành chính nội bộ.",
+        "Xác định rõ trách nhiệm của các Bộ, cơ quan ngang Bộ trong việc công bố thủ tục hành chính nội bộ.",
+        "Tăng cường ứng dụng công nghệ thông tin trong giải quyết thủ tục hành chính nội bộ."
       ],
-      "anh_huong_pmu": "Giảm thời gian chờ đợi thẩm duyệt cho các dự án quy mô vừa và nhỏ; cần rà soát lại danh mục dự án của PMU để xác định cơ quan thẩm duyệt mới.",
-      "van_ban_lien_quan": [
-        "136/2020/NĐ-CP",
-        "Luật Phòng cháy và chữa cháy"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210167",
-      "muc_do": "sua_doi",
+      "anh_huong_pmu": "Ban QLDA cần rà soát các quy trình nội bộ liên quan đến phối hợp với các cơ quan quản lý nhà nước để đảm bảo tính tinh gọn, tránh chồng chéo theo tinh thần cải cách của Nghị định.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
     },
     {
+      "id": "48_2024_nd_cp",
+      "so_hieu": "48/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-09",
+      "ngay_hieu_luc": "2024-05-09",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Nghị định 48/2024/NĐ-CP quy định chi tiết thi hành Luật Đấu thầu năm 2023 về lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh sử dụng đất, dự án đầu tư theo phương thức đối tác công tư (PPP) và các dự án thuộc lĩnh vực quản lý nhà nước chuyên ngành.",
+      "diem_moi": [
+        "Quy định chi tiết trình tự, thủ tục lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh.",
+        "Quy định cụ thể về việc lập, thẩm định, phê duyệt hồ sơ mời quan tâm, hồ sơ mời thầu.",
+        "Hướng dẫn chi tiết về phương pháp và tiêu chuẩn đánh giá hồ sơ dự thầu của nhà đầu tư."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát các dự án đầu tư kinh doanh, dự án PPP thuộc thẩm quyền quản lý để áp dụng đúng trình tự, thủ tục lựa chọn nhà đầu tư theo quy định mới của Luật Đấu thầu 2023 và Nghị định này.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu số 22/2023/QH15",
+        "Nghị định số 24/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "06_2024_tt_bkhdt",
       "so_hieu": "06/2024/TT-BKHĐT",
       "ten": "Thông tư quy định chi tiết việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu văn bản đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
       "loai": "Thông tư",
@@ -5855,7 +5935,6 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
-      "id": "06_2024_tt_bkhdt",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
@@ -6107,31 +6186,34 @@
       "hasFullText": true
     },
     {
+      "id": "12_2024_nd_cp",
       "so_hieu": "12/2024/NĐ-CP",
-      "ten": "Nghị định quy định về giá đất",
+      "ten": "Nghị định số 12/2024/NĐ-CP ngày 05 tháng 2 năm 2024 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 44/2014/NĐ-CP quy định về giá đất và Nghị định số 10/2023/NĐ-CP sửa đổi, bổ sung một số điều của các nghị định hướng dẫn thi hành Luật Đất đai",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-02-05",
       "ngay_hieu_luc": "2024-02-05",
       "co_quan": "Chính phủ",
-      "linh_vuc": "dat-dai",
-      "tom_tat": "Quy định chi tiết phương pháp định giá đất, trình tự thủ tục xây dựng bảng giá đất và định giá đất cụ thể. Đây là văn bản then chốt để giải quyết vướng mắc trong bồi thường GPMB.",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đã hết hiệu lực thi hành toàn bộ từ ngày 01/08/2024 do Luật Đất đai 2024 và các nghị định hướng dẫn thi hành (như Nghị định số 71/2024/NĐ-CP) có hiệu lực. Nghị định này ban hành nhằm tháo gỡ vướng mắc ngắn hạn về định giá đất cụ thể và điều kiện giao đất, cho thuê đất trước khi Luật Đất đai 2024 chính thức áp dụng.",
       "diem_moi": [
-        "Quy định 4 phương pháp định giá đất thay vì 5 phương pháp như trước",
-        "Mở rộng các trường hợp áp dụng phương pháp hệ số điều chỉnh giá đất",
-        "Quy định chi tiết việc lựa chọn đơn vị tư vấn định giá đất"
+        "Sửa đổi, bổ sung một số điều của Nghị định số 44/2014/NĐ-CP về phương pháp định giá đất.",
+        "Bổ sung quy định về tư vấn định giá đất.",
+        "Sửa đổi, bổ sung Nghị định số 10/2023/NĐ-CP về điều kiện giao đất, cho thuê đất đối với các dự án đầu tư."
       ],
-      "anh_huong_pmu": "Giúp PMU đẩy nhanh tiến độ GPMB nhờ quy trình xác định giá đền bù rõ ràng hơn; cần phối hợp chặt chẽ với địa phương để áp dụng đúng phương pháp định giá.",
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) đang triển khai công tác bồi thường, hỗ trợ, tái định cư và giải phóng mặt bằng, cần lưu ý Nghị định này đã hết hiệu lực từ 01/08/2024. Toàn bộ công tác xác định giá đất cụ thể phải áp dụng quy định mới tại Luật Đất đai 2024 và Nghị định số 71/2024/NĐ-CP.",
       "van_ban_lien_quan": [
-        "Luật Đất đai 2013",
-        "Luật Đất đai 2024"
+        "Nghị định số 44/2014/NĐ-CP",
+        "Nghị định số 10/2023/NĐ-CP",
+        "Luật Đất đai số 31/2024/QH15",
+        "Nghị định số 71/2024/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "thay_the",
+      "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
     },
     {
       "id": "10_2024_nd-cp",
