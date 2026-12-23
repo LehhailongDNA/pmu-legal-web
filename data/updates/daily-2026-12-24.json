@@ -1,13 +1,12 @@
 {
   "date": "2026-12-24",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Áp dụng văn bản theo thứ tự ưu tiên: Luật, Nghị định, Thông tư và các tiêu chuẩn kỹ thuật mới nhất để đảm bảo tính pháp lý trong công tác quản lý dự án.",
+    "nguyen_tac_ap_dung": "Tuân thủ nghiêm ngặt các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật mới ban hành theo nguyên tắc hiệu lực pháp lý cao nhất và thời điểm có hiệu lực thi hành.",
     "luu_y_pmu": [
-      "Rà soát danh mục hồ sơ mời thầu đang phát hành để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.",
-      "Kiểm tra tính tương thích của các thiết kế cơ sở/thiết kế kỹ thuật với các TCVN mới được công bố.",
-      "Cập nhật quy trình nghiệm thu và an toàn lao động theo các văn bản mới ban hành."
+      "Rà soát toàn bộ các gói thầu, hồ sơ thiết kế và hợp đồng đang triển khai để cập nhật ngay các quy định, tiêu chuẩn mới.",
+      "Phổ biến nội dung văn bản mới cho các phòng chuyên môn, tư vấn thiết kế, tư vấn giám sát và nhà thầu thi công."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-3.1-flash-lite-preview"
+  "note": "gemini:gemini-flash-lite-latest"
 }
