@@ -1,13 +1,13 @@
 {
   "date": "2026-12-23",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Áp dụng văn bản mới ban hành theo nguyên tắc hiệu lực pháp lý cao nhất và thời điểm có hiệu lực thi hành đối với các gói thầu, dự án đang triển khai tại PMU.",
+    "nguyen_tac_ap_dung": "Văn bản quy phạm pháp luật được áp dụng theo nguyên tắc hiệu lực thời gian; văn bản mới ban hành sẽ thay thế hoặc sửa đổi các quy định cũ theo lộ trình thực thi của Chính phủ.",
     "luu_y_pmu": [
-      "- Rà soát toàn bộ danh mục văn bản mới cập nhật để điều chỉnh kịp thời các hồ sơ thủ tục dự án.",
-      "- Cập nhật các quy chuẩn, tiêu chuẩn kỹ thuật mới vào hồ sơ thiết kế và chỉ dẫn kỹ thuật các gói thầu.",
-      "- Phổ biến các quy định mới về đấu thầu, chi phí đầu tư xây dựng đến toàn thể cán bộ, kỹ sư PMU và các đơn vị tư vấn."
+      "Thường xuyên rà soát hệ thống văn bản quy phạm pháp luật trên các cổng thông tin chính thức để cập nhật kịp thời.",
+      "Đảm bảo các bước lập dự án, thiết kế và dự toán tuân thủ đúng các quy chuẩn, tiêu chuẩn kỹ thuật mới nhất.",
+      "Chủ động đánh giá tác động của các văn bản mới đến các gói thầu đang triển khai để điều chỉnh hồ sơ mời thầu hoặc hợp đồng nếu cần thiết."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-lite-latest"
+  "note": "gemini:gemini-3-flash-preview"
 }
