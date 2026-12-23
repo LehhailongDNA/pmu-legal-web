@@ -1,10 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-23 11:57 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-23 12:54 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1400** (mới so với khung trước: **1**)
-- Tổng văn bản khung cập nhật: **1426** | Tạo mới: **1** | Nâng cấp toàn văn: **1397** (10056 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1404** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1433** | Tạo mới: **0** | Nâng cấp toàn văn: **1402** (10082 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Ưu tiên áp dụng các văn bản chuyên ngành có hiệu lực tại thời điểm thực hiện và tuân thủ quy định chuyển tiếp của Luật Đất đai, Luật Nhà ở, Luật Kinh doanh Bất động sản mới.
-> **Lưu ý PMU:** Rà soát lại toàn bộ hồ sơ thiết kế PCCC theo phân cấp mới tại Nghị định 50/2024/NĐ-CP để tránh chậm trễ thủ tục nghiệm thu.,Cập nhật hệ thống quản lý chất lượng vật liệu xây dựng nhập khẩu theo hướng dẫn mới tại Thông tư 04/2024/TT-BXD.,Điều chỉnh phương pháp đo bóc khối lượng và lập dự toán cho các gói thầu chuẩn bị mời thầu theo Thông tư 03/2024/TT-BXD.
+> **Nguyên tắc áp dụng:** Đợt 11:08 ngày 23/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 96/2024/NĐ-CP — Văn bản hợp nhất 124/2026/VBHN-TT-BXD ngày 30/09/2026 hợp nhất NĐ 54/2026/NĐ-CP (42 Điều + SO-SANH = 43 mục, thay thế bản tóm tắt 5 điều `96_2024_nd_cp` trên web).
+> **Lưu ý PMU:** - Đối soát các đợt sáng nay (GitHub 1.820 văn bản = PMU Web 1.820 văn bản): cả 3 văn bản đẩy lúc 09:08 và 10:30 (NĐ 06/2021 — 56 mục, NĐ 98/2024 — 49 mục, TT 10/2021/TT-BXD — 22 mục) đều đã lên đủ 100% trên cả GitHub lẫn PMU Web!
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 02/2022/NĐ-CP và khoản 7 Điều 4 NĐ 11/2013/NĐ-CP (sửa bởi NĐ 35/2023/NĐ-CP) đã hết hiệu lực từ 01/08/2024 (thay bằng NĐ 96/2024/NĐ-CP).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
