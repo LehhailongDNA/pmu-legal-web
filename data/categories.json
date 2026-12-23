@@ -6055,6 +6055,15 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_4744",
+              "docCode": "TCVN 4744:1989",
+              "title": "Cần cẩu - Quy phạm kỹ thuật an toàn",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9959,6 +9968,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_266",
+              "docCode": "TCXDVN 266:2002",
+              "title": "Đất xây dựng - Phân loại theo thành phần hạt",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12779,6 +12797,15 @@
               "id": "tcvn_313",
               "docCode": "TCVN 313:1985",
               "title": "Bê tông nặng - Phương pháp xác định cường độ nén",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5640",
+              "docCode": "TCVN 5640:1991",
+              "title": "Xây dựng - Công trình thủy lợi - Yêu cầu kỹ thuật thi công và nghiệm thu",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -15972,6 +15999,33 @@
               "id": "tcvn_4451_1987",
               "docCode": "TCVN 4451:1987",
               "title": "Nhà ở và công trình công cộng - Quy tắc đo diện tích",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_325",
+              "docCode": "TCVN 325:2004",
+              "title": "Tiêu chuẩn quốc gia về Công trình thủy lợi - Yêu cầu thiết kế đập đất",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5672",
+              "docCode": "TCVN 5672:1992",
+              "title": "Tài liệu thiết kế xây dựng - Ký hiệu đường ống trên bản vẽ tổng mặt bằng và các bản vẽ công nghệ",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_46_1984",
+              "docCode": "TCXD 46:1984",
+              "title": "Tiêu chuẩn xây dựng TCXD 46:1984: Chống ăn mòn bê tông và bê tông cốt thép trong công trình xây dựng - Quy tắc thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
