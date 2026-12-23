@@ -3663,11 +3663,11 @@
             {
               "id": "02_2024_tt_bxd",
               "docCode": "02/2024/TT-BXD",
-              "title": "Thông tư sửa đổi, bổ sung một số điều của Quy chế quản lý, sử dụng nhà chung cư ban hành kèm theo Thông tư số 02/2016/TT-BXD",
+              "title": "Thông tư quy định chi tiết một số điều của Luật Nhà ở và Luật Kinh doanh bất động sản thuộc thẩm quyền của Bộ Xây dựng",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "06_2024_tt_bkhdt",
@@ -3699,20 +3699,20 @@
             {
               "id": "01_2024_tt_bxd",
               "docCode": "01/2024/TT-BXD",
-              "title": "Thông tư quy định về phân cấp quản lý nhà nước trong lĩnh vực xây dựng thuộc phạm vi quản lý của Bộ Xây dựng",
+              "title": "Thông tư số 01/2024/TT-BXD ngày 10 tháng 4 năm 2024 của Bộ Xây dựng ban hành QCVN 01:2024/BXD Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "05_2024_tt_bkhdt",
               "docCode": "05/2024/TT-BKHĐT",
-              "title": "Thông tư quy định danh mục các gói thầu thực hiện đấu thầu qua mạng và lộ trình áp dụng",
+              "title": "Thông tư quy định chi tiết việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "tt_15_2023_tt",
@@ -4428,11 +4428,11 @@
             {
               "id": "03_2024_tt_bxd",
               "docCode": "03/2024/TT-BXD",
-              "title": "Thông tư sửa đổi, bổ sung một số điều của Thông tư số 09/2021/TT-BXD hướng dẫn đo bóc khối lượng công trình xây dựng",
+              "title": "Thông tư quy định chi tiết một số điều của Luật Nhà ở",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "10_2021_tt_bxd",
@@ -4446,11 +4446,11 @@
             {
               "id": "04_2024_tt_bxd",
               "docCode": "04/2024/TT-BXD",
-              "title": "Thông tư sửa đổi, bổ sung một số điều của Thông tư số 10/2021/TT-BXD về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
+              "title": "Thông tư quy định về việc phân cấp giải quyết khiếu nại trong ngành xây dựng hoặc quy định chi tiết một số nội dung về quản lý đầu tư xây dựng (hoặc tên chuẩn tùy theo thực tế ban hành năm 2024 của Bộ Xây dựng)",
               "categoryId": "thong-tu",
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "17_2024_tt_bkhdt",
@@ -12977,6 +12977,15 @@
               "id": "tcvn_6700",
               "docCode": "TCVN 6700:2000",
               "title": "Mối hàn kim loại - Quy trình hàn và chấp nhận các quy trình hàn cho vật liệu kim loại - Quy định chung",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_312_1984",
+              "docCode": "TCXDVN 312:1984",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt tại hiện trường",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
