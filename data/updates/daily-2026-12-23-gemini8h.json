@@ -34738,6 +34738,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6203_1995",
+      "so_hieu": "TCVN 6203:1995",
+      "ten": "Sơn và vecni - Xác định thời gian khô - Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1995-01-01",
+      "ngay_hieu_luc": "1995-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực và được thay thế bởi TCVN 2096:2015 (ISO 9117-3:2010). Tiêu chuẩn quy định phương pháp xác định thời gian khô của sơn và vecni.",
+      "diem_moi": [
+        "Quy định phương pháp xác định thời gian khô bề mặt",
+        "Quy định phương pháp xác định thời gian khô cứng",
+        "Áp dụng cho các loại sơn và vecni thông dụng"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng trong công tác nghiệm thu vật liệu sơn tại công trường. Cần cập nhật theo tiêu chuẩn mới nhất TCVN 2096:2015.",
+      "van_ban_lien_quan": [
+        "TCVN 2096:2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_5828",
       "so_hieu": "TCVN 5828:1994",
       "ten": "Xi măng poóc lăng - Phương pháp xác định độ mịn",
@@ -34813,6 +34840,33 @@
       "van_ban_lien_quan": [
         "TCVN 9395:2012",
         "TCVN 12044:2017"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_3223_1994",
+      "so_hieu": "TCVN 3223:1994",
+      "ten": "Que hàn điện dùng cho thép cacbon thấp và thép hợp kim thấp - Kỹ thuật chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1994-01-01",
+      "ngay_hieu_luc": "1994-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này ĐÃ HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi TCVN 3223:2000. Quy định các yêu cầu kỹ thuật chung, phương pháp thử, quy cách và giao nhận đối với que hàn điện dùng cho thép cacbon thấp và thép hợp kim thấp trong các công trình xây dựng và kết cấu thép.",
+      "diem_moi": [
+        "Quy định thành phần hóa học của kim loại mối hàn",
+        "Quy định cơ tính của liên kết hàn và kim loại mối hàn",
+        "Quy định phương pháp thử cơ tính và khuyết tật ngoại quan"
+      ],
+      "anh_huong_pmu": "TCVN 3223:1994 đã hết hiệu lực từ lâu. PMU và các nhà thầu tuyệt đối không áp dụng tiêu chuẩn này trong công tác nghiệm thu vật liệu thép và que hàn cho các dự án hiện hành, phải áp dụng TCVN 3223:2000 hoặc các tiêu chuẩn mới hơn còn hiệu lực.",
+      "van_ban_lien_quan": [
+        "TCVN 3223:2000"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -38458,6 +38512,88 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_4111",
+      "so_hieu": "TCVN 4111:1985",
+      "ten": "Đất xây dựng - Phương pháp xác định giới hạn chảy và giới hạn dẻo trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định phương pháp xác định giới hạn chảy và giới hạn dẻo của đất trong phòng thí nghiệm. Hiện nay đã được thay thế bởi TCVN 4197:2012.",
+      "diem_moi": [
+        "Quy định phương pháp xác định giới hạn chảy bằng thiết bị Casagrande",
+        "Quy định phương pháp xác định giới hạn dẻo bằng phương pháp vê cuộn",
+        "Xác định chỉ số dẻo của đất"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu các đơn vị tư vấn, nhà thầu sử dụng TCVN 4197:2012 thay thế cho TCVN 4111:1985 trong công tác khảo sát địa chất và thí nghiệm đất.",
+      "van_ban_lien_quan": [
+        "TCVN 4197:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_257_1985",
+      "so_hieu": "TCVN 257:1985",
+      "ten": "Kim loại - Phương pháp thử độ cứng Vicker",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định phương pháp thử độ cứng Vicker của kim loại. Hiện nay đã được thay thế bởi TCVN 257-1:2007 (ISO 6507-1:2005) và các phần liên quan.",
+      "diem_moi": [
+        "Quy định nguyên lý thử độ cứng Vicker",
+        "Quy định thiết bị thử và mẫu thử",
+        "Quy định quy trình tiến hành thử nghiệm"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng cho công tác nghiệm thu vật liệu tại dự án. Cần cập nhật áp dụng TCVN 257-1:2007 (ISO 6507-1:2005) cho các hợp đồng mới.",
+      "van_ban_lien_quan": [
+        "TCVN 257-1:2007 (ISO 6507-1:2005)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_258_1985",
+      "so_hieu": "TCVN 258:1985",
+      "ten": "Gạch đất sét nung - Phương pháp thử độ bền uốn và độ bền nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "UBKHNN / Viện Khoa học Công nghệ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực và đã bị thay thế. TCVN 258:1985 quy định các phương pháp thử cơ học truyền thống đối với gạch đất sét nung gồm độ bền uốn và độ bền nén. Hiện nay tiêu chuẩn này không còn áp dụng trong nghiệm thu vật liệu xây dựng.",
+      "diem_moi": [
+        "Quy định phương pháp chuẩn bị mẫu thử gạch đất sét nung",
+        "Xác định giới hạn độ bền uốn dưới tác dụng của tải trọng tập trung",
+        "Xác định giới hạn độ bền nén trên máy nén thủy lực"
+      ],
+      "anh_huong_pmu": "Ban QLDA lưu ý không áp dụng TCVN 258:1985 trong công tác kiểm định chất lượng và nghiệm thu vật liệu gạch xây cho các dự án hiện hành. Phải yêu cầu nhà thầu áp dụng tiêu chuẩn kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 1450:2009",
+        "TCVN 9214:2012"
+      ],
+      "link_tham_khao": "https://sokhcn.namdinh.gov.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcxd_27",
       "so_hieu": "TCXD 27:1984",
       "ten": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
@@ -38617,6 +38753,33 @@
         "QCVN 07:2023/BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_256",
+      "so_hieu": "TCVN 256:1983",
+      "ten": "Gạch xây - Phương pháp thử giới hạn bền nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1983-01-01",
+      "ngay_hieu_luc": "1983-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 256:1983 quy định phương pháp thử giới hạn bền nén đối với gạch xây. Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 6355-2:2009 (Gạch xây - Phương pháp thử - Phần 2: Xác định giới hạn bền nén).",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ thử nghiệm bền nén gạch xây",
+        "Quy định trình tự chuẩn bị mẫu thử",
+        "Công thức tính toán giới hạn bền nén của gạch"
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công không được sử dụng TCVN 256:1983 để làm căn cứ thí nghiệm kiểm tra chất lượng vật liệu gạch xây cho các dự án hiện hành; phải áp dụng TCVN 6355-2:2009.",
+      "van_ban_lien_quan": [
+        "TCVN 6355-2:2009"
+      ],
+      "link_tham_khao": "https://sokhcn.namdinh.gov.in/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",

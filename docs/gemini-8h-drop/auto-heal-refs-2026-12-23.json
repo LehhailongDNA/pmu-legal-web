@@ -8,23 +8,22 @@
     {
       "id": "tt_42_2025_tt-bxd",
       "so_hieu": "42/2025/TT-BXD",
-      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và các nội dung liên quan đến quản lý dự án đầu tư xây dựng",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2025-01-15",
       "ngay_hieu_luc": "2025-03-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết về công tác quản lý dự án, thẩm định thiết kế, dự toán và các thủ tục hành chính trong đầu tư xây dựng, thay thế các quy định cũ về quản lý dự án.",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư này quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các định mức kinh tế kỹ thuật mới trong hoạt động đầu tư xây dựng, thay thế các quy định cũ về quản lý chi phí.",
       "diem_moi": [
-        "Đơn giản hóa thủ tục thẩm định dự án đầu tư xây dựng",
-        "Quy định rõ trách nhiệm của Ban QLDA trong việc quản lý chi phí",
-        "Cập nhật quy trình nghiệm thu và bàn giao công trình theo tiêu chuẩn mới"
+        "Cập nhật phương pháp xác định chi phí dự phòng trong dự toán",
+        "Điều chỉnh định mức chi phí quản lý dự án và tư vấn đầu tư xây dựng",
+        "Quy định mới về hồ sơ thanh quyết toán đối với các dự án sử dụng vốn đầu tư công"
       ],
-      "anh_huong_pmu": "Ban QLDA cần rà soát lại quy trình lập hồ sơ trình thẩm định và điều chỉnh kế hoạch lựa chọn nhà thầu theo quy định mới.",
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các gói thầu đang trong giai đoạn lập dự toán hoặc điều chỉnh dự toán để áp dụng định mức mới, tránh sai sót trong khâu phê duyệt chi phí.",
       "van_ban_lien_quan": [
-        "Luật Xây dựng 2014 (sửa đổi 2020)",
-        "Nghị định 15/2021/NĐ-CP"
+        "Thông tư số 11/2021/TT-BXD (đã hết hiệu lực một phần)"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
@@ -32,27 +31,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước và vốn nhà nước ngoài ngân sách."
+          "body": "Thông tư có hiệu lực từ ngày 01/03/2025, áp dụng cho các dự án đầu tư xây dựng sử dụng vốn công, vốn nhà nước ngoài đầu tư công và dự án PPP."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Quy định về trình tự, thủ tục thẩm định dự án, thiết kế cơ sở và dự toán xây dựng công trình."
+          "body": "Quy định về phương pháp lập, thẩm định, phê duyệt dự toán xây dựng công trình và quản lý chi phí trong quá trình thực hiện dự án."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Thay thế các quy định tại Thông tư cũ về quản lý dự án đầu tư xây dựng đã ban hành trước năm 2025."
+          "body": "Thay thế các quy định về quản lý chi phí tại Thông tư 11/2021/TT-BXD và các văn bản hướng dẫn cũ không còn phù hợp với Luật Xây dựng sửa đổi."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các dự án đã phê duyệt trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp có điều chỉnh dự án."
+          "body": "Các dự án đã phê duyệt dự toán trước ngày 01/03/2025 tiếp tục thực hiện theo quy định cũ, trừ trường hợp điều chỉnh dự án sau thời điểm này."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Cắt giảm 15% thời gian thẩm định so với quy định cũ và bổ sung quy trình số hóa hồ sơ quản lý dự án."
+          "body": "Tăng cường tính minh bạch trong việc xác định chi phí tư vấn và cập nhật chỉ số giá xây dựng theo biến động thị trường thực tế so với Thông tư 11/2021/TT-BXD."
         }
       ]
     },
@@ -3670,22 +3669,22 @@
     {
       "id": "tcvn_6025",
       "so_hieu": "TCVN 6025:1995",
-      "ten": "Bê tông - Phân mác theo cường độ nén",
+      "ten": "Nước thải - Phương pháp xác định tổng nitơ",
       "loai": "TCVN",
-      "categoryId": "tcvn-vat-lieu",
+      "categoryId": "tcvn-an-toan-bvmt",
       "ngay_ban_hanh": "1995-01-01",
       "ngay_hieu_luc": "1995-01-01",
-      "co_quan": "Tiêu chuẩn Việt Nam",
+      "co_quan": "Bộ Khoa học và Công nghệ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "TCVN 6025:1995 quy định về việc phân mác bê tông theo cường độ chịu nén (từ M50 đến M800). Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 5574:2018 (Thiết kế kết cấu bê tông và bê tông cốt thép - Tiêu chuẩn thiết kế) cùng hệ thống tiêu chuẩn quốc gia về vật liệu xây dựng hiện hành.",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 6025:1995 đã bị thay thế bởi TCVN 6638:2000 (ISO 10048:1991) về xác định nitơ - phương pháp vô cơ hóa sau khi khử bằng hợp kim Devarda.",
       "diem_moi": [
-        "Quy định dãy mác bê tông theo cường độ nén từ M50 đến M800.",
-        "Làm căn cứ kỹ thuật để thiết kế, thi công và nghiệm thu các hạng mục kết cấu bê tông trong dự án xây dựng.",
-        "Hiện đã lỗi thời do sự chuyển dịch sang tính toán theo trạng thái giới hạn và cường độ chịu nén tính toán của bê tông theo TCVN mới."
+        "Quy định phương pháp xác định tổng nitơ trong nước thải",
+        "Sử dụng phương pháp vô cơ hóa",
+        "Áp dụng cho các loại mẫu nước thải công nghiệp và sinh hoạt"
       ],
-      "anh_huong_pmu": "Các Ban QLDA (PMU) lưu ý không sử dụng thuật ngữ 'Mác bê tông' (theo TCVN 6025:1995) trong các hồ sơ thiết kế, chỉ dẫn kỹ thuật mới. Phải áp dụng cường độ chịu nén danh định của bê tông theo các tiêu chuẩn thiết kế hiện hành như TCVN 5574:2018.",
+      "anh_huong_pmu": "Không còn áp dụng trong công tác quan trắc môi trường hiện nay. Cần cập nhật các tiêu chuẩn mới nhất theo quy định của Bộ Tài nguyên và Môi trường.",
       "van_ban_lien_quan": [
-        "TCVN 5574:2018"
+        "TCVN 6638:2000"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -3693,27 +3692,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "TCVN 6025:1995 quy định việc phân mác bê tông theo cường độ nén áp dụng cho các loại bê tông nặng, bê tông nhẹ và bê tông tự lèn trong xây dựng. Hiện tại tiêu chuẩn này đã hết hiệu lực, được thay thế bởi hệ thống tiêu chuẩn thiết kế và vật liệu mới."
+          "body": "Văn bản đã hết hiệu lực thi hành. Phạm vi cũ là xác định tổng nitơ trong nước thải."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Tiêu chuẩn trước đây quy định các cấp mác bê tông ký hiệu từ M50, M75, M100, M150, M200, M250, M300, M350, M400, M450, M500, M600, M700 đến M800 dựa trên kết quả nén mẫu lập phương chuẩn kích thước 150x150x150mm ở tuổi 28 ngày."
+          "body": "Quy định kỹ thuật về lấy mẫu, xử lý mẫu và phương pháp phân tích hóa học để xác định hàm lượng nitơ tổng."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Đã bị thay thế bởi TCVN 5574:2018 và các tiêu chuẩn kỹ thuật vật liệu bê tông cập nhật. Thuật ngữ 'Mác bê tông' đã được thay thế bằng 'Cấp độ bền chịu nén của bê tông' (ký hiệu là B)."
+          "body": "Được thay thế hoàn toàn bởi TCVN 6638:2000 (ISO 10048:1991) về chất lượng nước - xác định nitơ."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Tiêu chuẩn chính thức hết hiệu lực từ thời điểm các tiêu chuẩn quốc gia về bê tông cốt thép mới (TCVN 5574:2018) có hiệu lực thi hành. Các dự án đang triển khai phải tuân thủ theo tiêu chuẩn hiện hành."
+          "body": "Văn bản không còn hiệu lực áp dụng từ thời điểm TCVN 6638:2000 được công bố."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với TCVN 6025:1995 (dùng mác M), các tiêu chuẩn hiện hành sử dụng cấp độ bền B (ví dụ: B15, B20, B25, B30...) phản ánh chính xác hơn độ tin cậy và cường độ thực tế của bê tông trong thiết kế kết cấu theo trạng thái giới hạn."
+          "body": "TCVN 6638:2000 cập nhật theo tiêu chuẩn quốc tế ISO 10048:1991, đảm bảo độ chính xác và phương pháp phân tích hiện đại hơn so với TCVN 6025:1995."
         }
       ]
     },
@@ -4632,22 +4631,22 @@
     {
       "id": "tcxd_174",
       "so_hieu": "TCXD 174:1989",
-      "ten": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng hiện trường",
+      "ten": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh tại hiện trường",
       "loai": "TCVN",
       "categoryId": "tcvn-thi-cong-nghiem-thu",
       "ngay_ban_hanh": "1989-01-01",
       "ngay_hieu_luc": "1989-01-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản đã hết hiệu lực và được thay thế bởi TCVN 8861:2011 (hoặc các tiêu chuẩn thí nghiệm hiện hành về kiểm tra độ chặt nền đường, đất xây dựng). Tiêu chuẩn quy định phương pháp xác định dung trọng khô của đất ở hiện trường phục vụ công tác kiểm tra chất lượng thi công đắp đất, nền móng công trình.",
+      "tom_tat": "Văn bản TCXD 174:1989 đã HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi TCVN 9354:2012. Quy định phương pháp thử nghiệm xác định độ lún của đất xây dựng bằng tải trọng tĩnh tại hiện trường (dùng tấm nén phẳng) nhằm đánh giá biến dạng của nền đất phục vụ thiết kế và thi công công trình.",
       "diem_moi": [
-        "Quy định phương pháp rót cát xác định dung trọng hiện trường.",
-        "Xác định độ chặt K của đất đắp nền đường, móng công trình.",
-        "Làm cơ sở nghiệm thu khối lượng và chất lượng lớp đất đắp."
+        "Quy định thiết bị nén tải trọng tĩnh tại hiện trường (kích thủy lực, tấm nén phẳng, hệ thống neo hoặc đối trọng).",
+        "Trình tự tiến hành gia tải từng cấp và đo độ lún tương ứng theo thời gian.",
+        "Phương pháp xử lý số liệu thực nghiệm để xác định mô đun biến dạng của đất nền."
       ],
-      "anh_huong_pmu": "Không áp dụng TCXD 174:1989 cho các dự án mới hiện nay. Ban QLDA (PMU) cần yêu cầu nhà thầu và đơn vị tư vấn giám sát tuân thủ các TCVN hiện hành về thí nghiệm kiểm tra độ chặt nền móng (như TCVN 8861:2011 hoặc các tiêu chuẩn thí nghiệm cơ học đất mới nhất).",
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát các hồ sơ khảo sát địa chất cũ hoặc khi áp dụng tiêu chuẩn kỹ thuật trong hợp đồng phải cập nhật chuyển đổi sang tiêu chuẩn hiện hành là TCVN 9354:2012, tuyệt đối không sử dụng TCXD 174:1989 cho các dự án mới.",
       "van_ban_lien_quan": [
-        "TCVN 8861:2011"
+        "TCVN 9354:2012"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -4655,27 +4654,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "TCXD 174:1989 đã hết hiệu lực thi hành và được thay thế hoàn toàn bởi hệ thống tiêu chuẩn quốc gia (TCVN) mới về phương pháp thí nghiệm hiện trường kiểm tra độ chặt của đất xây dựng."
+          "body": "Tiêu chuẩn TCXD 174:1989 quy định phương pháp xác định độ lún của đất nền bằng tải trọng tĩnh tại hiện trường sử dụng tấm nén. Hiện tại văn bản này đã hết hiệu lực và được thay thế bởi TCVN 9354:2012."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Tiêu chuẩn cũ quy định trình tự, thiết bị và công thức tính toán dung trọng khô thực tế của đất tại hiện trường nhằm so sánh với dung trọng khô lớn nhất (Proctor) để đánh giá hệ số đầm chặt K của lớp đất đắp."
+          "body": "Nội dung cũ tập trung vào việc chuẩn bị hố đào thí nghiệm, lắp đặt hệ thống tấm nén, chất tải đối trọng hoặc neo, đo đạc độ lún dư và độ lún đàn hồi qua các cấp tải trọng từ đó tính toán mô đun biến dạng của đất."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Được thay thế bởi TCVN 8861:2011 và các tiêu chuẩn thí nghiệm cơ học đất hiện hành, cập nhật các thiết bị đo đạc hiện đại hơn, độ chính xác cao hơn và phù hợp với công nghệ thi công đầm nén cơ giới hiện đại."
+          "body": "TCVN 9354:2012 ra đời thay thế cho TCXD 174:1989 với các cập nhật phù hợp hơn về thiết bị đo điện tử hiện đại, độ chính xác cao hơn và quy trình thao tác chuẩn hóa theo tiêu chuẩn quốc gia hiện hành."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Các hồ sơ dự án cũ tham chiếu TCXD 174:1989 cần được rà soát. Các dự án đang triển khai bắt buộc phải áp dụng tiêu chuẩn hiệu lực hiện hành."
+          "body": "TCXD 174:1989 chính thức hết hiệu lực từ thời điểm TCVN 9354:2012 có hiệu lực. Các gói thầu khảo sát xây dựng lập mới phải áp dụng tiêu chuẩn mới."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "So với TCXD 174:1989, các tiêu chuẩn thay thế (như TCVN 8861:2011) đã chuẩn hóa quy trình kỹ thuật, quy định rõ sai số cho phép, loại cát chuẩn dùng để rót, và các điều kiện kỹ thuật thử nghiệm hiện trường phù hợp hơn với thực tế xây dựng công trình giao thông và dân dụng hiện đại."
+          "body": "So với TCXD 174:1989, TCVN 9354:2012 chuẩn hóa lại thiết bị đo, thời gian ổn định lún dưới mỗi cấp tải trọng, và công thức tính toán mô đun biến dạng của đất nền, đảm bảo tính chính xác và đồng bộ với hệ thống tiêu chuẩn xây dựng hiện đại."
         }
       ]
     },
@@ -5995,23 +5994,23 @@
     {
       "id": "tcxd_46",
       "so_hieu": "TCXD 46:1984",
-      "ten": "Tiêu chuẩn thiết kế công trình thông tin liên lạc",
+      "ten": "Chống sét cho các công trình xây dựng - Hướng dẫn thiết kế và thi công",
       "loai": "TCVN",
-      "categoryId": "tcvn-thiet-ke",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
       "ngay_ban_hanh": "1984-01-01",
       "ngay_hieu_luc": "1984-01-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Đã hết hiệu lực. Tiêu chuẩn này quy định các yêu cầu kỹ thuật trong thiết kế công trình thông tin liên lạc. Hiện nay đã được thay thế bởi các quy chuẩn, tiêu chuẩn kỹ thuật quốc gia mới về hạ tầng viễn thông và công trình thông tin liên lạc.",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn TCXD 46:1984 quy định về việc hướng dẫn thiết kế và thi công hệ thống chống sét cho các công trình xây dựng. Hiện tại tiêu chuẩn này đã bị thay thế hoàn toàn bởi hệ thống TCVN 9385:2012 (Chống sét cho công trình xây dựng - Hướng dẫn thiết kế, thi công và kiểm tra định kỳ).",
       "diem_moi": [
-        "Quy định về khoảng cách an toàn công trình thông tin",
-        "Yêu cầu về kết cấu cột ăng-ten",
-        "Tiêu chuẩn về thiết kế hệ thống truyền dẫn"
+        "Quy định các yêu cầu cơ bản về thiết kế hệ thống chống sét bảo vệ công trình.",
+        "Hướng dẫn lựa chọn vật liệu và phương pháp thi công mạng lưới thu sét, dây dẫn xuống và hệ thống nối đất.",
+        "Áp dụng cho các công trình xây dựng dân dụng và công nghiệp truyền thống."
       ],
-      "anh_huong_pmu": "Văn bản đã hết hiệu lực, không áp dụng cho các dự án mới. PMU cần rà soát các dự án cũ hoặc áp dụng các QCVN, TCVN hiện hành về hạ tầng viễn thông.",
+      "anh_huong_pmu": "Không được phép áp dụng TCXD 46:1984 cho các dự án đầu tư xây dựng hiện tại do đã hết hiệu lực. Các Ban QLDA (PMU) phải yêu cầu đơn vị tư vấn thiết kế và nhà thầu áp dụng TCVN 9385:2012 và các quy chuẩn kỹ thuật quốc gia hiện hành về an toàn điện, chống sét (như QCVN 07:2016/BXD hoặc QCVN 07:2023/BXD).",
       "van_ban_lien_quan": [
-        "QCVN 32:2012/BTTTT",
-        "TCVN 3718:2005"
+        "TCVN 9385:2012",
+        "QCVN 07:2023/BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -6019,27 +6018,27 @@
         {
           "number": "1",
           "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
-          "body": "Văn bản đã hết hiệu lực thi hành. Phạm vi điều chỉnh trước đây bao gồm các quy định kỹ thuật cho thiết kế công trình thông tin liên lạc."
+          "body": "TCXD 46:1984 đã chính thức hết hiệu lực và không còn giá trị pháp lý trong công tác thiết kế, thẩm định, thi công và nghiệm thu công trình xây dựng hiện nay. Phạm vi áp dụng trước đây bao gồm việc hướng dẫn thiết kế và thi công hệ thống chống sét cho các công trình xây dựng dân dụng và công nghiệp."
         },
         {
           "number": "2",
           "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
-          "body": "Các quy định cũ tập trung vào tiêu chuẩn thiết kế cột ăng-ten, trạm thu phát sóng và hệ thống cáp thông tin."
+          "body": "Nội dung chính của TCXD 46:1984 bao gồm: các nguyên lý cơ bản bảo vệ công trình khỏi sét đánh trực tiếp và sét đánh lan truyền; tính toán vùng bảo vệ của cột thu sét; yêu cầu về điện trở nối đất và quy định về cấu tạo của hệ thống tiếp địa, dây dẫn sét."
         },
         {
           "number": "3",
           "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
-          "body": "Được thay thế bởi hệ thống các Quy chuẩn kỹ thuật quốc gia (QCVN) do Bộ Thông tin và Truyền thông ban hành."
+          "body": "Văn bản này đã bị bãi bỏ và thay thế hoàn toàn bởi TCVN 9385:2012 (Chống sét cho công trình xây dựng - Hướng dẫn thiết kế, thi công và kiểm tra định kỳ). TCVN 9385:2012 cập nhật các tiến bộ kỹ thuật mới hơn, tiêu chuẩn quốc tế IEC liên quan và quy định chặt chẽ hơn về kiểm tra định kỳ hệ thống chống sét."
         },
         {
           "number": "4",
           "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
-          "body": "Văn bản không còn hiệu lực áp dụng cho các dự án đầu tư xây dựng mới."
+          "body": "TCXD 46:1984 không còn hiệu lực thi hành. Mọi hồ sơ thiết kế kỹ thuật, thiết kế bản vẽ thi công và nghiệm thu nếu viện dẫn TCXD 46:1984 đều không tuân thủ quy định pháp luật hiện hành về tiêu chuẩn và quy chuẩn kỹ thuật trong xây dựng."
         },
         {
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
-          "body": "Các tiêu chuẩn cũ (1984) không còn phù hợp với công nghệ viễn thông hiện đại (4G, 5G, cáp quang) và các quy chuẩn an toàn công trình hiện hành."
+          "body": "So với TCXD 46:1984, tiêu chuẩn thay thế TCVN 9385:2012 đã bổ sung nhiều phương pháp tính toán hiện đại (như mô hình quả cầu lăn), cập nhật chi tiết về vật liệu chống sét, yêu cầu về khoảng cách an toàn để tránh phóng điện ngược, và bổ sung quy trình kiểm tra, bảo dưỡng định kỳ hệ thống chống sét nhằm đảm bảo an toàn tuyệt đối cho công trình trong suốt quá trình khai thác, vận hành."
         }
       ]
     },
@@ -6950,6 +6949,307 @@
           "number": "SO-SANH",
           "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
           "body": "TCVN 7502:2005 cập nhật các phương pháp đo lường hiện đại hơn, độ chính xác cao hơn và phù hợp với tiêu chuẩn quốc tế ASTM D 2170-01a so với TCVN 6522:1999."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_3223_1994",
+      "so_hieu": "TCVN 3223:1994",
+      "ten": "Que hàn điện dùng cho thép cacbon thấp và thép hợp kim thấp - Kỹ thuật chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1994-01-01",
+      "ngay_hieu_luc": "1994-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này ĐÃ HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi TCVN 3223:2000. Quy định các yêu cầu kỹ thuật chung, phương pháp thử, quy cách và giao nhận đối với que hàn điện dùng cho thép cacbon thấp và thép hợp kim thấp trong các công trình xây dựng và kết cấu thép.",
+      "diem_moi": [
+        "Quy định thành phần hóa học của kim loại mối hàn",
+        "Quy định cơ tính của liên kết hàn và kim loại mối hàn",
+        "Quy định phương pháp thử cơ tính và khuyết tật ngoại quan"
+      ],
+      "anh_huong_pmu": "TCVN 3223:1994 đã hết hiệu lực từ lâu. PMU và các nhà thầu tuyệt đối không áp dụng tiêu chuẩn này trong công tác nghiệm thu vật liệu thép và que hàn cho các dự án hiện hành, phải áp dụng TCVN 3223:2000 hoặc các tiêu chuẩn mới hơn còn hiệu lực.",
+      "van_ban_lien_quan": [
+        "TCVN 3223:2000"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 3223:1994 quy định các yêu cầu kỹ thuật đối với que hàn điện dùng cho thép cacbon thấp và thép hợp kim thấp. Tình trạng hiện tại: Đã hết hiệu lực và bị thay thế bởi TCVN 3223:2000."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các chỉ tiêu kỹ thuật bao gồm: giới hạn bền kéo, độ giãn dài, độ dai va đập của kim loại mối hàn; thành phần hóa học của lõi hàn và lớp thuốc bọc; yêu cầu về ngoại quan que hàn (không bị ẩm, nứt, tróc thuốc bọc)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã được thay thế bằng TCVN 3223:2000 với các yêu cầu kỹ thuật cập nhật phù hợp hơn với công nghệ sản xuất que hàn tiên tiến và các mác thép mới."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Hết hiệu lực toàn bộ. Các hồ sơ nghiệm thu vật liệu sử dụng tiêu chuẩn này là không hợp lệ đối với các dự án xây dựng hiện nay."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 3223:1994, phiên bản thay thế TCVN 3223:2000 đã cập nhật lại các phương pháp thử cơ tính, nồng độ tạp chất cho phép và tiêu chuẩn phân loại que hàn theo hệ thống tiêu chuẩn quốc gia hiện đại hơn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6203_1995",
+      "so_hieu": "TCVN 6203:1995",
+      "ten": "Sơn và vecni - Xác định thời gian khô - Phương pháp thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1995-01-01",
+      "ngay_hieu_luc": "1995-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực và được thay thế bởi TCVN 2096:2015 (ISO 9117-3:2010). Tiêu chuẩn quy định phương pháp xác định thời gian khô của sơn và vecni.",
+      "diem_moi": [
+        "Quy định phương pháp xác định thời gian khô bề mặt",
+        "Quy định phương pháp xác định thời gian khô cứng",
+        "Áp dụng cho các loại sơn và vecni thông dụng"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng trong công tác nghiệm thu vật liệu sơn tại công trường. Cần cập nhật theo tiêu chuẩn mới nhất TCVN 2096:2015.",
+      "van_ban_lien_quan": [
+        "TCVN 2096:2015"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực. Phạm vi áp dụng trước đây là xác định thời gian khô của sơn và vecni dùng trong xây dựng và công nghiệp."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các bước thử nghiệm, điều kiện môi trường và tiêu chí đánh giá trạng thái khô của màng sơn."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi TCVN 2096:2015 (ISO 9117-3:2010) về Sơn và vecni - Xác định thời gian khô."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Đã hết hiệu lực thi hành theo quy định của cơ quan quản lý tiêu chuẩn đo lường chất lượng."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 2096:2015 cập nhật theo tiêu chuẩn quốc tế ISO 9117-3:2010, bổ sung các phương pháp thử nghiệm chính xác hơn và phù hợp với công nghệ sơn hiện đại."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_4111",
+      "so_hieu": "TCVN 4111:1985",
+      "ten": "Đất xây dựng - Phương pháp xác định giới hạn chảy và giới hạn dẻo trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định phương pháp xác định giới hạn chảy và giới hạn dẻo của đất trong phòng thí nghiệm. Hiện nay đã được thay thế bởi TCVN 4197:2012.",
+      "diem_moi": [
+        "Quy định phương pháp xác định giới hạn chảy bằng thiết bị Casagrande",
+        "Quy định phương pháp xác định giới hạn dẻo bằng phương pháp vê cuộn",
+        "Xác định chỉ số dẻo của đất"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu các đơn vị tư vấn, nhà thầu sử dụng TCVN 4197:2012 thay thế cho TCVN 4111:1985 trong công tác khảo sát địa chất và thí nghiệm đất.",
+      "van_ban_lien_quan": [
+        "TCVN 4197:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành, được thay thế bởi TCVN 4197:2012. Phạm vi cũ áp dụng cho việc xác định giới hạn chảy và giới hạn dẻo của đất phục vụ xây dựng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các bước chuẩn bị mẫu, thiết bị thí nghiệm (bát Casagrande, dao gạt, tủ sấy) và quy trình thực hiện để xác định độ ẩm tại giới hạn chảy và giới hạn dẻo."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCVN 4197:2012 là tiêu chuẩn hiện hành thay thế cho TCVN 4111:1985, cập nhật các yêu cầu kỹ thuật phù hợp với tiêu chuẩn quốc tế và công nghệ thí nghiệm hiện đại."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "TCVN 4111:1985 không còn giá trị áp dụng trong các hợp đồng xây dựng mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 4197:2012 cải tiến phương pháp xác định, độ chính xác của thiết bị và quy trình xử lý số liệu so với TCVN 4111:1985."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_256",
+      "so_hieu": "TCVN 256:1983",
+      "ten": "Gạch xây - Phương pháp thử giới hạn bền nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1983-01-01",
+      "ngay_hieu_luc": "1983-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 256:1983 quy định phương pháp thử giới hạn bền nén đối với gạch xây. Tình trạng hiệu lực: Đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 6355-2:2009 (Gạch xây - Phương pháp thử - Phần 2: Xác định giới hạn bền nén).",
+      "diem_moi": [
+        "Quy định thiết bị, dụng cụ thử nghiệm bền nén gạch xây",
+        "Quy định trình tự chuẩn bị mẫu thử",
+        "Công thức tính toán giới hạn bền nén của gạch"
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công không được sử dụng TCVN 256:1983 để làm căn cứ thí nghiệm kiểm tra chất lượng vật liệu gạch xây cho các dự án hiện hành; phải áp dụng TCVN 6355-2:2009.",
+      "van_ban_lien_quan": [
+        "TCVN 6355-2:2009"
+      ],
+      "link_tham_khao": "https://sokhcn.namdinh.gov.in/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 256:1983 áp dụng cho việc xác định giới hạn bền nén của gạch xây. Hiện tại tiêu chuẩn này đã hết hiệu lực, được thay thế bởi TCVN 6355-2:2009."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các yêu cầu kỹ thuật về máy nén, cách gia công bề mặt mẫu gạch, tốc độ đặt tải và công thức tính toán kết quả thử nghiệm giới hạn bền nén."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế bởi TCVN 6355-2:2009 với việc cập nhật các tiêu chuẩn thiết bị đo lường hiện đại hơn, sai số cho phép chặt chẽ hơn và phù hợp với tiêu chuẩn quốc tế tương đương."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn cũ đã bị bãi bỏ. Các hồ sơ nghiệm thu vật liệu gạch xây tại công trường phải tuân thủ theo tiêu chuẩn hiện hành TCVN 6355-2:2009."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 256:1983, TCVN 6355-2:2009 có nhiều cải tiến về độ chính xác của thiết bị nén mẫu, quy định rõ ràng hơn về độ phẳng bề mặt mẫu thử bằng lớp vữa xi măng hoặc đệm kỹ thuật, đảm bảo kết quả thí nghiệm tin cậy hơn cho các công trình xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_257_1985",
+      "so_hieu": "TCVN 257:1985",
+      "ten": "Kim loại - Phương pháp thử độ cứng Vicker",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định phương pháp thử độ cứng Vicker của kim loại. Hiện nay đã được thay thế bởi TCVN 257-1:2007 (ISO 6507-1:2005) và các phần liên quan.",
+      "diem_moi": [
+        "Quy định nguyên lý thử độ cứng Vicker",
+        "Quy định thiết bị thử và mẫu thử",
+        "Quy định quy trình tiến hành thử nghiệm"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng cho công tác nghiệm thu vật liệu tại dự án. Cần cập nhật áp dụng TCVN 257-1:2007 (ISO 6507-1:2005) cho các hợp đồng mới.",
+      "van_ban_lien_quan": [
+        "TCVN 257-1:2007 (ISO 6507-1:2005)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực. Phạm vi cũ áp dụng cho việc xác định độ cứng Vicker của kim loại."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về tải trọng thử, thời gian duy trì lực và cách đo đường chéo vết lõm."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Được thay thế hoàn toàn bởi bộ tiêu chuẩn TCVN 257-1:2007 (ISO 6507-1:2005) về Kim loại - Thử độ cứng Vicker."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản không còn hiệu lực thi hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 257:1985 là tiêu chuẩn cũ, TCVN 257-1:2007 cập nhật theo tiêu chuẩn quốc tế ISO 6507-1:2005 với độ chính xác và phương pháp đo lường hiện đại hơn."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_258_1985",
+      "so_hieu": "TCVN 258:1985",
+      "ten": "Gạch đất sét nung - Phương pháp thử độ bền uốn và độ bền nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "UBKHNN / Viện Khoa học Công nghệ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực và đã bị thay thế. TCVN 258:1985 quy định các phương pháp thử cơ học truyền thống đối với gạch đất sét nung gồm độ bền uốn và độ bền nén. Hiện nay tiêu chuẩn này không còn áp dụng trong nghiệm thu vật liệu xây dựng.",
+      "diem_moi": [
+        "Quy định phương pháp chuẩn bị mẫu thử gạch đất sét nung",
+        "Xác định giới hạn độ bền uốn dưới tác dụng của tải trọng tập trung",
+        "Xác định giới hạn độ bền nén trên máy nén thủy lực"
+      ],
+      "anh_huong_pmu": "Ban QLDA lưu ý không áp dụng TCVN 258:1985 trong công tác kiểm định chất lượng và nghiệm thu vật liệu gạch xây cho các dự án hiện hành. Phải yêu cầu nhà thầu áp dụng tiêu chuẩn kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 1450:2009",
+        "TCVN 9214:2012"
+      ],
+      "link_tham_khao": "https://sokhcn.namdinh.gov.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCVN 258:1985 quy định phương pháp thử cơ lý (độ bền uốn, độ bền nén) cho gạch đất sét nung. Hiện tại văn bản này đã hết hiệu lực do được thay thế bởi các bộ TCVN mới hơn về vật liệu xây."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cũ tập trung vào kích thước mẫu thử, tốc độ gia tải, công thức tính toán giới hạn bền uốn và bền nén của viên gạch đặc và gạch rỗng theo công nghệ sản xuất cũ."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Đã bị thay thế hoàn toàn bởi hệ thống TCVN hiện hành cho gạch đất sét nung (ví dụ TCVN 1450:2009 hoặc các tiêu chuẩn thử nghiệm cơ học vật liệu xây dựng cập nhật mới)."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Hết hiệu lực toàn bộ. Không áp dụng cho các hợp đồng xây dựng và nghiệm thu vật liệu từ thời điểm các tiêu chuẩn thay thế có hiệu lực."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCVN 258:1985, các tiêu chuẩn thay thế hiện nay cập nhật thiết bị đo điện tử hiện đại hơn, quy định nghiêm ngặt hơn về sai số thiết bị gia tải, điều kiện ngâm mẫu và độ ẩm của gạch khi thử nghiệm để đảm bảo tính khách quan và chính xác."
         }
       ]
     }
