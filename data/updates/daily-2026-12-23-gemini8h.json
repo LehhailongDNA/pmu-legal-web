@@ -30706,6 +30706,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcxdvn_310_2004",
+      "so_hieu": "TCXDVN 310:2004",
+      "ten": "Công trình ngầm đô thị - Mạng lưới công trình hạ tầng kỹ thuật - Tiêu chuẩn thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2004-01-01",
+      "ngay_hieu_luc": "2004-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCXDVN 310:2004 đã hết hiệu lực và được thay thế. Tiêu chuẩn này quy định các yêu cầu kỹ thuật khi thiết kế mạng lưới công trình hạ tầng kỹ thuật đặt ngầm đô thị. Hiện nay đã được thay thế bởi các quy chuẩn và tiêu chuẩn quốc gia mới hơn về hạ tầng kỹ thuật đô thị như QCVN 07:2016/BXD (và các phiên bản cập nhật tiếp theo).",
+      "diem_moi": [
+        "Quy định chung về thiết kế công trình ngầm đô thị",
+        "Quy hoạch mặt bằng và chiều sâu đặt các tuyến hạ tầng kỹ thuật ngầm",
+        "Khoảng cách an toàn giữa các công trình ngầm với nhau và với công trình trên mặt đất"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực, Ban QLDA không được áp dụng trong công tác thiết kế và thẩm định hiện tại. Cần sử dụng hệ thống QCVN 07:2008/BXD, QCVN 07:2016/BXD và QCVN 07:2023/BXD cùng các TCVN hiện hành tương ứng.",
+      "van_ban_lien_quan": [
+        "QCVN 07:2023/BXD",
+        "QCVN 07:2016/BXD"
+      ],
+      "link_tham_khao": "https://vksndtc.gov.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcxdvn_288",
       "so_hieu": "TCXDVN 288:2004",
       "ten": "Xi măng - Phương pháp xác định độ bền sunfat",
@@ -31579,6 +31607,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxdvn_266_2002",
+      "so_hieu": "TCXDVN 266:2002",
+      "ten": "Tiêu chuẩn xây dựng Việt Nam về Nhà ở - Tiêu chuẩn thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2002-01-01",
+      "ngay_hieu_luc": "2002-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật trong thiết kế nhà ở. Hiện nay đã được thay thế bởi các quy chuẩn, tiêu chuẩn mới như QCVN 04:2021/BXD và các tiêu chuẩn thiết kế nhà ở hiện hành.",
+      "diem_moi": [
+        "Quy định về chỉ tiêu diện tích sử dụng",
+        "Yêu cầu về thông gió và chiếu sáng tự nhiên",
+        "Quy định về an toàn cháy nổ và thoát nạn trong nhà ở"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng cho các dự án mới. Ban QLDA cần áp dụng QCVN 04:2021/BXD và các TCVN hiện hành về nhà ở để đảm bảo tính pháp lý.",
+      "van_ban_lien_quan": [
+        "QCVN 04:2021/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -34438,6 +34493,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_2262_1995",
+      "so_hieu": "TCVN 2262:1995",
+      "ten": "Tiêu chuẩn Việt Nam về thép cốt bê tông - Phương pháp thử uốn và uốn ngược",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1995-01-01",
+      "ngay_hieu_luc": "1995-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định phương pháp thử uốn và uốn ngược đối với thép cốt bê tông. Hiện nay đã được thay thế bởi TCVN 1651-1:2018 (ISO 15630-1:2010) để phù hợp với các tiêu chuẩn quốc tế hiện hành.",
+      "diem_moi": [
+        "Quy định phương pháp thử uốn nguội",
+        "Quy định phương pháp thử uốn ngược",
+        "Yêu cầu về thiết bị và mẫu thử"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này trong công tác nghiệm thu vật liệu thép. Phải yêu cầu nhà thầu tuân thủ TCVN 1651-1:2018 hoặc các tiêu chuẩn tương đương mới nhất.",
+      "van_ban_lien_quan": [
+        "TCVN 1651-1:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_5828",
       "so_hieu": "TCVN 5828:1994",
       "ten": "Xi măng poóc lăng - Phương pháp xác định độ mịn",
@@ -35778,6 +35860,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_27_1991",
+      "so_hieu": "TCXD 27:1991",
+      "ten": "Tiêu chuẩn xây dựng về thiết kế và thi công nền móng công trình",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1991-01-01",
+      "ngay_hieu_luc": "1991-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi các tiêu chuẩn hiện hành như TCVN 10304:2014 (Móng cọc - Tiêu chuẩn thiết kế) và các tiêu chuẩn về nền móng khác trong hệ thống TCVN hiện đại.",
+      "diem_moi": [
+        "Quy định các nguyên tắc cơ bản về khảo sát, thiết kế nền móng",
+        "Hướng dẫn kỹ thuật thi công và nghiệm thu nền móng công trình",
+        "Các yêu cầu về an toàn trong quá trình thi công nền móng"
+      ],
+      "anh_huong_pmu": "Không được áp dụng trong công tác quản lý dự án hiện nay. Ban QLDA phải yêu cầu tư vấn thiết kế và nhà thầu áp dụng các TCVN hiện hành (TCVN 10304:2014, TCVN 9362:2012, v.v.) để đảm bảo tính pháp lý và kỹ thuật.",
+      "van_ban_lien_quan": [
+        "TCVN 10304:2014",
+        "TCVN 9362:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_5176_1990",
       "so_hieu": "TCVN 5176:1990",
       "ten": "Chiếu sáng nhân tạo - Phương pháp đo độ rọi",
@@ -36885,6 +36995,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_4451_1987",
+      "so_hieu": "TCVN 4451:1987",
+      "ten": "Nhà ở và công trình công cộng - Quy tắc đo diện tích",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1987-01-01",
+      "ngay_hieu_luc": "1987-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 4451:1987 quy định các quy tắc đo diện tích nhà ở và công trình công cộng. Hiện nay đã được thay thế bởi TCVN 14006:2024 (hoặc các quy định về đo đạc diện tích trong các văn bản hướng dẫn Luật Nhà ở và Luật Kinh doanh bất động sản hiện hành).",
+      "diem_moi": [
+        "Quy định nguyên tắc đo diện tích sử dụng",
+        "Quy định cách tính diện tích các bộ phận công trình",
+        "Hướng dẫn xác định diện tích xây dựng và diện tích sàn"
+      ],
+      "anh_huong_pmu": "Không còn giá trị pháp lý để áp dụng trong công tác nghiệm thu, bàn giao diện tích căn hộ hoặc diện tích sàn xây dựng. PMU cần áp dụng các tiêu chuẩn mới nhất và quy định tại Luật Nhà ở 2023.",
+      "van_ban_lien_quan": [
+        "TCVN 14006:2024",
+        "Luật Nhà ở 2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_344",
       "so_hieu": "TCVN 344:1986",
       "ten": "Cát xây dựng - Phương pháp xác định hàm lượng tạp chất hữu cơ",
@@ -37906,6 +38044,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_313",
+      "so_hieu": "TCVN 313:1985",
+      "ten": "Bê tông nặng - Phương pháp xác định cường độ nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định phương pháp xác định cường độ nén của bê tông nặng. Hiện nay đã được thay thế bởi TCVN 3118:1993.",
+      "diem_moi": [
+        "Quy định kích thước mẫu thử tiêu chuẩn",
+        "Quy định phương pháp gia tải và tốc độ tăng tải",
+        "Quy định cách tính toán cường độ nén"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng cho các dự án hiện tại. Các đơn vị tư vấn giám sát và nhà thầu phải sử dụng TCVN 3118:1993 hoặc các tiêu chuẩn mới nhất về bê tông.",
+      "van_ban_lien_quan": [
+        "TCVN 3118:1993"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcxd_27",
       "so_hieu": "TCXD 27:1984",
       "ten": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
@@ -37956,6 +38121,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_312",
+      "so_hieu": "TCVN 312:1984",
+      "ten": "Bê tông nặng - Phương pháp xác định cường độ nén",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1984-01-01",
+      "ngay_hieu_luc": "1984-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định phương pháp xác định cường độ nén của bê tông nặng. Hiện nay đã được thay thế bởi TCVN 3118:1993.",
+      "diem_moi": [
+        "Quy định kích thước mẫu thử tiêu chuẩn",
+        "Quy định phương pháp chế tạo và bảo dưỡng mẫu",
+        "Quy định quy trình nén mẫu trên máy nén"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng trong công tác nghiệm thu chất lượng công trình. Ban QLDA cần yêu cầu nhà thầu áp dụng các tiêu chuẩn hiện hành (TCVN 3118:1993 hoặc các tiêu chuẩn mới hơn về bê tông).",
+      "van_ban_lien_quan": [
+        "TCVN 3118:1993"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },

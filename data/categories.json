@@ -9941,6 +9941,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_2262_1995",
+              "docCode": "TCVN 2262:1995",
+              "title": "Tiêu chuẩn Việt Nam về thép cốt bê tông - Phương pháp thử uốn và uốn ngược",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_312",
+              "docCode": "TCVN 312:1984",
+              "title": "Bê tông nặng - Phương pháp xác định cường độ nén",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12743,6 +12761,24 @@
               "id": "tcvn_1766",
               "docCode": "TCVN 1766:1975",
               "title": "Thép cốt bê tông. Phương pháp thử uốn và uốn ngược",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_27_1991",
+              "docCode": "TCXD 27:1991",
+              "title": "Tiêu chuẩn xây dựng về thiết kế và thi công nền móng công trình",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_313",
+              "docCode": "TCVN 313:1985",
+              "title": "Bê tông nặng - Phương pháp xác định cường độ nén",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -15909,6 +15945,33 @@
               "id": "tcxd_5574_1991",
               "docCode": "TCXD 5574:1991",
               "title": "Tiêu chuẩn thiết kế kết cấu bê tông và bê tông cốt thép",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_310_2004",
+              "docCode": "TCXDVN 310:2004",
+              "title": "Công trình ngầm đô thị - Mạng lưới công trình hạ tầng kỹ thuật - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_266_2002",
+              "docCode": "TCXDVN 266:2002",
+              "title": "Tiêu chuẩn xây dựng Việt Nam về Nhà ở - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4451_1987",
+              "docCode": "TCVN 4451:1987",
+              "title": "Nhà ở và công trình công cộng - Quy tắc đo diện tích",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
