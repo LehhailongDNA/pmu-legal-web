@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-23 22:19 VN",
-  "total": 1469,
+  "updated_vn": "2026-12-23 22:53 VN (Gemini V5 Fulltext Auto)",
+  "total": 1470,
   "by_linh_vuc": {
     "xay-dung": [
       "128/2026/NĐ-CP — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -1393,7 +1393,7 @@
     "pccc": [
       "TCVN 13980:2026 — Tiêu chuẩn quốc gia về yêu cầu an toàn PCCC cho nhà cao tầng trong giai đoạn thi công",
       "TCVN 13985:2026 — Tiêu chuẩn quốc gia về yêu cầu an toàn cháy cho nhà cao tầng và công trình công cộng",
-      "50/2024/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết Luật Phòng cháy và chữa cháy",
+      "50/2024/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
       "QCVN 06:2022/BXD (Sửa đổi 1:2023) — Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình",
       "2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia (15 TCVN lĩnh vực giống cây lâm nghiệp và công trình phòng cháy, chữa cháy rừng)"
     ],
@@ -1420,7 +1420,8 @@
       "34/VBHN-BNNMT — Văn bản hợp nhất Thông tư 26/2024/TT-BTNMT quy định kỹ thuật về đo đạc lập bản đồ địa chính",
       "09/2024/TT-BTNMT — Thông tư quy định về nội dung, cấu trúc, kiểu thông tin cơ sở dữ liệu quốc gia về đất đai và yêu cầu kỹ thuật đối với phần mềm ứng dụng của Hệ thống thông tin quốc gia về đất đai",
       "Nghị định 102/2024/NĐ-CP — Quy định chi tiết thi hành một số điều của Luật Đất đai",
-      "Nghị định 71/2024/NĐ-CP — Quy định về giá đất"
+      "Nghị định 71/2024/NĐ-CP — Quy định về giá đất",
+      "12/2024/NĐ-CP — Nghị định quy định về giá đất"
     ],
     "moi-truong": [
       "112/2026/VBHN-NĐ-BNNMT — Văn bản hợp nhất Nghị định quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn (hợp nhất NĐ 06/2022, 119/2025 và 396/2026/NĐ-CP)",
@@ -7668,24 +7669,25 @@
     },
     {
       "so_hieu": "50/2024/NĐ-CP",
-      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết Luật Phòng cháy và chữa cháy",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-05-10",
       "ngay_hieu_luc": "2024-05-15",
       "co_quan": "Chính phủ",
       "linh_vuc": "pccc",
-      "tom_tat": "Thay đổi căn bản thẩm quyền thẩm duyệt thiết kế và nghiệm thu PCCC, phân cấp mạnh mẽ cho Công an cấp tỉnh và huyện. Cắt giảm nhiều thủ tục hành chính cho dự án đầu tư công.",
+      "tom_tat": "Nghị định tập trung phân cấp thẩm quyền thẩm duyệt thiết kế PCCC cho Công an cấp huyện và đơn giản hóa danh mục dự án phải thẩm duyệt. Quy định rõ các trường hợp cải tạo công trình phải thẩm duyệt lại.",
       "diem_moi": [
-        "Cắt giảm danh mục dự án thuộc diện phải thẩm duyệt thiết kế PCCC.",
-        "Phân cấp thẩm quyền thẩm duyệt, kiểm tra nghiệm thu về cho Công an địa phương thay vì Cục PCCC."
+        "Cắt giảm nhiều đối tượng phải thẩm duyệt thiết kế PCCC",
+        "Phân cấp mạnh mẽ cho địa phương trong công tác quản lý",
+        "Quy định cụ thể về hồ sơ nghiệm thu PCCC đối với các dự án chuyển tiếp"
       ],
-      "anh_huong_pmu": "Rà soát lại danh mục dự án đang triển khai để xác định lại cơ quan có thẩm quyền thẩm duyệt, tránh gửi hồ sơ sai cấp gây kéo dài thời gian.",
+      "anh_huong_pmu": "Giảm thời gian chờ đợi thẩm duyệt cho các dự án quy mô vừa và nhỏ; cần rà soát lại danh mục dự án của PMU để xác định cơ quan thẩm duyệt mới.",
       "van_ban_lien_quan": [
         "136/2020/NĐ-CP",
         "Luật Phòng cháy và chữa cháy"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210185",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210167",
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-api-auto",
@@ -7745,7 +7747,6 @@
       "hasFullText": false
     },
     {
-      "id": "06_2024_tt_bkhdt",
       "so_hieu": "06/2024/TT-BKHĐT",
       "ten": "Thông tư quy định chi tiết việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu văn bản đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
       "loai": "Thông tư",
@@ -7767,6 +7768,7 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "id": "06_2024_tt_bkhdt",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
@@ -8041,6 +8043,33 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "12/2024/NĐ-CP",
+      "ten": "Nghị định quy định về giá đất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-02-05",
+      "ngay_hieu_luc": "2024-02-05",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "dat-dai",
+      "tom_tat": "Quy định chi tiết phương pháp định giá đất, trình tự thủ tục xây dựng bảng giá đất và định giá đất cụ thể. Đây là văn bản then chốt để giải quyết vướng mắc trong bồi thường GPMB.",
+      "diem_moi": [
+        "Quy định 4 phương pháp định giá đất thay vì 5 phương pháp như trước",
+        "Mở rộng các trường hợp áp dụng phương pháp hệ số điều chỉnh giá đất",
+        "Quy định chi tiết việc lựa chọn đơn vị tư vấn định giá đất"
+      ],
+      "anh_huong_pmu": "Giúp PMU đẩy nhanh tiến độ GPMB nhờ quy trình xác định giá đền bù rõ ràng hơn; cần phối hợp chặt chẽ với địa phương để áp dụng đúng phương pháp định giá.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai 2013",
+        "Luật Đất đai 2024"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "10_2024_nd-cp",
