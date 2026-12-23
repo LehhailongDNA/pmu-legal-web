@@ -1,10 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-23 09:57 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-23 10:55 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1390** (mới so với khung trước: **2**)
-- Tổng văn bản khung cập nhật: **1414** | Tạo mới: **2** | Nâng cấp toàn văn: **1386** (9905 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1392** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1420** | Tạo mới: **1** | Nâng cấp toàn văn: **1389** (9984 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Ưu tiên áp dụng văn bản có hiệu lực pháp lý cao hơn và văn bản ban hành sau nếu có cùng nội dung điều chỉnh.
-> **Lưu ý PMU:** Rà soát toàn bộ hồ sơ mời thầu đang phát hành để cập nhật các mẫu biểu mới theo quy định đấu thầu vừa ban hành.,Cập nhật quy chuẩn kỹ thuật mới vào hồ sơ thiết kế cơ sở đối với các dự án khởi công trong quý I/2027.,Kiểm tra lại chứng chỉ hành nghề của nhân sự pháp chế và kỹ thuật theo tiêu chuẩn định danh mới.
+> **Nguyên tắc áp dụng:** Đợt 10:30 ngày 23/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp đồng thời 02 Văn bản hợp nhất Bộ Xây dựng 2026 dạng text gốc không lỗi OCR — (1) Nghị định 98/2024/NĐ-CP (20/VBHN-BXD ngày 26/03/2026) và (2) Thông tư 10/2021/TT-BXD (63/2026/VBHN-TT-BXD ngày 13/07/2026 cập nhật ranh giới hiệu lực theo TT 32/2026/TT-BXD & NĐ 207/2026/NĐ-CP), thay thế 2 bản tóm tắt 5 điều trên web.
+> **Lưu ý PMU:** - Đối soát đợt 09:08 sáng nay (GitHub 1.819 văn bản = PMU Web 1.819 văn bản): VBHN Nghị định 06/2021/NĐ-CP (56 mục) vừa đẩy lúc 09:08 đã tự động lên đủ 100% trên cả GitHub lẫn PMU Web!
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 69/2021/NĐ-CP (hết hiệu lực từ 01/08/2024); TT 26/2016/TT-BXD, TT 04/2017/TT-BXD, TT 03/2019/TT-BXD, TT 04/2019/TT-BXD (đã hết hiệu lực); đồng thời một phần TT 10/2021/TT-BXD đã chuyển sang TT 32/2026/TT-BXD từ 01/07/2026.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

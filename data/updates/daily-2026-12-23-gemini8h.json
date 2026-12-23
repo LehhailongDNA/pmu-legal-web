@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 09:08 ngày 23/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 06/2021/NĐ-CP — Văn bản hợp nhất 19/VBHN-BXD ngày 25/03/2026 hợp nhất 04 Nghị định sửa đổi 2023–2026 (55 Điều + SO-SANH = 56 mục, thay thế bản tóm tắt 5 điều `06_2021_nd_cp` trên web — Nhóm 1 Xây dựng).",
-    "luu_y_pmu": "- Đối soát đợt trước (GitHub 1.809 văn bản = PMU Web 1.809 văn bản): toàn bộ 3 VBHN ngày 22/12 (102/2024, 95/2024, 08/2022) đều đã đồng bộ đủ 100% trên cả hai nơi.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 46/2015/NĐ-CP đã hết hiệu lực hoàn toàn (thay bằng NĐ 06/2021/NĐ-CP)."
+    "nguyen_tac_ap_dung": "Đợt 10:30 ngày 23/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp đồng thời 02 Văn bản hợp nhất Bộ Xây dựng 2026 dạng text gốc không lỗi OCR — (1) Nghị định 98/2024/NĐ-CP (20/VBHN-BXD ngày 26/03/2026) và (2) Thông tư 10/2021/TT-BXD (63/2026/VBHN-TT-BXD ngày 13/07/2026 cập nhật ranh giới hiệu lực theo TT 32/2026/TT-BXD & NĐ 207/2026/NĐ-CP), thay thế 2 bản tóm tắt 5 điều trên web.",
+    "luu_y_pmu": "- Đối soát đợt 09:08 sáng nay (GitHub 1.819 văn bản = PMU Web 1.819 văn bản): VBHN Nghị định 06/2021/NĐ-CP (56 mục) vừa đẩy lúc 09:08 đã tự động lên đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 69/2021/NĐ-CP (hết hiệu lực từ 01/08/2024); TT 26/2016/TT-BXD, TT 04/2017/TT-BXD, TT 03/2019/TT-BXD, TT 04/2019/TT-BXD (đã hết hiệu lực); đồng thời một phần TT 10/2021/TT-BXD đã chuyển sang TT 32/2026/TT-BXD từ 01/07/2026."
   },
   "items": [
     {
@@ -4638,31 +4638,36 @@
       "hasFullText": true
     },
     {
-      "id": "98_2024_nd-cp",
+      "id": "98_2024_nd_cp",
       "so_hieu": "98/2024/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết một số điều của Luật Nhà ở về cải tạo, xây dựng lại nhà chung cư",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Nhà ở về cải tạo, xây dựng lại nhà chung cư (VBHN 20/VBHN-BXD ngày 26/03/2026 hợp nhất NĐ 54/2026/NĐ-CP)",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-07-25",
       "ngay_hieu_luc": "2024-08-01",
       "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định quy định chi tiết thi hành Luật Nhà ở số 27/2023/QH15 về cải tạo, xây dựng lại nhà chung cư, bao gồm các nội dung về kiểm định, đánh giá chất lượng nhà chung cư; lập, phê duyệt quy hoạch chi tiết dự án; lựa chọn chủ đầu tư; bồi thường, hỗ trợ, tái định cư và bàn giao nhà ở sau khi cải tạo, xây dựng lại.",
+      "linh_vuc": "nha-o-xay-dung",
+      "tom_tat": "Toàn văn nguyên văn 48 Điều của Nghị định 98/2024/NĐ-CP — Văn bản hợp nhất 20/VBHN-BXD ngày 26/03/2026 hợp nhất NĐ 54/2026/NĐ-CP, hướng dẫn Luật Nhà ở 27/2023/QH15 về kiểm định, lập quy hoạch, lựa chọn chủ đầu tư, bồi thường, tái định cư và di dời dự án cải tạo, xây dựng lại nhà chung cư.",
       "diem_moi": [
-        "Quy định cụ thể quy trình kiểm định, đánh giá chất lượng nhà chung cư thuộc diện cải tạo, xây dựng lại.",
-        "Làm rõ phương án bồi thường, hỗ trợ, tái định cư và tạm cư cho các chủ sở hữu, người sử dụng nhà chung cư.",
-        "Quy định phương thức lựa chọn chủ đầu tư dự án cải tạo, xây dựng lại nhà chung cư công khai, minh bạch."
+        "Hợp nhất đầy đủ sửa đổi rút gọn thủ tục hành chính từ Nghị định 54/2026/NĐ-CP (hiệu lực 09/02/2026).",
+        "Thay thế toàn bộ Nghị định 69/2021/NĐ-CP về cải tạo, xây dựng lại nhà chung cư từ 01/08/2024.",
+        "Trao quyền chủ động cho UBND cấp tỉnh quy định hệ số K bồi thường và quy trình lựa chọn chủ đầu tư minh bạch."
       ],
-      "anh_huong_pmu": "Ban Quản lý dự án (PMU) khi được giao làm chủ đầu tư hoặc tham gia quản lý các dự án cải tạo, xây dựng lại nhà chung cư phải tuân thủ nghiêm ngặt các quy định về lập phương án bồi thường, tái định cư, lựa chọn nhà thầu và thực hiện thủ tục đầu tư theo đúng trình tự pháp luật mới.",
+      "anh_huong_pmu": "Ban QLDA dự án cải tạo chung cư cũ và chỉnh trang đô thị áp dụng trực tiếp khi lập kế hoạch kiểm định, phương án bồi thường/tái định cư hệ số K, bố trí chỗ ở tạm thời và xin chấp thuận ưu đãi đầu tư.",
       "van_ban_lien_quan": [
-        "Luật Nhà ở số 27/2023/QH15",
-        "Nghị định số 95/2024/NĐ-CP"
+        "27/2023/QH15",
+        "54/2026/NĐ-CP",
+        "20/VBHN-BXD",
+        "95/2024/NĐ-CP",
+        "69/2021/NĐ-CP"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210742",
+      "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
-      "articleCount": 5,
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1ashSINpLUB",
+      "nguoi_ky": "Nguyễn Văn Sinh (Xác thực VBHN)",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/20-vbhn-bxd.pdf",
+      "articleCount": 49,
       "hasFullText": true
     },
     {
@@ -8773,30 +8778,36 @@
       "hasFullText": true
     },
     {
-      "id": "tt_10_2021_tt-bxd",
+      "id": "10_2021_tt_bxd",
       "so_hieu": "10/2021/TT-BXD",
-      "ten": "Thông tư hướng dẫn một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
+      "ten": "Thông tư hướng dẫn một số điều và biện pháp thi hành Nghị định 06/2021/NĐ-CP và Nghị định 44/2016/NĐ-CP (VBHN 63/2026/VBHN-TT-BXD ngày 13/07/2026 cập nhật bãi bỏ một phần theo TT 32/2026/TT-BXD)",
       "loai": "Thông tư",
       "categoryId": "thong-tu",
       "ngay_ban_hanh": "2021-08-25",
       "ngay_hieu_luc": "2021-10-15",
       "co_quan": "Bộ Xây dựng",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Còn hiệu lực. Thông tư hướng dẫn chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng theo quy định tại Nghị định số 06/2021/NĐ-CP.",
+      "linh_vuc": "quan-ly-chat-luong",
+      "tom_tat": "Toàn văn nguyên văn 21 Điều của Thông tư 10/2021/TT-BXD — Văn bản hợp nhất 63/2026/VBHN-TT-BXD ngày 13/07/2026 đã đánh dấu rõ các phần bị bãi bỏ bởi Thông tư 32/2026/TT-BXD (hướng dẫn NĐ 207/2026/NĐ-CP — Luật Xây dựng 135/2025/QH15) và phần an toàn lao động vẫn còn hiệu lực.",
       "diem_moi": [
-        "Quy định chi tiết về kiểm tra công tác nghiệm thu công trình xây dựng",
-        "Hướng dẫn về hồ sơ quản lý chất lượng và nhật ký thi công",
-        "Quy định về bảo trì công trình xây dựng và đánh giá an toàn công trình"
+        "Cập nhật chính xác các nội dung bị bãi bỏ một phần từ 01/07/2026 bởi Thông tư 32/2026/TT-BXD (hướng dẫn NĐ 207/2026/NĐ-CP).",
+        "Giữ nguyên hiệu lực các quy định hướng dẫn an toàn lao động trong thi công xây dựng theo NĐ 44/2016/NĐ-CP.",
+        "Thay thế hoàn toàn TT 26/2016/TT-BXD, TT 04/2019/TT-BXD, TT 04/2017/TT-BXD và TT 03/2019/TT-BXD."
       ],
-      "anh_huong_pmu": "Ban QLDA cần bám sát quy định về hồ sơ nghiệm thu, nhật ký thi công và quy trình kiểm tra công tác nghiệm thu của cơ quan chuyên môn về xây dựng để đảm bảo tính pháp lý khi bàn giao công trình.",
+      "anh_huong_pmu": "Giúp Ban QLDA và Kỹ sư giám sát phân biệt rõ ranh giới hiệu lực từ 01/07/2026 giữa phần quản lý chất lượng (chuyển sang NĐ 207/2026 & TT 32/2026/TT-BXD) và phần an toàn lao động thi công vẫn còn hiệu lực tại TT 10/2021/TT-BXD.",
       "van_ban_lien_quan": [
-        "Nghị định 06/2021/NĐ-CP"
+        "06/2021/NĐ-CP",
+        "44/2016/NĐ-CP",
+        "207/2026/NĐ-CP",
+        "32/2026/TT-BXD",
+        "63/2026/VBHN-TT-BXD"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=204002",
+      "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
-      "articleCount": 5,
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1ashSINpLUB",
+      "nguoi_ky": "Phạm Minh Hà (Xác thực VBHN)",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/63-vbhn-bxd.signed.pdf",
+      "articleCount": 22,
       "hasFullText": true
     },
     {
