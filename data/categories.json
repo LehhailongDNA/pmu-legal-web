@@ -9914,6 +9914,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_5400",
+              "docCode": "TCVN 5400:1991",
+              "title": "Tiêu chuẩn quốc gia về Bê tông - Phương pháp xác định cường độ nén",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5403",
+              "docCode": "TCVN 5403:1991",
+              "title": "TCVN 5403:1991 về Thép - Phương pháp thử uốn",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4169",
+              "docCode": "TCVN 4169:1985",
+              "title": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12680,6 +12707,42 @@
               "id": "tcxd_5573_1991",
               "docCode": "TCXD 5573:1991",
               "title": "Công tác hoàn thiện thi công và nghiệm thu - Trát và láng trong xây dựng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_3909",
+              "docCode": "TCVN 3909:1994",
+              "title": "Cọc - Phương pháp thử động bằng búa đóng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5402",
+              "docCode": "TCVN 5402:1991",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng khô hiện trường bằng phương pháp rót cát",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_2292",
+              "docCode": "TCVN 2292:1977",
+              "title": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_1766",
+              "docCode": "TCVN 1766:1975",
+              "title": "Thép cốt bê tông. Phương pháp thử uốn và uốn ngược",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,

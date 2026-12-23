@@ -34494,6 +34494,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_3909",
+      "so_hieu": "TCVN 3909:1994",
+      "ten": "Cọc - Phương pháp thử động bằng búa đóng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1994-01-01",
+      "ngay_hieu_luc": "1994-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn này quy định phương pháp thử động cọc bằng búa đóng để xác định khả năng chịu lực của cọc. Hiện nay đã bị thay thế bởi các tiêu chuẩn mới hơn về thử động cọc như TCVN 9395:2012 và TCVN 12044:2017.",
+      "diem_moi": [
+        "Quy định quy trình thử động cọc bằng búa đóng trong xây dựng",
+        "Xác định sức chịu tải của cọc dựa trên kết quả đóng cọc và truyền sóng ứng suất",
+        "Yêu cầu về thiết bị đo đạc và độ chối của cọc"
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực, Ban QLDA và các nhà thầu không được áp dụng trong nghiệm thu thi công móng cọc hiện tại. Phải sử dụng TCVN 9395:2012 (Cọc khoan nhôm - Thi công và nghiệm thu) hoặc các tiêu chuẩn thử động cọc hiện hành tương ứng.",
+      "van_ban_lien_quan": [
+        "TCVN 9395:2012",
+        "TCVN 12044:2017"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_3119",
       "so_hieu": "TCVN 3119:1993",
       "ten": "Bê tông nặng - Phương pháp xác định cường độ chịu kéo khi uốn",
@@ -35391,31 +35419,29 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_5400_1991",
+      "id": "tcvn_5400",
       "so_hieu": "TCVN 5400:1991",
-      "ten": "Đánh giá chất lượng công trình xây dựng. Các nguyên tắc cơ bản",
+      "ten": "Tiêu chuẩn quốc gia về Bê tông - Phương pháp xác định cường độ nén",
       "loai": "TCVN",
-      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "categoryId": "tcvn-vat-lieu",
       "ngay_ban_hanh": "1991-01-01",
       "ngay_hieu_luc": "1991-01-01",
-      "co_quan": "UB Khoa học Nhà nước",
+      "co_quan": "Ủy ban Khoa học Nhà nước",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản đã hết hiệu lực và đã bị thay thế bởi hệ thống tiêu chuẩn quốc gia mới hơn về nghiệm thu và đánh giá chất lượng công trình xây dựng (như TCVN 5637:1991, các quy định về quản lý chất lượng công trình xây dựng hiện hành theo Luật Xây dựng số 50/2014/QH13 và Nghị định số 06/2021/NĐ-CP). Tiêu chuẩn này quy định các nguyên tắc cơ bản trong việc đánh giá chất lượng công trình xây dựng từ khâu khảo sát, thiết kế đến thi công.",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 3118:1993 (Bê tông nặng - Phương pháp xác định cường độ nén).",
       "diem_moi": [
-        "Quy định nguyên tắc cơ bản đánh giá chất lượng công trình xây dựng",
-        "Xác định trách nhiệm của các bên tham gia trong việc kiểm tra, đánh giá chất lượng",
-        "Làm căn cứ để nghiệm thu và bàn giao công trình đưa vào sử dụng"
+        "Quy định phương pháp xác định cường độ nén của bê tông",
+        "Quy định về kích thước mẫu thử và thiết bị nén",
+        "Quy định về quy trình gia tải và tính toán kết quả"
       ],
-      "anh_huong_pmu": "Văn bản đã hết hiệu lực, Ban QLDA (PMU) không được áp dụng tiêu chuẩn này làm căn cứ pháp lý để nghiệm thu hoặc đánh giá chất lượng công trình hiện nay. PMU phải tuân thủ Luật Xây dựng 2014, Luật Sửa đổi, bổ sung một số điều của Luật Xây dựng 2020 và Nghị định số 06/2021/NĐ-CP cùng các TCVN hiện hành về nghiệm thu.",
+      "anh_huong_pmu": "Không còn áp dụng cho các dự án hiện tại. Các đơn vị tư vấn giám sát và nhà thầu phải sử dụng TCVN 3118:1993 hoặc các tiêu chuẩn mới nhất hiện hành để kiểm tra cường độ bê tông.",
       "van_ban_lien_quan": [
-        "Nghị định số 06/2021/NĐ-CP",
-        "Luật Xây dựng số 50/2014/QH13",
-        "Luật số 62/2020/QH14"
+        "TCVN 3118:1993"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -35449,29 +35475,29 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_5403_1991",
+      "id": "tcvn_5403",
       "so_hieu": "TCVN 5403:1991",
-      "ten": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
+      "ten": "TCVN 5403:1991 về Thép - Phương pháp thử uốn",
       "loai": "TCVN",
       "categoryId": "tcvn-vat-lieu",
       "ngay_ban_hanh": "1991-01-01",
       "ngay_hieu_luc": "1991-01-01",
-      "co_quan": "UB Khoa học Nhà nước",
+      "co_quan": "Ủy ban Khoa học Nhà nước",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Tình trạng hiệu lực: Đã hết hiệu lực và bị thay thế hoàn toàn bởi TCVN 8862:2011 (hoặc các tiêu chuẩn thí nghiệm cơ học đất cập nhật mới hơn). Tiêu chuẩn này quy định phương pháp xác định độ lún của đất xây dựng bằng thiết bị nén lún một phương (nén tĩnh) trong phòng thí nghiệm.",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 5403:1991 quy định phương pháp thử uốn để xác định khả năng biến dạng dẻo của thép. Hiện nay đã được thay thế bởi TCVN 198:2008 (ISO 7438:2005) về Thép - Thử uốn.",
       "diem_moi": [
-        "Quy định thiết bị và dụng cụ thí nghiệm nén lún đất trong phòng",
-        "Trình tự các bước tiến hành thí nghiệm gia tải mẫu đất theo từng cấp tải trọng",
-        "Phương pháp tính toán và biểu diễn kết quả hệ số nén lún, mô đun biến dạng"
+        "Quy định phương pháp thử uốn cho thép",
+        "Xác định khả năng biến dạng dẻo của vật liệu",
+        "Tiêu chuẩn kỹ thuật cho công tác kiểm định vật liệu xây dựng"
       ],
-      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực, các Ban QLDA (PMU), đơn vị tư vấn thiết kế và phòng thí nghiệm LAS-XD không được áp dụng trong hồ sơ khảo sát địa chất và thiết kế công trình hiện hành. Cần yêu cầu tư vấn sử dụng các TCVN hiện hành (như TCVN 8862:2011 và các tiêu chuẩn thí nghiệm cơ sở hạ tầng mới).",
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này trong công tác nghiệm thu vật liệu thép hiện nay. Cần yêu cầu nhà thầu áp dụng TCVN 198:2008 (ISO 7438:2005) để đảm bảo tính pháp lý và kỹ thuật.",
       "van_ban_lien_quan": [
-        "TCVN 8862:2011"
+        "TCVN 198:2008"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -35560,29 +35586,29 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_5402_1991",
+      "id": "tcvn_5402",
       "so_hieu": "TCVN 5402:1991",
-      "ten": "Bê tông nặng - Phương pháp xác định cường độ chịu nén bằng phương pháp không phá hủy",
+      "ten": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng khô hiện trường bằng phương pháp rót cát",
       "loai": "TCVN",
-      "categoryId": "tcvn-vat-lieu",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
       "ngay_ban_hanh": "1991-01-01",
       "ngay_hieu_luc": "1991-01-01",
-      "co_quan": "Ủy ban Khoa học Nhà nước",
+      "co_quan": "UB Khoa học Nhà nước",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 9335:2012 (Bê tông nặng - Phương pháp xác định cường độ chịu nén bằng phương pháp không phá hủy - Kết hợp phương pháp bật nẩy và phương pháp siêu âm).",
+      "tom_tat": "Văn bản đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 8861:2011 (hoặc các tiêu chuẩn hiện hành về thí nghiệm kiểm tra độ chặt nền đường, đất xây dựng). Tiêu chuẩn quy định quy trình xác định dung trọng khô của đất ở hiện trường bằng phương pháp rót cát để đánh giá độ chặt nền đường, nền móng công trình.",
       "diem_moi": [
-        "Quy định phương pháp xác định cường độ nén bê tông không phá hủy",
-        "Sử dụng thiết bị đo độ cứng bề mặt",
-        "Áp dụng cho bê tông nặng trong các công trình xây dựng"
+        "Quy định nguyên tắc xác định dung trọng khô hiện trường bằng phễu rót cát",
+        "Hướng dẫn cách xác định độ ẩm và khối lượng thể tích của lớp đất đắp",
+        "Công thức tính hệ số đầm n chặt K"
       ],
-      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án hiện hành. Cần yêu cầu nhà thầu và đơn vị tư vấn giám sát sử dụng TCVN 9335:2012 để đảm bảo tính pháp lý và kỹ thuật.",
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực. PMU và các nhà thầu thi công, tư vấn giám sát phải sử dụng các tiêu chuẩn hiện hành mới nhất (như TCVN 8861:2011 hoặc các TCVN tương đương cập nhật) để nghiệm thu độ chặt nền móng, nền đường công trình.",
       "van_ban_lien_quan": [
-        "TCVN 9335:2012"
+        "TCVN 8861:2011"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-22.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -37853,6 +37879,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_4169",
+      "so_hieu": "TCVN 4169:1985",
+      "ten": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1985-01-01",
+      "ngay_hieu_luc": "1985-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 8862:2011. Tiêu chuẩn quy định phương pháp xác định độ lún của đất xây dựng bằng thiết bị nén lún một phương (nén không nở hông) trong phòng thí nghiệm dưới tác dụng của tải trọng tĩnh.",
+      "diem_moi": [
+        "Quy định thiết bị và dụng cụ thí nghiệm nén lún đất nền.",
+        "Quy định trình tự chuẩn bị mẫu đất và tiến hành thử nghiệm nén tĩnh trong phòng.",
+        "Hướng dẫn phương pháp tính toán và biểu diễn kết quả hệ số nén lún, mô đun biến dạng."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu tư vấn khảo sát, thí nghiệm phòng thí nghiệm (LAS-XD) không được áp dụng TCVN 4169:1985 nữa mà phải tuân thủ TCVN 8862:2011 trong việc lập và thẩm định hồ sơ khảo sát địa chất công trình.",
+      "van_ban_lien_quan": [
+        "TCVN 8862:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcxd_27",
       "so_hieu": "TCXD 27:1984",
       "ten": "Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh trong phòng thí nghiệm",
@@ -38545,6 +38598,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_2292",
+      "so_hieu": "TCVN 2292:1977",
+      "ten": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1977-01-01",
+      "ngay_hieu_luc": "1977-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCVN 2292:1977 hiện đã ĐÃ HẾT HIỆU LỰC và được thay thế hoàn toàn bởi TCVN 9393:2012 'Cọc - Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục'. Nội dung quy định phương pháp thử nghiệm cọc bằng tải trọng tĩnh nhằm xác định sức chịu tải của cọc theo điều kiện đất nền.",
+      "diem_moi": [
+        "Quy định quy trình thử nghiệm cọc bằng tải trọng tĩnh dọc trục tại hiện trường",
+        "Xác định mối quan hệ giữa tải trọng và độ lún của cọc",
+        "Làm cơ sở đánh giá sức chịu tải của cọc so với thiết kế"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý rà soát hồ sơ kỹ thuật, các dự án hiện nay không được áp dụng TCVN 2292:1977 mà phải áp dụng tiêu chuẩn hiện hành là TCVN 9393:2012 trong công tác thí nghiệm nén tĩnh cọc.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_1770",
       "so_hieu": "TCVN 1770 : 1975",
       "ten": "Cát xây dựng - Yêu cầu kỹ thuật",
@@ -38629,30 +38709,30 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_1766_1975",
+      "id": "tcvn_1766",
       "so_hieu": "TCVN 1766:1975",
-      "ten": "Đất xây dựng - Phân loại",
+      "ten": "Thép cốt bê tông. Phương pháp thử uốn và uốn ngược",
       "loai": "TCVN",
-      "categoryId": "tcvn-vat-lieu",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
       "ngay_ban_hanh": "1975-01-01",
       "ngay_hieu_luc": "1975-01-01",
-      "co_quan": "Viện Khoa học Công nghệ Xây dựng - Bộ Xây dựng",
+      "co_quan": "Tổng cục Tiêu chuẩn Đo lường Chất lượng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản này ĐÃ HẾT HIỆU LỰC. TCVN 1766:1975 quy định về việc phân loại đất xây dựng phục vụ cho công tác khảo sát, thiết kế và thi công các công trình xây dựng. Hiện tại tiêu chuẩn này đã bị thay thế bởi các tiêu chuẩn quốc gia mới hơn về phân loại đất và đá trong xây dựng như TCVN 9153:2012 và các tiêu chuẩn khảo sát địa chất công trình hiện hành.",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định phương pháp thử uốn và uốn ngược đối với thép cốt bê tông. Hiện nay đã được thay thế bởi các tiêu chuẩn mới hơn như TCVN 1651-1:2018 (ISO 6935-1:2007) và TCVN 1651-2:2018 (ISO 6935-2:2007).",
       "diem_moi": [
-        "Quy định các chỉ tiêu cơ bản để phân loại đất xây dựng trong giai đoạn công nghệ cũ",
-        "Làm cơ sở để xác định khối lượng đào đắp trong thi công nền móng",
-        "Phân loại đất theo tính chất cơ lý phục vụ thiết kế sơ bộ kết cấu công trình"
+        "Quy định phương pháp thử uốn nguội",
+        "Quy định phương pháp thử uốn ngược",
+        "Xác định khả năng chịu biến dạng của thép cốt"
       ],
-      "anh_huong_pmu": "Ban QLDA tuyệt đối không sử dụng TCVN 1766:1975 làm căn cứ pháp lý và kỹ thuật trong hồ sơ mời thầu, hồ sơ thiết kế và nghiệm thu khối lượng hiện nay. Phải rà soát các hồ sơ cũ nếu có và cập nhật áp dụng các TCVN khảo sát, phân loại đất mới nhất.",
+      "anh_huong_pmu": "Không còn áp dụng trong công tác nghiệm thu vật liệu thép tại các dự án. Cần áp dụng TCVN 1651-1:2018 và TCVN 1651-2:2018 để đảm bảo tính pháp lý và kỹ thuật hiện hành.",
       "van_ban_lien_quan": [
-        "TCVN 9153:2012",
-        "TCVN 9363:2012"
+        "TCVN 1651-1:2018",
+        "TCVN 1651-2:2018"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
