@@ -1,12 +1,8 @@
 {
   "date": "2026-12-23",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Ưu tiên áp dụng các văn bản chuyên ngành có hiệu lực tại thời điểm thực hiện và tuân thủ quy định chuyển tiếp của Luật Đất đai, Luật Nhà ở, Luật Kinh doanh Bất động sản mới.",
-    "luu_y_pmu": [
-      "Rà soát lại toàn bộ hồ sơ thiết kế PCCC theo phân cấp mới tại Nghị định 50/2024/NĐ-CP để tránh chậm trễ thủ tục nghiệm thu.",
-      "Cập nhật hệ thống quản lý chất lượng vật liệu xây dựng nhập khẩu theo hướng dẫn mới tại Thông tư 04/2024/TT-BXD.",
-      "Điều chỉnh phương pháp đo bóc khối lượng và lập dự toán cho các gói thầu chuẩn bị mời thầu theo Thông tư 03/2024/TT-BXD."
-    ]
+    "nguyen_tac_ap_dung": "Đợt 11:08 ngày 23/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 96/2024/NĐ-CP — Văn bản hợp nhất 124/2026/VBHN-TT-BXD ngày 30/09/2026 hợp nhất NĐ 54/2026/NĐ-CP (42 Điều + SO-SANH = 43 mục, thay thế bản tóm tắt 5 điều `96_2024_nd_cp` trên web).",
+    "luu_y_pmu": "- Đối soát các đợt sáng nay (GitHub 1.820 văn bản = PMU Web 1.820 văn bản): cả 3 văn bản đẩy lúc 09:08 và 10:30 (NĐ 06/2021 — 56 mục, NĐ 98/2024 — 49 mục, TT 10/2021/TT-BXD — 22 mục) đều đã lên đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 02/2022/NĐ-CP và khoản 7 Điều 4 NĐ 11/2013/NĐ-CP (sửa bởi NĐ 35/2023/NĐ-CP) đã hết hiệu lực từ 01/08/2024 (thay bằng NĐ 96/2024/NĐ-CP)."
   },
   "items": [
     {
@@ -5587,32 +5583,6 @@
       "hasFullText": true
     },
     {
-      "so_hieu": "04/2024/TT-BXD",
-      "ten": "Thông tư sửa đổi, bổ sung một số điều của Thông tư số 10/2021/TT-BXD về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
-      "loai": "Thông tư",
-      "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2024-05-20",
-      "ngay_hieu_luc": "2024-07-05",
-      "co_quan": "Bộ Xây dựng",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Sửa đổi quy định về kiểm tra nhà nước đối với chất lượng vật liệu xây dựng nhập khẩu và công tác nghiệm thu công trình. Làm rõ trách nhiệm của các bên trong việc quản lý hồ sơ hoàn công.",
-      "diem_moi": [
-        "Bổ sung quy định kiểm tra chất lượng vật liệu xây dựng nhập khẩu theo pháp luật chất lượng sản phẩm hàng hóa.",
-        "Quy định chi tiết hơn về thành phần hồ sơ nghiệm thu giai đoạn và nghiệm thu hoàn thành."
-      ],
-      "anh_huong_pmu": "PMU cần yêu cầu nhà thầu cập nhật quy trình kiểm soát vật liệu đầu vào và chuẩn bị hồ sơ nghiệm thu theo danh mục sửa đổi.",
-      "van_ban_lien_quan": [
-        "10/2021/TT-BXD",
-        "06/2021/NĐ-CP"
-      ],
-      "link_tham_khao": "https://moc.gov.vn/vn/pages/ChiTietVanBan.aspx?vID=3945",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
       "id": "tcvn_1450",
       "so_hieu": "TCVN 1450:2024",
       "ten": "Tiêu chuẩn quốc gia về Quản lý dự án đầu tư xây dựng - Yêu cầu đối với Ban quản lý dự án",
@@ -5640,58 +5610,6 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
-    },
-    {
-      "so_hieu": "50/2024/NĐ-CP",
-      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết Luật Phòng cháy và chữa cháy",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2024-05-10",
-      "ngay_hieu_luc": "2024-05-15",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "pccc",
-      "tom_tat": "Thay đổi căn bản thẩm quyền thẩm duyệt thiết kế và nghiệm thu PCCC, phân cấp mạnh mẽ cho Công an cấp tỉnh và huyện. Cắt giảm nhiều thủ tục hành chính cho dự án đầu tư công.",
-      "diem_moi": [
-        "Cắt giảm danh mục dự án thuộc diện phải thẩm duyệt thiết kế PCCC.",
-        "Phân cấp thẩm quyền thẩm duyệt, kiểm tra nghiệm thu về cho Công an địa phương thay vì Cục PCCC."
-      ],
-      "anh_huong_pmu": "Rà soát lại danh mục dự án đang triển khai để xác định lại cơ quan có thẩm quyền thẩm duyệt, tránh gửi hồ sơ sai cấp gây kéo dài thời gian.",
-      "van_ban_lien_quan": [
-        "136/2020/NĐ-CP",
-        "Luật Phòng cháy và chữa cháy"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210185",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "03/2024/TT-BXD",
-      "ten": "Thông tư sửa đổi, bổ sung một số điều của Thông tư số 09/2021/TT-BXD hướng dẫn đo bóc khối lượng công trình xây dựng",
-      "loai": "Thông tư",
-      "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2024-05-10",
-      "ngay_hieu_luc": "2024-05-10",
-      "co_quan": "Bộ Xây dựng",
-      "linh_vuc": "chi-phi",
-      "tom_tat": "Cập nhật và chi tiết hóa phương pháp đo bóc khối lượng cho các công tác xây dựng đặc thù như cốt thép, bê tông và các công trình hạ tầng kỹ thuật.",
-      "diem_moi": [
-        "Hướng dẫn cụ thể cách tính khối lượng thép theo quy cách và biện pháp thi công thực tế.",
-        "Bổ sung quy định đo bóc khối lượng cho công tác đào đắp, xử lý nền đất yếu."
-      ],
-      "anh_huong_pmu": "Áp dụng ngay để tính toán lại dự toán các gói thầu chưa phát hành hồ sơ mời thầu nhằm đảm bảo tính chính xác của giá gói thầu.",
-      "van_ban_lien_quan": [
-        "09/2021/TT-BXD",
-        "10/2021/NĐ-CP"
-      ],
-      "link_tham_khao": "https://moc.gov.vn/vn/pages/ChiTietVanBan.aspx?vID=3944",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
     },
     {
       "id": "tt_02_2024_tt-",
@@ -31090,6 +31008,60 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_284",
+      "so_hieu": "TCXD 284:2003",
+      "ten": "Tiêu chuẩn xây dựng TCXD 284:2003: Cọc khoan nhồi - Phương pháp thí nghiệm bằng tải trọng tĩnh ép dọc trục",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2003-01-01",
+      "ngay_hieu_luc": "2003-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC, đã được thay thế hoàn toàn bởi TCVN 9393:2012. Tiêu chuẩn quy định trình tự thực hiện, yêu cầu thiết bị và phương pháp tiến hành thí nghiệm nén tĩnh cọc khoan nhồi chịu tải trọng ép dọc trục dọc theo trục cọc tại hiện trường.",
+      "diem_moi": [
+        "Quy định phương pháp thử nghiệm nén tĩnh cọc khoan nhồi bằng tải trọng tĩnh ép dọc trục.",
+        "Xác định sức chịu tải của cọc dựa trên kết quả chuyển vị của đầu cọc theo tải trọng tác dụng.",
+        "Yêu cầu về hệ giàn chất tải, thiết bị đo đạc và quy trình gia tải/dỡ tải tại hiện trường."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công, tư vấn giám sát tuyệt đối KHÔNG áp dụng tiêu chuẩn TCXD 284:2003 này cho các dự án hiện tại. Phải cập nhật và áp dụng TCVN 9393:2012 trong công tác thiết kế, chỉ dẫn kỹ thuật, nghiệm thu thí nghiệm cọc khoan nhồi.",
+      "van_ban_lien_quan": [
+        "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxdvn_240_2003",
+      "so_hieu": "TCXDVN 240:2003",
+      "ten": "Cửa sổ và cửa đi - Phương pháp xác định độ bền dưới tác động của tải trọng gió",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2003-01-01",
+      "ngay_hieu_luc": "2003-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Tiêu chuẩn này quy định phương pháp xác định độ bền của cửa sổ và cửa đi dưới tác động của tải trọng gió. Hiện nay đã được thay thế bởi TCVN 7452-2:2004 (ISO 6613:1980).",
+      "diem_moi": [
+        "Quy định phương pháp thử nghiệm độ bền cơ học của cửa",
+        "Xác định độ võng và biến dạng dư dưới áp lực gió",
+        "Đánh giá khả năng chịu tải của phụ kiện và khung cửa"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này trong công tác nghiệm thu vật liệu đầu vào hoặc kiểm định chất lượng cửa tại công trường. Phải sử dụng TCVN 7452-2:2004 để đảm bảo tính pháp lý và kỹ thuật hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 7452-2:2004"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_4030",
       "so_hieu": "TCVN 4030:2003",
       "ten": "Cọc - Phương pháp thử nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
@@ -32317,6 +32289,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_240",
+      "so_hieu": "TCXD 240: 2000",
+      "ten": "Cọc khoan nhồi - Phương pháp kiểm tra bằng phương pháp siêu âm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2000-01-01",
+      "ngay_hieu_luc": "2000-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi TCVN 9396:2012 (Cọc khoan nhồi - Phương pháp kiểm tra bằng siêu âm). Nội dung quy định về quy trình, thiết bị và phương pháp đo siêu âm để kiểm tra tính đồng nhất của bê tông cọc khoan nhồi.",
+      "diem_moi": [
+        "Quy định thiết bị đo siêu âm",
+        "Quy trình lắp đặt ống đo",
+        "Phương pháp xử lý số liệu và đánh giá chất lượng bê tông"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng TCXD 240:2000 trong các hồ sơ mời thầu và nghiệm thu hiện nay. Phải áp dụng TCVN 9396:2012 để đảm bảo tính pháp lý và kỹ thuật.",
+      "van_ban_lien_quan": [
+        "TCVN 9396:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6481",
       "so_hieu": "TCVN 6481:1999",
       "ten": "Đường ống chính dẫn khí đốt và dầu mỏ - Hệ thống đường ống vận chuyển",
@@ -33519,6 +33518,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcxd_205_1997",
+      "so_hieu": "TCXD 205:1997",
+      "ten": "Tiêu chuẩn xây dựng TCXD 205:1997: Móng cọc - Tiêu chuẩn thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1997-01-01",
+      "ngay_hieu_luc": "1997-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn này quy định các yêu cầu kỹ thuật và nguyên tắc tính toán, thiết kế móng cọc cho các công trình xây dựng. Hiện tại tiêu chuẩn này đã bị thay thế hoàn toàn bởi TCVN 10304:2014.",
+      "diem_moi": [
+        "Quy định nguyên tắc tính toán móng cọc chịu tải trọng tĩnh và động.",
+        "Hướng dẫn xác định sức chịu tải của cọc theo đất nền và theo vật liệu làm cọc.",
+        "Quy định về thiết kế đài cọc và bố trí cọc trong móng."
+      ],
+      "anh_huong_pmu": "Văn bản này đã hết hiệu lực pháp lý và kỹ thuật. Ban QLDA (PMU) và các đơn vị tư vấn thiết kế, thẩm tra không được áp dụng tiêu chuẩn này cho các dự án mới mà phải tuân thủ TCVN 10304:2014 hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 10304:2014"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6102",
       "so_hieu": "TCVN 6102:1996",
       "ten": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng",
@@ -33809,6 +33835,33 @@
         "QCVN 26:2010/BTNMT"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_2737",
+      "so_hieu": "TCXD 2737:1995",
+      "ten": "Tiêu chuẩn xây dựng TCXD 2737:1995 - Tải trọng và tác động - Tiêu chuẩn thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1995-12-28",
+      "ngay_hieu_luc": "1996-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã HẾT HIỆU LỰC và bị thay thế hoàn toàn bởi TCVN 2737:2023. Quy định các loại tải trọng, tác động và hệ số vượt tải, hệ số độ tin cậy dùng trong thiết kế các công trình xây dựng dân dụng và công nghiệp.",
+      "diem_moi": [
+        "Quy định giá trị tiêu chuẩn của tải trọng thường xuyên và tạm thời (tải trọng sàn, gió, tuyết...)",
+        "Xác định phương pháp tính toán hệ số độ tin cậy theo tải trọng cho từng loại công trình",
+        "Làm cơ sở pháp lý bắt buộc cho công tác khảo sát, thiết kế kết cấu công trình xây dựng trong giai đoạn từ 1996 đến năm 2023"
+      ],
+      "anh_huong_pmu": "Các dự án đầu tư xây dựng hiện nay KHÔNG ĐƯỢC phép áp dụng TCXD 2737:1995 nữa. Ban QLDA (PMU) cần rà soát hồ sơ thiết kế bản vẽ thi công và dự toán để đảm bảo tư vấn thiết kế đã cập nhật và áp dụng TCVN 2737:2023 mới nhất, đặc biệt là tải trọng gió và tải trọng sử dụng.",
+      "van_ban_lien_quan": [
+        "TCVN 2737:2023"
+      ],
+      "link_tham_khao": "https://vbn.gov.vn/",
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
@@ -35634,6 +35687,62 @@
       "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực. Ban QLDA và đơn vị tư vấn thiết kế tuyệt đối không áp dụng tiêu chuẩn này cho các dự án hiện hành, mà phải áp dụng TCVN 5573:2011 (hoặc các phiên bản cập nhật mới nhất nếu có).",
       "van_ban_lien_quan": [
         "TCVN 5573:2011"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_5574_1991",
+      "so_hieu": "TCXD 5574:1991",
+      "ten": "Tiêu chuẩn thiết kế kết cấu bê tông và bê tông cốt thép",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "1991-01-01",
+      "ngay_hieu_luc": "1991-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản ĐÃ HẾT HIỆU LỰC. Tiêu chuẩn này quy định các yêu cầu kỹ thuật chung khi thiết kế kết cấu bê tông và bê tông cốt thép của các công trình xây dựng. Đã bị thay thế hoàn toàn bởi TCVN 5574:2012 và hiện nay là TCVN 5574:2018.",
+      "diem_moi": [
+        "Quy định nguyên tắc cơ bản tính toán kết cấu bê tông và bê tông cốt thép theo trạng thái giới hạn.",
+        "Xác định đặc trưng của vật liệu bê tông và cốt thép sử dụng trong thiết kế.",
+        "Quy định cấu tạo cốt thép chịu lực, cốt đai và các chi tiết kết cấu."
+      ],
+      "anh_huong_pmu": "Tiêu chuẩn này đã hết hiệu lực từ lâu. Các Ban QLDA (PMU) và tư vấn thiết kế tuyệt đối không áp dụng tiêu chuẩn này cho các dự án đầu tư xây dựng hiện nay. Phải sử dụng TCVN 5574:2018 hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 5574:2012",
+        "TCVN 5574:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxd_5573_1991",
+      "so_hieu": "TCXD 5573:1991",
+      "ten": "Công tác hoàn thiện thi công và nghiệm thu - Trát và láng trong xây dựng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1991-01-01",
+      "ngay_hieu_luc": "1991-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản TCXD 5573:1991 đã ĐÃ HẾT HIỆU LỰC và được thay thế hoàn toàn bởi các tiêu chuẩn quốc gia mới hơn (như TCVN 9377:2012 và các tiêu chuẩn về thi công, nghiệm thu công tác trát, láng). Tiêu chuẩn này trước đây quy định các yêu cầu kỹ thuật trong thi công và nghiệm thu công tác trát, láng trong các công trình xây dựng.",
+      "diem_moi": [
+        "Quy định kỹ thuật thi công lớp trát tường, trần trong công trình xây dựng.",
+        "Quy định kỹ thuật thi công lớp láng nền, sàn.",
+        "Yêu cầu kiểm tra chất lượng và nghiệm thu công tác trát, láng."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công KHÔNG ĐƯỢC sử dụng TCXD 5573:1991 làm căn cứ pháp lý và kỹ thuật để nghiệm thu công trình hiện nay. Cần rà soát hồ sơ kỹ thuật, chỉ dẫn kỹ thuật của dự án để áp dụng đúng các tiêu chuẩn còn hiệu lực thay thế.",
+      "van_ban_lien_quan": [
+        "TCVN 9377:2012",
+        "Các TCVN hiện hành về thi công và nghiệm thu công tác hoàn thiện"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",

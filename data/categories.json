@@ -12648,6 +12648,42 @@
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcxd_284",
+              "docCode": "TCXD 284:2003",
+              "title": "Tiêu chuẩn xây dựng TCXD 284:2003: Cọc khoan nhồi - Phương pháp thí nghiệm bằng tải trọng tĩnh ép dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_240_2003",
+              "docCode": "TCXDVN 240:2003",
+              "title": "Cửa sổ và cửa đi - Phương pháp xác định độ bền dưới tác động của tải trọng gió",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_240",
+              "docCode": "TCXD 240: 2000",
+              "title": "Cọc khoan nhồi - Phương pháp kiểm tra bằng phương pháp siêu âm",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_5573_1991",
+              "docCode": "TCXD 5573:1991",
+              "title": "Công tác hoàn thiện thi công và nghiệm thu - Trát và láng trong xây dựng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -15783,6 +15819,33 @@
               "id": "tcxd_45_78",
               "docCode": "TCXD 45-78",
               "title": "Tiêu chuẩn xây dựng TCXD 45:1978 - Tiêu chuẩn thiết kế nền nhà và công trình",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_205_1997",
+              "docCode": "TCXD 205:1997",
+              "title": "Tiêu chuẩn xây dựng TCXD 205:1997: Móng cọc - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_2737",
+              "docCode": "TCXD 2737:1995",
+              "title": "Tiêu chuẩn xây dựng TCXD 2737:1995 - Tải trọng và tác động - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_5574_1991",
+              "docCode": "TCXD 5574:1991",
+              "title": "Tiêu chuẩn thiết kế kết cấu bê tông và bê tông cốt thép",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
