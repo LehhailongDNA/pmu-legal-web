@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-23 11:23 VN",
-  "total": 1425,
+  "updated_vn": "2026-12-23 11:57 VN (Gemini V5 Fulltext Auto)",
+  "total": 1426,
   "by_linh_vuc": {
     "xay-dung": [
       "N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -143,7 +143,7 @@
       "TCVN 14131-2:2024 — Công trình thủy lợi - Yêu cầu kỹ thuật trong thiết kế - Phần 2: Công trình trên kênh",
       "TCVN 14270:2024 — Công trình thủy lợi - Yêu cầu thiết kế đập đất",
       "TCVN 13567-5:2024 — Công trình thủy lợi - Yêu cầu thiết kế đập đất - Phần 5: Đập đất đầm nén bằng máy",
-      "03/2024/TT-BXD — Thông tư ban hành Sửa đổi 1:2024 QCVN 04:2021/BXD Quy chuẩn kỹ thuật quốc gia về Nhà chung cư",
+      "04/2024/TT-BXD — Thông tư sửa đổi, bổ sung một số điều của Thông tư số 10/2021/TT-BXD về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
       "01/2024/TT-BXD — Thông tư quy định về phân cấp quản lý nhà nước trong lĩnh vực xây dựng thuộc phạm vi quản lý của Bộ Xây dựng",
       "TCVN 1450:2024 — Tiêu chuẩn quốc gia về Quản lý dự án đầu tư xây dựng - Yêu cầu đối với Ban quản lý dự án",
       "48/2024/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
@@ -1348,12 +1348,13 @@
       "89/2026/VBHN-TT-BXD — Văn bản hợp nhất Thông tư 36/2026/TT-BXD hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (hướng dẫn NĐ 206/2026/NĐ-CP & Luật XD 135/2025/QH15)",
       "70/2026/TT-BXD — Thông tư hướng dẫn một số nội dung xác định và quản lý chi phí dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng",
       "38/2026/TT-BXD — Thông tư ban hành định mức xây dựng",
-      "04/2026/TT-BXD — Thông tư ban hành Định mức kinh tế - kỹ thuật bảo dưỡng kết cấu hạ tầng đường sắt quốc gia"
+      "04/2026/TT-BXD — Thông tư ban hành Định mức kinh tế - kỹ thuật bảo dưỡng kết cấu hạ tầng đường sắt quốc gia",
+      "03/2024/TT-BXD — Thông tư sửa đổi, bổ sung một số điều của Thông tư số 09/2021/TT-BXD hướng dẫn đo bóc khối lượng công trình xây dựng"
     ],
     "pccc": [
       "TCVN 13980:2026 — Tiêu chuẩn quốc gia về yêu cầu an toàn PCCC cho nhà cao tầng trong giai đoạn thi công",
       "TCVN 13985:2026 — Tiêu chuẩn quốc gia về yêu cầu an toàn cháy cho nhà cao tầng và công trình công cộng",
-      "50/2024/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
+      "50/2024/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết Luật Phòng cháy và chữa cháy",
       "QCVN 06:2022/BXD (Sửa đổi 1:2023) — Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình",
       "2682/QĐ-BKHCN — Quyết định về việc công bố Tiêu chuẩn quốc gia (15 TCVN lĩnh vực giống cây lâm nghiệp và công trình phòng cháy, chữa cháy rừng)"
     ],
@@ -7348,6 +7349,32 @@
       "hasFullText": true
     },
     {
+      "so_hieu": "04/2024/TT-BXD",
+      "ten": "Thông tư sửa đổi, bổ sung một số điều của Thông tư số 10/2021/TT-BXD về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-05-20",
+      "ngay_hieu_luc": "2024-07-05",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Sửa đổi quy định về kiểm tra nhà nước đối với chất lượng vật liệu xây dựng nhập khẩu và công tác nghiệm thu công trình. Làm rõ trách nhiệm của các bên trong việc quản lý hồ sơ hoàn công.",
+      "diem_moi": [
+        "Bổ sung quy định kiểm tra chất lượng vật liệu xây dựng nhập khẩu theo pháp luật chất lượng sản phẩm hàng hóa.",
+        "Quy định chi tiết hơn về thành phần hồ sơ nghiệm thu giai đoạn và nghiệm thu hoàn thành."
+      ],
+      "anh_huong_pmu": "PMU cần yêu cầu nhà thầu cập nhật quy trình kiểm soát vật liệu đầu vào và chuẩn bị hồ sơ nghiệm thu theo danh mục sửa đổi.",
+      "van_ban_lien_quan": [
+        "10/2021/TT-BXD",
+        "06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://moc.gov.vn/vn/pages/ChiTietVanBan.aspx?vID=3945",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
       "so_hieu": "55/2024/NĐ-CP",
       "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 55/2011/NĐ-CP quy định chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của tổ chức pháp chế",
       "loai": "Nghị định",
@@ -7394,32 +7421,6 @@
       "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210214",
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-18",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "03/2024/TT-BXD",
-      "ten": "Thông tư ban hành Sửa đổi 1:2024 QCVN 04:2021/BXD Quy chuẩn kỹ thuật quốc gia về Nhà chung cư",
-      "loai": "Thông tư",
-      "categoryId": "tcvn-qcvn",
-      "ngay_ban_hanh": "2024-05-16",
-      "ngay_hieu_luc": "2024-07-01",
-      "co_quan": "Bộ Xây dựng",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Sửa đổi, bổ sung một số quy định kỹ thuật về diện tích căn hộ, thang máy, chỗ để xe và an toàn cháy cho nhà chung cư.",
-      "diem_moi": [
-        "Điều chỉnh quy định về diện tích tối thiểu đối với căn hộ lưu trú (condotel)",
-        "Bổ sung yêu cầu kỹ thuật về thang máy chữa cháy và gian lánh nạn",
-        "Làm rõ quy định về diện tích đỗ xe cho nhà chung cư hỗn hợp"
-      ],
-      "anh_huong_pmu": "Các dự án nhà ở công vụ hoặc chung cư do PMU quản lý đang trong giai đoạn thiết kế phải cập nhật ngay các thông số kỹ thuật này.",
-      "van_ban_lien_quan": [
-        "QCVN 04:2021/BXD"
-      ],
-      "link_tham_khao": "https://moc.gov.vn/vn/pages/ChiTietVanBan.aspx?vID=3945",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-api-auto",
       "articleCount": 0,
       "hasFullText": false
@@ -7608,28 +7609,53 @@
       "hasFullText": false
     },
     {
+      "so_hieu": "03/2024/TT-BXD",
+      "ten": "Thông tư sửa đổi, bổ sung một số điều của Thông tư số 09/2021/TT-BXD hướng dẫn đo bóc khối lượng công trình xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-05-10",
+      "ngay_hieu_luc": "2024-05-10",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Cập nhật và chi tiết hóa phương pháp đo bóc khối lượng cho các công tác xây dựng đặc thù như cốt thép, bê tông và các công trình hạ tầng kỹ thuật.",
+      "diem_moi": [
+        "Hướng dẫn cụ thể cách tính khối lượng thép theo quy cách và biện pháp thi công thực tế.",
+        "Bổ sung quy định đo bóc khối lượng cho công tác đào đắp, xử lý nền đất yếu."
+      ],
+      "anh_huong_pmu": "Áp dụng ngay để tính toán lại dự toán các gói thầu chưa phát hành hồ sơ mời thầu nhằm đảm bảo tính chính xác của giá gói thầu.",
+      "van_ban_lien_quan": [
+        "09/2021/TT-BXD",
+        "10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://moc.gov.vn/vn/pages/ChiTietVanBan.aspx?vID=3944",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
       "so_hieu": "50/2024/NĐ-CP",
-      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 136/2020/NĐ-CP quy định chi tiết Luật Phòng cháy và chữa cháy",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-05-10",
       "ngay_hieu_luc": "2024-05-15",
       "co_quan": "Chính phủ",
       "linh_vuc": "pccc",
-      "tom_tat": "Phân cấp mạnh mẽ thẩm quyền thẩm duyệt thiết kế và nghiệm thu PCCC cho Công an cấp tỉnh và cấp huyện. Bổ sung các đối tượng công trình được miễn giảm thủ tục hành chính về PCCC.",
+      "tom_tat": "Thay đổi căn bản thẩm quyền thẩm duyệt thiết kế và nghiệm thu PCCC, phân cấp mạnh mẽ cho Công an cấp tỉnh và huyện. Cắt giảm nhiều thủ tục hành chính cho dự án đầu tư công.",
       "diem_moi": [
-        "Cắt giảm nhiều thủ tục hành chính trong thẩm duyệt thiết kế PCCC.",
-        "Phân cấp thẩm quyền nghiệm thu về PCCC cho địa phương.",
-        "Bổ sung quy định về cải tạo, thay đổi tính chất sử dụng công trình."
+        "Cắt giảm danh mục dự án thuộc diện phải thẩm duyệt thiết kế PCCC.",
+        "Phân cấp thẩm quyền thẩm duyệt, kiểm tra nghiệm thu về cho Công an địa phương thay vì Cục PCCC."
       ],
-      "anh_huong_pmu": "PMU cần rà soát lại hồ sơ thiết kế các dự án đang triển khai để áp dụng quy trình thẩm duyệt mới, rút ngắn thời gian chờ đợi.",
+      "anh_huong_pmu": "Rà soát lại danh mục dự án đang triển khai để xác định lại cơ quan có thẩm quyền thẩm duyệt, tránh gửi hồ sơ sai cấp gây kéo dài thời gian.",
       "van_ban_lien_quan": [
         "136/2020/NĐ-CP",
         "Luật Phòng cháy và chữa cháy"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210167",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210185",
       "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-20",
+      "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-api-auto",
       "articleCount": 0,
       "hasFullText": false
