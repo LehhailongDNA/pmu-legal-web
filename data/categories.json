@@ -6019,6 +6019,24 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_5992",
+              "docCode": "TCVN 5992:1995",
+              "title": "Chất lượng đất - Lấy mẫu - Hướng dẫn chung về kỹ thuật lấy mẫu",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5993",
+              "docCode": "TCVN 5993:1995",
+              "title": "Chất lượng nước - Lấy mẫu - Hướng dẫn thiết kế chương trình lấy mẫu",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -9851,6 +9869,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6492",
+              "docCode": "TCVN 6492:1999",
+              "title": "Chất lượng nước. Xác định pH",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6194",
+              "docCode": "TCVN 6194:1996",
+              "title": "Chất lượng nước - Xác định độ đục",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12536,6 +12572,15 @@
               "id": "tcxdvn_289",
               "docCode": "TCXDVN 289:2004",
               "title": "Trạm bê tông xi măng - Yêu cầu kỹ thuật chung",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_237_1999",
+              "docCode": "TCVN 237:1999",
+              "title": "Cọc. Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -15630,6 +15675,33 @@
               "id": "tcvn_4603_1988",
               "docCode": "TCVN 4603:1988",
               "title": "Hệ thống tài liệu thiết kế xây dựng - Ký hiệu đường ống trên bản vẽ tổng mặt bằng và các bản vẽ kỹ thuật",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6200",
+              "docCode": "TCVN 6200:1996",
+              "title": "Cảng biển - Phân loại",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5501",
+              "docCode": "TCVN 5501:1991",
+              "title": "Hệ thống tài liệu thiết kế xây dựng. Ký hiệu đường ống trên bản vẽ",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_33_1985",
+              "docCode": "TCXD 33:1985",
+              "title": "Cấp nước - Mạng lưới bên ngoài và công trình - Tiêu chuẩn thiết kế",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
