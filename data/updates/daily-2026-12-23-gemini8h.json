@@ -1,8 +1,12 @@
 {
   "date": "2026-12-23",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 11:02 ngày 22/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn 100% dạng text gốc không lỗi OCR Nghị định 08/2022/NĐ-CP — Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 hợp nhất NĐ 05/2025, NĐ 48/2026 và NĐ 110/2026 (160 Điều hiện hành + SO-SANH = 161 mục — Nhóm 4 Môi trường).",
-    "luu_y_pmu": "- Đối soát đợt 10:25 sáng nay (GitHub 1.669 văn bản = PMU Web 1.669 văn bản): cả VBHN NĐ 102/2024/NĐ-CP (117 mục) và VBHN NĐ 95/2024/NĐ-CP (99 mục) đều đã đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Hệ thống Nghị định hướng dẫn Luật BVMT 2014 cũ (18/2015/NĐ-CP, 19/2015/NĐ-CP, 38/2015/NĐ-CP, 40/2019/NĐ-CP) đã hết hiệu lực; lưu ý bản stub 5 điều `05_2025_nd_cp` trên web nay đã được tích hợp đầy đủ vào VBHN 49/VBHN-BNNMT (08/2022/NĐ-CP)."
+    "nguyen_tac_ap_dung": "Ưu tiên áp dụng văn bản có hiệu lực pháp lý cao hơn và văn bản ban hành sau nếu có cùng nội dung điều chỉnh.",
+    "luu_y_pmu": [
+      "Rà soát toàn bộ hồ sơ mời thầu đang phát hành để cập nhật các mẫu biểu mới theo quy định đấu thầu vừa ban hành.",
+      "Cập nhật quy chuẩn kỹ thuật mới vào hồ sơ thiết kế cơ sở đối với các dự án khởi công trong quý I/2027.",
+      "Kiểm tra lại chứng chỉ hành nghề của nhân sự pháp chế và kỹ thuật theo tiêu chuẩn định danh mới."
+    ]
   },
   "items": [
     {
@@ -5571,6 +5575,58 @@
       "hasFullText": true
     },
     {
+      "so_hieu": "55/2024/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 55/2011/NĐ-CP quy định chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của tổ chức pháp chế",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-16",
+      "ngay_hieu_luc": "2024-07-02",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "khac",
+      "tom_tat": "Kiện toàn tổ chức bộ máy pháp chế tại các cơ quan nhà nước, đơn vị sự nghiệp công lập và doanh nghiệp nhà nước. Quy định rõ tiêu chuẩn, chế độ phụ cấp ưu đãi nghề cho người làm công tác pháp chế.",
+      "diem_moi": [
+        "Mở rộng phạm vi áp dụng cho các đơn vị sự nghiệp công lập",
+        "Quy định cụ thể tiêu chuẩn trình độ cử nhân luật cho nhân sự pháp chế",
+        "Bổ sung chế độ phụ cấp ưu đãi nghề pháp chế"
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại cơ cấu tổ chức phòng Pháp chế và tiêu chuẩn nhân sự để đảm bảo tuân thủ quy định mới về định danh và phụ cấp.",
+      "van_ban_lien_quan": [
+        "55/2011/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210342",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "03/2024/TT-BXD",
+      "ten": "Thông tư ban hành Sửa đổi 1:2024 QCVN 04:2021/BXD Quy chuẩn kỹ thuật quốc gia về Nhà chung cư",
+      "loai": "Thông tư",
+      "categoryId": "tcvn-qcvn",
+      "ngay_ban_hanh": "2024-05-16",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Sửa đổi, bổ sung một số quy định kỹ thuật về diện tích căn hộ, thang máy, chỗ để xe và an toàn cháy cho nhà chung cư.",
+      "diem_moi": [
+        "Điều chỉnh quy định về diện tích tối thiểu đối với căn hộ lưu trú (condotel)",
+        "Bổ sung yêu cầu kỹ thuật về thang máy chữa cháy và gian lánh nạn",
+        "Làm rõ quy định về diện tích đỗ xe cho nhà chung cư hỗn hợp"
+      ],
+      "anh_huong_pmu": "Các dự án nhà ở công vụ hoặc chung cư do PMU quản lý đang trong giai đoạn thiết kế phải cập nhật ngay các thông số kỹ thuật này.",
+      "van_ban_lien_quan": [
+        "QCVN 04:2021/BXD"
+      ],
+      "link_tham_khao": "https://moc.gov.vn/vn/pages/ChiTietVanBan.aspx?vID=3945",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
       "id": "tcvn_1450",
       "so_hieu": "TCVN 1450:2024",
       "ten": "Tiêu chuẩn quốc gia về Quản lý dự án đầu tư xây dựng - Yêu cầu đối với Ban quản lý dự án",
@@ -5598,6 +5654,60 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "51/2024/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 08/2022/NĐ-CP quy định chi tiết một số điều của Luật Bảo vệ môi trường",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-15",
+      "ngay_hieu_luc": "2024-05-15",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "moi-truong",
+      "tom_tat": "Tập trung cải cách thủ tục hành chính về môi trường, điều chỉnh đối tượng phải thực hiện đánh giá tác động môi trường (ĐTM) và giấy phép môi trường.",
+      "diem_moi": [
+        "Cắt giảm thủ tục cho các dự án ít nguy cơ ô nhiễm",
+        "Phân cấp thẩm quyền thẩm định ĐTM cho UBND cấp tỉnh đối với một số loại hình dự án",
+        "Kéo dài thời hạn của giấy phép môi trường"
+      ],
+      "anh_huong_pmu": "Giảm bớt thời gian chờ đợi phê duyệt hồ sơ môi trường cho các dự án hạ tầng giao thông và dân dụng quy mô vừa.",
+      "van_ban_lien_quan": [
+        "08/2022/NĐ-CP",
+        "Luật Bảo vệ môi trường 2020"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=210330",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "05/2024/TT-BKHĐT",
+      "ten": "Thông tư quy định mẫu hồ sơ mời thầu đối với lựa chọn nhà thầu qua mạng",
+      "loai": "Thông tư",
+      "categoryId": "mau-bieu",
+      "ngay_ban_hanh": "2024-05-14",
+      "ngay_hieu_luc": "2024-05-14",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "dau-thau",
+      "tom_tat": "Hướng dẫn chi tiết việc lập hồ sơ mời thầu (HSMT) trên Hệ thống mạng đấu thầu quốc gia theo Luật Đấu thầu 2023.",
+      "diem_moi": [
+        "Cập nhật mẫu HSMT xây lắp, mua sắm hàng hóa, tư vấn qua mạng",
+        "Quy định mới về cách tính điểm kỹ thuật và ưu đãi cho nhà thầu trong nước",
+        "Tự động hóa việc trích xuất dữ liệu năng lực kinh nghiệm của nhà thầu"
+      ],
+      "anh_huong_pmu": "Bắt buộc áp dụng cho tất cả các gói thầu của PMU thực hiện đấu thầu qua mạng từ thời điểm này.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu 2023",
+        "Nghị định 24/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://muasamcong.mpi.gov.vn/",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "tt_02_2024_tt-",
@@ -9167,30 +9277,40 @@
       "hasFullText": true
     },
     {
-      "id": "06_2021_nd-cp",
+      "id": "06_2021_nd_cp",
       "so_hieu": "06/2021/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
+      "ten": "Nghị định quy định chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng (VBHN 19/VBHN-BXD ngày 25/03/2026 hợp nhất NĐ 35/2023, 175/2024, 14/2026 và 67/2026)",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2021-01-26",
       "ngay_hieu_luc": "2021-01-26",
       "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản còn hiệu lực. Khoản 3 Điều 8 quy định về trách nhiệm của chủ đầu tư trong việc tổ chức giám sát thi công xây dựng công trình, bao gồm việc kiểm tra sự phù hợp năng lực của nhà thầu và các điều kiện khởi công.",
+      "linh_vuc": "quan-ly-chat-luong",
+      "tom_tat": "Toàn văn nguyên văn 55 Điều (Điều 1–54 và Điều 9a) của Nghị định 06/2021/NĐ-CP — Văn bản hợp nhất 19/VBHN-BXD ngày 25/03/2026 tích hợp đủ 04 Nghị định sửa đổi 2023–2026 (35/2023, 175/2024, 14/2026, 67/2026); quy định chi tiết quản lý chất lượng khảo sát, thiết kế, thi công xây dựng, an toàn lao động, nghiệm thu, bảo hành, bảo trì và giải quyết sự cố công trình xây dựng.",
       "diem_moi": [
-        "Quy định rõ trách nhiệm chủ đầu tư trong giám sát thi công",
-        "Yêu cầu về năng lực của nhà thầu giám sát",
-        "Quy trình kiểm tra điều kiện khởi công công trình"
+        "Hợp nhất đầy đủ 04 Nghị định sửa đổi mới nhất (35/2023/NĐ-CP, 175/2024/NĐ-CP, 14/2026/NĐ-CP và 67/2026/NĐ-CP) xác thực ngày 25/03/2026.",
+        "Cắt giảm, đơn giản hóa thủ tục hành chính kiểm tra công tác nghiệm thu và quản lý chất lượng theo NĐ 14/2026/NĐ-CP.",
+        "Bổ sung cơ chế quản lý chất lượng cho thiết kế kỹ thuật tổng thể (FEED) dự án đường sắt quốc gia và đường sắt địa phương theo NĐ 67/2026/NĐ-CP.",
+        "Thay thế toàn bộ NĐ 46/2015/NĐ-CP về quản lý chất lượng và bảo trì công trình xây dựng (Điều 54)."
       ],
-      "anh_huong_pmu": "Ban QLDA phải thực hiện kiểm tra, giám sát chặt chẽ năng lực của nhà thầu thi công và nhà thầu giám sát ngay từ giai đoạn khởi công để đảm bảo tuân thủ quy định pháp luật.",
+      "anh_huong_pmu": "Văn bản gối đầu giường hằng ngày của Ban QLDA & Tư vấn giám sát: áp dụng trực tiếp khi lập kế hoạch giám sát thi công, kiểm soát vật liệu/thí nghiệm, nghiệm thu công việc/giai đoạn, hoàn công, đề nghị cơ quan chuyên môn kiểm tra công tác nghiệm thu (Điều 24), bảo hành và bàn giao bảo trì công trình.",
       "van_ban_lien_quan": [
-        "Nghị định 35/2023/NĐ-CP"
+        "135/2025/QH15",
+        "175/2024/NĐ-CP",
+        "35/2023/NĐ-CP",
+        "14/2026/NĐ-CP",
+        "67/2026/NĐ-CP",
+        "19/VBHN-BXD",
+        "10/2021/TT-BXD",
+        "46/2015/NĐ-CP"
       ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=202506",
+      "muc_do": "thay_the",
       "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
-      "articleCount": 5,
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1RTFEsxDlgc",
+      "nguoi_ky": "Phạm Minh Hà (Xác thực VBHN)",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/19-vbhn-bxd.pdf",
+      "articleCount": 56,
       "hasFullText": true
     },
     {

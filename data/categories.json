@@ -1831,11 +1831,11 @@
             {
               "id": "06_2021_nd_cp",
               "docCode": "06/2021/NĐ-CP",
-              "title": "Nghị định quy định chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
+              "title": "Nghị định quy định chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng (VBHN 19/VBHN-BXD ngày 25/03/2026 hợp nhất NĐ 35/2023, 175/2024, 14/2026 và 67/2026)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 56
             },
             {
               "id": "nghi_dinh_115_2024_nd_cp",
@@ -1912,7 +1912,7 @@
             {
               "id": "55_2024_nd_cp",
               "docCode": "55/2024/NĐ-CP",
-              "title": "Nghị định quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu trong một số lĩnh vực đặc thù",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 55/2011/NĐ-CP quy định chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của tổ chức pháp chế",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -3119,6 +3119,15 @@
               "id": "128_2026_nd_cp",
               "docCode": "128/2026/NĐ-CP",
               "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 3
+            },
+            {
+              "id": "51_2024_nd_cp",
+              "docCode": "51/2024/NĐ-CP",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 08/2022/NĐ-CP quy định chi tiết một số điều của Luật Bảo vệ môi trường",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -4406,6 +4415,15 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "03_2024_tt_bxd",
+              "docCode": "03/2024/TT-BXD",
+              "title": "Thông tư ban hành Sửa đổi 1:2024 QCVN 04:2021/BXD Quy chuẩn kỹ thuật quốc gia về Nhà chung cư",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         },
@@ -4629,6 +4647,15 @@
               "categoryName": "Mẫu Biểu HSYC & Đấu Thầu",
               "isDocx": true,
               "articleCount": 0
+            },
+            {
+              "id": "05_2024_tt_bkhdt",
+              "docCode": "05/2024/TT-BKHĐT",
+              "title": "Thông tư quy định mẫu hồ sơ mời thầu đối với lựa chọn nhà thầu qua mạng",
+              "categoryId": "mau-bieu",
+              "categoryName": "Mẫu Biểu HSYC & Đấu Thầu",
+              "isDocx": false,
+              "articleCount": 3
             }
           ]
         },

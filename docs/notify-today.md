@@ -1,11 +1,10 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-23 09:08 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-23 09:57 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1386** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1412** | Tạo mới: **0** | Nâng cấp toàn văn: **1384** (9842 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1390** (mới so với khung trước: **2**)
+- Tổng văn bản khung cập nhật: **1414** | Tạo mới: **2** | Nâng cấp toàn văn: **1386** (9905 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 11:02 ngày 22/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn 100% dạng text gốc không lỗi OCR Nghị định 08/2022/NĐ-CP — Văn bản hợp nhất 49/VBHN-BNNMT ngày 17/04/2026 hợp nhất NĐ 05/2025, NĐ 48/2026 và NĐ 110/2026 (160 Điều hiện hành + SO-SANH = 161 mục — Nhóm 4 Môi trường).
-> **Lưu ý PMU:** - Đối soát đợt 10:25 sáng nay (GitHub 1.669 văn bản = PMU Web 1.669 văn bản): cả VBHN NĐ 102/2024/NĐ-CP (117 mục) và VBHN NĐ 95/2024/NĐ-CP (99 mục) đều đã đồng bộ đủ 100% trên cả GitHub lẫn PMU Web!
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): Hệ thống Nghị định hướng dẫn Luật BVMT 2014 cũ (18/2015/NĐ-CP, 19/2015/NĐ-CP, 38/2015/NĐ-CP, 40/2019/NĐ-CP) đã hết hiệu lực; lưu ý bản stub 5 điều `05_2025_nd_cp` trên web nay đã được tích hợp đầy đủ vào VBHN 49/VBHN-BNNMT (08/2022/NĐ-CP).
+> **Nguyên tắc áp dụng:** Ưu tiên áp dụng văn bản có hiệu lực pháp lý cao hơn và văn bản ban hành sau nếu có cùng nội dung điều chỉnh.
+> **Lưu ý PMU:** Rà soát toàn bộ hồ sơ mời thầu đang phát hành để cập nhật các mẫu biểu mới theo quy định đấu thầu vừa ban hành.,Cập nhật quy chuẩn kỹ thuật mới vào hồ sơ thiết kế cơ sở đối với các dự án khởi công trong quý I/2027.,Kiểm tra lại chứng chỉ hành nghề của nhân sự pháp chế và kỹ thuật theo tiêu chuẩn định danh mới.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
