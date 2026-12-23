@@ -9797,6 +9797,33 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_288",
+              "docCode": "TCXDVN 288:2004",
+              "title": "Xi măng - Phương pháp xác định độ bền sunfat",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6025_1995",
+              "docCode": "TCVN 6025:1995",
+              "title": "Bê tông - Phân loại",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4153_1988",
+              "docCode": "TCVN 4153-1988",
+              "title": "Đất xây dựng - Phân loại",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12473,6 +12500,15 @@
               "id": "tcvn_3101",
               "docCode": "TCVN 3101:1979",
               "title": "Cọc - Phương pháp thử động bằng búa đóng trên hiện trường",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_289",
+              "docCode": "TCXDVN 289:2004",
+              "title": "Trạm bê tông xi măng - Yêu cầu kỹ thuật chung",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -15531,6 +15567,42 @@
               "id": "tcxd_104",
               "docCode": "TCXD 104 : 1983",
               "title": "Đường ô tô - Tiêu chuẩn thiết kế đường đô thị",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_276",
+              "docCode": "TCXDVN 276:2002",
+              "title": "Công trình công cộng - Nguyên tắc cơ bản để thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_205",
+              "docCode": "TCVN 205:1998",
+              "title": "Móng cọc - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5060_90",
+              "docCode": "TCVN 5060:1990",
+              "title": "Đường ô tô - Tiêu chuẩn thiết kế đường hầm",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4603_1988",
+              "docCode": "TCVN 4603:1988",
+              "title": "Hệ thống tài liệu thiết kế xây dựng - Ký hiệu đường ống trên bản vẽ tổng mặt bằng và các bản vẽ kỹ thuật",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
