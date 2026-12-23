@@ -9977,6 +9977,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_4787_1989",
+              "docCode": "TCVN 4787:1989",
+              "title": "Xi măng - Phương pháp lấy mẫu và chuẩn bị mẫu thử",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12806,6 +12815,42 @@
               "id": "tcvn_5640",
               "docCode": "TCVN 5640:1991",
               "title": "Xây dựng - Công trình thủy lợi - Yêu cầu kỹ thuật thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_324_2006",
+              "docCode": "TCXDVN 324:2006",
+              "title": "Thử nghiệm độ bền của bê tông - Phương pháp xác định cường độ nén bằng súng bật nảy",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_327",
+              "docCode": "TCXDVN 327:2004",
+              "title": "Kết cấu bê tông và bê tông cốt thép - Yêu cầu bảo vệ chống ăn mòn trong môi trường biển",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_274_2002",
+              "docCode": "TCXDVN 274:2002",
+              "title": "Tiêu chuẩn xây dựng Việt Nam về công trình hạ tầng kỹ thuật - Đường ống dẫn nước - Thi công và nghiệm thu",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_160",
+              "docCode": "TCXDVN 160:1987",
+              "title": "Quy phạm nghiệm thu các công trình xây dựng",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -16026,6 +16071,15 @@
               "id": "tcxd_46_1984",
               "docCode": "TCXD 46:1984",
               "title": "Tiêu chuẩn xây dựng TCXD 46:1984: Chống ăn mòn bê tông và bê tông cốt thép trong công trình xây dựng - Quy tắc thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_225",
+              "docCode": "TCXDVN 225:2000",
+              "title": "Công trình công cộng - Nguyên tắc cơ bản để xây dựng công trình đảm bảo người tàn tật tiếp cận sử dụng",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

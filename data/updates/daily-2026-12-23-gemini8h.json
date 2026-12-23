@@ -29025,6 +29025,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcxdvn_324_2006",
+      "so_hieu": "TCXDVN 324:2006",
+      "ten": "Thử nghiệm độ bền của bê tông - Phương pháp xác định cường độ nén bằng súng bật nảy",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2006-01-01",
+      "ngay_hieu_luc": "2006-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi TCVN 9334:2012. Tiêu chuẩn quy định phương pháp xác định cường độ nén của bê tông bằng súng bật nảy trong phòng thí nghiệm và tại hiện trường.",
+      "diem_moi": [
+        "Quy định nguyên lý đo cường độ bê tông bằng súng bật nảy",
+        "Hướng dẫn quy trình hiệu chuẩn thiết bị",
+        "Phương pháp xử lý số liệu và đánh giá cường độ bê tông"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý các đơn vị tư vấn giám sát và nhà thầu phải sử dụng TCVN 9334:2012 thay cho TCXDVN 324:2006 trong công tác nghiệm thu chất lượng bê tông tại công trường.",
+      "van_ban_lien_quan": [
+        "TCVN 9334:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6415_4_2005",
       "so_hieu": "TCVN 6415-4:2005",
       "ten": "Gạch gốm ốp lát - Phần 4: Phương pháp thử xác định độ bền rạn men",
@@ -30761,6 +30788,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcxdvn_327",
+      "so_hieu": "TCXDVN 327:2004",
+      "ten": "Kết cấu bê tông và bê tông cốt thép - Yêu cầu bảo vệ chống ăn mòn trong môi trường biển",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2004-01-01",
+      "ngay_hieu_luc": "2004-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật về bảo vệ chống ăn mòn cho kết cấu bê tông và bê tông cốt thép trong môi trường biển. Hiện đã được thay thế bởi TCVN 9346:2012.",
+      "diem_moi": [
+        "Quy định về cấp độ xâm thực của môi trường biển",
+        "Yêu cầu về thành phần bê tông và lớp bảo vệ cốt thép",
+        "Các biện pháp bảo vệ bề mặt kết cấu"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Cần cập nhật hồ sơ thiết kế và chỉ dẫn kỹ thuật theo TCVN 9346:2012 để đảm bảo tính pháp lý và kỹ thuật.",
+      "van_ban_lien_quan": [
+        "TCVN 9346:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcxdvn_288",
       "so_hieu": "TCXDVN 288:2004",
       "ten": "Xi măng - Phương pháp xác định độ bền sunfat",
@@ -31665,6 +31719,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcxdvn_274_2002",
+      "so_hieu": "TCXDVN 274:2002",
+      "ten": "Tiêu chuẩn xây dựng Việt Nam về công trình hạ tầng kỹ thuật - Đường ống dẫn nước - Thi công và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2002-01-01",
+      "ngay_hieu_luc": "2002-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật trong thi công và nghiệm thu đường ống dẫn nước. Hiện nay đã được thay thế bởi TCVN 10335:2014.",
+      "diem_moi": [
+        "Quy định kỹ thuật thi công đường ống cấp nước",
+        "Yêu cầu về kiểm tra, thử áp lực đường ống",
+        "Quy trình nghiệm thu công trình hạ tầng cấp nước"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Cần cập nhật áp dụng TCVN 10335:2014 trong hồ sơ mời thầu và quản lý thi công.",
+      "van_ban_lien_quan": [
+        "TCVN 10335:2014"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6909_2001",
       "so_hieu": "TCVN 6909:2001",
       "ten": "Chất lượng không khí - Không khí xung quanh - Xác định hàm lượng chì toàn phần bằng phương pháp quang phổ hấp thụ nguyên tử ngọn lửa (AAS)",
@@ -32389,6 +32470,33 @@
       "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng TCXD 240:2000 trong các hồ sơ mời thầu và nghiệm thu hiện nay. Phải áp dụng TCVN 9396:2012 để đảm bảo tính pháp lý và kỹ thuật.",
       "van_ban_lien_quan": [
         "TCVN 9396:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxdvn_225",
+      "so_hieu": "TCXDVN 225:2000",
+      "ten": "Công trình công cộng - Nguyên tắc cơ bản để xây dựng công trình đảm bảo người tàn tật tiếp cận sử dụng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2000-01-01",
+      "ngay_hieu_luc": "2000-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã bị thay thế bởi QCVN 10:2014/BXD về Quy chuẩn kỹ thuật quốc gia về xây dựng công trình đảm bảo người khuyết tật tiếp cận sử dụng.",
+      "diem_moi": [
+        "Quy định các nguyên tắc thiết kế lối đi, cửa, không gian cho người khuyết tật",
+        "Yêu cầu về thiết bị hỗ trợ trong công trình công cộng",
+        "Tiêu chuẩn về độ dốc và bề mặt sàn cho xe lăn"
+      ],
+      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Phải tuân thủ QCVN 10:2014/BXD và các quy định hiện hành về tiếp cận công trình cho người khuyết tật.",
+      "van_ban_lien_quan": [
+        "QCVN 10:2014/BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -36550,6 +36658,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_4787_1989",
+      "so_hieu": "TCVN 4787:1989",
+      "ten": "Xi măng - Phương pháp lấy mẫu và chuẩn bị mẫu thử",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1989-01-01",
+      "ngay_hieu_luc": "1989-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi TCVN 4787:2009 (ISO 9597:1989). Nội dung quy định về phương pháp lấy mẫu và chuẩn bị mẫu thử cho xi măng.",
+      "diem_moi": [
+        "Quy định quy trình lấy mẫu xi măng từ các lô hàng",
+        "Hướng dẫn phương pháp chuẩn bị mẫu thử trong phòng thí nghiệm",
+        "Đảm bảo tính đại diện của mẫu thử cho toàn bộ lô hàng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này cho các dự án hiện tại. Phải sử dụng TCVN 4787:2009 để đảm bảo tính pháp lý và kỹ thuật trong công tác kiểm định vật liệu.",
+      "van_ban_lien_quan": [
+        "TCVN 4787:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_4605",
       "so_hieu": "TCVN 4605:1988",
       "ten": "Kỹ thuật nhiệt - Công tác xây dựng - Tiêu chuẩn thiết kế phần bao che",
@@ -37126,6 +37261,34 @@
       "van_ban_lien_quan": [
         "TCVN 14006:2024",
         "Luật Nhà ở 2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcxdvn_160",
+      "so_hieu": "TCXDVN 160:1987",
+      "ten": "Quy phạm nghiệm thu các công trình xây dựng",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1987-01-01",
+      "ngay_hieu_luc": "1987-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các nguyên tắc chung về nghiệm thu công trình xây dựng, hiện đã được thay thế bởi các quy định tại Nghị định số 06/2021/NĐ-CP và các TCVN về nghiệm thu hiện hành.",
+      "diem_moi": [
+        "Quy định nguyên tắc nghiệm thu công trình",
+        "Phân loại các giai đoạn nghiệm thu",
+        "Yêu cầu về hồ sơ hoàn công"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, không được áp dụng trong công tác quản lý dự án hiện nay. PMU phải áp dụng Nghị định 06/2021/NĐ-CP và các tiêu chuẩn kỹ thuật mới nhất.",
+      "van_ban_lien_quan": [
+        "Nghị định 06/2021/NĐ-CP",
+        "Thông tư 10/2021/TT-BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
