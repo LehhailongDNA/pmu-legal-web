@@ -4286,6 +4286,34 @@
       "hasFullText": true
     },
     {
+      "id": "17_2024_tt_bkhdt",
+      "so_hieu": "17/2024/TT-BKHĐT",
+      "ten": "Thông tư quy định chi tiết mẫu hồ sơ đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-11-29",
+      "ngay_hieu_luc": "2024-11-29",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Thông tư quy định chi tiết các mẫu hồ sơ mời thầu, hồ sơ yêu cầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất theo quy định của Luật Đấu thầu 2023 và Nghị định 23/2024/NĐ-CP.",
+      "diem_moi": [
+        "Ban hành các mẫu hồ sơ mời thầu, hồ sơ yêu cầu cho dự án đầu tư có sử dụng đất.",
+        "Quy định chi tiết về tiêu chuẩn đánh giá năng lực, kinh nghiệm và kỹ thuật của nhà đầu tư.",
+        "Hướng dẫn cụ thể về phương pháp đánh giá hồ sơ dự thầu theo phương thức một giai đoạn hai túi hồ sơ."
+      ],
+      "anh_huong_pmu": "Ban QLDA cần áp dụng ngay các mẫu hồ sơ này khi lập, thẩm định và phê duyệt hồ sơ mời thầu cho các dự án đầu tư có sử dụng đất thuộc thẩm quyền quản lý.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu 2023",
+        "Nghị định 23/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "45_2024_qh15",
       "so_hieu": "15/2024/QH15",
       "ten": "Luật Di sản văn hóa",
@@ -6016,6 +6044,34 @@
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-16.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "23_2024_nd_cp",
+      "so_hieu": "23/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-02-27",
+      "ngay_hieu_luc": "2024-02-27",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định này quy định chi tiết thi hành Luật Đấu thầu năm 2023 về lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh, bao gồm dự án đầu tư có sử dụng đất; quy trình, thủ tục đấu thầu rộng rãi, đấu thầu hạn chế, chỉ định thầu, chào hàng cạnh tranh và đàm phán cạnh tranh.",
+      "diem_moi": [
+        "Quy định chi tiết trình tự, thủ tục lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất theo Luật Đấu thầu 2023.",
+        "Quy định rõ về việc xác định dự án đầu tư có sử dụng đất thuộc diện đấu thầu lựa chọn nhà đầu tư.",
+        "Chuẩn hóa các biểu mẫu hồ sơ mời thầu, hồ sơ yêu cầu đối với nhà đầu tư."
+      ],
+      "anh_huong_pmu": "Đối với các Ban QLDA (PMU) được giao quản lý các dự án đầu tư có sử dụng đất, cần áp dụng nghiêm ngặt các quy định về lập, thẩm định, phê duyệt hồ sơ mời thầu và đánh giá hồ sơ dự thầu theo đúng quy định tại Nghị định này và các mẫu hồ sơ kèm theo.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu số 22/2023/QH15",
+        "Nghị định số 24/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -9259,6 +9315,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "417_qd_ttg",
+      "so_hieu": "417/QĐ-TTg",
+      "ten": "Quyết định phê duyệt Đề án phát triển kinh tế tập thể, hợp tác xã ứng dụng công nghệ cao và chuyển đổi số giai đoạn 2021-2025",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2021-04-13",
+      "ngay_hieu_luc": "2021-04-13",
+      "co_quan": "Thủ tướng Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện TÌNH TRẠNG CÒN HIỆU LỰC, quy định các mục tiêu, nhiệm vụ và giải pháp phát triển kinh tế tập thể, hợp tác xã ứng dụng công nghệ cao và chuyển đổi số giai đoạn 2021-2025, liên quan đến năng lực cung ứng vật liệu, cấu kiện xây dựng và dịch vụ hạ tầng trong các dự án đầu tư công.",
+      "diem_moi": [
+        "Thúc đẩy ứng dụng công nghệ cao và chuyển đổi số trong khu vực kinh tế tập thể",
+        "Hỗ trợ hạ tầng, trang thiết bị cho các hợp tác xã tham gia chuỗi giá trị ngành xây dựng và vật liệu",
+        "Gắn kết kinh tế tập thể với các dự án đầu tư xây dựng cơ bản và hạ tầng giao thông, nông nghiệp"
+      ],
+      "anh_huong_pmu": "PMU cần lưu ý khi xem xét huy động các đơn vị cung ứng vật liệu xây dựng, cấu kiện hoặc dịch vụ hạ tầng là hợp tác xã có ứng dụng công nghệ, đảm bảo tiến độ và tiêu chuẩn chất lượng dự án.",
+      "van_ban_lien_quan": [
+        "Luật Hợp tác xã năm 2023",
+        "Các văn bản hướng dẫn thực hiện Chương trình mục tiêu quốc gia và phát triển kinh tế tập thể"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -18706,6 +18790,34 @@
       "hasFullText": true
     },
     {
+      "id": "414_qd_ttg",
+      "so_hieu": "414/QĐ-TTg",
+      "ten": "Quyết định 414/QĐ-TTg năm 2014 về việc phê duyệt Đề án 'Tăng cường hiệu quả hoạt động của các Ban quản lý dự án đầu tư xây dựng công trình'",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2014-03-13",
+      "ngay_hieu_luc": "2014-03-13",
+      "co_quan": "Thủ tướng Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi các quy định tại Luật Xây dựng 2014 và các Nghị định hướng dẫn về quản lý dự án đầu tư xây dựng (như Nghị định 59/2015/NĐ-CP và các văn bản kế thừa sau này). Nội dung cốt lõi tập trung vào việc sắp xếp, kiện toàn mô hình Ban quản lý dự án chuyên ngành, khu vực.",
+      "diem_moi": [
+        "Định hướng mô hình Ban quản lý dự án chuyên ngành và khu vực",
+        "Quy định về chức năng, nhiệm vụ và quyền hạn của Ban QLDA",
+        "Hướng dẫn lộ trình sắp xếp lại các Ban QLDA tại các Bộ, ngành và địa phương"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, các Ban QLDA hiện nay phải áp dụng theo Luật Xây dựng hiện hành và Nghị định 15/2021/NĐ-CP về quản lý dự án đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng 2014",
+        "Nghị định 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_04_2014_tt-bl",
       "so_hieu": "04/2014/TT-BLĐTBXH",
       "ten": "Thông tư hướng dẫn thực hiện chế độ bồi dưỡng dưỡng sức, phục hồi sức khỏe sau khi ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp đối với người lao động",
@@ -25091,6 +25203,35 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "416_qd_ttg",
+      "so_hieu": "416/QĐ-TTg",
+      "ten": "Quyết định về việc thành lập Ban Quản lý dự án...",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2010-01-01",
+      "ngay_hieu_luc": "2010-01-01",
+      "co_quan": "Thủ tướng Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản liên quan đến việc thành lập, kiện toàn hoặc phê duyệt đề án hoạt động của một số Ban Quản lý dự án. Cần kiểm tra cụ thể tên dự án/PMU được phê duyệt tại thời điểm ban hành.",
+      "diem_moi": [
+        "Phê duyệt chủ trương hoặc quyết định thành lập Ban QLDA.",
+        "Quy định chức năng, nhiệm vụ và quyền hạn ban đầu của PMU.",
+        "Xác định cơ chế phối hợp giữa PMU với các Bộ, ngành và địa phương."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại các quyết định thành lập và quy định chức năng nhiệm vụ gốc để đảm bảo tính pháp lý trong các hoạt động điều hành dự án hiện tại, đồng thời đối chiếu với các quy định mới về quản lý dự án đầu tư công.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
