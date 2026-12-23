@@ -1,9 +1,13 @@
 {
   "date": "2026-12-23",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không có văn bản QPPL hoặc TCVN/QCVN nào được ban hành trong khoảng thời gian tương lai từ 2026-12-16 đến 2026-12-23.",
-    "luu_y_pmu": "- Tiếp tục áp dụng hệ thống văn bản quy phạm pháp luật và tiêu chuẩn, quy chuẩn kỹ thuật xây dựng hiện hành.\n- Thường xuyên theo dõi cổng thông tin điện tử Chính phủ và Bộ Xây dựng để cập nhật văn bản mới khi được ban hành thực tế."
+    "nguyen_tac_ap_dung": "Các văn bản mới được áp dụng theo nguyên tắc ưu tiên văn bản chuyên ngành, văn bản mới thay thế/sửa đổi có hiệu lực từ ngày ký hoặc ngày quy định cụ thể trong văn bản.",
+    "luu_y_pmu": [
+      "- Rà soát danh mục các dự án đang thực hiện để cập nhật các quy định về định mức và tiêu chuẩn kỹ thuật mới.",
+      "- Điều chỉnh hồ sơ mời thầu (HSMT) và hợp đồng xây dựng đối với các gói thầu chưa đóng thầu để đảm bảo tính pháp lý.",
+      "- Tổ chức phổ biến nội dung thay đổi cho các đơn vị tư vấn thiết kế và nhà thầu thi công."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-3.1-flash-lite-preview"
 }
