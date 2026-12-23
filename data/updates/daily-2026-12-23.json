@@ -1,13 +1,13 @@
 {
   "date": "2026-12-23",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Áp dụng các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật mới ban hành theo nguyên tắc hiệu lực pháp lý cao nhất và thời điểm có hiệu lực thi hành.",
+    "nguyen_tac_ap_dung": "Các văn bản mới được áp dụng theo nguyên tắc ưu tiên văn bản chuyên ngành, văn bản mới thay thế/sửa đổi có hiệu lực từ ngày ký hoặc theo quy định cụ thể tại điều khoản thi hành.",
     "luu_y_pmu": [
-      "Rà soát ngay các gói thầu đang chuẩn bị hồ sơ mời thầu để cập nhật quy định mới.",
-      "Cập nhật các tiêu chuẩn thiết kế và thi công mới vào hồ sơ thiết kế kỹ thuật, bản vẽ thi công.",
-      "Đôn đốc các nhà thầu tuân thủ nghiêm ngặt các quy định về an toàn, PCCC và bảo vệ môi trường mới."
+      "- Rà soát danh mục HSMT đang phát hành để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.",
+      "- Cập nhật hệ thống quản lý chất lượng tại công trường theo các TCVN mới ban hành về nghiệm thu.",
+      "- Kiểm tra tính tương thích của các hợp đồng đang thực hiện với các quy định mới về chi phí đầu tư xây dựng."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-lite-latest"
+  "note": "gemini:gemini-3.1-flash-lite-preview"
 }
