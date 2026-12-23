@@ -1,13 +1,13 @@
 {
   "date": "2026-12-23",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật mới được ban hành hoặc công bố trong giai đoạn từ 16/12/2026 đến 23/12/2026.",
+    "nguyen_tac_ap_dung": "Các văn bản mới được áp dụng theo nguyên tắc ưu tiên văn bản chuyên ngành, văn bản có hiệu lực sau thay thế văn bản trước đó theo quy định của Luật Ban hành văn bản QPPL.",
     "luu_y_pmu": [
-      "Kiểm tra lại mốc thời gian tra cứu do giai đoạn yêu cầu thuộc về tương lai.",
-      "Tiếp tục thực hiện rà soát các văn bản quy phạm pháp luật hiện hành tại thời điểm thực tế.",
-      "Cập nhật các quy định mới nhất từ Cổng thông tin điện tử Chính phủ và Bộ Xây dựng khi có thông báo mới."
+      "Rà soát các gói thầu đang thực hiện để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.",
+      "Điều chỉnh hồ sơ mời thầu (HSMT) và hợp đồng xây dựng nếu có sự thay đổi về chi phí hoặc quy chuẩn an toàn.",
+      "Tổ chức phổ biến nội dung văn bản mới cho các đơn vị tư vấn giám sát và nhà thầu thi công."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-3.1-flash-lite-preview"
 }
