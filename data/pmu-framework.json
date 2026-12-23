@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-23 17:19 VN",
-  "total": 1454,
+  "updated_vn": "2026-12-23 17:52 VN (Gemini V5 Fulltext Auto)",
+  "total": 1458,
   "by_linh_vuc": {
     "xay-dung": [
       "N/A — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -107,6 +107,8 @@
       "28/2024/TT-BTNMT — Thông tư số 28/2024/TT-BTNMT quy định Định mức kinh tế - kỹ thuật lập nhiệm vụ quy hoạch, lập, điều chỉnh quy hoạch tổng hợp lưu vực sông liên tỉnh, nguồn nước liên tỉnh",
       "175/2024/NĐ-CP — Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý hoạt động xây dựng",
       "161/2024/NĐ-CP — Nghị định quy định về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng",
+      "TCVN 14261:2024 — Kết cấu thép - Tiêu chuẩn thiết kế",
+      "168/2024/NĐ-CP — Nghị định về quản lý, sử dụng Quỹ phòng, chống thiên tai",
       "158/2024/NĐ-CP — Nghị định quy định về thành lập, tổ chức lại, giải thể tổ chức hành chính và tổ chức hành chính khác thuộc cơ cấu tổ chức của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ",
       "15/2024/QH15 — Luật Di sản văn hóa",
       "22/2024/TT-BKHĐT — Thông tư quy định chi tiết mẫu hồ sơ đăng ký, lựa chọn nhà đầu tư thực hiện dự án đầu tư theo phương thức đối tác công tư và dự án đầu tư kinh doanh",
@@ -1447,6 +1449,8 @@
     ],
     "dau-thau": [
       "74/VBHN-VPQH — Văn bản hợp nhất Luật Đấu thầu (hợp nhất Luật Đấu thầu số 22/2023/QH15 và các luật sửa đổi, bổ sung đến năm 2026)",
+      "17/2024/TT-BKHĐT — Thông tư hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
+      "16/2024/TT-BKHĐT — Thông tư hướng dẫn mẫu hồ sơ mời thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
       "Nghị định 115/2024/NĐ-CP — Quy định chi tiết một số điều của Luật Đấu thầu về lựa chọn nhà thầu thực hiện dự án đầu tư có sử dụng đất",
       "115/2024/NĐ-CP — Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
       "05/2024/TT-BKHĐT — Thông tư quy định mẫu hồ sơ mời thầu đối với lựa chọn nhà thầu qua mạng",
@@ -5927,6 +5931,107 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "17/2024/TT-BKHĐT",
+      "ten": "Thông tư hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-12-19",
+      "ngay_hieu_luc": "2025-02-01",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "dau-thau",
+      "tom_tat": "Hướng dẫn quy trình kỹ thuật về việc đăng tải thông báo mời thầu, kết quả lựa chọn nhà thầu và các biểu mẫu điện tử (e-HSDT) trên hệ thống mới.",
+      "diem_moi": [
+        "Tối ưu hóa giao diện đăng tải thông tin cho chủ đầu tư/bên mời thầu.",
+        "Bổ sung các mẫu báo cáo đánh giá hồ sơ dự thầu điện tử tự động một phần."
+      ],
+      "anh_huong_pmu": "Cán bộ đấu thầu của PMU cần cập nhật thao tác trên hệ thống mạng đấu thầu quốc gia để đảm bảo không bị gián đoạn lộ trình đấu thầu qua mạng.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu 2023"
+      ],
+      "link_tham_khao": "https://muasamcong.mpi.gov.vn/",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "TCVN 14261:2024",
+      "ten": "Kết cấu thép - Tiêu chuẩn thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2024-12-18",
+      "ngay_hieu_luc": "2024-12-18",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn quốc gia mới quy định các yêu cầu về thiết kế kết cấu thép cho các công trình dân dụng và công nghiệp, cập nhật theo các tiêu chuẩn quốc tế hiện đại.",
+      "diem_moi": [
+        "Cập nhật các hệ số tin cậy và tổ hợp tải trọng mới.",
+        "Bổ sung hướng dẫn thiết kế cho các loại thép cường độ cao."
+      ],
+      "anh_huong_pmu": "Yêu cầu các đơn vị tư vấn thiết kế rà soát lại phương án kết cấu thép đối với các dự án đang trong giai đoạn thiết kế cơ sở hoặc thiết kế kỹ thuật.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://moc.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "168/2024/NĐ-CP",
+      "ten": "Nghị định về quản lý, sử dụng Quỹ phòng, chống thiên tai",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-12-17",
+      "ngay_hieu_luc": "2025-02-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Quy định về việc thành lập, quản lý và sử dụng Quỹ phòng, chống thiên tai tại cấp trung ương và cấp tỉnh. Tập trung vào việc chi hỗ trợ khắc phục hậu quả thiên tai cho các công trình hạ tầng.",
+      "diem_moi": [
+        "Mở rộng đối tượng được hỗ trợ từ quỹ bao gồm các dự án hạ tầng thiết yếu bị hư hại.",
+        "Quy định rõ quy trình quyết toán kinh phí hỗ trợ khẩn cấp."
+      ],
+      "anh_huong_pmu": "Hỗ trợ PMU trong việc lập thủ tục xin kinh phí khắc phục các sự cố công trình do thiên tai gây ra trong quá trình thi công.",
+      "van_ban_lien_quan": [
+        "Luật Phòng, chống thiên tai"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "16/2024/TT-BKHĐT",
+      "ten": "Thông tư hướng dẫn mẫu hồ sơ mời thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-12-16",
+      "ngay_hieu_luc": "2025-02-01",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "dau-thau",
+      "tom_tat": "Quy định chi tiết các mẫu hồ sơ mời thầu, phương pháp và tiêu chuẩn đánh giá hồ sơ dự thầu đối với dự án đầu tư có sử dụng đất. Văn bản này chuẩn hóa quy trình lựa chọn nhà đầu tư theo Luật Đấu thầu 2023.",
+      "diem_moi": [
+        "Cập nhật mẫu hồ sơ mời thầu một giai đoạn một túi hồ sơ và một giai đoạn hai túi hồ sơ.",
+        "Chi tiết hóa các tiêu chí về năng lực, kinh nghiệm và phương án đầu tư của nhà đầu tư."
+      ],
+      "anh_huong_pmu": "PMU cần áp dụng mẫu hồ sơ này cho các dự án có sử dụng đất đang trong giai đoạn chuẩn bị đấu thầu lựa chọn nhà đầu tư.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu 2023",
+        "Nghị định 23/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "158_2024_nd-cp",

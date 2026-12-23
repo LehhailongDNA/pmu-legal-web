@@ -1,11 +1,10 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-23 17:09 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-23 17:52 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1425** (mới so với khung trước: **6**)
-- Tổng văn bản khung cập nhật: **1454** | Tạo mới: **6** | Nâng cấp toàn văn: **1417** (10187 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1429** (mới so với khung trước: **4**)
+- Tổng văn bản khung cập nhật: **1458** | Tạo mới: **4** | Nâng cấp toàn văn: **1423** (10199 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 11:08 ngày 23/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 96/2024/NĐ-CP — Văn bản hợp nhất 124/2026/VBHN-TT-BXD ngày 30/09/2026 hợp nhất NĐ 54/2026/NĐ-CP (42 Điều + SO-SANH = 43 mục, thay thế bản tóm tắt 5 điều `96_2024_nd_cp` trên web).
-> **Lưu ý PMU:** - Đối soát các đợt sáng nay (GitHub 1.820 văn bản = PMU Web 1.820 văn bản): cả 3 văn bản đẩy lúc 09:08 và 10:30 (NĐ 06/2021 — 56 mục, NĐ 98/2024 — 49 mục, TT 10/2021/TT-BXD — 22 mục) đều đã lên đủ 100% trên cả GitHub lẫn PMU Web!
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 02/2022/NĐ-CP và khoản 7 Điều 4 NĐ 11/2013/NĐ-CP (sửa bởi NĐ 35/2023/NĐ-CP) đã hết hiệu lực từ 01/08/2024 (thay bằng NĐ 96/2024/NĐ-CP).
+> **Nguyên tắc áp dụng:** Ưu tiên áp dụng các văn bản quy phạm pháp luật có hiệu lực tại thời điểm phê duyệt dự án và các tiêu chuẩn kỹ thuật mới nhất để đảm bảo tính tuân thủ.
+> **Lưu ý PMU:** Rà soát và cập nhật ngay các mẫu hồ sơ mời thầu theo Thông tư mới của Bộ Kế hoạch và Đầu tư để tránh sai sót pháp lý.,Kiểm tra lại dự toán chi phí xây dựng dựa trên các quy định mới về quản lý chi phí và định mức kỹ thuật vừa ban hành.,Phổ biến các tiêu chuẩn thiết kế kết cấu mới cho bộ phận thẩm định thiết kế và quản lý thi công tại hiện trường.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU

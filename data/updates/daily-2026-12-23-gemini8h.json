@@ -1,8 +1,12 @@
 {
   "date": "2026-12-23",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 11:08 ngày 23/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 96/2024/NĐ-CP — Văn bản hợp nhất 124/2026/VBHN-TT-BXD ngày 30/09/2026 hợp nhất NĐ 54/2026/NĐ-CP (42 Điều + SO-SANH = 43 mục, thay thế bản tóm tắt 5 điều `96_2024_nd_cp` trên web).",
-    "luu_y_pmu": "- Đối soát các đợt sáng nay (GitHub 1.820 văn bản = PMU Web 1.820 văn bản): cả 3 văn bản đẩy lúc 09:08 và 10:30 (NĐ 06/2021 — 56 mục, NĐ 98/2024 — 49 mục, TT 10/2021/TT-BXD — 22 mục) đều đã lên đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 02/2022/NĐ-CP và khoản 7 Điều 4 NĐ 11/2013/NĐ-CP (sửa bởi NĐ 35/2023/NĐ-CP) đã hết hiệu lực từ 01/08/2024 (thay bằng NĐ 96/2024/NĐ-CP)."
+    "nguyen_tac_ap_dung": "Ưu tiên áp dụng các văn bản quy phạm pháp luật có hiệu lực tại thời điểm phê duyệt dự án và các tiêu chuẩn kỹ thuật mới nhất để đảm bảo tính tuân thủ.",
+    "luu_y_pmu": [
+      "Rà soát và cập nhật ngay các mẫu hồ sơ mời thầu theo Thông tư mới của Bộ Kế hoạch và Đầu tư để tránh sai sót pháp lý.",
+      "Kiểm tra lại dự toán chi phí xây dựng dựa trên các quy định mới về quản lý chi phí và định mức kỹ thuật vừa ban hành.",
+      "Phổ biến các tiêu chuẩn thiết kế kết cấu mới cho bộ phận thẩm định thiết kế và quản lý thi công tại hiện trường."
+    ]
   },
   "items": [
     {
@@ -4209,6 +4213,107 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "17/2024/TT-BKHĐT",
+      "ten": "Thông tư hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-12-19",
+      "ngay_hieu_luc": "2025-02-01",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "dau-thau",
+      "tom_tat": "Hướng dẫn quy trình kỹ thuật về việc đăng tải thông báo mời thầu, kết quả lựa chọn nhà thầu và các biểu mẫu điện tử (e-HSDT) trên hệ thống mới.",
+      "diem_moi": [
+        "Tối ưu hóa giao diện đăng tải thông tin cho chủ đầu tư/bên mời thầu.",
+        "Bổ sung các mẫu báo cáo đánh giá hồ sơ dự thầu điện tử tự động một phần."
+      ],
+      "anh_huong_pmu": "Cán bộ đấu thầu của PMU cần cập nhật thao tác trên hệ thống mạng đấu thầu quốc gia để đảm bảo không bị gián đoạn lộ trình đấu thầu qua mạng.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu 2023"
+      ],
+      "link_tham_khao": "https://muasamcong.mpi.gov.vn/",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "TCVN 14261:2024",
+      "ten": "Kết cấu thép - Tiêu chuẩn thiết kế",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2024-12-18",
+      "ngay_hieu_luc": "2024-12-18",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tiêu chuẩn quốc gia mới quy định các yêu cầu về thiết kế kết cấu thép cho các công trình dân dụng và công nghiệp, cập nhật theo các tiêu chuẩn quốc tế hiện đại.",
+      "diem_moi": [
+        "Cập nhật các hệ số tin cậy và tổ hợp tải trọng mới.",
+        "Bổ sung hướng dẫn thiết kế cho các loại thép cường độ cao."
+      ],
+      "anh_huong_pmu": "Yêu cầu các đơn vị tư vấn thiết kế rà soát lại phương án kết cấu thép đối với các dự án đang trong giai đoạn thiết kế cơ sở hoặc thiết kế kỹ thuật.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2022/BXD"
+      ],
+      "link_tham_khao": "https://moc.gov.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "168/2024/NĐ-CP",
+      "ten": "Nghị định về quản lý, sử dụng Quỹ phòng, chống thiên tai",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-12-17",
+      "ngay_hieu_luc": "2025-02-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Quy định về việc thành lập, quản lý và sử dụng Quỹ phòng, chống thiên tai tại cấp trung ương và cấp tỉnh. Tập trung vào việc chi hỗ trợ khắc phục hậu quả thiên tai cho các công trình hạ tầng.",
+      "diem_moi": [
+        "Mở rộng đối tượng được hỗ trợ từ quỹ bao gồm các dự án hạ tầng thiết yếu bị hư hại.",
+        "Quy định rõ quy trình quyết toán kinh phí hỗ trợ khẩn cấp."
+      ],
+      "anh_huong_pmu": "Hỗ trợ PMU trong việc lập thủ tục xin kinh phí khắc phục các sự cố công trình do thiên tai gây ra trong quá trình thi công.",
+      "van_ban_lien_quan": [
+        "Luật Phòng, chống thiên tai"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "16/2024/TT-BKHĐT",
+      "ten": "Thông tư hướng dẫn mẫu hồ sơ mời thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-12-16",
+      "ngay_hieu_luc": "2025-02-01",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "dau-thau",
+      "tom_tat": "Quy định chi tiết các mẫu hồ sơ mời thầu, phương pháp và tiêu chuẩn đánh giá hồ sơ dự thầu đối với dự án đầu tư có sử dụng đất. Văn bản này chuẩn hóa quy trình lựa chọn nhà đầu tư theo Luật Đấu thầu 2023.",
+      "diem_moi": [
+        "Cập nhật mẫu hồ sơ mời thầu một giai đoạn một túi hồ sơ và một giai đoạn hai túi hồ sơ.",
+        "Chi tiết hóa các tiêu chí về năng lực, kinh nghiệm và phương án đầu tư của nhà đầu tư."
+      ],
+      "anh_huong_pmu": "PMU cần áp dụng mẫu hồ sơ này cho các dự án có sử dụng đất đang trong giai đoạn chuẩn bị đấu thầu lựa chọn nhà đầu tư.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu 2023",
+        "Nghị định 23/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "158_2024_nd-cp",
