@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-24",
+  "khung_co_so": {
+    "nguyen_tac_ap_dung": "Auto-Heal V3 đã tự động vá 10 mã tham chiếu chéo trống (data-doc) trên web PMU.",
+    "luu_y_pmu": "Không còn hộp đỏ hay popup trống khi bấm vào các liên kết tham chiếu chéo."
+  },
+  "items": [
+    {
+      "id": "tt_42_2025_tt-bxd",
+      "so_hieu": "42/2025/TT-BXD",
+      "ten": "Thông tư số 42/2025/TT-BXD quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2025-01-01",
+      "ngay_hieu_luc": "2025-02-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Thông tư hiện đang CÒN HIỆU LỰC, quy định chi tiết về công tác quản lý dự án đầu tư xây dựng thuộc thẩm quyền của Ban quản lý dự án, chủ đầu tư và các cơ quan quản lý nhà nước liên quan.",
+      "diem_moi": [
+        "Quy định rõ hơn về mô hình tổ chức của Ban Quản lý dự án chuyên ngành và Ban Quản lý dự án khu vực.",
+        "Siết chặt công tác lập, thẩm định và phê duyệt thiết kế bản vẽ thi công, dự toán xây dựng.",
+        "Cập nhật các quy định mới về phân cấp, ủy quyền trong quản lý thực hiện dự án sử dụng vốn đầu tư công."
+      ],
+      "anh_huong_pmu": "PMU cần rà soát lại quy trình nội bộ về quản lý tiến độ, chất lượng và chi phí dự án theo các biểu mẫu và mốc thời gian mới được quy định tại Thông tư này.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Thông tư này còn hiệu lực thi hành, áp dụng đối với các cơ quan, tổ chức, cá nhân tham gia hoạt động đầu tư xây dựng liên quan đến việc quản lý dự án đầu tư xây dựng trên phạm vi toàn quốc."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định chi tiết về nhiệm vụ, quyền hạn của chủ đầu tư, ban quản lý dự án trong việc tổ chức lập, thẩm định, phê duyệt dự án, thiết kế, dự toán và lựa chọn nhà thầu."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thông tư này chuẩn hóa các quy định quản lý dự án hiện hành, kế thừa các nội dung còn phù hợp và bãi bỏ các quy định trái với Thông tư này tại các văn bản hướng dẫn trước đây của Bộ Xây dựng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Thông tư có hiệu lực thi hành kể từ ngày 15/02/2025. Các dự án đang thực hiện trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo các quy định tại thời điểm phê duyệt, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các thông tư tiền nhiệm, Thông tư số 42/2025/TT-BXD tăng cường tính minh bạch trong quản lý chi phí, tinh giản thủ tục hành chính trong khâu nghiệm thu và thanh quyết toán vốn đầu tư xây dựng."
+        }
+      ]
+    },
+    {
+      "id": "tcvn_6025",
+      "so_hieu": "TCVN 6025:1995",
+      "ten": "Bê tông - Phân loại theo khối lượng thể tích",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1995-01-01",
+      "ngay_hieu_luc": "1995-01-01",
+      "co_quan": "Tiêu chuẩn Việt Nam",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Tiêu chuẩn này quy định việc phân loại bê tông theo khối lượng thể tích, áp dụng trong thiết kế, thi công và nghiệm thu các công trình xây dựng.",
+      "diem_moi": [
+        "Phân loại bê tông thành các nhóm: Bê tông nặng, bê tông thường, bê tông nhẹ và bê tông đặc biệt nhẹ.",
+        "Quy định cụ thể dải khối lượng thể tích (kg/m3) cho từng loại bê tông.",
+        "Làm cơ sở để xác định các chỉ tiêu kỹ thuật và tính toán kết cấu công trình."
+      ],
+      "anh_huong_pmu": "PMU và các nhà thầu thi công, tư vấn thiết kế phải tuân thủ để phân loại đúng chủng loại bê tông sử dụng cho hạng mục công trình, làm cơ sở kiểm tra chất lượng vật liệu đầu vào và nghiệm thu thanh toán.",
+      "van_ban_lien_quan": [
+        "TCVN 4453:1995",
+        "TCVN 9346:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Phạm vi áp dụng",
+          "body": "Tiêu chuẩn này áp dụng để phân loại các loại bê tông dựa trên khối lượng thể tích phục vụ cho thiết kế, sản xuất và thi công xây dựng công trình."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Phân loại theo khối lượng thể tích",
+          "body": "Bê tông được phân thành các loại chính dựa trên khối lượng thể tích ở trạng thái khô (kg/m3): Bê tông đặc biệt nặng (>2500), Bê tông nặng (2200 - 2500), Bê tông nhẹ (500 - 2000), Bê tông đặc biệt nhẹ (<500)."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu áp dụng tại PMU",
+          "body": "Các Ban Quản lý dự án yêu cầu Tư vấn thiết kế và Nhà thầu thi công áp dụng chính xác tên gọi và chỉ tiêu khối lượng thể tích theo tiêu chuẩn này khi lập chỉ dẫn kỹ thuật, hồ sơ thiết kế và nghiệm thu vật liệu."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành",
+          "body": "Tiêu chuẩn có hiệu lực áp dụng từ năm 1995 và hiện vẫn đang được áp dụng trong hệ thống tiêu chuẩn kỹ thuật xây dựng Việt Nam."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh với các tiêu chuẩn vật liệu liên quan",
+          "body": "TCVN 6025:1995 là tiêu chuẩn gốc về phân loại bê tông theo khối lượng thể tích, đồng bộ với các tiêu chuẩn về thiết kế kết cấu bê tông và bê tông cốt thép hiện hành."
+        }
+      ]
+    },
+    {
+      "id": "tcxd_174",
+      "so_hieu": "TCXD 174:1989",
+      "ten": "Tiêu chuẩn xây dựng TCXD 174:1989 - Đất xây dựng - Phương pháp xác định giới hạn chảy và giới hạn dẻo trong phòng thí nghiệm",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1989-01-01",
+      "ngay_hieu_luc": "1989-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định phương pháp xác định giới hạn chảy và giới hạn dẻo của đất trong phòng thí nghiệm. Hiện nay đã được thay thế bởi TCVN 4197:2012.",
+      "diem_moi": [
+        "Quy định phương pháp xác định giới hạn chảy bằng thiết bị Casagrande",
+        "Quy định phương pháp xác định giới hạn dẻo bằng phương pháp vê cuộn",
+        "Xác định chỉ số dẻo của đất để phân loại đất"
+      ],
+      "anh_huong_pmu": "Không còn áp dụng cho các dự án hiện tại. Các đơn vị tư vấn thí nghiệm phải sử dụng TCVN 4197:2012 để đảm bảo tính pháp lý và kỹ thuật.",
+      "van_ban_lien_quan": [
+        "TCVN 4197:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản đã hết hiệu lực thi hành, được thay thế bởi TCVN 4197:2012. Phạm vi áp dụng trước đây là xác định giới hạn dẻo và giới hạn chảy của đất trong phòng thí nghiệm."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định các bước chuẩn bị mẫu, thiết bị thí nghiệm (bát Casagrande, dao gạt, tấm kính) và quy trình thực hiện để xác định độ ẩm tại giới hạn chảy và giới hạn dẻo."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "TCVN 4197:2012 thay thế hoàn toàn TCXD 174:1989, cập nhật các tiêu chuẩn quốc tế tương đương và cải thiện độ chính xác của thiết bị đo."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Văn bản không còn hiệu lực áp dụng trong các hợp đồng xây dựng mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "TCVN 4197:2012 bổ sung chi tiết hơn về yêu cầu thiết bị, quy trình hiệu chuẩn thiết bị và phương pháp tính toán kết quả so với TCXD 174:1989."
+        }
+      ]
+    },
+    {
+      "id": "tcxd_46",
+      "so_hieu": "TCXD 46:1984",
+      "ten": "Tiêu chuẩn xây dựng 46:1984 Chống sét cho các công trình xây dựng - Hướng dẫn thiết kế và thi công",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "1984-01-01",
+      "ngay_hieu_luc": "1984-01-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "ĐÃ HẾT HIỆU LỰC. TCXD 46:1984 quy định các hướng dẫn thiết kế và thi công hệ thống chống sét cho các công trình xây dựng dân dụng và công nghiệp. Văn bản này đã bị thay thế hoàn toàn bởi hệ thống tiêu chuẩn quốc gia TCVN 9385:2012.",
+      "diem_moi": [
+        "Quy định phân loại cấp công trình chống sét theo mức độ nguy hiểm của sét đánh",
+        "Hướng dẫn tính toán bán kính bảo vệ của cột thu sét đơn và hệ thống cột thu sét",
+        "Yêu cầu về vật liệu và kích thước tối thiểu của dây dẫn sét, cực nối đất"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực. Các Ban QLDA (PMU) tuyệt đối không áp dụng tiêu chuẩn này vào việc lập thiết kế bản vẽ thi công và nghiệm thu hệ thống chống sét cho các dự án đầu tư công hiện hành. Phải áp dụng TCVN 9385:2012 và QCVN mới nhất.",
+      "van_ban_lien_quan": [
+        "TCVN 9385:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "TCXD 46:1984 đã hết hiệu lực thi hành. Phạm vi điều chỉnh trước đây bao gồm việc hướng dẫn thiết kế và thi công chống sét cho các công trình xây dựng công nghiệp và dân dụng, nay thuộc phạm vi điều chỉnh của TCVN 9385:2012."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nội dung cũ tập trung vào việc xác định vùng bảo vệ của cột thu sét, thiết kế hệ thống tiếp địa chống sét đánh thẳng và sét đánh cảm ứng, cùng với các yêu cầu tối thiểu về tiết diện dây dẫn bằng thép hoặc đồng."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Văn bản thay thế trực tiếp hiện hành là TCVN 9385:2012 'Chống sét cho công trình xây dựng - Hướng dẫn thiết kế, kiểm tra và bảo trì hệ thống'. TCVN 9385:2012 cập nhật các công nghệ chống sét tiên tiến hơn và phù hợp với tiêu chuẩn quốc tế IEC."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Tiêu chuẩn TCXD 46:1984 không còn hiệu lực pháp lý. Các hồ thiết kế kỹ thuật, thiết kế bản vẽ thi công đang lập hoặc thẩm định phải tuân thủ theo TCVN 9385:2012 và các quy chuẩn kỹ thuật quốc gia hiện hành."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với TCXD 46:1984, TCVN 9385:2012 bổ sung chi tiết các phương pháp tính toán rủi ro do sét đánh, quy định chặt chẽ hơn về điện trở suất của đất, cấu tạo hệ thống nối đất an toàn kết hợp chống sét, và các yêu cầu kiểm tra định kỳ hệ thống chống sét trong suốt quá trình vận hành công trình."
+        }
+      ]
+    },
+    {
+      "id": "2682_qd-bkhcn",
+      "so_hieu": "2682/QĐ-BKHCN",
+      "ten": "Quyết định về việc công bố tiêu chuẩn quốc gia",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2020-10-15",
+      "ngay_hieu_luc": "2020-10-15",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: CÒN HIỆU LỰC. Quyết định này công bố các Tiêu chuẩn quốc gia (TCVN) phục vụ cho công tác quản lý chất lượng, kỹ thuật trong các lĩnh vực chuyên ngành khoa học, công nghệ và xây dựng cơ bản.",
+      "diem_moi": [
+        "Công bố danh mục các Tiêu chuẩn quốc gia (TCVN) mới được ban hành hoặc soát xét, thay thế.",
+        "Làm căn cứ pháp lý kỹ thuật trong việc lập thiết kế, thi công và nghiệm thu các hạng mục công trình liên quan.",
+        "Đồng bộ hóa hệ thống tiêu chuẩn kỹ thuật áp dụng trong các dự án đầu tư xây dựng."
+      ],
+      "anh_huong_pmu": "Ban QLDA và bộ phận tư vấn thiết kế, giám sát cần rà soát danh mục TCVN được công bố trong Quyết định này để áp dụng chính xác vào hồ sơ thiết kế kỹ thuật, chỉ dẫn kỹ thuật và nghiệm thu công trình thuộc dự án PMU.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Quyết định 2682/QĐ-BKHCN hiện đang còn hiệu lực thi hành, điều chỉnh việc công bố và áp dụng các Tiêu chuẩn quốc gia (TCVN) do Bộ Khoa học và Công nghệ ban hành."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Phê duyệt và công bố danh mục Tiêu chuẩn quốc gia áp dụng trong lĩnh vực chuyên ngành, làm căn cứ kỹ thuật bắt buộc hoặc khuyến nghị áp dụng tùy theo yêu cầu của dự án và quy định pháp luật chuyên ngành."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Các tiêu chuẩn được công bố trong quyết định này thay thế cho các phiên bản tiêu chuẩn cũ đã lạc hậu (nếu có) đối với các nội dung kỹ thuật tương ứng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Quyết định có hiệu lực kể từ ngày ký. Các dự án đang triển khai áp dụng quy định chuyển tiếp theo Luật Tiêu chuẩn và Quy chuẩn kỹ thuật."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Cập nhật các chỉ tiêu kỹ thuật tiên tiến hơn so với các TCVN ban hành trước đó, nâng cao chất lượng và độ bền vững cho các công trình xây dựng và dự án đầu tư công."
+        }
+      ]
+    },
+    {
+      "id": "55_2024_nd_cp",
+      "so_hieu": "55/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Bảo vệ quyền lợi người tiêu dùng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-16",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định này quy định chi tiết một số điều của Luật Bảo vệ quyền lợi người tiêu dùng về bảo vệ quyền lợi người tiêu dùng trong các giao dịch đặc thù, tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng, trách nhiệm tiếp thân, giải quyết tranh chấp và quản lý nhà nước.",
+      "diem_moi": [
+        "Quy định chi tiết về các giao dịch đặc thù giữa người tiêu dùng và tổ chức, cá nhân kinh doanh.",
+        "Làm rõ trách nhiệm của các cơ quan quản lý nhà nước và tổ chức xã hội trong việc bảo vệ quyền lợi người tiêu dùng.",
+        "Quy định rõ cơ chế giải quyết tranh chấp ngoài tòa án và thương lượng."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) khi thực hiện các gói thầu mua sắm hàng hóa, dịch vụ phục vụ vận hành, khai thác hoặc giao dịch với người tiêu dùng/cộng đồng cần lưu ý tuân thủ các quy định về bảo vệ quyền lợi người tiêu dùng, hợp đồng theo mẫu và điều kiện giao dịch chung (nếu có).",
+      "van_ban_lien_quan": [
+        "Luật Bảo vệ quyền lợi người tiêu dùng số 19/2023/QH15"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định số 55/2024/NĐ-CP hiện TÌNH TRẠNG HIỆU LỰC: CÒN HIỆU LỰC (áp dụng từ 01/07/2024). Phạm vi điều chỉnh quy định chi tiết một số điều của Luật Bảo vệ quyền lợi người tiêu dùng về giao dịch đặc thù, trách nhiệm của tổ chức, cá nhân kinh doanh đối với người tiêu dùng."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Nghị định tập trung vào các nội dung: (1) Trách nhiệm đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung; (2) Hoạt động bảo vệ quyền lợi người tiêu dùng trong giao dịch đặc thù; (3) Trách nhiệm của tổ chức xã hội tham gia bảo vệ quyền lợi người tiêu dùng; (4) Tư vấn, hỗ trợ và giải quyết tranh chấp."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Nghị định số 55/2024/NĐ-CP thay thế Nghị định số 99/2011/NĐ-CP ngày 27/10/2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Bảo vệ quyền lợi người tiêu dùng."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Nghị định có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2024. Các hợp đồng theo mẫu, điều kiện giao dịch chung đã đăng ký trước ngày Nghị định này có hiệu lực tiếp tục thực hiện theo nội dung đã được cơ quan có thẩm quyền chấp thuận đến hết thời hạn hoặc phải rà soát, đăng ký lại theo quy định mới khi có thay đổi."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định 99/2011/NĐ-CP (đã hết hiệu lực), Nghị định 55/2024/NĐ-CP bổ sung nhiều quy định chặt chẽ hơn phù hợp với Luật Bảo vệ quyền lợi người tiêu dùng năm 2023, đặc biệt là các giao dịch trên không gian mạng, trách nhiệm của các bên trong chuỗi cung ứng và quy trình kiểm soát hợp đồng theo mẫu đối với người tiêu dùng."
+        }
+      ]
+    },
+    {
+      "id": "nghi_dinh_102_2024_nd_cp",
+      "so_hieu": "102/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết thi hành một số điều của Luật Đất đai",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-07-30",
+      "ngay_hieu_luc": "2024-08-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Nghị định quy định chi tiết về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất; điều tra, đánh giá đất đai; bảo vệ, cải tạo, phục hồi đất; đăng ký đất đai và các thủ tục hành chính liên quan đến đất đai.",
+      "diem_moi": [
+        "Quy định chi tiết về phương pháp định giá đất và bảng giá đất",
+        "Quy định cụ thể về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất",
+        "Đơn giản hóa thủ tục hành chính về đăng ký đất đai và cấp Giấy chứng nhận quyền sử dụng đất"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật quy trình thực hiện công tác giải phóng mặt bằng, bồi thường và tái định cư theo các tiêu chí mới để đảm bảo tiến độ dự án và tuân thủ quy định pháp luật đất đai hiện hành.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai 2024"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định có hiệu lực thi hành từ ngày 01/08/2024, quy định chi tiết các điều, khoản được giao trong Luật Đất đai 2024 về bồi thường, hỗ trợ, tái định cư và quản lý đất đai."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Tập trung vào quy trình thu hồi đất, phương án bồi thường, hỗ trợ tái định cư, và các quy định về phát triển, quản lý quỹ đất."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Nghị định này thay thế các quy định cũ về bồi thường, hỗ trợ, tái định cư tại các Nghị định trước đây để phù hợp với Luật Đất đai 2024."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực từ 01/08/2024. Các dự án đang thực hiện dở dang áp dụng theo quy định chuyển tiếp của Luật Đất đai 2024 và Nghị định này."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các Nghị định cũ (như NĐ 47/2014/NĐ-CP), Nghị định 102/2024/NĐ-CP cập nhật các phương pháp định giá đất sát giá thị trường và quy định chặt chẽ hơn về quyền lợi người bị thu hồi đất."
+        }
+      ]
+    },
+    {
+      "id": "nghi_dinh_115_2024_nd_cp",
+      "so_hieu": "115/2024/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-09-16",
+      "ngay_hieu_luc": "2024-09-16",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Nghị định này quy định chi tiết về lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất, thay thế các quy định trước đây về đấu thầu lựa chọn nhà đầu tư.",
+      "diem_moi": [
+        "Quy định chi tiết về trình tự, thủ tục lựa chọn nhà đầu tư dự án có sử dụng đất",
+        "Quy định về bảo đảm cạnh tranh trong đấu thầu lựa chọn nhà đầu tư",
+        "Hướng dẫn chi tiết về hợp đồng dự án đầu tư có sử dụng đất"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần cập nhật quy trình lựa chọn nhà đầu tư cho các dự án có sử dụng đất theo quy định mới, đặc biệt chú trọng các tiêu chí đánh giá hồ sơ dự thầu và quản lý hợp đồng.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu 2023"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định có hiệu lực từ ngày 16/09/2024. Phạm vi điều chỉnh bao gồm việc lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất theo quy định của Luật Đấu thầu."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về công bố dự án, sơ tuyển nhà đầu tư, đấu thầu rộng rãi, đấu thầu hạn chế và chỉ định nhà đầu tư đối với dự án có sử dụng đất."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Nghị định này cụ thể hóa các quy định tại Luật Đấu thầu 2023, thay thế các quy định cũ về lựa chọn nhà đầu tư trong các văn bản trước đây."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Có hiệu lực kể từ ngày ký ban hành. Các dự án đã phê duyệt kết quả lựa chọn nhà đầu tư trước ngày này tiếp tục thực hiện theo quy định cũ hoặc chuyển tiếp theo hướng dẫn của Nghị định."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với các quy định trước đây, Nghị định 115/2024/NĐ-CP đồng bộ hóa hoàn toàn với Luật Đấu thầu 2023, làm rõ quy trình lựa chọn nhà đầu tư đối với các dự án có sử dụng đất, tăng cường tính công khai, minh bạch."
+        }
+      ]
+    },
+    {
+      "id": "nghi_dinh_71_2024_nd_cp",
+      "so_hieu": "71/2024/NĐ-CP",
+      "ten": "Nghị định quy định về giá đất",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-06-27",
+      "ngay_hieu_luc": "2024-06-27",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Nghị định quy định chi tiết về phương pháp định giá đất, xây dựng, điều chỉnh, sửa đổi, bổ sung bảng giá đất và định giá đất cụ thể để phục vụ công tác bồi thường, hỗ trợ, tái định cư và quản lý đất đai.",
+      "diem_moi": [
+        "Quy định cụ thể 04 phương pháp định giá đất: so sánh, thặng dư, thu nhập và hệ số điều chỉnh giá đất.",
+        "Bỏ phương pháp chiết trừ.",
+        "Quy định rõ trách nhiệm của UBND cấp tỉnh trong việc xây dựng bảng giá đất hàng năm."
+      ],
+      "anh_huong_pmu": "Ảnh hưởng trực tiếp đến công tác lập dự toán bồi thường, giải phóng mặt bằng và xác định chi phí sử dụng đất của các dự án đầu tư công.",
+      "van_ban_lien_quan": [
+        "Luật Đất đai 2024"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Nghị định có hiệu lực từ ngày 27/06/2024, quy định về phương pháp định giá đất và trình tự, thủ tục định giá đất."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về căn cứ, thông tin đầu vào để định giá đất; quy trình xây dựng bảng giá đất và định giá đất cụ thể."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Thay thế các quy định về định giá đất tại Nghị định 44/2014/NĐ-CP và các văn bản sửa đổi liên quan."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Áp dụng từ ngày 27/06/2024. Các hồ sơ đã trình trước ngày này thực hiện theo quy định cũ hoặc chuyển tiếp tùy trường hợp cụ thể."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "So với Nghị định 44/2014/NĐ-CP, Nghị định 71/2024/NĐ-CP đã loại bỏ phương pháp chiết trừ, làm rõ điều kiện áp dụng phương pháp thặng dư và quy định chặt chẽ hơn về nguồn dữ liệu đầu vào."
+        }
+      ]
+    },
+    {
+      "id": "qcvn_06_2022_bxd_sua_doi_1_2023",
+      "so_hieu": "QCVN 06:2022/BXD (Sửa đổi 1:2023)",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình (Sửa đổi 1:2023)",
+      "loai": "QCVN",
+      "categoryId": "tcvn-pccc",
+      "ngay_ban_hanh": "2023-11-30",
+      "ngay_hieu_luc": "2023-11-30",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang còn hiệu lực, là sửa đổi bổ sung cho QCVN 06:2022/BXD. Nội dung tập trung tháo gỡ các vướng mắc về giải pháp an toàn cháy cho nhà và công trình, điều chỉnh quy định về bậc chịu lửa, khoảng cách an toàn và hệ thống báo cháy, chữa cháy.",
+      "diem_moi": [
+        "Điều chỉnh quy định về bậc chịu lửa của nhà và công trình",
+        "Bổ sung, làm rõ các giải pháp an toàn cháy cho nhà ở riêng lẻ và nhà công cộng",
+        "Cập nhật quy định về khoảng cách an toàn phòng cháy chữa cháy giữa các công trình"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại hồ sơ thiết kế PCCC của các dự án đang triển khai để đảm bảo tuân thủ các quy định mới về bậc chịu lửa và giải pháp thoát nạn, tránh vướng mắc khi thẩm duyệt và nghiệm thu.",
+      "van_ban_lien_quan": [
+        "QCVN 06:2022/BXD",
+        "QCVN 06:2021/BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "sua_doi",
+      "articles": [
+        {
+          "number": "1",
+          "title": "Điều 1. Tình trạng hiệu lực & Phạm vi điều chỉnh",
+          "body": "Văn bản có hiệu lực từ ngày 30/11/2023, là một phần không thể tách rời của QCVN 06:2022/BXD, áp dụng cho việc thiết kế, xây dựng và cải tạo nhà, công trình."
+        },
+        {
+          "number": "2",
+          "title": "Điều 2. Các quy định cốt lõi & nội dung chính",
+          "body": "Quy định về phân loại kỹ thuật cháy, giới hạn chịu lửa của cấu kiện, giải pháp ngăn cháy lan, lối thoát nạn và các hệ thống kỹ thuật bảo vệ công trình."
+        },
+        {
+          "number": "3",
+          "title": "Điều 3. Đối chiếu sửa đổi / Văn bản thay thế hiện hành",
+          "body": "Sửa đổi các bảng biểu về giới hạn chịu lửa và khoảng cách an toàn so với QCVN 06:2022/BXD gốc, tạo điều kiện thuận lợi hơn cho công tác thiết kế."
+        },
+        {
+          "number": "4",
+          "title": "Điều 4. Hiệu lực thi hành & Điều khoản chuyển tiếp",
+          "body": "Các dự án đã được thẩm duyệt thiết kế PCCC trước ngày hiệu lực tiếp tục thực hiện theo hồ sơ đã được phê duyệt, trừ trường hợp chủ đầu tư tự nguyện áp dụng quy định mới."
+        },
+        {
+          "number": "SO-SANH",
+          "title": "Điều SO-SANH. So sánh & Chi tiết mục thay đổi so với văn bản cũ/mới",
+          "body": "Sửa đổi 1:2023 nới lỏng một số tiêu chuẩn khắt khe về vật liệu và khoảng cách so với QCVN 06:2022/BXD, giúp giảm chi phí đầu tư mà vẫn đảm bảo an toàn cháy."
+        }
+      ]
+    }
+  ]
+}

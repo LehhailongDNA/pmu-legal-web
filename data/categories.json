@@ -1912,11 +1912,11 @@
             {
               "id": "55_2024_nd_cp",
               "docCode": "55/2024/NĐ-CP",
-              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 55/2011/NĐ-CP quy định chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của tổ chức pháp chế",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Bảo vệ quyền lợi người tiêu dùng",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "50_2024_nd_cp",
@@ -10112,6 +10112,24 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6025",
+              "docCode": "TCVN 6025:1995",
+              "title": "Bê tông - Phân loại theo khối lượng thể tích",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_174",
+              "docCode": "TCXD 174:1989",
+              "title": "Tiêu chuẩn xây dựng TCXD 174:1989 - Đất xây dựng - Phương pháp xác định giới hạn chảy và giới hạn dẻo trong phòng thí nghiệm",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -13004,6 +13022,15 @@
               "id": "tcxdvn_312_1984",
               "docCode": "TCXDVN 312:1984",
               "title": "Đất xây dựng - Phương pháp xác định độ chặt tại hiện trường",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_46",
+              "docCode": "TCXD 46:1984",
+              "title": "Tiêu chuẩn xây dựng 46:1984 Chống sét cho các công trình xây dựng - Hướng dẫn thiết kế và thi công",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -16662,11 +16689,11 @@
             {
               "id": "qcvn_06_2022_bxd_sua_doi_1_2023",
               "docCode": "QCVN 06:2022/BXD (Sửa đổi 1:2023)",
-              "title": "Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình",
+              "title": "Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công trình (Sửa đổi 1:2023)",
               "categoryId": "tcvn-pccc",
               "categoryName": "Phòng cháy Chữa cháy (PCCC)",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 5
             },
             {
               "id": "tcvn_9311_5_2012",
