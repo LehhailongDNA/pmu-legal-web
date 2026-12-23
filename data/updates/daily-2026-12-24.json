@@ -1,12 +1,9 @@
 {
   "date": "2026-12-24",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Tuân thủ nghiêm ngặt các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật mới ban hành theo nguyên tắc hiệu lực pháp lý cao nhất và thời điểm có hiệu lực thi hành.",
-    "luu_y_pmu": [
-      "Rà soát toàn bộ các gói thầu, hồ sơ thiết kế và hợp đồng đang triển khai để cập nhật ngay các quy định, tiêu chuẩn mới.",
-      "Phổ biến nội dung văn bản mới cho các phòng chuyên môn, tư vấn thiết kế, tư vấn giám sát và nhà thầu thi công."
-    ]
+    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn/quy chuẩn kỹ thuật xây dựng mới được ban hành trong khoảng thời gian từ 17/12/2026 đến 24/12/2026.",
+    "luu_y_pmu": "- Tiếp tục rà soát và áp dụng các văn bản quy phạm pháp luật, quy chuẩn và tiêu chuẩn kỹ thuật hiện hành đối với các dự án đang triển khai.\n- Theo dõi định kỳ các cổng thông tin pháp luật của Chính phủ, Bộ Xây dựng để cập nhật kịp thời khi có văn bản mới ban hành."
   },
   "items": [],
-  "note": "gemini:gemini-flash-lite-latest"
+  "note": "gemini:gemini-flash-latest"
 }
