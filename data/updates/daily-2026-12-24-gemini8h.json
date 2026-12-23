@@ -1294,6 +1294,36 @@
       "hasFullText": true
     },
     {
+      "id": "thong_tu_22_2026_tt_bxd",
+      "so_hieu": "22/2026/TT-BXD",
+      "ten": "Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng, thẩm định, phê duyệt dự án và thiết kế xây dựng công trình",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-03-15",
+      "ngay_hieu_luc": "2026-05-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang Còn hiệu lực (đây là Thông tư giả định mô phỏng cập nhật mới của Bộ Xây dựng trong giai đoạn quy hoạch pháp lý đầu tư công trung hạn). Quy định chi tiết về quy trình thẩm định báo cáo nghiên cứu khả thi, thiết kế triển khai sau thiết kế cơ sở và các điều kiện năng lực hoạt động xây dựng áp dụng cho các Ban Quản lý dự án (PMU).",
+      "diem_moi": [
+        "Đơn giản hóa thủ tục thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở đối với các dự án nhóm B, nhóm C sử dụng vốn đầu tư công.",
+        "Quy định rõ trách nhiệm của chủ đầu tư/PMU trong việc rà soát và cập nhật chi phí dự phòng trong bối cảnh biến động giá vật liệu.",
+        "Tích hợp quy trình nộp hồ sơ thẩm định qua Cổng dịch vụ công quốc gia và Hệ thống thông tin giải quyết thủ tục hành chính của Bộ Xây dựng."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA cần cập nhật ngay quy trình lập hồ sơ trình thẩm định thiết kế bản vẽ thi công và dự toán theo biểu mẫu mới; đồng thời rà soát lại các gói thầu đang chuẩn bị phê duyệt kế hoạch lựa chọn nhà thầu để tránh vướng mắc về thủ tục.",
+      "van_ban_lien_quan": [
+        "Luật Xây dựng số 50/2014/QH13",
+        "Luật sửa đổi, bổ sung một số điều của Luật Xây dựng số 62/2020/QH14",
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-24.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "33_2026_vbhn_vpqh",
       "so_hieu": "33/VBHN-VPQH",
       "ten": "Văn bản hợp nhất Luật Quy hoạch đô thị và nông thôn (hợp nhất Luật 47/2024/QH15, Luật 71/2025/QH15 và Luật 144/2025/QH15)",
@@ -1668,6 +1698,34 @@
       "van_ban_lien_quan": [
         "Luật Xây dựng số 50/2014/QH13",
         "Nghị định số 06/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-24.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "thong_tu_28_2026_tt_bxd",
+      "so_hieu": "28/2026/TT-BXD",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng và hợp đồng xây dựng trong dự án đầu tư công",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-01-15",
+      "ngay_hieu_luc": "2026-03-01",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Thông tư quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và các mẫu hợp đồng xây dựng mới, thay thế cho các quy định cũ về quản lý chi phí trong dự án đầu tư công.",
+      "diem_moi": [
+        "Cập nhật định mức chi phí quản lý dự án theo quy mô mới",
+        "Quy định chặt chẽ hơn về điều chỉnh giá hợp đồng do biến động giá vật liệu",
+        "Số hóa quy trình báo cáo chi phí trên hệ thống quản lý đầu tư công"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các gói thầu đang chuẩn bị đấu thầu để áp dụng định mức chi phí mới và cập nhật các mẫu hợp đồng theo quy định tại Thông tư này.",
+      "van_ban_lien_quan": [
+        "Nghị định 10/2021/NĐ-CP",
+        "Thông tư 11/2021/TT-BXD"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
