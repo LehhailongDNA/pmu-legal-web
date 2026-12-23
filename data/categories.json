@@ -1732,11 +1732,11 @@
             {
               "id": "96_2024_nd_cp",
               "docCode": "96/2024/NĐ-CP",
-              "title": "Nghị định quy định chi tiết một số điều của Luật Kinh doanh bất động sản",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Kinh doanh bất động sản (VBHN 124/2026/VBHN-TT-BXD ngày 30/09/2026 hợp nhất NĐ 54/2026/NĐ-CP)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
-              "articleCount": 5
+              "articleCount": 43
             },
             {
               "id": "228_2026_nd_cp",
@@ -9896,6 +9896,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_79_1980",
+              "docCode": "TCVN 79:1980",
+              "title": "Đất xây dựng - Phương pháp xác định độ bền nứt nẻ và sức chống cắt trong điều kiện cắt nhanh không thoát nước bằng thiết bị nén trục",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12590,6 +12599,42 @@
               "id": "tcvn_237_1999",
               "docCode": "TCVN 237:1999",
               "title": "Cọc. Phương pháp thí nghiệm hiện trường bằng tải trọng tĩnh dọc trục",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_271",
+              "docCode": "TCXD 271:2002",
+              "title": "Tiêu chuẩn xây dựng Việt Nam về thiết kế, thi công và nghiệm thu công trình xây dựng bằng bê tông cốt thép ứng lực trước",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_240_2000",
+              "docCode": "TCXD 240:2000",
+              "title": "Bê tông nặng - Chỉ dẫn đánh giá cường độ bê tông trên kết cấu công trình",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_174_1989",
+              "docCode": "TCXD 174:1989",
+              "title": "Đất xây dựng - Phương pháp xác định độ chặt bằng dung trọng và độ ẩm của đất tại hiện trường",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_4452_87",
+              "docCode": "TCVN 4452:1987",
+              "title": "Kết cấu bê tông và bê tông cốt thép lắp ghép - Quy phạm thi công và nghiệm thu",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -15711,6 +15756,24 @@
               "id": "tcxd_33_1985",
               "docCode": "TCXD 33:1985",
               "title": "Cấp nước - Mạng lưới bên ngoài và công trình - Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_5573_1991",
+              "docCode": "TCVN 5573:1991",
+              "title": "Kết cấu gạch và gạch đá cốt thép. Tiêu chuẩn thiết kế",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxd_45_78",
+              "docCode": "TCXD 45-78",
+              "title": "Tiêu chuẩn xây dựng TCXD 45:1978 - Tiêu chuẩn thiết kế nền nhà và công trình",
               "categoryId": "tcvn-thiet-ke",
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,

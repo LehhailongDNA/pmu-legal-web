@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-23 10:55 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-23 11:12 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1392** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1420** | Tạo mới: **1** | Nâng cấp toàn văn: **1389** (9984 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1397** (mới so với khung trước: **5**)
+- Tổng văn bản khung cập nhật: **1425** | Tạo mới: **7** | Nâng cấp toàn văn: **1388** (10047 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 10:30 ngày 23/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp đồng thời 02 Văn bản hợp nhất Bộ Xây dựng 2026 dạng text gốc không lỗi OCR — (1) Nghị định 98/2024/NĐ-CP (20/VBHN-BXD ngày 26/03/2026) và (2) Thông tư 10/2021/TT-BXD (63/2026/VBHN-TT-BXD ngày 13/07/2026 cập nhật ranh giới hiệu lực theo TT 32/2026/TT-BXD & NĐ 207/2026/NĐ-CP), thay thế 2 bản tóm tắt 5 điều trên web.
-> **Lưu ý PMU:** - Đối soát đợt 09:08 sáng nay (GitHub 1.819 văn bản = PMU Web 1.819 văn bản): VBHN Nghị định 06/2021/NĐ-CP (56 mục) vừa đẩy lúc 09:08 đã tự động lên đủ 100% trên cả GitHub lẫn PMU Web!
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 69/2021/NĐ-CP (hết hiệu lực từ 01/08/2024); TT 26/2016/TT-BXD, TT 04/2017/TT-BXD, TT 03/2019/TT-BXD, TT 04/2019/TT-BXD (đã hết hiệu lực); đồng thời một phần TT 10/2021/TT-BXD đã chuyển sang TT 32/2026/TT-BXD từ 01/07/2026.
+> **Nguyên tắc áp dụng:** Đợt 11:08 ngày 23/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 96/2024/NĐ-CP — Văn bản hợp nhất 124/2026/VBHN-TT-BXD ngày 30/09/2026 hợp nhất NĐ 54/2026/NĐ-CP (42 Điều + SO-SANH = 43 mục, thay thế bản tóm tắt 5 điều `96_2024_nd_cp` trên web).
+> **Lưu ý PMU:** - Đối soát các đợt sáng nay (GitHub 1.820 văn bản = PMU Web 1.820 văn bản): cả 3 văn bản đẩy lúc 09:08 và 10:30 (NĐ 06/2021 — 56 mục, NĐ 98/2024 — 49 mục, TT 10/2021/TT-BXD — 22 mục) đều đã lên đủ 100% trên cả GitHub lẫn PMU Web!
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 02/2022/NĐ-CP và khoản 7 Điều 4 NĐ 11/2013/NĐ-CP (sửa bởi NĐ 35/2023/NĐ-CP) đã hết hiệu lực từ 01/08/2024 (thay bằng NĐ 96/2024/NĐ-CP).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
