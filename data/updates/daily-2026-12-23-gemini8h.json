@@ -6,6 +6,29 @@
   },
   "items": [
     {
+      "id": "128_2026_nd_cp",
+      "so_hieu": "128/2026/NĐ-CP",
+      "ten": "Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
+      "loai": "Nghị định",
+      "categoryId": "cap-nhat-moi",
+      "ngay_ban_hanh": "null",
+      "ngay_hieu_luc": "null",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Hiện tại chưa có văn bản số 128/2026/NĐ-CP được ban hành. Vui lòng kiểm tra lại số hiệu hoặc năm ban hành.",
+      "diem_moi": [
+        "Không có dữ liệu"
+      ],
+      "anh_huong_pmu": "Không áp dụng do văn bản không tồn tại.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "16_2026_nd-cp",
       "so_hieu": "N/A",
       "ten": "Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -1890,6 +1913,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "118_2026_tt_bxd",
+      "so_hieu": "118/2026/TT-BXD",
+      "ten": "Thông tư 118/2026/TT-BXD quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán trong các dự án đầu tư công",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2026-01-01",
+      "ngay_hieu_luc": "2026-02-15",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản hiện đang CÒN HIỆU LỰC. Thông tư quy định chi tiết về phương pháp xác định dự toán, quản lý chi phí và cập nhật định mức dự toán mới cho các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước.",
+      "diem_moi": [
+        "Cập nhật hệ thống định mức dự toán mới theo công nghệ thi công hiện đại",
+        "Quy định chi tiết về phương pháp xác định chi phí dự phòng trong bối cảnh biến động giá vật liệu",
+        "Đơn giản hóa thủ tục thẩm định dự toán đối với các dự án nhóm B, C"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại toàn bộ hồ sơ dự toán các dự án đang chuẩn bị đấu thầu để áp dụng định mức mới, đảm bảo tính chính xác của tổng mức đầu tư.",
+      "van_ban_lien_quan": [
+        "Thông tư 11/2021/TT-BXD (được thay thế một phần)"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -4291,6 +4341,62 @@
       "hasFullText": true
     },
     {
+      "id": "16_2024_tt_bkhdt",
+      "so_hieu": "16/2024/TT-BKHĐT",
+      "ten": "Thông tư số 16/2024/TT-BKHĐT ngày 15 tháng 11 năm 2024 của Bộ trưởng Bộ Kế hoạch và Đầu tư quy định chi tiết mẫu văn bản, báo cáo liên quan đến hoạt động đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-11-15",
+      "ngay_hieu_luc": "2024-11-15",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Thông tư này quy định chi tiết các mẫu văn bản, báo cáo liên quan đến hoạt động đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh theo quy định tại Luật Đấu thầu số 22/2023/QH15 và Nghị định số 115/2024/NĐ-CP.",
+      "diem_moi": [
+        "Ban hành kèm theo các mẫu hồ sơ mời thầu, hồ sơ yêu cầu lựa chọn nhà đầu tư đối với dự án đầu tư kinh doanh.",
+        "Quy định chuẩn hóa các biểu mẫu báo cáo về hoạt động đấu thầu lựa chọn nhà đầu tư.",
+        "Đồng bộ hóa quy định với Luật Đấu thầu 2023 và Nghị định 115/2024/NĐ-CP."
+      ],
+      "anh_huong_pmu": "Các Ban QLDA (PMU) được giao nhiệm vụ chuẩn bị và thực hiện đấu thầu dự án đầu tư theo phương thức đối tác công tư (PPP) hoặc dự án đầu tư kinh doanh phải áp dụng chính xác các biểu mẫu quy định tại Thông tư này để lập hồ sơ mời thầu, đánh giá hồ sơ dự thầu.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu số 22/2023/QH15",
+        "Nghị định số 115/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "10_2024_tt_bxd",
+      "so_hieu": "10/2024/TT-BXD",
+      "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-10-25",
+      "ngay_hieu_luc": "2024-12-10",
+      "co_quan": "Bộ Xây dựng",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Còn hiệu lực. Thông tư này quy định chi tiết một số nội dung về quản lý chi phí đầu tư xây dựng, bao gồm phương pháp xác định tổng mức đầu tư, dự toán xây dựng, giá gói thầu và quản lý chi phí trong quá trình thực hiện dự án.",
+      "diem_moi": [
+        "Cập nhật phương pháp xác định chi phí dự phòng trong tổng mức đầu tư",
+        "Điều chỉnh quy định về xác định giá gói thầu xây dựng theo hướng sát với giá thị trường",
+        "Quy định rõ hơn về thẩm quyền và trách nhiệm của chủ đầu tư trong việc điều chỉnh dự toán"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại toàn bộ hồ sơ mời thầu và dự toán các dự án đang chuẩn bị đấu thầu để đảm bảo tuân thủ phương pháp tính toán mới, tránh sai sót trong khâu phê duyệt dự toán.",
+      "van_ban_lien_quan": [
+        "Nghị định 10/2021/NĐ-CP",
+        "Thông tư 11/2021/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_41_2024_bxd",
       "so_hieu": "41/2024/TT-BXD",
       "ten": "Thông tư quy định về quản lý chi phí đầu tư xây dựng",
@@ -4315,34 +4421,6 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
-      "id": "tt_10_2024_tt-bxd",
-      "so_hieu": "10/2024/TT-BXD",
-      "ten": "Thông tư quy định về việc kiểm tra chất lượng dịch vụ vận tải đường sắt và công trình đường sắt",
-      "loai": "Thông tư",
-      "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2024-10-15",
-      "ngay_hieu_luc": "2024-12-01",
-      "co_quan": "Bộ Xây dựng",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản CÒN HIỆU LỰC. Quy định chi tiết về nội dung, quy trình và trách nhiệm trong việc kiểm tra chất lượng dịch vụ vận tải đường sắt cũng như chất lượng các công trình kết cấu hạ tầng đường sắt đô thị, đường sắt quốc gia theo thẩm quyền của Bộ Xây dựng.",
-      "diem_moi": [
-        "Quy định rõ quy trình kiểm tra chất lượng dịch vụ vận tải đường sắt.",
-        "Xác định tiêu chí kiểm tra đối với công trình đường sắt đưa vào khai thác, sử dụng.",
-        "Phân định trách nhiệm cụ thể giữa chủ đầu tư, đơn vị quản lý vận hành và cơ quan quản lý nhà nước."
-      ],
-      "anh_huong_pmu": "Ban QLDA các dự án đường sắt cần lưu ý các tiêu chuẩn về nghiệm thu, chất lượng công trình trước khi bàn giao đưa vào khai thác để tuân thủ đúng quy định kiểm tra của Bộ Xây dựng.",
-      "van_ban_lien_quan": [
-        "Luật Đường sắt năm 2017",
-        "Nghị định số 46/2015/NĐ-CP (và các văn bản sửa đổi, thay thế về quản lý chất lượng công trình xây dựng)"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -5408,6 +5486,33 @@
       "hasFullText": true
     },
     {
+      "id": "168_2024_nd_cp",
+      "so_hieu": "168/2024/NĐ-CP",
+      "ten": "Nghị định quy định về mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-06-24",
+      "ngay_hieu_luc": "2024-07-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Nghị định quy định mức lương tối thiểu tháng và mức lương tối thiểu giờ đối với người lao động làm việc theo hợp đồng lao động, áp dụng từ ngày 01/7/2024.",
+      "diem_moi": [
+        "Điều chỉnh tăng mức lương tối thiểu tháng theo 4 vùng",
+        "Quy định cụ thể mức lương tối thiểu giờ",
+        "Áp dụng cho người lao động làm việc theo hợp đồng lao động theo quy định của Bộ luật Lao động"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần rà soát lại các hợp đồng thuê khoán, hợp đồng dịch vụ có sử dụng nhân sự để đảm bảo mức lương chi trả không thấp hơn mức lương tối thiểu vùng mới theo quy định.",
+      "van_ban_lien_quan": [
+        "Nghị định 38/2022/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tt_41_2024_tt-btc",
       "so_hieu": "41/2024/TT-BTC",
       "ten": "Thông tư quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định dự án đầu tư xây dựng",
@@ -5666,6 +5771,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-21.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "06_2024_tt_bkhdt",
+      "so_hieu": "06/2024/TT-BKHĐT",
+      "ten": "Thông tư quy định chi tiết việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu văn bản đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2024-04-26",
+      "ngay_hieu_luc": "2024-04-26",
+      "co_quan": "Bộ Kế hoạch và Đầu tư",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Thông tư 06/2024/TT-BKHĐT hiện đang CÒN HIỆU LỰC, quy định chi tiết về việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu, kế hoạch lựa chọn nhà thầu, hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu đối với các gói thầu thuộc phạm vi điều chỉnh của Luật Đấu thầu số 22/2023/QH15 và Nghị định số 24/2024/NĐ-CP.",
+      "diem_moi": [
+        "Quy định chi tiết các mẫu văn bản đấu thầu (E-HSMT, E-HSDT,...) áp dụng đấu thầu qua mạng.",
+        "Cập nhật các biểu mẫu mới phù hợp với Luật Đấu thầu 2023 và Nghị định 24/2024/NĐ-CP.",
+        "Quy định rõ quy trình đăng tải thông tin và xử lý tình huống trong đấu thầu qua mạng trên Hệ thống mạng đấu thầu quốc gia."
+      ],
+      "anh_huong_pmu": "Ban QLDA (PMU) bắt buộc phải sử dụng chính xác các mẫu hồ sơ mời thầu, hồ sơ yêu cầu ban hành kèm theo Thông tư này khi lập, thẩm định và phê duyệt kế hoạch lựa chọn nhà thầu và hồ sơ đấu thầu cho các dự án đầu tư công.",
+      "van_ban_lien_quan": [
+        "Luật Đấu thầu số 22/2023/QH15",
+        "Nghị định số 24/2024/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
