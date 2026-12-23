@@ -6091,6 +6091,24 @@
               "categoryName": "An toàn - Bảo vệ Môi trường",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_5997_1995",
+              "docCode": "TCVN 5997:1995",
+              "title": "Chất lượng nước - Lấy mẫu - Hướng dẫn bảo quản và xử lý mẫu",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_170",
+              "docCode": "TCVN 170:1989",
+              "title": "Cần trục - Quy tắc an toàn về thiết kế và chế tạo",
+              "categoryId": "tcvn-an-toan-bvmt",
+              "categoryName": "An toàn - Bảo vệ Môi trường",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -10013,6 +10031,15 @@
               "categoryName": "Vật liệu Xây dựng",
               "isDocx": false,
               "articleCount": 5
+            },
+            {
+              "id": "tcvn_6522_1999",
+              "docCode": "TCVN 6522:1999",
+              "title": "Nhựa đường lỏng - Phương pháp xác định độ nhớt động học",
+              "categoryId": "tcvn-vat-lieu",
+              "categoryName": "Vật liệu Xây dựng",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },
@@ -12878,6 +12905,24 @@
               "id": "tcxdvn_160",
               "docCode": "TCXDVN 160:1987",
               "title": "Quy phạm nghiệm thu các công trình xây dựng",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcxdvn_274",
+              "docCode": "TCXDVN 274:2002",
+              "title": "Tiêu chuẩn xây dựng Việt Nam về Lưới khống chế mặt bằng - Quy phạm đo vẽ bản đồ địa hình",
+              "categoryId": "tcvn-thi-cong-nghiem-thu",
+              "categoryName": "Thi công & Nghiệm thu",
+              "isDocx": false,
+              "articleCount": 5
+            },
+            {
+              "id": "tcvn_6700",
+              "docCode": "TCVN 6700:2000",
+              "title": "Mối hàn kim loại - Quy trình hàn và chấp nhận các quy trình hàn cho vật liệu kim loại - Quy định chung",
               "categoryId": "tcvn-thi-cong-nghiem-thu",
               "categoryName": "Thi công & Nghiệm thu",
               "isDocx": false,
@@ -16120,6 +16165,15 @@
               "categoryName": "Tiêu chuẩn Thiết kế",
               "isDocx": false,
               "articleCount": 3
+            },
+            {
+              "id": "tcvn_6834",
+              "docCode": "TCVN 6834:2001",
+              "title": "Tiêu chuẩn quốc gia về thiết bị nâng - Phân loại",
+              "categoryId": "tcvn-thiet-ke",
+              "categoryName": "Tiêu chuẩn Thiết kế",
+              "isDocx": false,
+              "articleCount": 5
             }
           ]
         },

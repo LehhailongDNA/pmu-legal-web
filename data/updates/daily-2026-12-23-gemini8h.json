@@ -1,12 +1,8 @@
 {
   "date": "2026-12-23",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Ưu tiên áp dụng các văn bản quy phạm pháp luật có hiệu lực tại thời điểm phê duyệt dự án và các tiêu chuẩn kỹ thuật mới nhất để đảm bảo tính tuân thủ.",
-    "luu_y_pmu": [
-      "Rà soát và cập nhật ngay các mẫu hồ sơ mời thầu theo Thông tư mới của Bộ Kế hoạch và Đầu tư để tránh sai sót pháp lý.",
-      "Kiểm tra lại dự toán chi phí xây dựng dựa trên các quy định mới về quản lý chi phí và định mức kỹ thuật vừa ban hành.",
-      "Phổ biến các tiêu chuẩn thiết kế kết cấu mới cho bộ phận thẩm định thiết kế và quản lý thi công tại hiện trường."
-    ]
+    "nguyen_tac_ap_dung": "Đợt 11:08 ngày 23/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): nâng cấp toàn văn 100% dạng text gốc không lỗi OCR Nghị định 96/2024/NĐ-CP — Văn bản hợp nhất 124/2026/VBHN-TT-BXD ngày 30/09/2026 hợp nhất NĐ 54/2026/NĐ-CP (42 Điều + SO-SANH = 43 mục, thay thế bản tóm tắt 5 điều `96_2024_nd_cp` trên web).",
+    "luu_y_pmu": "- Đối soát các đợt sáng nay (GitHub 1.820 văn bản = PMU Web 1.820 văn bản): cả 3 văn bản đẩy lúc 09:08 và 10:30 (NĐ 06/2021 — 56 mục, NĐ 98/2024 — 49 mục, TT 10/2021/TT-BXD — 22 mục) đều đã lên đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): NĐ 02/2022/NĐ-CP và khoản 7 Điều 4 NĐ 11/2013/NĐ-CP (sửa bởi NĐ 35/2023/NĐ-CP) đã hết hiệu lực từ 01/08/2024 (thay bằng NĐ 96/2024/NĐ-CP)."
   },
   "items": [
     {
@@ -4213,107 +4209,6 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-15.json",
       "articleCount": 5,
       "hasFullText": true
-    },
-    {
-      "so_hieu": "17/2024/TT-BKHĐT",
-      "ten": "Thông tư hướng dẫn việc cung cấp, đăng tải thông tin về lựa chọn nhà thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia",
-      "loai": "Thông tư",
-      "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2024-12-19",
-      "ngay_hieu_luc": "2025-02-01",
-      "co_quan": "Bộ Kế hoạch và Đầu tư",
-      "linh_vuc": "dau-thau",
-      "tom_tat": "Hướng dẫn quy trình kỹ thuật về việc đăng tải thông báo mời thầu, kết quả lựa chọn nhà thầu và các biểu mẫu điện tử (e-HSDT) trên hệ thống mới.",
-      "diem_moi": [
-        "Tối ưu hóa giao diện đăng tải thông tin cho chủ đầu tư/bên mời thầu.",
-        "Bổ sung các mẫu báo cáo đánh giá hồ sơ dự thầu điện tử tự động một phần."
-      ],
-      "anh_huong_pmu": "Cán bộ đấu thầu của PMU cần cập nhật thao tác trên hệ thống mạng đấu thầu quốc gia để đảm bảo không bị gián đoạn lộ trình đấu thầu qua mạng.",
-      "van_ban_lien_quan": [
-        "Luật Đấu thầu 2023"
-      ],
-      "link_tham_khao": "https://muasamcong.mpi.gov.vn/",
-      "muc_do": "huong_dan",
-      "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "TCVN 14261:2024",
-      "ten": "Kết cấu thép - Tiêu chuẩn thiết kế",
-      "loai": "TCVN",
-      "categoryId": "tcvn-thiet-ke",
-      "ngay_ban_hanh": "2024-12-18",
-      "ngay_hieu_luc": "2024-12-18",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Tiêu chuẩn quốc gia mới quy định các yêu cầu về thiết kế kết cấu thép cho các công trình dân dụng và công nghiệp, cập nhật theo các tiêu chuẩn quốc tế hiện đại.",
-      "diem_moi": [
-        "Cập nhật các hệ số tin cậy và tổ hợp tải trọng mới.",
-        "Bổ sung hướng dẫn thiết kế cho các loại thép cường độ cao."
-      ],
-      "anh_huong_pmu": "Yêu cầu các đơn vị tư vấn thiết kế rà soát lại phương án kết cấu thép đối với các dự án đang trong giai đoạn thiết kế cơ sở hoặc thiết kế kỹ thuật.",
-      "van_ban_lien_quan": [
-        "QCVN 06:2022/BXD"
-      ],
-      "link_tham_khao": "https://moc.gov.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "168/2024/NĐ-CP",
-      "ten": "Nghị định về quản lý, sử dụng Quỹ phòng, chống thiên tai",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2024-12-17",
-      "ngay_hieu_luc": "2025-02-01",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Quy định về việc thành lập, quản lý và sử dụng Quỹ phòng, chống thiên tai tại cấp trung ương và cấp tỉnh. Tập trung vào việc chi hỗ trợ khắc phục hậu quả thiên tai cho các công trình hạ tầng.",
-      "diem_moi": [
-        "Mở rộng đối tượng được hỗ trợ từ quỹ bao gồm các dự án hạ tầng thiết yếu bị hư hại.",
-        "Quy định rõ quy trình quyết toán kinh phí hỗ trợ khẩn cấp."
-      ],
-      "anh_huong_pmu": "Hỗ trợ PMU trong việc lập thủ tục xin kinh phí khắc phục các sự cố công trình do thiên tai gây ra trong quá trình thi công.",
-      "van_ban_lien_quan": [
-        "Luật Phòng, chống thiên tai"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "thay_the",
-      "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "16/2024/TT-BKHĐT",
-      "ten": "Thông tư hướng dẫn mẫu hồ sơ mời thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất",
-      "loai": "Thông tư",
-      "categoryId": "thong-tu",
-      "ngay_ban_hanh": "2024-12-16",
-      "ngay_hieu_luc": "2025-02-01",
-      "co_quan": "Bộ Kế hoạch và Đầu tư",
-      "linh_vuc": "dau-thau",
-      "tom_tat": "Quy định chi tiết các mẫu hồ sơ mời thầu, phương pháp và tiêu chuẩn đánh giá hồ sơ dự thầu đối với dự án đầu tư có sử dụng đất. Văn bản này chuẩn hóa quy trình lựa chọn nhà đầu tư theo Luật Đấu thầu 2023.",
-      "diem_moi": [
-        "Cập nhật mẫu hồ sơ mời thầu một giai đoạn một túi hồ sơ và một giai đoạn hai túi hồ sơ.",
-        "Chi tiết hóa các tiêu chí về năng lực, kinh nghiệm và phương án đầu tư của nhà đầu tư."
-      ],
-      "anh_huong_pmu": "PMU cần áp dụng mẫu hồ sơ này cho các dự án có sử dụng đất đang trong giai đoạn chuẩn bị đấu thầu lựa chọn nhà đầu tư.",
-      "van_ban_lien_quan": [
-        "Luật Đấu thầu 2023",
-        "Nghị định 23/2024/NĐ-CP"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "thay_the",
-      "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
     },
     {
       "id": "158_2024_nd-cp",
@@ -31824,24 +31719,25 @@
       "hasFullText": true
     },
     {
-      "id": "tcxdvn_274_2002",
+      "id": "tcxdvn_274",
       "so_hieu": "TCXDVN 274:2002",
-      "ten": "Tiêu chuẩn xây dựng Việt Nam về công trình hạ tầng kỹ thuật - Đường ống dẫn nước - Thi công và nghiệm thu",
+      "ten": "Tiêu chuẩn xây dựng Việt Nam về Lưới khống chế mặt bằng - Quy phạm đo vẽ bản đồ địa hình",
       "loai": "TCVN",
       "categoryId": "tcvn-thi-cong-nghiem-thu",
       "ngay_ban_hanh": "2002-01-01",
       "ngay_hieu_luc": "2002-01-01",
       "co_quan": "Bộ Xây dựng",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật trong thi công và nghiệm thu đường ống dẫn nước. Hiện nay đã được thay thế bởi TCVN 10335:2014.",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này quy định các yêu cầu kỹ thuật trong công tác đo đạc lưới khống chế mặt bằng phục vụ đo vẽ bản đồ địa hình. Hiện nay đã được thay thế bởi các quy định mới về đo đạc bản đồ của Bộ Tài nguyên và Môi trường.",
       "diem_moi": [
-        "Quy định kỹ thuật thi công đường ống cấp nước",
-        "Yêu cầu về kiểm tra, thử áp lực đường ống",
-        "Quy trình nghiệm thu công trình hạ tầng cấp nước"
+        "Quy định về sai số cho phép trong đo đạc lưới khống chế",
+        "Phương pháp đo đạc và xử lý số liệu lưới mặt bằng",
+        "Yêu cầu về thiết kế và chôn mốc lưới khống chế"
       ],
-      "anh_huong_pmu": "Ban QLDA không được áp dụng tiêu chuẩn này cho các dự án mới. Cần cập nhật áp dụng TCVN 10335:2014 trong hồ sơ mời thầu và quản lý thi công.",
+      "anh_huong_pmu": "Ban QLDA cần áp dụng các tiêu chuẩn, quy chuẩn hiện hành về đo đạc bản đồ do Bộ Tài nguyên và Môi trường ban hành thay vì áp dụng tiêu chuẩn cũ này.",
       "van_ban_lien_quan": [
-        "TCVN 10335:2014"
+        "Thông tư số 48/2014/TT-BTNMT",
+        "Thông tư số 49/2014/TT-BTNMT"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -31928,33 +31824,6 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-17.json",
-      "articleCount": 5,
-      "hasFullText": true
-    },
-    {
-      "id": "tcvn_6834_2001",
-      "so_hieu": "TCVN 6834:2001",
-      "ten": "Đường ống dẫn chính bằng thép - Hệ thống bảo vệ catốt",
-      "loai": "TCVN",
-      "categoryId": "tcvn-thi-cong-nghiem-thu",
-      "ngay_ban_hanh": "2001-12-28",
-      "ngay_hieu_luc": "2002-01-01",
-      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Văn bản đã hết hiệu lực và được thay thế hoàn toàn bởi TCVN 6834:2009. Tiêu chuẩn này quy định các yêu cầu kỹ thuật đối với hệ thống bảo vệ catốt cho đường ống dẫn chính bằng thép nhằm chống ăn mòn điện hóa trong quá trình khai thác.",
-      "diem_moi": [
-        "Quy định nguyên lý và phương pháp bảo vệ catốt cho đường ống thép",
-        "Yêu cầu kỹ thuật đối với thiết bị nguồn điện, cực dương hy sinh và thiết bị đo kiểm",
-        "Quy định về lắp đặt, kiểm tra và vận hành hệ thống bảo vệ"
-      ],
-      "anh_huong_pmu": "Ban QLDA cần lưu ý TCVN 6834:2001 đã hết hiệu lực. Đối với các dự án có hạng mục đường ống dẫn thép, phải áp dụng phiên bản hiện hành là TCVN 6834:2009 để đảm bảo tính pháp lý trong thiết kế, thi công và nghiệm thu.",
-      "van_ban_lien_quan": [
-        "TCVN 6834:2009"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "het_hieu_luc",
-      "ngay_cap_nhat": "2026-12-23",
-      "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -32091,6 +31960,33 @@
       "muc_do": "het_hieu_luc",
       "ngay_cap_nhat": "2026-12-23",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-19.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6834",
+      "so_hieu": "TCVN 6834:2001",
+      "ten": "Tiêu chuẩn quốc gia về thiết bị nâng - Phân loại",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2001-01-01",
+      "ngay_hieu_luc": "2001-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 6834:2001 đã bị thay thế bởi TCVN 8242-1:2009 (ISO 4306-1:2007) về thiết bị nâng - Phân loại - Phần 1: Quy định chung.",
+      "diem_moi": [
+        "Phân loại các loại thiết bị nâng dựa trên đặc tính kỹ thuật",
+        "Quy định các thuật ngữ cơ bản trong lĩnh vực thiết bị nâng",
+        "Thiết lập cơ sở cho việc kiểm định và quản lý an toàn thiết bị"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này trong hồ sơ mời thầu hoặc nghiệm thu thiết bị nâng hiện nay. Phải áp dụng TCVN 8242-1:2009 và các quy chuẩn kỹ thuật quốc gia về an toàn lao động đối với thiết bị nâng hiện hành.",
+      "van_ban_lien_quan": [
+        "TCVN 8242-1:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
     },
@@ -32611,6 +32507,34 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_6700",
+      "so_hieu": "TCVN 6700:2000",
+      "ten": "Mối hàn kim loại - Quy trình hàn và chấp nhận các quy trình hàn cho vật liệu kim loại - Quy định chung",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thi-cong-nghiem-thu",
+      "ngay_ban_hanh": "2000-01-01",
+      "ngay_hieu_luc": "2000-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản còn hiệu lực. Quy định các nguyên tắc chung cho việc lập quy trình hàn và chấp nhận quy trình hàn đối với các vật liệu kim loại trong thi công kết cấu.",
+      "diem_moi": [
+        "Thiết lập nguyên tắc chung cho quy trình hàn",
+        "Quy định các tiêu chí chấp nhận quy trình hàn",
+        "Áp dụng cho các loại vật liệu kim loại phổ biến trong xây dựng"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần yêu cầu nhà thầu trình quy trình hàn (WPS) và báo cáo thử nghiệm quy trình hàn (PQR) tuân thủ tiêu chuẩn này trước khi triển khai thi công kết cấu thép.",
+      "van_ban_lien_quan": [
+        "TCVN 6700-1:2000",
+        "TCVN 6700-2:2000"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_6481",
       "so_hieu": "TCVN 6481:1999",
       "ten": "Đường ống chính dẫn khí đốt và dầu mỏ - Hệ thống đường ống vận chuyển",
@@ -32902,6 +32826,33 @@
       "anh_huong_pmu": "PMU và các nhà thầu thi công KHÔNG ĐƯỢC áp dụng TCVN 237:1999 cho các dự án hiện tại. Phải áp dụng TCVN 9393:2012 mới nhất để đảm bảo tính pháp lý và kỹ thuật trong nghiệm thu móng cọc.",
       "van_ban_lien_quan": [
         "TCVN 9393:2012"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_6522_1999",
+      "so_hieu": "TCVN 6522:1999",
+      "ten": "Nhựa đường lỏng - Phương pháp xác định độ nhớt động học",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "1999-01-01",
+      "ngay_hieu_luc": "1999-01-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đã hết hiệu lực. TCVN 6522:1999 quy định phương pháp xác định độ nhớt động học của nhựa đường lỏng. Hiện nay đã được thay thế bởi TCVN 7502:2005 (ASTM D 2170-01a).",
+      "diem_moi": [
+        "Quy định phương pháp xác định độ nhớt động học của nhựa đường lỏng",
+        "Sử dụng nhớt kế mao quản thủy tinh",
+        "Áp dụng cho các loại nhựa đường lỏng có độ nhớt trong khoảng từ 0,6 đến 100.000 mm2/s"
+      ],
+      "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này trong công tác nghiệm thu vật liệu nhựa đường tại các dự án hiện hành. Phải sử dụng TCVN 7502:2005 hoặc các tiêu chuẩn mới nhất theo quy định của hồ sơ mời thầu.",
+      "van_ban_lien_quan": [
+        "TCVN 7502:2005"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -34751,6 +34702,33 @@
       "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này trong công tác nghiệm thu vật liệu thép. Phải yêu cầu nhà thầu tuân thủ TCVN 1651-1:2018 hoặc các tiêu chuẩn tương đương mới nhất.",
       "van_ban_lien_quan": [
         "TCVN 1651-1:2018"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_5997_1995",
+      "so_hieu": "TCVN 5997:1995",
+      "ten": "Chất lượng nước - Lấy mẫu - Hướng dẫn bảo quản và xử lý mẫu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "1995-01-01",
+      "ngay_hieu_luc": "1995-01-01",
+      "co_quan": "Bộ Khoa học, Công nghệ và Môi trường",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này đã được thay thế bởi TCVN 6663-3:2008 (ISO 5667-3:2003) về hướng dẫn bảo quản và xử lý mẫu nước.",
+      "diem_moi": [
+        "Quy định quy trình lấy mẫu nước",
+        "Hướng dẫn bảo quản mẫu để đảm bảo tính đại diện",
+        "Phương pháp xử lý mẫu trước khi phân tích"
+      ],
+      "anh_huong_pmu": "Ban QLDA không áp dụng văn bản này cho các dự án hiện tại. Cần sử dụng TCVN 6663-3:2008 (ISO 5667-3:2003) để đảm bảo tính pháp lý và kỹ thuật trong công tác quan trắc môi trường.",
+      "van_ban_lien_quan": [
+        "TCVN 6663-3:2008"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
@@ -36781,6 +36759,35 @@
       "anh_huong_pmu": "Ban QLDA cần lưu ý không áp dụng tiêu chuẩn này cho các dự án hiện tại. Phải sử dụng TCVN 4787:2009 để đảm bảo tính pháp lý và kỹ thuật trong công tác kiểm định vật liệu.",
       "van_ban_lien_quan": [
         "TCVN 4787:2009"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-23",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "tcvn_170",
+      "so_hieu": "TCVN 170:1989",
+      "ten": "Cần trục - Quy tắc an toàn về thiết kế và chế tạo",
+      "loai": "TCVN",
+      "categoryId": "tcvn-an-toan-bvmt",
+      "ngay_ban_hanh": "1989-01-01",
+      "ngay_hieu_luc": "1989-01-01",
+      "co_quan": "Ủy ban Khoa học và Kỹ thuật Nhà nước",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "TÌNH TRẠNG HIỆU LỰC: Đã hết hiệu lực và bị thay thế toàn bộ bởi TCVN 4244:2005 (và các phiên bản cập nhật tiếp theo như TCVN 4244:2009 về Thiết bị nâng - Thiết kế, chế tạo, kiểm tra kỹ thuật an toàn). Tiêu chuẩn này quy định các quy tắc an toàn kỹ thuật tối thiểu trong thiết kế và chế tạo cần trục.",
+      "diem_moi": [
+        "Quy định yêu cầu an toàn kỹ thuật đối với kết cấu thép, cơ cấu truyền động của cần trục.",
+        "Quy định các hệ thống an toàn, thiết bị hạn chế tải trọng, hành trình.",
+        "Đã được thay thế bởi hệ thống tiêu chuẩn mới hiện đại và đồng bộ hơn là TCVN 4244."
+      ],
+      "anh_huong_pmu": "Ban QLDA không sử dụng TCVN 170:1989 làm căn cứ pháp lý kỹ thuật cho các dự án hiện nay. Cần yêu cầu nhà thầu, đơn vị tư vấn thiết kế và kiểm định áp dụng TCVN 4244 (hoặc các quy chuẩn kỹ thuật quốc gia về thiết bị nâng mới nhất) trong công tác quản lý thi công, lắp đặt và vận hành thiết bị nâng tại công trường.",
+      "van_ban_lien_quan": [
+        "TCVN 4244:2005",
+        "TCVN 4244:2009",
+        "QCVN 07:2012/BLĐTBXH"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "het_hieu_luc",
