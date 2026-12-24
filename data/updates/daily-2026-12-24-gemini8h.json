@@ -1,12 +1,8 @@
 {
   "date": "2026-12-24",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực tại thời điểm ký kết hợp đồng và quy định chuyển tiếp tại các Nghị định mới ban hành.",
-    "luu_y_pmu": [
-      "Rà soát lại danh mục tiêu chuẩn kỹ thuật trong hồ sơ thiết kế để cập nhật các TCVN mới công bố.",
-      "Kiểm tra các quy định về nạo vét và hành lang bảo vệ nguồn nước đối với các dự án hạ tầng giao thông thủy.",
-      "Cập nhật kế hoạch lựa chọn nhà thầu theo các phân kỳ quy hoạch ngành quốc gia vừa được phê duyệt."
-    ]
+    "nguyen_tac_ap_dung": "Đợt 11:09 ngày 24/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn Nghị định 207/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026 — 54 Điều + SO-SANH = 55 mục) quy định chi tiết Luật Xây dựng 135/2025/QH15 về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng (Nhóm 1 Xây dựng).",
+    "luu_y_pmu": "- Đối soát các đợt sáng nay (GitHub 1.887 văn bản = PMU Web 1.887 văn bản): cả 3 văn bản Luật Xây dựng 135/2025/QH15 đẩy lúc 09:42 và 10:31 (TT 32/2026/TT-BXD — 9 mục, TT 36/2026/TT-BXD — 17 mục, NĐ 206/2026/NĐ-CP — 39 mục) đều đã lên đủ 100% trên cả hai nơi!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Từ 01/07/2026, Nghị định 06/2021/NĐ-CP (cùng các sửa đổi 35/2023, 175/2024, 14/2026, 67/2026) hết hiệu lực hoàn toàn (thay thế bằng Nghị định 207/2026/NĐ-CP); đồng thời bãi bỏ Điều 8 NĐ 140/2025/NĐ-CP, Điều 13 NĐ 144/2025/NĐ-CP, khoản 4 Điều 9 và Điều 38 NĐ 11/2013/NĐ-CP."
   },
   "items": [
     {
@@ -6048,80 +6044,31 @@
       "hasFullText": true
     },
     {
-      "so_hieu": "434/QĐ-TTg",
-      "ten": "Quyết định phê duyệt Quy hoạch tỉnh Ninh Thuận thời kỳ 2021-2030, tầm nhìn đến năm 2050",
-      "loai": "Quyết định",
-      "categoryId": "quyet-dinh",
-      "ngay_ban_hanh": "2024-05-22",
-      "ngay_hieu_luc": "2024-05-22",
-      "co_quan": "Thủ tướng Chính phủ",
-      "linh_vuc": "quy-hoach",
-      "tom_tat": "Xác định không gian phát triển, danh mục dự án ưu tiên đầu tư trên địa bàn tỉnh Ninh Thuận bao gồm hạ tầng năng lượng và giao thông.",
-      "diem_moi": [
-        "Tập trung vào trung tâm năng lượng tái tạo quốc gia",
-        "Định hướng phát triển các khu kinh tế ven biển"
-      ],
-      "anh_huong_pmu": "Cơ sở để PMU lập báo cáo nghiên cứu tiền khả thi cho các dự án hạ tầng mới tại khu vực Nam Trung Bộ.",
-      "van_ban_lien_quan": [
-        "Luật Quy hoạch 2017"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-24",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "57/2024/NĐ-CP",
-      "ten": "Nghị định quản lý hoạt động nạo vét trong vùng nước cảng biển và vùng nước đường thủy nội địa",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2024-05-20",
-      "ngay_hieu_luc": "2024-07-05",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "xay-dung",
-      "tom_tat": "Quy định về quản lý hoạt động nạo vét, bao gồm nạo vét duy tu và nạo vét kết hợp thu hồi sản phẩm. Phân cấp mạnh mẽ cho địa phương trong việc quản lý dự án nạo vét.",
-      "diem_moi": [
-        "Đơn giản hóa thủ tục chấp thuận phương án nạo vét",
-        "Quy định rõ trách nhiệm về bảo vệ môi trường và đổ thải bùn nạo vét"
-      ],
-      "anh_huong_pmu": "Các PMU giao thông cần rà soát lại phương án đổ thải và tận dụng sản phẩm nạo vét làm vật liệu san lấp.",
-      "van_ban_lien_quan": [
-        "Luật Giao thông đường thủy nội địa",
-        "Nghị định 159/2018/NĐ-CP"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "thay_the",
-      "ngay_cap_nhat": "2026-12-24",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
+      "id": "56_2024_nd_cp",
       "so_hieu": "56/2024/NĐ-CP",
-      "ten": "Nghị định sửa đổi, bổ sung một số điều của các Nghị định liên quan đến hoạt động vận tải thủy nội địa",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 55/2011/NĐ-CP ngày 04 tháng 7 năm 2011 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của tổ chức pháp chế",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2024-05-18",
-      "ngay_hieu_luc": "2024-05-18",
+      "ngay_hieu_luc": "2024-07-01",
       "co_quan": "Chính phủ",
       "linh_vuc": "xay-dung",
-      "tom_tat": "Sửa đổi các quy định về điều kiện kinh doanh, cấp phép xây dựng bến thủy nội địa và các công trình phụ trợ hạ tầng thủy lợi.",
+      "tom_tat": "Tình trạng hiệu lực: Còn hiệu lực. Nghị định này sửa đổi, bổ sung một số điều của Nghị định số 55/2011/NĐ-CP nhằm nâng cao năng lực, hiệu quả công tác pháp chế tại các cơ quan, tổ chức, đơn vị sự nghiệp công lập và doanh nghiệp nhà nước, bao gồm cả các Ban Quản lý dự án (PMU).",
       "diem_moi": [
-        "Cắt giảm thủ tục hành chính trong cấp phép thi công công trình dưới nước",
-        "Mở rộng đối tượng được phép đầu tư hạ tầng bến thủy"
+        "Bổ sung và làm rõ hơn nhiệm vụ, quyền hạn của tổ chức pháp chế trong công tác tham mưu xây dựng, thẩm định văn bản quy phạm pháp luật và hoàn thiện thể chế.",
+        "Quy định chi tiết hơn về tiêu chuẩn, chế độ chính sách đối với người làm công tác pháp chế.",
+        "Tăng cường trách nhiệm của người đứng đầu cơ quan, tổ chức trong việc củng cố và kiện toàn tổ chức pháp chế."
       ],
-      "anh_huong_pmu": "Rút ngắn thời gian xin phép thi công các hạng mục cầu, cảng thuộc dự án.",
+      "anh_huong_pmu": "PMU cần rà soát lại cơ cấu tổ chức bộ máy pháp chế (hoặc bộ phận kiêm nhiệm làm công tác pháp chế), bảo đảm thực hiện đúng các nhiệm vụ tư vấn pháp lý, thẩm định hợp đồng và tham gia giải quyết tranh chấp theo quy định mới.",
       "van_ban_lien_quan": [
-        "Nghị định 08/2021/NĐ-CP"
+        "Nghị định số 55/2011/NĐ-CP"
       ],
-      "link_tham_khao": "https://thuvienphapluat.vn/",
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "sua_doi",
       "ngay_cap_nhat": "2026-12-24",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-24.json",
+      "articleCount": 5,
+      "hasFullText": true
     },
     {
       "id": "02_2024_tt_bxd",
@@ -6151,31 +6098,6 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
-    },
-    {
-      "so_hieu": "425/QĐ-TTg",
-      "ten": "Quyết định ban hành Kế hoạch thực hiện Quy hoạch phát triển điện lực quốc gia thời kỳ 2021-2030 (Quy hoạch điện VIII)",
-      "loai": "Quyết định",
-      "categoryId": "quyet-dinh",
-      "ngay_ban_hanh": "2024-05-17",
-      "ngay_hieu_luc": "2024-05-17",
-      "co_quan": "Thủ tướng Chính phủ",
-      "linh_vuc": "quy-hoach",
-      "tom_tat": "Chi tiết hóa danh mục các dự án nguồn điện và lưới điện truyền tải ưu tiên đầu tư, lộ trình thực hiện và nguồn vốn.",
-      "diem_moi": [
-        "Phân bổ công suất cụ thể cho từng địa phương",
-        "Ưu tiên các dự án lưới điện giải tỏa công suất năng lượng tái tạo"
-      ],
-      "anh_huong_pmu": "Các PMU ngành điện và hạ tầng cần bám sát danh mục để triển khai công tác chuẩn bị đầu tư.",
-      "van_ban_lien_quan": [
-        "Quyết định 500/QĐ-TTg"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn/",
-      "muc_do": "huong_dan",
-      "ngay_cap_nhat": "2026-12-24",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
     },
     {
       "id": "54_2024_nd_cp",
@@ -6534,6 +6456,7 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_13967_2024",
       "so_hieu": "TCVN 13967:2024",
       "ten": "Tiêu chuẩn quốc gia TCVN 13967:2024 về Công trình ngầm đô thị - Mạng lưới đường ống kỹ thuật hạ tầng đô thị - Quy chuẩn, tiêu chuẩn áp dụng trong khảo sát, thiết kế và thi công",
       "loai": "TCVN",
@@ -6556,7 +6479,6 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
-      "id": "tcvn_13967_2024",
       "ngay_cap_nhat": "2026-12-24",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-24.json",
       "articleCount": 5,
@@ -20861,6 +20783,34 @@
       "hasFullText": true
     },
     {
+      "id": "425_qd_ttg",
+      "so_hieu": "425/QĐ-TTg",
+      "ten": "Quyết định về việc phê duyệt danh mục các chương trình, dự án sử dụng vốn ODA và vốn vay ưu đãi của các nhà tài trợ nước ngoài giai đoạn 2011-2015 hoặc các dự án cụ thể theo từng thời kỳ của Thủ tướng Chính phủ",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2013-03-29",
+      "ngay_hieu_luc": "2013-03-29",
+      "co_quan": "Thủ tướng Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này thuộc nhóm quyết định cá biệt của Thủ tướng Chính phủ phê duyệt danh mục dự án ODA cụ thể, hiện đã ĐÃ HẾT HIỆU LỰC do đã kết thúc giai đoạn thực hiện (giai đoạn 2011-2015) và được thay thế bằng các quyết định phân bổ, phê duyệt danh mục dự án ODA và vốn vay ưu đãi cho các giai đoạn trung hạn tiếp theo (2016-2020, 2021-2025).",
+      "diem_moi": [
+        "Phê duyệt danh mục các chương trình, dự án sử dụng vốn ODA và vay ưu đãi nước ngoài.",
+        "Xác định cơ quan chủ quản, chủ dự án và cơ cấu nguồn vốn cho từng dự án cụ thể trong danh mục.",
+        "Làm căn cứ để các Ban Quản lý dự án (PMU) triển khai lập và phê duyệt văn kiện dự án."
+      ],
+      "anh_huong_pmu": "Đối với các PMU đang triển khai dự án, cần rà soát lại giai đoạn hiệu lực của quyết định phê duyệt danh mục ODA tương ứng với dự án mình đang quản lý. Các quyết định dạng này thường mang tính cá biệt cho từng giai đoạn và đã hoàn thành mục tiêu.",
+      "van_ban_lien_quan": [
+        "Các Quyết định của Thủ tướng Chính phủ phê duyệt danh mục dự án ODA giai đoạn tiếp theo (2016-2020 và 2021-2025)",
+        "Nghị định số 114/2021/NĐ-CP về quản lý và sử dụng vốn hỗ trợ phát triển chính thức (ODA) và vốn vay ưu đãi của nhà tài trợ nước ngoài"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-24.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "11_2013_nd-cp",
       "so_hieu": "11/2013/NĐ-CP",
       "ten": "Nghị định về quản lý đầu tư phát triển đô thị",
@@ -29174,6 +29124,34 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-24",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-18.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "434_qd_ttg",
+      "so_hieu": "434/QĐ-TTg",
+      "ten": "Quyết định 434/QĐ-TTg ngày 20/02/2007 của Thủ tướng Chính phủ về việc phê duyệt Đề án cải cách hành chính trong lĩnh vực xây dựng",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2007-02-20",
+      "ngay_hieu_luc": "2007-02-20",
+      "co_quan": "Thủ tướng Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Đã hết hiệu lực. Văn bản này tập trung vào cải cách thủ tục hành chính trong lĩnh vực xây dựng giai đoạn 2007-2010. Hiện nay đã được thay thế bởi các Nghị định về quản lý dự án đầu tư xây dựng và các văn bản về cải cách hành chính mới của Chính phủ.",
+      "diem_moi": [
+        "Đơn giản hóa thủ tục cấp phép xây dựng",
+        "Phân cấp quản lý dự án đầu tư xây dựng",
+        "Công khai hóa quy trình giải quyết thủ tục hành chính"
+      ],
+      "anh_huong_pmu": "Văn bản đã hết hiệu lực, PMU cần áp dụng các quy định hiện hành tại Nghị định 15/2021/NĐ-CP và các văn bản hướng dẫn mới nhất về thủ tục hành chính trong đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "Nghị định 15/2021/NĐ-CP",
+        "Nghị định 10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "het_hieu_luc",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-24.json",
       "articleCount": 5,
       "hasFullText": true
     },

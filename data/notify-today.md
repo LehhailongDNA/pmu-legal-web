@@ -1,10 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-24 11:58 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-24 12:14 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1473** (mới so với khung trước: **5**)
-- Tổng văn bản khung cập nhật: **1482** | Tạo mới: **4** | Nâng cấp toàn văn: **1466** (10516 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1472** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1482** | Tạo mới: **0** | Nâng cấp toàn văn: **1470** (10522 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực tại thời điểm ký kết hợp đồng và quy định chuyển tiếp tại các Nghị định mới ban hành.
-> **Lưu ý PMU:** Rà soát lại danh mục tiêu chuẩn kỹ thuật trong hồ sơ thiết kế để cập nhật các TCVN mới công bố.,Kiểm tra các quy định về nạo vét và hành lang bảo vệ nguồn nước đối với các dự án hạ tầng giao thông thủy.,Cập nhật kế hoạch lựa chọn nhà thầu theo các phân kỳ quy hoạch ngành quốc gia vừa được phê duyệt.
+> **Nguyên tắc áp dụng:** Đợt 11:09 ngày 24/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn Nghị định 207/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026 — 54 Điều + SO-SANH = 55 mục) quy định chi tiết Luật Xây dựng 135/2025/QH15 về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng (Nhóm 1 Xây dựng).
+> **Lưu ý PMU:** - Đối soát các đợt sáng nay (GitHub 1.887 văn bản = PMU Web 1.887 văn bản): cả 3 văn bản Luật Xây dựng 135/2025/QH15 đẩy lúc 09:42 và 10:31 (TT 32/2026/TT-BXD — 9 mục, TT 36/2026/TT-BXD — 17 mục, NĐ 206/2026/NĐ-CP — 39 mục) đều đã lên đủ 100% trên cả hai nơi!
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): Từ 01/07/2026, Nghị định 06/2021/NĐ-CP (cùng các sửa đổi 35/2023, 175/2024, 14/2026, 67/2026) hết hiệu lực hoàn toàn (thay thế bằng Nghị định 207/2026/NĐ-CP); đồng thời bãi bỏ Điều 8 NĐ 140/2025/NĐ-CP, Điều 13 NĐ 144/2025/NĐ-CP, khoản 4 Điều 9 và Điều 38 NĐ 11/2013/NĐ-CP.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
