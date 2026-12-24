@@ -1,8 +1,12 @@
 {
   "date": "2026-12-24",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 10:31 ngày 24/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn Nghị định 206/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026 — 38 Điều + SO-SANH = 39 mục) quy định chi tiết về quản lý chi phí đầu tư xây dựng theo Luật Xây dựng 135/2025/QH15 (Nhóm 1 Xây dựng).",
-    "luu_y_pmu": "- Đối soát đợt 09:42 sáng nay (GitHub 1.886 văn bản = PMU Web 1.886 văn bản): cả 2 Thông tư mới hướng dẫn Luật Xây dựng 135/2025/QH15 (TT 32/2026/TT-BXD — 9 mục và TT 36/2026/TT-BXD — 17 mục) đều đã tự động lên đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 10/2021/NĐ-CP ngày 09/02/2021 về quản lý chi phí đầu tư xây dựng đã hết hiệu lực hoàn toàn từ 01/07/2026 (thay thế bằng Nghị định 206/2026/NĐ-CP)."
+    "nguyen_tac_ap_dung": "Ưu tiên áp dụng văn bản chuyên ngành có hiệu lực tại thời điểm ký kết hợp đồng và quy định chuyển tiếp tại các Nghị định mới ban hành.",
+    "luu_y_pmu": [
+      "Rà soát lại danh mục tiêu chuẩn kỹ thuật trong hồ sơ thiết kế để cập nhật các TCVN mới công bố.",
+      "Kiểm tra các quy định về nạo vét và hành lang bảo vệ nguồn nước đối với các dự án hạ tầng giao thông thủy.",
+      "Cập nhật kế hoạch lựa chọn nhà thầu theo các phân kỳ quy hoạch ngành quốc gia vừa được phê duyệt."
+    ]
   },
   "items": [
     {
@@ -1101,6 +1105,42 @@
       "ngay_cap_nhat": "2026-12-24",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1RcdgTBACxJ",
       "articleCount": 39,
+      "hasFullText": true
+    },
+    {
+      "id": "207_2026_nd_cp",
+      "so_hieu": "207/2026/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Xây dựng về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 06/2021/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-06-15",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Phạm Gia Túc",
+      "linh_vuc": "quan-ly-chat-luong",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 54 Điều của Nghị định 207/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026), văn bản trụ cột hướng dẫn Luật Xây dựng 135/2025/QH15 về quản lý chất lượng khảo sát, thiết kế, thi công xây dựng, an toàn lao động, kiểm tra công tác nghiệm thu (Điều 25), bảo hành, bảo trì và xử lý sự cố công trình; thay thế hoàn toàn Nghị định 06/2021/NĐ-CP.",
+      "diem_moi": [
+        "Thay thế hoàn toàn Nghị định 06/2021/NĐ-CP (cùng các sửa đổi 35/2023, 175/2024, 14/2026, 67/2026) từ 01/07/2026 (Điều 52).",
+        "Bãi bỏ Điều 8 NĐ 140/2025/NĐ-CP, Điều 13 NĐ 144/2025/NĐ-CP, khoản 4 Điều 9 và Điều 38 NĐ 11/2013/NĐ-CP.",
+        "Đồng bộ trực tiếp với Điều 57 Luật Xây dựng 135/2025/QH15 và Thông tư 32/2026/TT-BXD về thí nghiệm, quan trắc, kiểm định, giám định và kiểm tra công tác nghiệm thu.",
+        "Quy định rõ điều khoản chuyển tiếp (Điều 53) cho các dự án đã quyết định đầu tư hoặc hồ sơ đã tiếp nhận trước 01/07/2026."
+      ],
+      "anh_huong_pmu": "Văn bản pháp lý gốc bắt buộc hàng ngày của Ban QLDA, Tư vấn giám sát và Nhà thầu thi công từ 01/07/2026 cho toàn bộ quy trình quản lý chất lượng, thí nghiệm/quan trắc, nghiệm thu, kiểm tra công tác nghiệm thu nhà nước (Điều 25), bảo hành, bảo trì và xử lý sự cố công trình.",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "32/2026/TT-BXD",
+        "206/2026/NĐ-CP",
+        "217/2026/NĐ-CP",
+        "06/2021/NĐ-CP",
+        "140/2025/NĐ-CP",
+        "144/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=218450",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/207-ndcp.signed.pdf",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1NQ2kyjRoJ4",
+      "articleCount": 55,
       "hasFullText": true
     },
     {
@@ -6008,6 +6048,82 @@
       "hasFullText": true
     },
     {
+      "so_hieu": "434/QĐ-TTg",
+      "ten": "Quyết định phê duyệt Quy hoạch tỉnh Ninh Thuận thời kỳ 2021-2030, tầm nhìn đến năm 2050",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2024-05-22",
+      "ngay_hieu_luc": "2024-05-22",
+      "co_quan": "Thủ tướng Chính phủ",
+      "linh_vuc": "quy-hoach",
+      "tom_tat": "Xác định không gian phát triển, danh mục dự án ưu tiên đầu tư trên địa bàn tỉnh Ninh Thuận bao gồm hạ tầng năng lượng và giao thông.",
+      "diem_moi": [
+        "Tập trung vào trung tâm năng lượng tái tạo quốc gia",
+        "Định hướng phát triển các khu kinh tế ven biển"
+      ],
+      "anh_huong_pmu": "Cơ sở để PMU lập báo cáo nghiên cứu tiền khả thi cho các dự án hạ tầng mới tại khu vực Nam Trung Bộ.",
+      "van_ban_lien_quan": [
+        "Luật Quy hoạch 2017"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "57/2024/NĐ-CP",
+      "ten": "Nghị định quản lý hoạt động nạo vét trong vùng nước cảng biển và vùng nước đường thủy nội địa",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-20",
+      "ngay_hieu_luc": "2024-07-05",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Quy định về quản lý hoạt động nạo vét, bao gồm nạo vét duy tu và nạo vét kết hợp thu hồi sản phẩm. Phân cấp mạnh mẽ cho địa phương trong việc quản lý dự án nạo vét.",
+      "diem_moi": [
+        "Đơn giản hóa thủ tục chấp thuận phương án nạo vét",
+        "Quy định rõ trách nhiệm về bảo vệ môi trường và đổ thải bùn nạo vét"
+      ],
+      "anh_huong_pmu": "Các PMU giao thông cần rà soát lại phương án đổ thải và tận dụng sản phẩm nạo vét làm vật liệu san lấp.",
+      "van_ban_lien_quan": [
+        "Luật Giao thông đường thủy nội địa",
+        "Nghị định 159/2018/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "thay_the",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "56/2024/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của các Nghị định liên quan đến hoạt động vận tải thủy nội địa",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2024-05-18",
+      "ngay_hieu_luc": "2024-05-18",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Sửa đổi các quy định về điều kiện kinh doanh, cấp phép xây dựng bến thủy nội địa và các công trình phụ trợ hạ tầng thủy lợi.",
+      "diem_moi": [
+        "Cắt giảm thủ tục hành chính trong cấp phép thi công công trình dưới nước",
+        "Mở rộng đối tượng được phép đầu tư hạ tầng bến thủy"
+      ],
+      "anh_huong_pmu": "Rút ngắn thời gian xin phép thi công các hạng mục cầu, cảng thuộc dự án.",
+      "van_ban_lien_quan": [
+        "Nghị định 08/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://thuvienphapluat.vn/",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
       "id": "02_2024_tt_bxd",
       "so_hieu": "02/2024/TT-BXD",
       "ten": "Thông tư quy định chi tiết một số điều của Luật Nhà ở và Luật Kinh doanh bất động sản thuộc thẩm quyền của Bộ Xây dựng",
@@ -6035,6 +6151,31 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-23.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "425/QĐ-TTg",
+      "ten": "Quyết định ban hành Kế hoạch thực hiện Quy hoạch phát triển điện lực quốc gia thời kỳ 2021-2030 (Quy hoạch điện VIII)",
+      "loai": "Quyết định",
+      "categoryId": "quyet-dinh",
+      "ngay_ban_hanh": "2024-05-17",
+      "ngay_hieu_luc": "2024-05-17",
+      "co_quan": "Thủ tướng Chính phủ",
+      "linh_vuc": "quy-hoach",
+      "tom_tat": "Chi tiết hóa danh mục các dự án nguồn điện và lưới điện truyền tải ưu tiên đầu tư, lộ trình thực hiện và nguồn vốn.",
+      "diem_moi": [
+        "Phân bổ công suất cụ thể cho từng địa phương",
+        "Ưu tiên các dự án lưới điện giải tỏa công suất năng lượng tái tạo"
+      ],
+      "anh_huong_pmu": "Các PMU ngành điện và hạ tầng cần bám sát danh mục để triển khai công tác chuẩn bị đầu tư.",
+      "van_ban_lien_quan": [
+        "Quyết định 500/QĐ-TTg"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "huong_dan",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "id": "54_2024_nd_cp",
@@ -6393,7 +6534,6 @@
       "hasFullText": true
     },
     {
-      "id": "tcvn_13967_2024",
       "so_hieu": "TCVN 13967:2024",
       "ten": "Tiêu chuẩn quốc gia TCVN 13967:2024 về Công trình ngầm đô thị - Mạng lưới đường ống kỹ thuật hạ tầng đô thị - Quy chuẩn, tiêu chuẩn áp dụng trong khảo sát, thiết kế và thi công",
       "loai": "TCVN",
@@ -6416,6 +6556,7 @@
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/",
       "muc_do": "moi",
+      "id": "tcvn_13967_2024",
       "ngay_cap_nhat": "2026-12-24",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-24.json",
       "articleCount": 5,
