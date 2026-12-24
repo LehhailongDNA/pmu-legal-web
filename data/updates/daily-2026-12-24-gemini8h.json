@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 09:42 ngày 24/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung đồng thời 02 Thông tư trụ cột mới nhất hướng dẫn Luật Xây dựng 135/2025/QH15 (hiệu lực 01/07/2026) dạng text gốc không lỗi OCR — (1) Thông tư 32/2026/TT-BXD (quản lý chất lượng, hướng dẫn NĐ 207/2026/NĐ-CP) và (2) Thông tư 36/2026/TT-BXD (VBHN 89/2026/VBHN-TT-BXD, quản lý chi phí đầu tư xây dựng, hướng dẫn NĐ 206/2026/NĐ-CP — Nhóm 1 Xây dựng).",
-    "luu_y_pmu": "- Đối soát đợt trước (GitHub 1.884 văn bản = PMU Web 1.884 văn bản): toàn bộ 4 VBHN ngày 23/12 (06/2021, 98/2024, 10/2021/TT-BXD, 96/2024) đều khớp 100% trên cả hai nơi.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Từ 01/07/2026, Thông tư 11/2021/TT-BXD, Thông tư 14/2023/TT-BXD và Điều 1, Phụ lục III, V Thông tư 60/2025/TT-BXD hết hiệu lực hoàn toàn (thay bằng TT 36/2026/TT-BXD); các Điều 2–9 và Điều 19 Thông tư 10/2021/TT-BXD bị bãi bỏ (thay bằng TT 32/2026/TT-BXD)."
+    "nguyen_tac_ap_dung": "Đợt 10:31 ngày 24/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn Nghị định 206/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026 — 38 Điều + SO-SANH = 39 mục) quy định chi tiết về quản lý chi phí đầu tư xây dựng theo Luật Xây dựng 135/2025/QH15 (Nhóm 1 Xây dựng).",
+    "luu_y_pmu": "- Đối soát đợt 09:42 sáng nay (GitHub 1.886 văn bản = PMU Web 1.886 văn bản): cả 2 Thông tư mới hướng dẫn Luật Xây dựng 135/2025/QH15 (TT 32/2026/TT-BXD — 9 mục và TT 36/2026/TT-BXD — 17 mục) đều đã tự động lên đủ 100% trên cả GitHub lẫn PMU Web!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 10/2021/NĐ-CP ngày 09/02/2021 về quản lý chi phí đầu tư xây dựng đã hết hiệu lực hoàn toàn từ 01/07/2026 (thay thế bằng Nghị định 206/2026/NĐ-CP)."
   },
   "items": [
     {
@@ -1066,6 +1066,41 @@
       "ngay_cap_nhat": "2026-12-24",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
       "articleCount": 4,
+      "hasFullText": true
+    },
+    {
+      "id": "206_2026_nd_cp",
+      "so_hieu": "206/2026/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết về quản lý chi phí đầu tư xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 10/2021/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-06-15",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Phạm Gia Túc",
+      "linh_vuc": "quan-ly-chi-phi",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 38 Điều của Nghị định 206/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026), văn bản trụ cột hướng dẫn Luật Xây dựng 135/2025/QH15 về quản lý chi phí đầu tư xây dựng (Sơ bộ TMĐT, Tổng mức đầu tư, Dự toán xây dựng, Dự toán gói thầu, Định mức, Giá xây dựng, Chi phí QLDA & Tư vấn), thay thế hoàn toàn Nghị định 10/2021/NĐ-CP.",
+      "diem_moi": [
+        "Thay thế hoàn toàn Nghị định 10/2021/NĐ-CP từ ngày 01/07/2026 (Điều 38 khoản 3).",
+        "Đồng bộ trực tiếp với Luật Xây dựng mới 135/2025/QH15, Thông tư 36/2026/TT-BXD và Thông tư 37/2026/TT-BXD.",
+        "Trao quyền chủ động rõ hơn cho Chủ đầu tư trong xác định dự toán gói thầu, định mức dự toán công trình và áp dụng định mức nước ngoài.",
+        "Phân định rõ ranh giới quản lý chi phí với hợp đồng xây dựng và quyết toán vốn đầu tư dự án (Điều 38 khoản 2)."
+      ],
+      "anh_huong_pmu": "Văn bản pháp lý gốc số 1 về quản lý chi phí cho mọi Ban QLDA và kỹ sư QS từ 01/07/2026: áp dụng trực tiếp khi lập, thẩm định, phê duyệt và điều chỉnh Sơ bộ TMĐT, Tổng mức đầu tư, Dự toán xây dựng công trình, Dự toán gói thầu, định mức, đơn giá và chi phí QLDA.",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "36/2026/TT-BXD",
+        "37/2026/TT-BXD",
+        "207/2026/NĐ-CP",
+        "217/2026/NĐ-CP",
+        "10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=218454",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/206-ndcp.signed.pdf",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1RcdgTBACxJ",
+      "articleCount": 39,
       "hasFullText": true
     },
     {

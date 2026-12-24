@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-24 10:09 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-24 10:55 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1467** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1476** | Tạo mới: **0** | Nâng cấp toàn văn: **1465** (10413 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1468** (mới so với khung trước: **1**)
+- Tổng văn bản khung cập nhật: **1477** | Tạo mới: **1** | Nâng cấp toàn văn: **1465** (10452 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 09:42 ngày 24/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung đồng thời 02 Thông tư trụ cột mới nhất hướng dẫn Luật Xây dựng 135/2025/QH15 (hiệu lực 01/07/2026) dạng text gốc không lỗi OCR — (1) Thông tư 32/2026/TT-BXD (quản lý chất lượng, hướng dẫn NĐ 207/2026/NĐ-CP) và (2) Thông tư 36/2026/TT-BXD (VBHN 89/2026/VBHN-TT-BXD, quản lý chi phí đầu tư xây dựng, hướng dẫn NĐ 206/2026/NĐ-CP — Nhóm 1 Xây dựng).
-> **Lưu ý PMU:** - Đối soát đợt trước (GitHub 1.884 văn bản = PMU Web 1.884 văn bản): toàn bộ 4 VBHN ngày 23/12 (06/2021, 98/2024, 10/2021/TT-BXD, 96/2024) đều khớp 100% trên cả hai nơi.
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): Từ 01/07/2026, Thông tư 11/2021/TT-BXD, Thông tư 14/2023/TT-BXD và Điều 1, Phụ lục III, V Thông tư 60/2025/TT-BXD hết hiệu lực hoàn toàn (thay bằng TT 36/2026/TT-BXD); các Điều 2–9 và Điều 19 Thông tư 10/2021/TT-BXD bị bãi bỏ (thay bằng TT 32/2026/TT-BXD).
+> **Nguyên tắc áp dụng:** Đợt 10:31 ngày 24/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn Nghị định 206/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026 — 38 Điều + SO-SANH = 39 mục) quy định chi tiết về quản lý chi phí đầu tư xây dựng theo Luật Xây dựng 135/2025/QH15 (Nhóm 1 Xây dựng).
+> **Lưu ý PMU:** - Đối soát đợt 09:42 sáng nay (GitHub 1.886 văn bản = PMU Web 1.886 văn bản): cả 2 Thông tư mới hướng dẫn Luật Xây dựng 135/2025/QH15 (TT 32/2026/TT-BXD — 9 mục và TT 36/2026/TT-BXD — 17 mục) đều đã tự động lên đủ 100% trên cả GitHub lẫn PMU Web!
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): Nghị định 10/2021/NĐ-CP ngày 09/02/2021 về quản lý chi phí đầu tư xây dựng đã hết hiệu lực hoàn toàn từ 01/07/2026 (thay thế bằng Nghị định 206/2026/NĐ-CP).
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
@@ -195,20 +195,20 @@
 - Tóm tắt: Toàn văn nguyên bản Thông tư 31/2026/TT-BXD + Sửa đổi 01:2026 QCVN 04:2021/BXD (nguồn datafiles.chinhphu.vn, hiệu lực 15/12/2026), ghi đè bản lỗi 3 điều giả trên web.
 - PMU làm gì: Thay thế bản tóm tắt 3 điều cũ trên web bằng nguyên văn đầy đủ; áp dụng thẩm định thiết kế chung cư từ 15/12/2026.
 
-### 38. 55/VBHN-BNNMT — Văn bản hợp nhất Thông tư 02/2022/TT-BTNMT quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường (hợp nhất TT 07/2025/TT-BTNMT, TT 09/2026/TT-BNNMT, TT 22/2026/TT-BNNMT)
+### 38. 206/2026/NĐ-CP — Nghị định quy định chi tiết về quản lý chi phí đầu tư xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 10/2021/NĐ-CP)
+- Loại: Nghị định | Trạng thái: ✅ Nguyên văn (39 Điều/Mục) | Hiệu lực: 2026-07-01
+- Tóm tắt: Toàn văn nguyên văn 38 Điều của Nghị định 206/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026), văn bản trụ cột hướng dẫn Luật Xây dựng 135/2025/QH15 về quản lý chi phí đầu tư xây dựng (Sơ bộ TMĐT, Tổng mức đầu tư, Dự toán xây dựng, Dự toán gói thầu, Định mức, Giá xây dựng, Chi phí QLDA & Tư vấn), thay thế hoàn toàn Nghị định 10/2021/NĐ-CP.
+- PMU làm gì: Văn bản pháp lý gốc số 1 về quản lý chi phí cho mọi Ban QLDA và kỹ sư QS từ 01/07/2026: áp dụng trực tiếp khi lập, thẩm định, phê duyệt và điều chỉnh Sơ bộ TMĐT, Tổng mức đầu tư, Dự toán xây dựng công trình, Dự toán gói thầu, định mức, đơn giá và chi phí QLDA.
+
+### 39. 55/VBHN-BNNMT — Văn bản hợp nhất Thông tư 02/2022/TT-BTNMT quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường (hợp nhất TT 07/2025/TT-BTNMT, TT 09/2026/TT-BNNMT, TT 22/2026/TT-BNNMT)
 - Loại: Thông tư | Trạng thái: ✅ Nguyên văn (101 Điều/Mục) | Hiệu lực: 2026-06-01
 - Tóm tắt: Toàn văn nguyên bản 100 Điều hợp nhất TT 02/2022/TT-BTNMT + TT 07/2025 + TT 09/2026 + TT 22/2026 (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh bản cũ ở cuối.
 - PMU làm gì: Căn cứ trực tiếp cho ĐTM, giấy phép môi trường, phân loại chất thải NH/KS và báo cáo BVMT.
 
-### 39. 24/VBHN-BXD — Văn bản hợp nhất Nghị định 100/2024/NĐ-CP quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội
+### 40. 24/VBHN-BXD — Văn bản hợp nhất Nghị định 100/2024/NĐ-CP quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội
 - Loại: Nghị định | Trạng thái: ✅ Nguyên văn (80 Điều/Mục) | Hiệu lực: 2026-05-24
 - Tóm tắt: Toàn văn nguyên bản 79 Điều hợp nhất Nghị định 100/2024/NĐ-CP về phát triển và quản lý nhà ở xã hội (nguồn datafiles.chinhphu.vn), kèm Đánh giá & So sánh ở cuối.
 - PMU làm gì: Áp dụng cho lập dự án NOXH, tính nghĩa vụ quỹ đất 20% và thẩm định giá bán/thuê mua NOXH.
-
-### 40. 24/2026/TT-BXD — Thông tư sửa đổi, bổ sung một số điều của các Thông tư để phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính trong lĩnh vực đăng kiểm, đường bộ, đường sắt, quy hoạch đô thị và nông thôn thuộc phạm vi quản lý của Bộ Xây dựng
-- Loại: Thông tư | Trạng thái: ✅ Nguyên văn (28 Điều/Mục) | Hiệu lực: 2026-06-01
-- Tóm tắt: Sửa đổi, bổ sung nhiều Thông tư của Bộ Xây dựng (bao gồm TT 16/2025/TT-BXD & TT 43/2025/TT-BXD về quy hoạch đô thị và nông thôn) nhằm phân cấp, cắt giảm và đơn giản hóa thủ tục hành chính theo Nghị quyết 24/2026/NQ-CP.
-- PMU làm gì: PMU dự án quy hoạch, đường bộ, đường sắt áp dụng quy trình TTHC rút gọn và thẩm quyền phân cấp mới tại TT 24/2026/TT-BXD khi trình thẩm định hồ sơ quy hoạch và thủ tục chuyên ngành.
 
 ---
 Web tra cứu: https://pmu-legal-law-web.pages.dev/

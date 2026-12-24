@@ -1,6 +1,6 @@
 {
-  "updated_vn": "2026-12-24 10:20 VN",
-  "total": 1476,
+  "updated_vn": "2026-12-24 10:55 VN (Gemini V5 Fulltext Auto)",
+  "total": 1477,
   "by_linh_vuc": {
     "xay-dung": [
       "128/2026/NĐ-CP — Văn bản không tồn tại trong hệ thống pháp luật Việt Nam",
@@ -1467,7 +1467,8 @@
       "85/2025/NĐ-CP — Nghị định quy định chi tiết thi hành một số điều của Luật Đầu tư công"
     ],
     "quan-ly-chi-phi": [
-      "36/2026/TT-BXD — Thông tư hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (VBHN 89/2026/VBHN-TT-BXD ngày 25/09/2026 hợp nhất QĐ 1538/QĐ-BXD)"
+      "36/2026/TT-BXD — Thông tư hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng (VBHN 89/2026/VBHN-TT-BXD ngày 25/09/2026 hợp nhất QĐ 1538/QĐ-BXD)",
+      "206/2026/NĐ-CP — Nghị định quy định chi tiết về quản lý chi phí đầu tư xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 10/2021/NĐ-CP)"
     ],
     "quan-ly-chat-luong": [
       "32/2026/TT-BXD — Thông tư quy định chi tiết một số điều của Nghị định 207/2026/NĐ-CP quy định chi tiết một số điều của Luật Xây dựng về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng",
@@ -2687,6 +2688,41 @@
       "ngay_cap_nhat": "2026-12-24",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=18xwfPEJiWX",
       "articleCount": 4,
+      "hasFullText": true
+    },
+    {
+      "id": "206_2026_nd_cp",
+      "so_hieu": "206/2026/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết về quản lý chi phí đầu tư xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 10/2021/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-06-15",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Phạm Gia Túc",
+      "linh_vuc": "quan-ly-chi-phi",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 38 Điều của Nghị định 206/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026), văn bản trụ cột hướng dẫn Luật Xây dựng 135/2025/QH15 về quản lý chi phí đầu tư xây dựng (Sơ bộ TMĐT, Tổng mức đầu tư, Dự toán xây dựng, Dự toán gói thầu, Định mức, Giá xây dựng, Chi phí QLDA & Tư vấn), thay thế hoàn toàn Nghị định 10/2021/NĐ-CP.",
+      "diem_moi": [
+        "Thay thế hoàn toàn Nghị định 10/2021/NĐ-CP từ ngày 01/07/2026 (Điều 38 khoản 3).",
+        "Đồng bộ trực tiếp với Luật Xây dựng mới 135/2025/QH15, Thông tư 36/2026/TT-BXD và Thông tư 37/2026/TT-BXD.",
+        "Trao quyền chủ động rõ hơn cho Chủ đầu tư trong xác định dự toán gói thầu, định mức dự toán công trình và áp dụng định mức nước ngoài.",
+        "Phân định rõ ranh giới quản lý chi phí với hợp đồng xây dựng và quyết toán vốn đầu tư dự án (Điều 38 khoản 2)."
+      ],
+      "anh_huong_pmu": "Văn bản pháp lý gốc số 1 về quản lý chi phí cho mọi Ban QLDA và kỹ sư QS từ 01/07/2026: áp dụng trực tiếp khi lập, thẩm định, phê duyệt và điều chỉnh Sơ bộ TMĐT, Tổng mức đầu tư, Dự toán xây dựng công trình, Dự toán gói thầu, định mức, đơn giá và chi phí QLDA.",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "36/2026/TT-BXD",
+        "37/2026/TT-BXD",
+        "207/2026/NĐ-CP",
+        "217/2026/NĐ-CP",
+        "10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=218454",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/206-ndcp.signed.pdf",
+      "ngay_cap_nhat": "2026-12-24",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1RcdgTBACxJ",
+      "articleCount": 39,
       "hasFullText": true
     },
     {
