@@ -303,6 +303,13 @@
     "nguon": "gemini-v5-fulltext-auto"
   },
   {
+    "date": "2026-12-25",
+    "file": "data/updates/daily-2026-12-25.json",
+    "count": 0,
+    "docs_created": 0,
+    "updated_at_vn": "02:40:57 25/12/2026"
+  },
+  {
     "date": "2026-12-25-gemini8h",
     "file": "data/updates/daily-2026-12-25-gemini8h.json",
     "count": 1472,
