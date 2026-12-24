@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-24 09:57 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-24 10:09 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1467** (mới so với khung trước: **2**)
-- Tổng văn bản khung cập nhật: **1476** | Tạo mới: **2** | Nâng cấp toàn văn: **1463** (10413 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1467** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1476** | Tạo mới: **0** | Nâng cấp toàn văn: **1465** (10413 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 09:42 ngày 24/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung đồng thời 02 Thông tư trụ cột mới nhất hướng dẫn Luật Xây dựng 135/2025/QH15 (hiệu lực 01/07/2026) dạng text gốc không lỗi OCR — (1) Thông tư 32/2026/TT-BXD (quản lý chất lượng, hướng dẫn NĐ 207/2026/NĐ-CP) và (2) Thông tư 36/2026/TT-BXD (VBHN 89/2026/VBHN-TT-BXD, quản lý chi phí đầu tư xây dựng, hướng dẫn NĐ 206/2026/NĐ-CP — Nhóm 1 Xây dựng).
 > **Lưu ý PMU:** - Đối soát đợt trước (GitHub 1.884 văn bản = PMU Web 1.884 văn bản): toàn bộ 4 VBHN ngày 23/12 (06/2021, 98/2024, 10/2021/TT-BXD, 96/2024) đều khớp 100% trên cả hai nơi.
