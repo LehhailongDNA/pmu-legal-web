@@ -1,13 +1,13 @@
 {
   "date": "2026-12-24",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Hệ thống không ghi nhận văn bản quy phạm pháp luật mới được ban hành trong giai đoạn tương lai từ 17/12/2026 đến 24/12/2026.",
+    "nguyen_tac_ap_dung": "Áp dụng văn bản theo thứ tự ưu tiên: Luật, Nghị định, Thông tư; văn bản mới nhất thay thế văn bản cũ cùng cấp hoặc nội dung trái ngược.",
     "luu_y_pmu": [
-      "Kiểm tra lại mốc thời gian tra cứu văn bản (giai đoạn yêu cầu hiện đang ở thời điểm tương lai).",
-      "Rà soát các văn bản quy phạm pháp luật thực tế đã ban hành và có hiệu lực tính đến năm 2024.",
-      "Đảm bảo tuân thủ các quy định chuyển tiếp của Luật Đất đai 2024, Luật Nhà ở 2023 và Luật Đấu thầu 2023."
+      "- Rà soát danh mục hồ sơ mời thầu đang phát hành để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.",
+      "- Cập nhật kế hoạch lựa chọn nhà thầu và dự toán chi phí nếu văn bản mới làm thay đổi đơn giá hoặc quy trình phê duyệt.",
+      "- Kiểm tra tính tương thích của các thiết kế cơ sở/thiết kế bản vẽ thi công với các TCVN/QCVN mới được công bố."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-3.1-flash-lite-preview"
 }
