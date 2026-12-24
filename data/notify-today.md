@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-24 10:55 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-24 11:13 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1468** (mới so với khung trước: **1**)
-- Tổng văn bản khung cập nhật: **1477** | Tạo mới: **1** | Nâng cấp toàn văn: **1465** (10452 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1468** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1477** | Tạo mới: **0** | Nâng cấp toàn văn: **1466** (10452 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 10:31 ngày 24/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn Nghị định 206/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026 — 38 Điều + SO-SANH = 39 mục) quy định chi tiết về quản lý chi phí đầu tư xây dựng theo Luật Xây dựng 135/2025/QH15 (Nhóm 1 Xây dựng).
 > **Lưu ý PMU:** - Đối soát đợt 09:42 sáng nay (GitHub 1.886 văn bản = PMU Web 1.886 văn bản): cả 2 Thông tư mới hướng dẫn Luật Xây dựng 135/2025/QH15 (TT 32/2026/TT-BXD — 9 mục và TT 36/2026/TT-BXD — 17 mục) đều đã tự động lên đủ 100% trên cả GitHub lẫn PMU Web!
