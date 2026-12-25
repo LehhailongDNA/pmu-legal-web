@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 11:09 ngày 24/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung toàn văn Nghị định 207/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026 — 54 Điều + SO-SANH = 55 mục) quy định chi tiết Luật Xây dựng 135/2025/QH15 về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng (Nhóm 1 Xây dựng).",
-    "luu_y_pmu": "- Đối soát các đợt sáng nay (GitHub 1.887 văn bản = PMU Web 1.887 văn bản): cả 3 văn bản Luật Xây dựng 135/2025/QH15 đẩy lúc 09:42 và 10:31 (TT 32/2026/TT-BXD — 9 mục, TT 36/2026/TT-BXD — 17 mục, NĐ 206/2026/NĐ-CP — 39 mục) đều đã lên đủ 100% trên cả hai nơi!\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Từ 01/07/2026, Nghị định 06/2021/NĐ-CP (cùng các sửa đổi 35/2023, 175/2024, 14/2026, 67/2026) hết hiệu lực hoàn toàn (thay thế bằng Nghị định 207/2026/NĐ-CP); đồng thời bãi bỏ Điều 8 NĐ 140/2025/NĐ-CP, Điều 13 NĐ 144/2025/NĐ-CP, khoản 4 Điều 9 và Điều 38 NĐ 11/2013/NĐ-CP."
+    "nguyen_tac_ap_dung": "Đợt 11:19 ngày 25/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): hoàn thiện mảnh ghép thứ 5/5 Nghị định trụ cột hướng dẫn Luật Xây dựng 135/2025/QH15 — bổ sung toàn văn Nghị định 212/2026/NĐ-CP ngày 17/06/2026 (hiệu lực 01/07/2026 — 58 Điều + SO-SANH = 59 mục) về điều kiện năng lực hoạt động xây dựng & CSDL quốc gia về hoạt động xây dựng (Nhóm 1 Xây dựng).",
+    "luu_y_pmu": "- Đối soát các đợt sáng nay (GitHub 1.891 = PMU Web 1.891): NĐ 217/2026 (dòng 21) và NĐ 210/2026 (dòng 22) vừa đẩy trong sáng nay đang chờ chu kỳ kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt trọn bộ 3 Nghị định sáng 25/12 ở lịch 12:30 trưa nay.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Từ 01/07/2026, Nghị định 111/2024/NĐ-CP hết hiệu lực hoàn toàn (thay bằng NĐ 212/2026/NĐ-CP); đồng thời bãi bỏ một phần NĐ 144/2025/NĐ-CP, NĐ 178/2025/NĐ-CP và Điều 22 NĐ 14/2026/NĐ-CP."
   },
   "items": [
     {
@@ -1044,6 +1044,79 @@
       "hasFullText": true
     },
     {
+      "id": "217_2026_nd_cp",
+      "so_hieu": "217/2026/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Xây dựng về quản lý hoạt động xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 175/2024/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-06-19",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Phạm Gia Túc",
+      "linh_vuc": "quan-ly-du-an",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 76 Điều của Nghị định 217/2026/NĐ-CP ngày 19/06/2026 (hiệu lực 01/07/2026), văn bản trụ cột hướng dẫn Luật Xây dựng 135/2025/QH15 về lập, thẩm định, phê duyệt dự án đầu tư xây dựng, thiết kế xây dựng triển khai sau khi dự án được phê duyệt, cấp giấy phép xây dựng và tổ chức quản lý dự án; thay thế hoàn toàn Nghị định 175/2024/NĐ-CP và lồng ghép thẩm định PCCC (sửa NĐ 105/2025/NĐ-CP).",
+      "diem_moi": [
+        "Thay thế hoàn toàn Nghị định 175/2024/NĐ-CP từ 01/07/2026 (Điều 75 khoản 2).",
+        "Sửa đổi Nghị định 105/2025/NĐ-CP (Điều 74): lồng ghép thẩm định thiết kế PCCC vào quy trình thẩm định Báo cáo nghiên cứu khả thi tại cơ quan chuyên môn về xây dựng.",
+        "Đổi thuật ngữ \"thiết kế xây dựng triển khai sau thiết kế cơ sở\" thành \"thiết kế xây dựng triển khai sau khi dự án được phê duyệt\".",
+        "Bãi bỏ hàng loạt điều khoản chồng chéo tại NĐ 67/2026, 140/2025, 144/2025, 14/2026 và 178/2025; chuyển giao thẩm quyền điều chỉnh/gia hạn GPXD cấp huyện cũ về UBND cấp xã (Điều 76 khoản 22)."
+      ],
+      "anh_huong_pmu": "Văn bản pháp lý xương sống số 1 cho Ban QLDA từ 01/07/2026 khi lập và trình thẩm định Báo cáo nghiên cứu khả thi (tích hợp PCCC), Báo cáo KT-KT, thiết kế triển khai sau khi dự án được phê duyệt, xin cấp/điều chỉnh giấy phép xây dựng và áp dụng điều khoản chuyển tiếp.",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "206/2026/NĐ-CP",
+        "207/2026/NĐ-CP",
+        "105/2025/NĐ-CP",
+        "175/2024/NĐ-CP",
+        "140/2025/NĐ-CP",
+        "144/2025/NĐ-CP",
+        "178/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=218509",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/217-ndcp.signed.pdf",
+      "ngay_cap_nhat": "2026-12-25",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1Tj8hHq92Sy",
+      "articleCount": 77,
+      "hasFullText": true
+    },
+    {
+      "id": "212_2026_nd_cp",
+      "so_hieu": "212/2026/NĐ-CP",
+      "ten": "Nghị định quy định về điều kiện năng lực hoạt động xây dựng, Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 111/2024/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-06-17",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Phạm Gia Túc",
+      "linh_vuc": "nang-luc-xay-dung",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 58 Điều của Nghị định 212/2026/NĐ-CP ngày 17/06/2026 (hiệu lực 01/07/2026), văn bản trụ cột thứ 5 hướng dẫn Luật Xây dựng 135/2025/QH15 về chứng chỉ hành nghề cá nhân, chứng chỉ năng lực tổ chức hoạt động xây dựng, giấy phép hoạt động xây dựng nhà thầu nước ngoài và Hệ thống thông tin, CSDL quốc gia về hoạt động xây dựng; thay thế hoàn toàn Nghị định 111/2024/NĐ-CP.",
+      "diem_moi": [
+        "Thay thế hoàn toàn Nghị định 111/2024/NĐ-CP từ 01/07/2026 (Điều 57 khoản 2).",
+        "Tách riêng và chuẩn hóa toàn bộ chế định điều kiện năng lực hành nghề/tổ chức xây dựng cùng mã định danh dự án/công trình trên CSDL quốc gia.",
+        "Bãi bỏ khoản 1 Điều 4, khoản 3 Điều 10, khoản 4 Điều 45 NĐ 144/2025; điểm a, m, n, r khoản 1 Điều 28 NĐ 178/2025; Điều 22 NĐ 14/2026 (Điều 57 khoản 4)."
+      ],
+      "anh_huong_pmu": "Văn bản bắt buộc cho Ban QLDA khi kiểm tra chứng chỉ năng lực nhà thầu tư vấn/thi công, chứng chỉ hành nghề chủ nhiệm/chủ trì/giám đốc QLDA/TVGS, cấp phép nhà thầu nước ngoài và cập nhật mã định danh dự án trên Hệ thống thông tin hoạt động xây dựng từ 01/07/2026.",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "217/2026/NĐ-CP",
+        "206/2026/NĐ-CP",
+        "207/2026/NĐ-CP",
+        "210/2026/NĐ-CP",
+        "111/2024/NĐ-CP",
+        "175/2024/NĐ-CP",
+        "144/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=218489",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/212-ndcp.signed.pdf",
+      "ngay_cap_nhat": "2026-12-25",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1GA0D71jgdA",
+      "articleCount": 59,
+      "hasFullText": true
+    },
+    {
       "so_hieu": "31/2026/TT-BXD",
       "ten": "Thông tư ban hành Sửa đổi 01:2026 QCVN 04:2021/BXD Quy chuẩn kỹ thuật quốc gia về Nhà chung cư",
       "loai": "Thông tư",
@@ -1137,6 +1210,42 @@
       "ngay_cap_nhat": "2026-12-25",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1NQ2kyjRoJ4",
       "articleCount": 55,
+      "hasFullText": true
+    },
+    {
+      "id": "210_2026_nd_cp",
+      "so_hieu": "210/2026/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xây dựng về hợp đồng xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 37/2015/NĐ-CP & NĐ 50/2021/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-06-15",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Phạm Gia Túc",
+      "linh_vuc": "hop-dong-xay-dung",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 34 Điều kèm Phụ lục phương pháp điều chỉnh giá hợp đồng của Nghị định 210/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026), văn bản trụ cột hướng dẫn Luật Xây dựng 135/2025/QH15 về hợp đồng xây dựng (tạm ứng, thanh toán, điều chỉnh khối lượng/tiến độ/đơn giá, phạt vi phạm, chấm dứt, quyết toán và thanh lý hợp đồng); thay thế hoàn toàn NĐ 37/2015/NĐ-CP và NĐ 50/2021/NĐ-CP.",
+      "diem_moi": [
+        "Thay thế hoàn toàn Nghị định 37/2015/NĐ-CP và Nghị định 50/2021/NĐ-CP từ 01/07/2026 (Điều 32).",
+        "Đồng bộ hoàn toàn với Luật Xây dựng mới 135/2025/QH15, NĐ 206/2026/NĐ-CP (chi phí) và Luật Đấu thầu.",
+        "Bổ sung Phụ lục hướng dẫn trực tiếp công thức và nguồn cơ sở dữ liệu giá vật liệu, nhân công, ca máy, chỉ số giá khi điều chỉnh giá hợp đồng.",
+        "Quy định chuyển tiếp chi tiết theo 04 mốc tiến độ đấu thầu/ký kết hợp đồng tại Điều 33."
+      ],
+      "anh_huong_pmu": "Văn bản pháp lý xương sống hằng ngày của kỹ sư QS, Tổ hợp đồng và Ban QLDA từ 01/07/2026 khi soạn dự thảo hợp đồng trong HSMT, thương thảo ký kết, quản lý tạm ứng/bảo lãnh, thanh toán khối lượng hoàn thành, tính trượt giá/điều chỉnh giá hợp đồng, xử lý phát sinh và quyết toán hợp đồng.",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "206/2026/NĐ-CP",
+        "207/2026/NĐ-CP",
+        "217/2026/NĐ-CP",
+        "37/2015/NĐ-CP",
+        "50/2021/NĐ-CP",
+        "36/2026/TT-BXD"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=218451",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/210-ndcp.signed.pdf",
+      "ngay_cap_nhat": "2026-12-25",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1_mMC35nZI1",
+      "articleCount": 35,
       "hasFullText": true
     },
     {
