@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-25 13:00 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-25 13:35 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1475** (mới so với khung trước: **2**)
-- Tổng văn bản khung cập nhật: **1484** | Tạo mới: **3** | Nâng cấp toàn văn: **1470** (10693 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1475** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1484** | Tạo mới: **0** | Nâng cấp toàn văn: **1473** (10693 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 11:19 ngày 25/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): hoàn thiện mảnh ghép thứ 5/5 Nghị định trụ cột hướng dẫn Luật Xây dựng 135/2025/QH15 — bổ sung toàn văn Nghị định 212/2026/NĐ-CP ngày 17/06/2026 (hiệu lực 01/07/2026 — 58 Điều + SO-SANH = 59 mục) về điều kiện năng lực hoạt động xây dựng & CSDL quốc gia về hoạt động xây dựng (Nhóm 1 Xây dựng).
 > **Lưu ý PMU:** - Đối soát các đợt sáng nay (GitHub 1.891 = PMU Web 1.891): NĐ 217/2026 (dòng 21) và NĐ 210/2026 (dòng 22) vừa đẩy trong sáng nay đang chờ chu kỳ kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt trọn bộ 3 Nghị định sáng 25/12 ở lịch 12:30 trưa nay.
