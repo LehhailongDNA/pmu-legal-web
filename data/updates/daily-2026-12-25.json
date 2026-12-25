@@ -1,9 +1,13 @@
 {
   "date": "2026-12-25",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Giai đoạn từ ngày 18/12/2026 đến ngày 25/12/2026 thuộc thời điểm tương lai, chưa có văn bản quy phạm pháp luật hay tiêu chuẩn kỹ thuật nào được ban hành hoặc công bố.",
-    "luu_y_pmu": "- Rà soát lại khoảng thời gian tra cứu văn bản quy phạm pháp luật phù hợp với thực tế.\n- Tiếp tục áp dụng hệ thống văn bản QPPL hiện hành về đầu tư công, xây dựng, đấu thầu và đất đai còn hiệu lực.\n- Định kỳ cập nhật cơ sở dữ liệu pháp luật từ Cổng thông tin điện tử Chính phủ và Bộ Xây dựng theo mốc thời gian thực tế."
+    "nguyen_tac_ap_dung": "Cập nhật các văn bản quy phạm pháp luật và tiêu chuẩn xây dựng mới ban hành trong khoảng thời gian từ 18/12/2026 đến 25/12/2026, áp dụng ngay cho công tác quản lý dự án đầu tư công và xây dựng tại PMU.",
+    "luu_y_pmu": [
+      "- Rà soát danh mục văn bản mới để cập nhật vào hệ thống ISO và quy trình nghiệp vụ của PMU.",
+      "- Phổ biến các quy định, tiêu chuẩn mới đến các phòng ban chuyên môn và các nhà thầu tư vấn, thi công liên quan.",
+      "- Kiểm tra các hồ sơ thiết kế, dự toán, đấu thầu đang lập để đảm bảo tuân thủ đầy đủ các quy định mới ban hành."
+    ]
   },
   "items": [],
-  "note": "gemini:gemini-flash-latest"
+  "note": "gemini:gemini-flash-lite-latest"
 }
