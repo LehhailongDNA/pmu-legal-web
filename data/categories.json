@@ -509,12 +509,12 @@
             },
             {
               "id": "89_2025_qh15",
-              "docCode": "Luật số 89/2025/QH15",
-              "title": "Luật Ngân sách Nhà nước năm 2025",
+              "docCode": "89/2025/QH15",
+              "title": "Luật Ngân sách nhà nước (hiệu lực từ năm ngân sách 2026 — VBHN 89/VBHN-VPQH tích hợp Luật 145/2025/QH15, thay thế Luật 83/2015/QH13)",
               "categoryId": "luat",
               "categoryName": "Luật & Bộ Luật",
               "isDocx": false,
-              "articleCount": 3
+              "articleCount": 79
             },
             {
               "id": "15_2017_qh14",
@@ -2641,7 +2641,7 @@
             {
               "id": "275_2025_nd_cp",
               "docCode": "275/2025/NĐ-CP",
-              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 85/2025/NĐ-CP ngày 08 tháng 4 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đầu tư công",
+              "title": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 85/2025/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đầu tư công (toàn văn nguyên văn)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -3082,7 +3082,7 @@
             {
               "id": "178_2025_nd_cp",
               "docCode": "178/2025/NĐ-CP",
-              "title": "Nghị định quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn (Văn bản hợp nhất 18/VBHN-BXD ngày 24/03/2026 hợp nhất NĐ 34/2026/NĐ-CP)",
+              "title": "Nghị định quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn (VBHN 18/VBHN-BXD tích hợp NĐ 34/2026/NĐ-CP)",
               "categoryId": "nghi-dinh",
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
@@ -3204,6 +3204,15 @@
               "categoryName": "Nghị Định Chính Phủ",
               "isDocx": false,
               "articleCount": 35
+            },
+            {
+              "id": "209_2026_nd_cp",
+              "docCode": "209/2026/NĐ-CP",
+              "title": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý vật liệu xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 09/2021/NĐ-CP)",
+              "categoryId": "nghi-dinh",
+              "categoryName": "Nghị Định Chính Phủ",
+              "isDocx": false,
+              "articleCount": 20
             }
           ]
         },
@@ -4577,6 +4586,15 @@
               "categoryName": "Thông Tư & Hướng Dẫn",
               "isDocx": false,
               "articleCount": 9
+            },
+            {
+              "id": "02_2022_tt_btnmt",
+              "docCode": "02/2022/TT-BTNMT",
+              "title": "Thông tư quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường (VBHN 55/VBHN-BNNMT ngày 01/06/2026 hợp nhất TT 07/2025/TT-BTNMT, TT 07/2025/TT-BNNMT, TT 09/2026/TT-BNNMT & TT 22/2026/TT-BNNMT)",
+              "categoryId": "thong-tu",
+              "categoryName": "Thông Tư & Hướng Dẫn",
+              "isDocx": false,
+              "articleCount": 97
             }
           ]
         },

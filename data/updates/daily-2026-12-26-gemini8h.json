@@ -1,8 +1,8 @@
 {
   "date": "2026-12-26",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 11:19 ngày 25/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): hoàn thiện mảnh ghép thứ 5/5 Nghị định trụ cột hướng dẫn Luật Xây dựng 135/2025/QH15 — bổ sung toàn văn Nghị định 212/2026/NĐ-CP ngày 17/06/2026 (hiệu lực 01/07/2026 — 58 Điều + SO-SANH = 59 mục) về điều kiện năng lực hoạt động xây dựng & CSDL quốc gia về hoạt động xây dựng (Nhóm 1 Xây dựng).",
-    "luu_y_pmu": "- Đối soát các đợt sáng nay (GitHub 1.891 = PMU Web 1.891): NĐ 217/2026 (dòng 21) và NĐ 210/2026 (dòng 22) vừa đẩy trong sáng nay đang chờ chu kỳ kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt trọn bộ 3 Nghị định sáng 25/12 ở lịch 12:30 trưa nay.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Từ 01/07/2026, Nghị định 111/2024/NĐ-CP hết hiệu lực hoàn toàn (thay bằng NĐ 212/2026/NĐ-CP); đồng thời bãi bỏ một phần NĐ 144/2025/NĐ-CP, NĐ 178/2025/NĐ-CP và Điều 22 NĐ 14/2026/NĐ-CP."
+    "nguyen_tac_ap_dung": "Đợt 11:02 ngày 26/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (1) Luật Ngân sách nhà nước 89/2025/QH15 (VBHN 89/VBHN-VPQH — 78 Điều + SO-SANH, Nhóm 2 Ngân sách) và (2) Nghị định 178/2025/NĐ-CP (VBHN 18/VBHN-BXD tích hợp NĐ 34/2026/NĐ-CP — 29 Điều + SO-SANH, Nhóm 4 Quy hoạch).",
+    "luu_y_pmu": "- Đối soát các đợt sáng nay (GitHub 1.894 = PMU Web 1.894): TT 02/2022/TT-BTNMT (dòng 24), NĐ 209/2026 và NĐ 275/2025 (dòng 25) đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt ở lịch 12:30 trưa nay.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Từ năm ngân sách 2026, Luật Ngân sách nhà nước 83/2015/QH13 hết hiệu lực hoàn toàn (thay bằng Luật 89/2025/QH15); đồng thời nâng cấp NĐ 178/2025/NĐ-CP lên bản hợp nhất 18/VBHN-BXD đã tích hợp NĐ 34/2026/NĐ-CP."
   },
   "items": [
     {
@@ -1249,6 +1249,40 @@
       "hasFullText": true
     },
     {
+      "id": "209_2026_nd_cp",
+      "so_hieu": "209/2026/NĐ-CP",
+      "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý vật liệu xây dựng (hướng dẫn Luật Xây dựng 135/2025/QH15, thay thế NĐ 09/2021/NĐ-CP)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-06-15",
+      "ngay_hieu_luc": "2026-07-01",
+      "co_quan": "Chính phủ",
+      "nguoi_ky": "Phạm Gia Túc",
+      "linh_vuc": "vat-lieu-xay-dung",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn nguyên văn 19 Điều của Nghị định 209/2026/NĐ-CP ngày 15/06/2026 (hiệu lực 01/07/2026), văn bản hướng dẫn Luật Xây dựng 135/2025/QH15 về chiến lược/kế hoạch phát triển vật liệu xây dựng, sử dụng khoáng sản, quản lý chất lượng vật liệu & cấu kiện xây dựng đưa vào công trình và sử dụng chất thải trong sản xuất vật liệu xây dựng; thay thế hoàn toàn Nghị định 09/2021/NĐ-CP.",
+      "diem_moi": [
+        "Thay thế hoàn toàn Nghị định 09/2021/NĐ-CP và bãi bỏ Điều 14 Nghị định 144/2025/NĐ-CP từ 01/07/2026 (Điều 18).",
+        "Tinh gọn từ 45 Điều xuống 19 Điều cô đọng, chuẩn hóa quản lý chất lượng sản phẩm, hàng hóa vật liệu và cấu kiện xây dựng trong công trình (Điều 13–14).",
+        "Quy định rõ cơ chế sử dụng chất thải trong sản xuất vật liệu xây dựng và công trình xây dựng theo định hướng kinh tế tuần hoàn (Điều 15)."
+      ],
+      "anh_huong_pmu": "Văn bản căn cứ trực tiếp cho Ban QLDA và Tư vấn giám sát từ 01/07/2026 khi phê duyệt vật liệu đầu vào, kiểm soát hợp chuẩn/hợp quy cấu kiện xây dựng và áp dụng vật liệu tái chế/vật liệu xanh trong dự án đầu tư xây dựng.",
+      "van_ban_lien_quan": [
+        "135/2025/QH15",
+        "207/2026/NĐ-CP",
+        "206/2026/NĐ-CP",
+        "217/2026/NĐ-CP",
+        "09/2021/NĐ-CP",
+        "144/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=218449",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/209-ndcp.signed.pdf",
+      "ngay_cap_nhat": "2026-12-26",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=19zMwhS6cAK",
+      "articleCount": 20,
+      "hasFullText": true
+    },
+    {
       "so_hieu": "55/VBHN-BNNMT",
       "ten": "Văn bản hợp nhất Thông tư 02/2022/TT-BTNMT quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường (hợp nhất TT 07/2025/TT-BTNMT, TT 09/2026/TT-BNNMT, TT 22/2026/TT-BNNMT)",
       "loai": "Thông tư",
@@ -2430,31 +2464,31 @@
     {
       "id": "275_2025_nd_cp",
       "so_hieu": "275/2025/NĐ-CP",
-      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 85/2025/NĐ-CP ngày 08 tháng 4 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Đầu tư công",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 85/2025/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đầu tư công (toàn văn nguyên văn)",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2025-10-18",
       "ngay_hieu_luc": "2025-10-18",
       "co_quan": "Chính phủ",
-      "nguoi_ky": "Hồ Đức Phớc",
+      "nguoi_ky": "Phó Thủ tướng Chính phủ",
       "linh_vuc": "dau-tu-cong",
       "muc_do": "sua_doi",
-      "tom_tat": "Toàn văn nguyên văn 03 Điều Nghị định 275/2025/NĐ-CP sửa đổi, bổ sung nhiều điều khoản trọng yếu của Nghị định 85/2025/NĐ-CP về trình tự thẩm định, phân cấp thẩm quyền quyết định chủ trương đầu tư và kế hoạch đầu tư công theo mô hình chính quyền địa phương 2 cấp.",
+      "tom_tat": "Toàn văn nguyên văn 03 Điều (gồm đầy đủ toàn bộ các khoản sửa đổi tại Điều 1, quy định chuyển tiếp tại Điều 2 và hiệu lực tại Điều 3 — hơn 34.000 ký tự) của Nghị định 275/2025/NĐ-CP ngày 18/10/2025 sửa đổi, bổ sung Nghị định 85/2025/NĐ-CP hướng dẫn Luật Đầu tư công về quyết định chủ trương đầu tư và điều chỉnh kế hoạch vốn đầu tư công.",
       "diem_moi": [
-        "Điều chỉnh thẩm quyền quyết định chủ trương đầu tư, giao kế hoạch vốn phù hợp mô hình chính quyền địa phương 2 cấp.",
-        "Cập nhật quy định chuyển tiếp (Điều 2) đối với các chương trình, dự án đầu tư công đang triển khai dở dang trước 18/10/2025."
+        "Sửa đổi, bổ sung trực tiếp hàng loạt điều khoản của Nghị định 85/2025/NĐ-CP (Điều 2, Điều 10, Điều 50 và các biểu mẫu kế hoạch vốn).",
+        "Phân cấp linh hoạt thẩm quyền điều chỉnh kế hoạch đầu tư công vốn ngân sách địa phương của UBND các cấp.",
+        "Quy định điều chỉnh kế hoạch đầu tư công hằng năm tại khoản 13 Điều 1 có hiệu lực áp dụng từ Kế hoạch đầu tư công năm 2026 (Điều 3 khoản 2)."
       ],
-      "anh_huong_pmu": "PMU tra cứu trực tiếp cùng NĐ 85/2025/NĐ-CP để xác định đúng cấp có thẩm quyền thẩm định, phê duyệt và điều chỉnh dự án đầu tư công từ ngày 18/10/2025.",
+      "anh_huong_pmu": "Văn bản bắt buộc cho Ban QLDA vốn đầu tư công khi lập/điều chỉnh chủ trương đầu tư, đề xuất điều chỉnh kế hoạch vốn đầu tư công trung hạn và kế hoạch vốn hằng năm 2026 để đẩy nhanh giải ngân.",
       "van_ban_lien_quan": [
-        "85/2025/NĐ-CP",
         "58/2024/QH15",
-        "90/2025/QH15",
-        "89/2025/QH15"
+        "85/2025/NĐ-CP",
+        "254/2025/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=215680",
       "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/275-ndcp.signed.pdf",
       "ngay_cap_nhat": "2026-12-26",
-      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1Y0cRefRBWs",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=19zMwhS6cAK",
       "articleCount": 4,
       "hasFullText": true
     },
@@ -2607,36 +2641,33 @@
     {
       "id": "178_2025_nd_cp",
       "so_hieu": "178/2025/NĐ-CP",
-      "ten": "Nghị định quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn (Văn bản hợp nhất 18/VBHN-BXD ngày 24/03/2026 hợp nhất NĐ 34/2026/NĐ-CP)",
+      "ten": "Nghị định quy định chi tiết một số điều của Luật Quy hoạch đô thị và nông thôn (VBHN 18/VBHN-BXD tích hợp NĐ 34/2026/NĐ-CP)",
       "loai": "Nghị định",
       "categoryId": "nghi-dinh",
       "ngay_ban_hanh": "2025-07-01",
-      "ngay_hieu_luc": "2025-07-01",
+      "ngay_hieu_luc": "2026-01-22",
       "co_quan": "Chính phủ",
-      "nguoi_ky": "Nguyễn Tường Văn (Xác thực VBHN)",
-      "linh_vuc": "quy-hoach-xay-dung",
-      "muc_do": "thay_the",
-      "tom_tat": "Toàn văn nguyên văn 29 Điều của Nghị định 178/2025/NĐ-CP (hợp nhất với NĐ 34/2026/NĐ-CP tại 18/VBHN-BXD ngày 24/03/2026) hướng dẫn thi hành Luật Quy hoạch đô thị và nông thôn 47/2024/QH15 (sửa đổi bởi Luật 144/2025/QH15); thay thế toàn bộ NĐ 37/2010/NĐ-CP, NĐ 44/2015/NĐ-CP, NĐ 72/2019/NĐ-CP.",
+      "nguoi_ky": "Bộ Xây dựng (Xác thực VBHN)",
+      "linh_vuc": "quy-hoach",
+      "muc_do": "hop_nhat",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 29 Điều của Nghị định 178/2025/NĐ-CP theo VBHN 18/VBHN-BXD (tích hợp Nghị định 34/2026/NĐ-CP hiệu lực 22/01/2026), quy định chi tiết thời gian lập/thẩm định/phê duyệt quy hoạch đô thị và nông thôn, quy hoạch tổng mặt bằng trong giai đoạn chuẩn bị dự án (thời hạn chấp thuận 15 ngày) và xử lý mâu thuẫn quy hoạch.",
       "diem_moi": [
-        "Hợp nhất đầy đủ sửa đổi mới nhất của Nghị định 34/2026/NĐ-CP (hiệu lực 22/01/2026) vào Nghị định 178/2025/NĐ-CP.",
-        "Bãi bỏ NĐ 37/2010/NĐ-CP, NĐ 44/2015/NĐ-CP, NĐ 72/2019/NĐ-CP và Điều 1–2 NĐ 35/2023/NĐ-CP từ 01/07/2025 (Điều 29).",
-        "Quy định rõ cơ chế xử lý mâu thuẫn quy hoạch cùng cấp độ và thời hạn chấp thuận quy hoạch tổng mặt bằng trong giai đoạn chuẩn bị dự án (tối đa 15 ngày).",
-        "Chuẩn hóa thời gian lập, thẩm định, phê duyệt đồ án quy hoạch đô thị và nông thôn cùng điều kiện chuyển tiếp (Điều 26)."
+        "Hợp nhất đầy đủ sửa đổi của Nghị định 34/2026/NĐ-CP ngày 22/01/2026 đồng bộ với Luật sửa đổi 144/2025/QH15.",
+        "Rút gọn quy trình và ấn định thời hạn chấp thuận Quy hoạch tổng mặt bằng không quá 15 ngày trong giai đoạn chuẩn bị dự án.",
+        "Cập nhật quy trình báo cáo, xử lý mâu thuẫn giữa các quy hoạch đô thị và nông thôn cùng cấp độ."
       ],
-      "anh_huong_pmu": "Ban QLDA áp dụng trực tiếp khi lập quy hoạch tổng mặt bằng trong giai đoạn chuẩn bị dự án đầu tư xây dựng, kiểm tra sự phù hợp quy hoạch đô thị & nông thôn, lựa chọn tư vấn lập quy hoạch và xử lý mâu thuẫn quy hoạch cùng cấp độ.",
+      "anh_huong_pmu": "Văn bản căn cứ trực tiếp cho Ban QLDA khi đối chiếu sự phù hợp quy hoạch của dự án đầu tư xây dựng, lập/xin chấp thuận Quy hoạch tổng mặt bằng (rút gọn 15 ngày) hoặc lập/điều chỉnh quy hoạch chi tiết 1/500.",
       "van_ban_lien_quan": [
         "47/2024/QH15",
         "144/2025/QH15",
         "34/2026/NĐ-CP",
         "18/VBHN-BXD",
-        "37/2010/NĐ-CP",
-        "44/2015/NĐ-CP",
-        "72/2019/NĐ-CP"
+        "217/2026/NĐ-CP"
       ],
       "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=214327",
       "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/18-vbhn-bxd.pdf",
       "ngay_cap_nhat": "2026-12-26",
-      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=19AIxduyzka",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1X9CaoL7SN4",
       "articleCount": 30,
       "hasFullText": true
     },
@@ -2750,6 +2781,39 @@
       "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/89-vbhn-vpqh.pdf",
       "ngay_cap_nhat": "2026-12-26",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1K_q5fPTpha",
+      "articleCount": 79,
+      "hasFullText": true
+    },
+    {
+      "id": "89_2025_qh15",
+      "so_hieu": "89/2025/QH15",
+      "ten": "Luật Ngân sách nhà nước (hiệu lực từ năm ngân sách 2026 — VBHN 89/VBHN-VPQH tích hợp Luật 145/2025/QH15, thay thế Luật 83/2015/QH13)",
+      "loai": "Luật",
+      "categoryId": "luat",
+      "ngay_ban_hanh": "2025-06-25",
+      "ngay_hieu_luc": "2026-01-01",
+      "co_quan": "Quốc hội",
+      "nguoi_ky": "Trần Thanh Mẫn",
+      "linh_vuc": "ngan-sach",
+      "muc_do": "thay_the",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 78 Điều của Luật Ngân sách nhà nước 89/2025/QH15 ngày 25/06/2025 (hiệu lực từ năm ngân sách 2026, VBHN 89/VBHN-VPQH tích hợp Luật 145/2025/QH15), quy định toàn diện về lập, chấp hành, kiểm toán, quyết toán, phân cấp nguồn thu/nhiệm vụ chi giữa ngân sách trung ương, cấp tỉnh và cấp xã (mô hình 02 cấp), chi đầu tư phát triển, dự phòng và chuyển nguồn ngân sách.",
+      "diem_moi": [
+        "Thay thế hoàn toàn Luật Ngân sách nhà nước 83/2015/QH13 từ năm ngân sách 2026.",
+        "Thiết kế hệ thống phân cấp nguồn thu, nhiệm vụ chi theo mô hình chính quyền địa phương 02 cấp (tỉnh và xã).",
+        "Cập nhật đồng bộ với Luật Dự trữ quốc gia 145/2025/QH15 và cơ chế bố trí, giải ngân, chuyển nguồn vốn chi đầu tư phát triển."
+      ],
+      "anh_huong_pmu": "Luật gốc bắt buộc cho Ban QLDA vốn ngân sách nhà nước từ năm ngân sách 2026 khi lập dự toán thu-chi, quản lý giải ngân vốn chi đầu tư phát triển, tạm ứng/ứng trước dự toán, chuyển nguồn vốn cuối năm và lập quyết toán ngân sách.",
+      "van_ban_lien_quan": [
+        "83/2015/QH13",
+        "58/2024/QH15",
+        "145/2025/QH15",
+        "85/2025/NĐ-CP",
+        "254/2025/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/?pageid=27160&docid=214601&classid=1&orggroupid=1",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/89-vbhn-vpqh.pdf",
+      "ngay_cap_nhat": "2026-12-26",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1X9CaoL7SN4",
       "articleCount": 79,
       "hasFullText": true
     },
@@ -9109,6 +9173,42 @@
       "ngay_cap_nhat": "2026-12-26",
       "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=185pDr7IzX7",
       "articleCount": 161,
+      "hasFullText": true
+    },
+    {
+      "id": "02_2022_tt_btnmt",
+      "so_hieu": "02/2022/TT-BTNMT",
+      "ten": "Thông tư quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường (VBHN 55/VBHN-BNNMT ngày 01/06/2026 hợp nhất TT 07/2025/TT-BTNMT, TT 07/2025/TT-BNNMT, TT 09/2026/TT-BNNMT & TT 22/2026/TT-BNNMT)",
+      "loai": "Thông tư",
+      "categoryId": "thong-tu",
+      "ngay_ban_hanh": "2022-01-10",
+      "ngay_hieu_luc": "2026-05-19",
+      "co_quan": "Bộ Nông nghiệp và Môi trường",
+      "nguoi_ky": "Bộ trưởng Bộ Nông nghiệp và Môi trường",
+      "linh_vuc": "moi-truong",
+      "muc_do": "hop_nhat",
+      "tom_tat": "Toàn văn hợp nhất nguyên văn 96 Điều (Điều 1–85 cùng các điều bổ sung) của Thông tư 02/2022/TT-BTNMT theo VBHN 55/VBHN-BNNMT ngày 01/06/2026, tích hợp đầy đủ 04 Thông tư sửa đổi 2025–2026 về thẩm định ĐTM, Giấy phép môi trường, đăng ký môi trường, vận hành thử nghiệm, quản lý chất thải rắn/chất thải xây dựng/chất thải nguy hại và quan trắc môi trường.",
+      "diem_moi": [
+        "Hợp nhất đầy đủ 04 Thông tư sửa đổi 2025–2026: TT 07/2025/TT-BTNMT, TT 07/2025/TT-BNNMT, TT 09/2026/TT-BNNMT và TT 22/2026/TT-BNNMT.",
+        "Cập nhật quy trình thẩm định ĐTM, Giấy phép môi trường, vận hành thử nghiệm và quan trắc môi trường theo phân cấp chính quyền 02 cấp.",
+        "Quy định chi tiết yêu cầu kỹ thuật quản lý chất thải rắn, chất thải nguy hại, phân loại tại nguồn và báo cáo công tác BVMT định kỳ."
+      ],
+      "anh_huong_pmu": "Văn bản kỹ thuật môi trường bắt buộc cho Ban QLDA khi lập/thẩm định báo cáo ĐTM, xin Giấy phép môi trường, đăng ký môi trường dự án đầu tư xây dựng, quản lý chất thải rắn xây dựng/chất thải nguy hại trên công trường và tổ chức vận hành thử nghiệm, quan trắc môi trường.",
+      "van_ban_lien_quan": [
+        "72/2020/QH14",
+        "08/2022/NĐ-CP",
+        "05/2025/NĐ-CP",
+        "55/VBHN-BNNMT",
+        "07/2025/TT-BTNMT",
+        "07/2025/TT-BNNMT",
+        "09/2026/TT-BNNMT",
+        "22/2026/TT-BNNMT"
+      ],
+      "link_tham_khao": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/55-vbhn-bnnmt.pdf",
+      "pdf_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/55-vbhn-bnnmt.pdf",
+      "ngay_cap_nhat": "2026-12-26",
+      "nguon": "gemini-drop:remote:https://drive.usercontent.google.com/download?id=1qOoTo2MlVw",
+      "articleCount": 97,
       "hasFullText": true
     },
     {

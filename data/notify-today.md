@@ -1,11 +1,11 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-26 08:21 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-26 12:45 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1475** (mới so với khung trước: **0**)
-- Tổng văn bản khung cập nhật: **1484** | Tạo mới: **0** | Nâng cấp toàn văn: **1473** (10693 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1478** (mới so với khung trước: **3**)
+- Tổng văn bản khung cập nhật: **1487** | Tạo mới: **2** | Nâng cấp toàn văn: **1474** (10889 Điều/Mục)
 
-> **Nguyên tắc áp dụng:** Đợt 11:19 ngày 25/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): hoàn thiện mảnh ghép thứ 5/5 Nghị định trụ cột hướng dẫn Luật Xây dựng 135/2025/QH15 — bổ sung toàn văn Nghị định 212/2026/NĐ-CP ngày 17/06/2026 (hiệu lực 01/07/2026 — 58 Điều + SO-SANH = 59 mục) về điều kiện năng lực hoạt động xây dựng & CSDL quốc gia về hoạt động xây dựng (Nhóm 1 Xây dựng).
-> **Lưu ý PMU:** - Đối soát các đợt sáng nay (GitHub 1.891 = PMU Web 1.891): NĐ 217/2026 (dòng 21) và NĐ 210/2026 (dòng 22) vừa đẩy trong sáng nay đang chờ chu kỳ kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt trọn bộ 3 Nghị định sáng 25/12 ở lịch 12:30 trưa nay.
-- Cảnh báo văn bản hết hiệu lực (Lớp 4): Từ 01/07/2026, Nghị định 111/2024/NĐ-CP hết hiệu lực hoàn toàn (thay bằng NĐ 212/2026/NĐ-CP); đồng thời bãi bỏ một phần NĐ 144/2025/NĐ-CP, NĐ 178/2025/NĐ-CP và Điều 22 NĐ 14/2026/NĐ-CP.
+> **Nguyên tắc áp dụng:** Đợt 11:02 ngày 26/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (1) Luật Ngân sách nhà nước 89/2025/QH15 (VBHN 89/VBHN-VPQH — 78 Điều + SO-SANH, Nhóm 2 Ngân sách) và (2) Nghị định 178/2025/NĐ-CP (VBHN 18/VBHN-BXD tích hợp NĐ 34/2026/NĐ-CP — 29 Điều + SO-SANH, Nhóm 4 Quy hoạch).
+> **Lưu ý PMU:** - Đối soát các đợt sáng nay (GitHub 1.894 = PMU Web 1.894): TT 02/2022/TT-BTNMT (dòng 24), NĐ 209/2026 và NĐ 275/2025 (dòng 25) đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt ở lịch 12:30 trưa nay.
+- Cảnh báo văn bản hết hiệu lực (Lớp 4): Từ năm ngân sách 2026, Luật Ngân sách nhà nước 83/2015/QH13 hết hiệu lực hoàn toàn (thay bằng Luật 89/2025/QH15); đồng thời nâng cấp NĐ 178/2025/NĐ-CP lên bản hợp nhất 18/VBHN-BXD đã tích hợp NĐ 34/2026/NĐ-CP.
 
 ---
 ## 🤖 Danh sách văn bản đã đồng bộ lên Web PMU
