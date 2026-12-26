@@ -1,7 +1,7 @@
-# 📚 PMU cập nhật pháp luật XD — 2026-12-26 12:45 VN
+# 📚 PMU cập nhật pháp luật XD — 2026-12-26 14:24 VN
 
-- Tổng văn bản trong đợt gộp Gemini: **1478** (mới so với khung trước: **3**)
-- Tổng văn bản khung cập nhật: **1487** | Tạo mới: **2** | Nâng cấp toàn văn: **1474** (10889 Điều/Mục)
+- Tổng văn bản trong đợt gộp Gemini: **1478** (mới so với khung trước: **0**)
+- Tổng văn bản khung cập nhật: **1487** | Tạo mới: **0** | Nâng cấp toàn văn: **1476** (10889 Điều/Mục)
 
 > **Nguyên tắc áp dụng:** Đợt 11:02 ngày 26/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (1) Luật Ngân sách nhà nước 89/2025/QH15 (VBHN 89/VBHN-VPQH — 78 Điều + SO-SANH, Nhóm 2 Ngân sách) và (2) Nghị định 178/2025/NĐ-CP (VBHN 18/VBHN-BXD tích hợp NĐ 34/2026/NĐ-CP — 29 Điều + SO-SANH, Nhóm 4 Quy hoạch).
 > **Lưu ý PMU:** - Đối soát các đợt sáng nay (GitHub 1.894 = PMU Web 1.894): TT 02/2022/TT-BTNMT (dòng 24), NĐ 209/2026 và NĐ 275/2025 (dòng 25) đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt ở lịch 12:30 trưa nay.
