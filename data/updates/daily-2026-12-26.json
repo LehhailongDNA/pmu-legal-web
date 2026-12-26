@@ -1,13 +1,13 @@
 {
   "date": "2026-12-26",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Không có văn bản quy phạm pháp luật hoặc tiêu chuẩn xây dựng mới nào được ban hành trong giai đoạn từ 19/12/2026 đến 26/12/2026.",
+    "nguyen_tac_ap_dung": "Các văn bản mới được áp dụng theo nguyên tắc ưu tiên văn bản có hiệu lực pháp lý cao hơn và văn bản ban hành sau đối với các nội dung sửa đổi, bổ sung.",
     "luu_y_pmu": [
-      "Tiếp tục áp dụng các văn bản quy phạm pháp luật và tiêu chuẩn kỹ thuật hiện hành tính đến thời điểm báo cáo.",
-      "Thường xuyên theo dõi các cổng thông tin điện tử của Chính phủ và Bộ Xây dựng để cập nhật các thay đổi pháp lý mới nhất.",
-      "Rà soát hồ sơ dự án hiện tại để đảm bảo tính tuân thủ với các quy định pháp luật đã ban hành trước đó."
+      "- Rà soát danh mục hồ sơ mời thầu (HSMT) đang phát hành để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.",
+      "- Cập nhật kế hoạch lựa chọn nhà thầu và dự toán chi phí nếu văn bản mới làm thay đổi đơn giá vật liệu hoặc quy trình nghiệm thu.",
+      "- Tổ chức phổ biến nội dung thay đổi cho các đơn vị tư vấn giám sát và nhà thầu thi công tại công trường."
     ]
   },
   "items": [],
-  "note": "gemini:gemini-3-flash-preview"
+  "note": "gemini:gemini-3.1-flash-lite-preview"
 }
