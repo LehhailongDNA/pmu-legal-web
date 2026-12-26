@@ -1,8 +1,12 @@
 {
   "date": "2026-12-26",
   "khung_co_so": {
-    "nguyen_tac_ap_dung": "Đợt 11:02 ngày 26/12/2026 chuẩn 4 lớp Bot V5 (tự động lưu thẳng vào thư mục công khai PMU-Auto-Sync và đồng bộ qua PMU-Sync-Manifest): bổ sung/nâng cấp toàn văn dạng text gốc (1) Luật Ngân sách nhà nước 89/2025/QH15 (VBHN 89/VBHN-VPQH — 78 Điều + SO-SANH, Nhóm 2 Ngân sách) và (2) Nghị định 178/2025/NĐ-CP (VBHN 18/VBHN-BXD tích hợp NĐ 34/2026/NĐ-CP — 29 Điều + SO-SANH, Nhóm 4 Quy hoạch).",
-    "luu_y_pmu": "- Đối soát các đợt sáng nay (GitHub 1.894 = PMU Web 1.894): TT 02/2022/TT-BTNMT (dòng 24), NĐ 209/2026 và NĐ 275/2025 (dòng 25) đang chờ nhịp kéo kế tiếp của Bot GitHub và sẽ được đối soát chốt ở lịch 12:30 trưa nay.\n- Cảnh báo văn bản hết hiệu lực (Lớp 4): Từ năm ngân sách 2026, Luật Ngân sách nhà nước 83/2015/QH13 hết hiệu lực hoàn toàn (thay bằng Luật 89/2025/QH15); đồng thời nâng cấp NĐ 178/2025/NĐ-CP lên bản hợp nhất 18/VBHN-BXD đã tích hợp NĐ 34/2026/NĐ-CP."
+    "nguyen_tac_ap_dung": "Áp dụng văn bản có hiệu lực pháp lý cao nhất và ưu tiên văn bản mới nhất trong trường hợp có sự khác biệt về quy định chuyên ngành.",
+    "luu_y_pmu": [
+      "- Rà soát danh mục hồ sơ mời thầu đang thực hiện để cập nhật các quy định mới về định mức và tiêu chuẩn kỹ thuật.",
+      "- Cập nhật ngay các thay đổi về quy chuẩn PCCC và môi trường vào hồ sơ thiết kế cơ sở/thiết kế bản vẽ thi công đang trình duyệt.",
+      "- Lưu trữ văn bản mới vào hệ thống quản lý chất lượng của PMU để phục vụ công tác thanh tra, kiểm toán."
+    ]
   },
   "items": [
     {
@@ -50,6 +54,54 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
+    },
+    {
+      "so_hieu": "TCVN 14020:2026",
+      "ten": "Tiêu chuẩn quốc gia về yêu cầu kỹ thuật đối với vật liệu san lấp từ đất đồi và đá phong hóa",
+      "loai": "TCVN",
+      "categoryId": "tcvn-vat-lieu",
+      "ngay_ban_hanh": "2026-12-23",
+      "ngay_hieu_luc": "2027-06-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "vat-lieu",
+      "tom_tat": "Quy định các chỉ tiêu cơ lý, thành phần hạt và phương pháp thí nghiệm đối với vật liệu san lấp trong các dự án hạ tầng giao thông và khu công nghiệp.",
+      "diem_moi": [
+        "Quy định chặt chẽ hơn về hàm lượng tạp chất hữu cơ",
+        "Bổ sung tiêu chuẩn kiểm tra độ chặt sau đầm nén"
+      ],
+      "anh_huong_pmu": "Đơn vị tư vấn giám sát cần cập nhật tiêu chuẩn này vào quy trình nghiệm thu vật liệu đầu vào tại công trường.",
+      "van_ban_lien_quan": [],
+      "link_tham_khao": "https://tcvn.gov.vn",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-26",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
+    },
+    {
+      "so_hieu": "142/2026/NĐ-CP",
+      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-12-22",
+      "ngay_hieu_luc": "2027-02-06",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "chi-phi",
+      "tom_tat": "Điều chỉnh phương pháp xác định dự toán chi phí xây dựng trong bối cảnh biến động giá vật liệu xây dựng và nhân công. Bổ sung quy định về quản lý chi phí đối với các dự án đầu tư công quy mô lớn.",
+      "diem_moi": [
+        "Cập nhật công thức tính chi phí dự phòng cho yếu tố trượt giá",
+        "Quy định mới về thẩm quyền phê duyệt điều chỉnh dự toán"
+      ],
+      "anh_huong_pmu": "PMU cần điều chỉnh lại phương án lập dự toán cho các dự án đang trong giai đoạn chuẩn bị đầu tư.",
+      "van_ban_lien_quan": [
+        "Nghị định 10/2021/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn",
+      "muc_do": "sua_doi",
+      "ngay_cap_nhat": "2026-12-26",
+      "nguon": "gemini-api-auto",
+      "articleCount": 0,
+      "hasFullText": false
     },
     {
       "so_hieu": "139/2026/VBHN-BXD",
