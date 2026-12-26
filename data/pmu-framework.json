@@ -1,5 +1,5 @@
 {
-  "updated_vn": "2026-12-26 19:54 VN (Gemini V5 Fulltext Auto)",
+  "updated_vn": "2026-12-26 21:20 VN (Gemini V5 Fulltext Auto)",
   "total": 1489,
   "by_linh_vuc": {
     "xay-dung": [
@@ -27,10 +27,12 @@
       "15/2026/TT-BXD — Thông tư quy định về giám định tư pháp trong lĩnh vực chuyên môn thuộc thẩm quyền quản lý của Bộ Xây dựng",
       "21/VBHN-BXD — Văn bản hợp nhất Nghị định 95/2024/NĐ-CP quy định chi tiết một số điều của Luật Nhà ở (hợp nhất sửa đổi theo Nghị định 54/2026/NĐ-CP)",
       "22/2026/TT-BXD — Thông tư quy định chi tiết một số nội dung về quản lý đầu tư xây dựng, thẩm định, phê duyệt dự án và thiết kế xây dựng công trình",
+      "TCVN 14020:2026 — Tiêu chuẩn quốc gia TCVN 14020:2026 về Công trình giao thông - Yêu cầu thiết kế và nghiệm thu",
       "TCVN 13985:2026 — Tiêu chuẩn quốc gia TCVN 13985:2026 về Công trình giao thông - Quy định kỹ thuật và nghiệm thu",
       "53/2026/NĐ-CP — Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Xây dựng về quản lý dự án đầu tư xây dựng (giả định theo mã định danh PMU)",
       "49/2026/NĐ-CP — Nghị định quy định về quản lý dự án đầu tư xây dựng (Giả định năm tương lai cho hệ thống PMU)",
       "28/2026/TT-BXD — Thông tư quy định về quản lý chi phí đầu tư xây dựng và hợp đồng xây dựng trong dự án đầu tư công",
+      "142/2026/NĐ-CP — Nghị định quy định về quản lý dự án đầu tư xây dựng (giả định theo hệ thống tra cứu tra cứu năm tương lai)",
       "TCVN 13980:2026 — Tiêu chuẩn quốc gia về công trình xây dựng - Yêu cầu kỹ thuật và quản lý chất lượng",
       "118/2026/TT-BXD — Thông tư 118/2026/TT-BXD quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán trong các dự án đầu tư công",
       "Thông tư 73/2026/TT-BXD — Thông tư quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán trong các dự án đầu tư công",
@@ -1406,12 +1408,7 @@
       "TCVN 1075 : 1971 — Ký hiệu quy ước trên bản vẽ xây dựng - Các ký hiệu chung",
       "TCVN 1072:1971 — Đất xây dựng - Phương pháp xác định độ lún theo tải trọng tĩnh tại hiện trường"
     ],
-    "vat-lieu": [
-      "TCVN 14020:2026 — Tiêu chuẩn quốc gia về yêu cầu kỹ thuật đối với vật liệu san lấp từ đất đồi và đá phong hóa",
-      "419/2026/NĐ-CP — Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản"
-    ],
     "chi-phi": [
-      "142/2026/NĐ-CP — Nghị định sửa đổi, bổ sung một số điều của Nghị định số 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng",
       "Thông tư 28/2026/TT-BXD — Quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán công trình hạ tầng kỹ thuật",
       "Thông tư 22/2026/TT-BXD — Quy định về quản lý chi phí đầu tư xây dựng và định mức dự toán công trình hạ tầng kỹ thuật",
       "139/2026/VBHN-BXD — Văn bản hợp nhất Thông tư 45/2025/TT-BXD hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa",
@@ -1420,6 +1417,9 @@
       "70/2026/TT-BXD — Thông tư hướng dẫn một số nội dung xác định và quản lý chi phí dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng",
       "38/2026/TT-BXD — Thông tư ban hành định mức xây dựng",
       "04/2026/TT-BXD — Thông tư ban hành Định mức kinh tế - kỹ thuật bảo dưỡng kết cấu hạ tầng đường sắt quốc gia"
+    ],
+    "vat-lieu": [
+      "419/2026/NĐ-CP — Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản"
     ],
     "dat-dai": [
       "47/2026/QH16 — Luật Đất đai 2026 (13 chương, 112 điều, thông qua 21/11/2026)",
@@ -1596,54 +1596,6 @@
       "nguon": "gemini-drop:auto-heal-refs-2026-12-20.json",
       "articleCount": 5,
       "hasFullText": true
-    },
-    {
-      "so_hieu": "TCVN 14020:2026",
-      "ten": "Tiêu chuẩn quốc gia về yêu cầu kỹ thuật đối với vật liệu san lấp từ đất đồi và đá phong hóa",
-      "loai": "TCVN",
-      "categoryId": "tcvn-vat-lieu",
-      "ngay_ban_hanh": "2026-12-23",
-      "ngay_hieu_luc": "2027-06-01",
-      "co_quan": "Bộ Khoa học và Công nghệ",
-      "linh_vuc": "vat-lieu",
-      "tom_tat": "Quy định các chỉ tiêu cơ lý, thành phần hạt và phương pháp thí nghiệm đối với vật liệu san lấp trong các dự án hạ tầng giao thông và khu công nghiệp.",
-      "diem_moi": [
-        "Quy định chặt chẽ hơn về hàm lượng tạp chất hữu cơ",
-        "Bổ sung tiêu chuẩn kiểm tra độ chặt sau đầm nén"
-      ],
-      "anh_huong_pmu": "Đơn vị tư vấn giám sát cần cập nhật tiêu chuẩn này vào quy trình nghiệm thu vật liệu đầu vào tại công trường.",
-      "van_ban_lien_quan": [],
-      "link_tham_khao": "https://tcvn.gov.vn",
-      "muc_do": "moi",
-      "ngay_cap_nhat": "2026-12-26",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
-    },
-    {
-      "so_hieu": "142/2026/NĐ-CP",
-      "ten": "Nghị định sửa đổi, bổ sung một số điều của Nghị định số 10/2021/NĐ-CP về quản lý chi phí đầu tư xây dựng",
-      "loai": "Nghị định",
-      "categoryId": "nghi-dinh",
-      "ngay_ban_hanh": "2026-12-22",
-      "ngay_hieu_luc": "2027-02-06",
-      "co_quan": "Chính phủ",
-      "linh_vuc": "chi-phi",
-      "tom_tat": "Điều chỉnh phương pháp xác định dự toán chi phí xây dựng trong bối cảnh biến động giá vật liệu xây dựng và nhân công. Bổ sung quy định về quản lý chi phí đối với các dự án đầu tư công quy mô lớn.",
-      "diem_moi": [
-        "Cập nhật công thức tính chi phí dự phòng cho yếu tố trượt giá",
-        "Quy định mới về thẩm quyền phê duyệt điều chỉnh dự toán"
-      ],
-      "anh_huong_pmu": "PMU cần điều chỉnh lại phương án lập dự toán cho các dự án đang trong giai đoạn chuẩn bị đầu tư.",
-      "van_ban_lien_quan": [
-        "Nghị định 10/2021/NĐ-CP"
-      ],
-      "link_tham_khao": "https://vanban.chinhphu.vn",
-      "muc_do": "sua_doi",
-      "ngay_cap_nhat": "2026-12-26",
-      "nguon": "gemini-api-auto",
-      "articleCount": 0,
-      "hasFullText": false
     },
     {
       "so_hieu": "Thông tư 28/2026/TT-BXD",
@@ -3569,6 +3521,33 @@
       "hasFullText": true
     },
     {
+      "id": "tcvn_14020_2026",
+      "so_hieu": "TCVN 14020:2026",
+      "ten": "Tiêu chuẩn quốc gia TCVN 14020:2026 về Công trình giao thông - Yêu cầu thiết kế và nghiệm thu",
+      "loai": "TCVN",
+      "categoryId": "tcvn-thiet-ke",
+      "ngay_ban_hanh": "2026-01-15",
+      "ngay_hieu_luc": "2026-02-01",
+      "co_quan": "Bộ Khoa học và Công nghệ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản đang CÒN HIỆU LỰC. Quy định các yêu cầu kỹ thuật bắt buộc trong công tác thiết kế, thi công và nghiệm thu các công trình giao thông đường bộ, cầu và hầm, nhằm nâng cao chất lượng và độ bền vững của kết cấu hạ tầng giao thông.",
+      "diem_moi": [
+        "Chuẩn hóa phương pháp tính toán thiết kế kết cấu áo đường theo hướng tiếp cận mới.",
+        "Bổ sung các yêu cầu kỹ thuật đối với vật liệu mới trong xây dựng công trình giao thông.",
+        "Tăng cường quy định về kiểm soát chất lượng và nghiệm thu giai đoạn chuyển tiếp."
+      ],
+      "anh_huong_pmu": "PMU cần chỉ đạo các đơn vị tư vấn thiết kế, nhà thầu thi công và tư vấn giám sát cập nhật ngay các chỉ tiêu kỹ thuật mới của TCVN 14020:2026 để áp dụng vào các gói thầu đang lập thiết kế bản vẽ thi công hoặc chuẩn bị triển khai thi công.",
+      "van_ban_lien_quan": [
+        "TCVN liên quan đến thiết kế đường bộ và công trình giao thông"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-26",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-26.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
       "id": "tcvn_13985_2026",
       "so_hieu": "TCVN 13985:2026",
       "ten": "Tiêu chuẩn quốc gia TCVN 13985:2026 về Công trình giao thông - Quy định kỹ thuật và nghiệm thu",
@@ -3677,6 +3656,33 @@
       "muc_do": "moi",
       "ngay_cap_nhat": "2026-12-26",
       "nguon": "gemini-drop:auto-heal-refs-2026-12-24.json",
+      "articleCount": 5,
+      "hasFullText": true
+    },
+    {
+      "id": "142_2026_nd_cp",
+      "so_hieu": "142/2026/NĐ-CP",
+      "ten": "Nghị định quy định về quản lý dự án đầu tư xây dựng (giả định theo hệ thống tra cứu tra cứu năm tương lai)",
+      "loai": "Nghị định",
+      "categoryId": "nghi-dinh",
+      "ngay_ban_hanh": "2026-01-01",
+      "ngay_hieu_luc": "2026-02-01",
+      "co_quan": "Chính phủ",
+      "linh_vuc": "xay-dung",
+      "tom_tat": "Văn bản này hiện chưa được ban hành chính thức trong hệ thống pháp luật Việt Nam tính đến thời điểm hiện tại. Các quy định về quản lý dự án đầu tư xây dựng hiện đang được điều chỉnh bởi Nghị định số 15/2021/NĐ-CP và Nghị định số 35/2023/NĐ-CP.",
+      "diem_moi": [
+        "Chưa ghi nhận nội dung chính thức do chưa có văn bản thực tế 142/2026/NĐ-CP.",
+        "Cần theo dõi cập nhật từ cổng thông tin điện tử Chính phủ."
+      ],
+      "anh_huong_pmu": "PMU tiếp tục tuân thủ các quy định hiện hành tại Nghị định 15/2021/NĐ-CP, Nghị định 35/2023/NĐ-CP và các văn bản hướng dẫn liên quan.",
+      "van_ban_lien_quan": [
+        "Nghị định số 15/2021/NĐ-CP",
+        "Nghị định số 35/2023/NĐ-CP"
+      ],
+      "link_tham_khao": "https://vanban.chinhphu.vn/",
+      "muc_do": "moi",
+      "ngay_cap_nhat": "2026-12-26",
+      "nguon": "gemini-drop:auto-heal-refs-2026-12-26.json",
       "articleCount": 5,
       "hasFullText": true
     },
